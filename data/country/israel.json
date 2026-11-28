@@ -1,56 +1,63 @@
 {
-  "stories": [
-    {
-      "h": "Netanyahu said readying offer to serve second in rotation",
-      "s": "Channel 13 reported Netanyahu may offer Eisenkot the first turn as PM, sent through unofficial channels per Kan. Eisenkot is skeptical, and Bennett may oppose any Eisenkot government formed before Likud talks are exhausted.",
-      "src": "The Times of Israel",
-      "u": "https://www.timesofisrael.com/with-options-limited-pm-said-readying-to-offer-eisenkot-top-spot-in-rotational-govt/",
-      "t": "2026-11-28",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "IDF on high alert for possible Iranian surprise attack",
-      "s": "Citing Walla, the Post reports the military, especially the air force, is on heightened readiness and coordinating closely with US Central Command, with intelligence upgrading early warning to allow a preemptive strike if needed.",
-      "src": "The Jerusalem Post",
-      "u": "https://www.jpost.com/israel-news/defense-news/article-916381",
-      "t": "2026-11-28",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "Ra'am's Abbas set to call Hamas a terror group",
-      "s": "Mansour Abbas is to make the declaration in a Saturday-night Channel 12 interview, removing a condition Eisenkot set for partners. Ra'am reportedly promises coalition discipline; Netanyahu's allies dismiss it as deception.",
-      "src": "The Times of Israel",
-      "u": "https://www.timesofisrael.com/raams-abbas-set-to-declare-hamas-a-terror-group-paving-way-for-eisenkot-coalition/",
-      "t": "2026-11-27",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Israeli strike kills two MSF guards at Gaza clinic",
-      "s": "Doctors Without Borders said two guards were killed in a direct hit at its Gaza clinic, bringing its staff death toll there to 17. The IDF says the men were Hamas fighters and denies targeting medical facilities.",
-      "src": "CBS News",
-      "u": "https://www.cbsnews.com/news/israel-gaza-msf-doctors-without-borders-strike/",
-      "t": "2026-11-28",
-      "impact": 3,
-      "act": false
-    }
-  ],
-  "coming": [
-    {
-      "h": "Bennett and Eisenkot to meet on coalition",
-      "s": "The meeting was put off from Thursday amid disputes over Haredi conscription; Bennett, whose party has no deal yet, still prefers a unity government with Likud.",
-      "date": "2026-11-29",
-      "src": "The Times of Israel",
-      "u": "https://www.timesofisrael.com/eisenkot-vows-to-form-government-within-8-days-accuses-likud-of-stalling-unity-talks/"
-    },
-    {
-      "h": "Eisenkot's mandate to form government expires",
-      "s": "Eisenkot says he will form a government before his mandate runs out. Herzog can extend it by up to 14 days. If that fails, another MK gets 28 days before a new election becomes likely.",
-      "date": "2026-12-06",
-      "src": "The Times of Israel",
-      "u": "https://www.timesofisrael.com/eisenkot-vows-to-form-government-within-8-days-accuses-likud-of-stalling-unity-talks/"
-    }
-  ]
+ "stories": [
+  {
+   "h": "Netanyahu offers Eisenkot first turn as PM; meeting set Sunday",
+   "s": "Netanyahu said Yashar leader Gadi Eisenkot could serve first in a rotating unity government. Eisenkot said he would weigh how serious the offer is and briefed other opposition leaders; Lapid rejected the idea. The two are due to meet Sunday morning in Herzliya.",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/liveblog-november-28-2026/",
+   "t": "2026-11-28",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "IDF on high alert for possible Iranian surprise attack",
+   "s": "Citing Walla, the Post reports the military, especially the air force, is on heightened readiness and coordinating closely with US Central Command, with intelligence upgrading early warning to allow a preemptive strike if needed.",
+   "src": "The Jerusalem Post",
+   "u": "https://www.jpost.com/israel-news/defense-news/article-916381",
+   "t": "2026-11-28",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Ra'am's Abbas set to call Hamas a terror group",
+   "s": "Mansour Abbas is to make the declaration in a Saturday-night Channel 12 interview, removing a condition Eisenkot set for partners. Ra'am reportedly promises coalition discipline; Netanyahu's allies dismiss it as deception.",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/raams-abbas-set-to-declare-hamas-a-terror-group-paving-way-for-eisenkot-coalition/",
+   "t": "2026-11-27",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Israeli strike kills two MSF guards at Gaza clinic",
+   "s": "Doctors Without Borders said two guards were killed in a direct hit at its Gaza clinic, bringing its staff death toll there to 17. The IDF says the men were Hamas fighters and denies targeting medical facilities.",
+   "src": "CBS News",
+   "u": "https://www.cbsnews.com/news/israel-gaza-msf-doctors-without-borders-strike/",
+   "t": "2026-11-28",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Eisenkot and Netanyahu meet on unity offer",
+   "s": "Likud says the two will meet at 10 a.m. Sunday in Herzliya to discuss a rotation deal.",
+   "date": "2026-11-29",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/liveblog-november-28-2026/"
+  },
+  {
+   "h": "Bennett and Eisenkot to meet on coalition",
+   "s": "The meeting was put off from Thursday amid disputes over Haredi conscription; Bennett, whose party has no deal yet, still prefers a unity government with Likud.",
+   "date": "2026-11-29",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/eisenkot-vows-to-form-government-within-8-days-accuses-likud-of-stalling-unity-talks/"
+  },
+  {
+   "h": "Eisenkot's mandate to form government expires",
+   "s": "Eisenkot says he will form a government before his mandate runs out. Herzog can extend it by up to 14 days. If that fails, another MK gets 28 days before a new election becomes likely.",
+   "date": "2026-12-06",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/eisenkot-vows-to-form-government-within-8-days-accuses-likud-of-stalling-unity-talks/"
+  }
+ ]
 }
