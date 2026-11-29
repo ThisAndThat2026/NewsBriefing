@@ -57,11 +57,11 @@
   ],
   "world": [
     {
-      "h": "Spain votes today in high-stakes general election",
-      "s": "About 38.6 million Spaniards are eligible to elect 350 deputies and 209 senators Sunday. Sánchez faces PP's Feijóo, and the far right could enter government for the first time since Franco.",
-      "src": "Euronews",
-      "u": "https://www.euronews.com/2026/11/28/spain-heads-into-decisive-election-as-campaigning-falls-silent",
-      "t": "2026-11-28",
+      "h": "Conservative PP wins Spain election, needs Vox to govern",
+      "s": "With most votes counted, Feijóo's People's Party led with about 132 seats, short of a majority; Vox rose to about 53, and Sánchez reportedly called Feijóo to concede.",
+      "src": "El Constitucional",
+      "u": "https://www.elconstitucional.es/en/national/sanchez-calls-feijoo-to-congratulate-him-on-his-victory-while-the-far-right-vox-reaches-53-seats-and-the-right-adds-an-absolute-majority-with-187-deputies_10906_102.html",
+      "t": "2026-11-29",
       "impact": 4,
       "act": false
     },
