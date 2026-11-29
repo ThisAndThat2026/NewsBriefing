@@ -1,70 +1,56 @@
 {
   "stories": [
     {
-      "h": "Port of Seattle admits it got notice of SEA ICE arrest",
-      "s": "After saying it had no warning, the Port now says TSA gave it limited notice before ICE arrested a man on a jetway at Sea-Tac. The Port has ordered an independent investigation into how its employees handled the arrest.",
-      "src": "KIRO 7",
-      "u": "https://www.kiro7.com/news/local/port-seattle-reverses-story-admits-advance-warning-was-given-ice-operation-sea/OQOI6QJEUNGWDBMHI5JNQL7DUA/",
-      "t": "2026-11-27",
+      "h": "SeaTac presses Port for full account of airport ICE arrests",
+      "s": "SeaTac asked the Port of Seattle for a full timeline and an explanation of its incorrect Nov. 21 statement. Days earlier the city paused permits for 31 airport projects for six months, which the Port opposes.",
+      "src": "KOMO",
+      "u": "https://komonews.com/newsletter-daily/city-of-seatac-demands-truth-on-sea-airport-immigration-operation-and-port-actions",
+      "t": "2026-11-28",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Good To Go phone line back; toll website still down",
-      "s": "WSDOT took MyGoodToGo.com offline Nov. 22 after a cyber intrusion attempt, and it has no return date. Customers can pay by phone at 1-866-936-8246 and ask to waive late fees from the outage. Tolls are still being recorded.",
-      "src": "KIRO 7",
-      "u": "https://www.kiro7.com/news/local/washingtons-good-go-customer-service-restored-after-cybersecurity-threat-website-remains-down/ZS25KGHO5FA3PN7DVXTPXPL2OU/",
-      "t": "2026-11-27",
+      "h": "Seattle, King County sue to block HUD citizenship rule",
+      "s": "Seattle and King County joined a San Francisco-led lawsuit against a HUD rule requiring every household member to prove eligible status for housing aid. HUD estimates about 20,000 mixed-status households; the rule takes effect Dec. 14 unless blocked.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/seattle-king-county-join-lawsuit-against-us-dept-of-housing-and-urban-development-final-rule-citizenship-immigration",
+      "t": "2026-11-28",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Seattle home prices falling fastest among major US cities",
-      "s": "A First American analysis finds Seattle-area single-family prices fell more over the past year than in any other major U.S. city. Its economist cites uncertainty in tech jobs and buyers' sensitivity to mortgage rates.",
-      "src": "KUOW",
-      "u": "https://www.kuow.org/economy/2026-11-27/seattle-area-has-nations-fastest-dropping-home-prices-report-says",
+      "h": "SR 509 ramp to Cloverdale Street closed indefinitely",
+      "s": "The southbound SR 509 off-ramp to South Cloverdale Street in south Seattle is closed until further notice, possibly after a culvert failed. WSDOT and WSP have given no reopening estimate.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/state-route-sr-509-south-seattle-cloverdale-street-wsdot-wsp-washington-state-department-of-transportation-patrol-rick-johnson-trooper-closure-calvert",
       "t": "2026-11-27",
       "impact": 3,
-      "act": false
+      "act": true
     },
     {
-      "h": "Environmental group sues King County over West Point discharges",
-      "s": "Puget Soundkeeper Alliance has filed a federal suit claiming the West Point treatment plant discharges nitrogen and phosphorus into Puget Sound without valid permit coverage. It asks a court to stop the discharges and impose daily penalties.",
-      "src": "KIRO 7",
-      "u": "https://www.kiro7.com/news/local/king-county-sued-over-alleged-clean-water-act-violations/EVRBTHVQ5NCPHFZZB4ZLU3BZNU/",
-      "t": "2026-11-26",
+      "h": "Seattle Marathon runs this morning from Seattle Center",
+      "s": "The full marathon starts at 7 a.m. and the half at 8:30 a.m. at Fifth Avenue and Harrison Street. Both finish near Pier 66 on Alaskan Way, so expect race traffic downtown and along the waterfront.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/lifestyle/seattle-marathon-returns/4305391",
+      "t": "2026-11-27",
       "impact": 2,
-      "act": false
+      "act": true
     }
   ],
   "coming": [
     {
       "h": "Light Up Duvall tree lighting",
-      "s": "Tree lighting at Depot Park from 5 to 8 p.m. with free Santa photos, a children's winter market and live music.",
+      "s": "Duvall's holiday tree lighting, 5 to 8 p.m. at Depot Park.",
       "date": "2026-12-04",
-      "src": "Renton Reporter",
-      "u": "https://www.rentonreporter.com/2026/11/27/christmas-cheer-cavalcades-cocoa-where-to-find-your-next-favorite-holiday-celebration/"
+      "src": "City of Duvall",
+      "u": "https://duvallwa.gov/528/Light-Up-Duvall---Tree-Lighting"
     },
     {
-      "h": "Kent Winterfest parade and tree lighting",
-      "s": "Performances at Town Square Plaza start at 2:30 p.m., the parade steps off on Ramsay Way at 5 p.m., and the tree is lit at 6 p.m.",
+      "h": "Kent Winterfest tree lighting and parade",
+      "s": "Kent's Winterfest festival starts at 2 p.m. at 115 2nd Ave. N. in downtown Kent.",
       "date": "2026-12-05",
-      "src": "Renton Reporter",
-      "u": "https://www.rentonreporter.com/2026/11/27/christmas-cheer-cavalcades-cocoa-where-to-find-your-next-favorite-holiday-celebration/"
-    },
-    {
-      "h": "Auburn Santa Parade and tree lighting",
-      "s": "Music at Auburn City Hall starts at 4 p.m., with the parade about 30 minutes later and the tree lighting after.",
-      "date": "2026-12-05",
-      "src": "Renton Reporter",
-      "u": "https://www.rentonreporter.com/2026/11/27/christmas-cheer-cavalcades-cocoa-where-to-find-your-next-favorite-holiday-celebration/"
-    },
-    {
-      "h": "Snoqualmie tree lighting and holiday market",
-      "s": "Holiday market on Railroad Ave. from 3 to 6 p.m. with jazz and Santa photos; the tree is lit at 5:30 p.m.",
-      "date": "2026-12-05",
-      "src": "Renton Reporter",
-      "u": "https://www.rentonreporter.com/2026/11/27/christmas-cheer-cavalcades-cocoa-where-to-find-your-next-favorite-holiday-celebration/"
+      "src": "Visit Kent",
+      "u": "https://visitkent.com/event/winterfest"
     }
   ]
 }

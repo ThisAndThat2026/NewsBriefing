@@ -1,0 +1,131 @@
+{
+  "stories": [
+    {
+      "h": "Dry Saturday, but coastal flood advisory for Puget Sound",
+      "s": "High tides bring a coastal flood advisory Saturday morning for inland Puget Sound and the San Juans, and a Mason County river flood warning runs to mid-morning. Rain and wind return Sunday night into Monday.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/weather/seattle-weather-mainly-dry-weekend-rain-returning-monday",
+      "t": "2026-11-28",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Port confirms ICE gave notice before Sea-Tac jet bridge arrests",
+      "s": "The Port of Seattle now says federal officials gave limited advance notice before agents detained a father and daughter on an Alaska Airlines jet bridge. Commissioners want an independent investigation; Rep. Jayapal is pressing DHS for answers.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/port-of-seattle-confirms-ice-provided-notice-before-controversial-seatac-airport-arrest-homeland-security-alaska-jet-bridge-arrest-immigration-ice-detain-arrests-tsa",
+      "t": "2026-11-27",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Possible failed culvert closes SR 509 off-ramp in Seattle",
+      "s": "The southbound SR 509 exit to Myers Way and South Cloverdale Street is fully closed with no reopening estimate. Drivers heading to South Park or Highland Park should use earlier or later exits.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/sr-509-potential-failed-culvert",
+      "t": "2026-11-27",
+      "impact": 2,
+      "act": true
+    },
+    {
+      "h": "Food court fight sparks false shooting scare at Alderwood Mall",
+      "s": "Black Friday shoppers fled the Lynnwood mall after a fight that knocked over chairs and tables sounded like gunfire. Police found no shooting and no injuries; some stores locked down on their own.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/shoppers-flee-alderwood-mall-false-shooting",
+      "t": "2026-11-27",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Douglas County solar plan would be state's largest",
+      "s": "A Utah company has applied to state regulators for a 200-megawatt solar farm with battery storage on about 2,900 acres near Trinidad, projected to generate $113 million in taxes over 40 years.",
+      "src": "KHQ",
+      "u": "https://www.khq.com/news/proposed-200-mw-facility-in-douglas-county-would-be-washingtons-largest-solar-producer-of-its/article_82c0476e-d761-4376-bad9-79464c8d2000.html",
+      "t": "2026-11-27",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "National Nordic Museum workers end three-day strike",
+      "s": "Union staff at the Ballard museum returned Friday after striking over the firing of an exhibit designer they say was retaliation for organizing. He hasn't been rehired; bargaining resumes Dec. 11.",
+      "src": "The Spokesman-Review (Seattle Times)",
+      "u": "https://www.spokesman.com/stories/2026/nov/27/national-nordic-museum-workers-return-to-work-afte/",
+      "t": "2026-11-27",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "talking": [
+    {
+      "h": "Darnold starts, Purdy out for Seahawks-49ers showdown",
+      "s": "Sam Darnold, Charles Cross and Leonard Williams return Sunday, while Quenton Nelson, Abraham Lucas and Jarran Reed are out. San Francisco ruled out Brock Purdy with a sprained ankle, so Mac Jones starts.",
+      "src": "Seattle Sports (MyNorthwest)",
+      "u": "https://sports.mynorthwest.com/nfl/seattle-seahawks/sam-darnold-will-start-seahawks-rule-out-just-3-players-vs-49ers",
+      "t": "2026-11-27",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Gonzaga blows second-half lead, falls to Creighton in OT",
+      "s": "The No. 22 Zags lost 97-89 in Las Vegas after going 18 of 30 at the line, handing Creighton its first win over Gonzaga since 1977 and a Players Era 16 title-game berth.",
+      "src": "The Spokesman-Review",
+      "u": "https://www.spokesman.com/stories/2026/nov/27/familiar-themes-emerge-down-the-stretch-for-gonzag/",
+      "t": "2026-11-27",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Kakko's late goals lift Kraken past McDavid's Oilers",
+      "s": "Kaapo Kakko scored twice in the third period of a 4-2 comeback win that moved Seattle to 12-10-1, though goalie Philipp Grubauer left hurt. The teams meet again Saturday in Seattle.",
+      "src": "FOX 13 Seattle (AP)",
+      "u": "https://www.fox13seattle.com/sports/kakko-leads-kraken-4-2-comeback-win-over-oilers",
+      "t": "2026-11-27",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "No. 24 Huskies at No. 12 Oregon",
+      "s": "Washington (7-4) can dent Oregon's playoff hopes at Autzen Stadium Saturday, 4:30 p.m. PT on NBC; the Ducks are favored by about two touchdowns.",
+      "date": "2026-11-28",
+      "src": "The Spokesman-Review (Seattle Times)",
+      "u": "https://www.spokesman.com/stories/2026/nov/27/washington-huskies-have-chance-to-spoil-oregons-cf/"
+    },
+    {
+      "h": "WSU closes season vs. San Diego State",
+      "s": "The 2-9 Cougars honor 12 seniors before a 3:30 p.m. kickoff in Pullman on The CW; WSU won't play in a bowl this year.",
+      "date": "2026-11-28",
+      "src": "The Spokesman-Review",
+      "u": "https://www.spokesman.com/stories/2026/nov/27/in-season-finale-wsu-looks-to-send-out-12-seniors-/"
+    },
+    {
+      "h": "Seahawks at 49ers, Mac Jones starting for SF",
+      "s": "Seattle visits the NFC West-leading 49ers Sunday with Darnold back; Purdy is out with an ankle sprain.",
+      "date": "2026-11-29",
+      "src": "FOX 13 Seattle (AP)",
+      "u": "https://www.fox13seattle.com/sports/brock-purdy-out-49ers-matchup-seahawks"
+    },
+    {
+      "h": "WSDOT reassesses closed North Cascades Highway",
+      "s": "Crews check the 37-mile SR 20 closure over Rainy and Washington passes Monday; WSDOT hasn't decided whether it becomes the season-long winter closure.",
+      "date": "2026-11-30",
+      "src": "Whatcom News",
+      "u": "https://whatcom-news.com/north-cascades-highway-sr20-to-close-temporarily-thursday-due-to-snow-slides_240170/"
+    },
+    {
+      "h": "Gonzaga hosts Eastern Oregon",
+      "s": "The Zags return home to McCarthey Athletic Center Tuesday against the NAIA Mountaineers after their overtime loss in Las Vegas.",
+      "date": "2026-12-01",
+      "src": "The Spokesman-Review",
+      "u": "https://www.spokesman.com/stories/2026/nov/27/familiar-themes-emerge-down-the-stretch-for-gonzag/"
+    },
+    {
+      "h": "Hand recount in 80-vote 25th District race",
+      "s": "Pierce County hand-recounts the House race in which Democrat Jenn Marie Strickling leads Republican Rep. Cyndy Jacobsen by 80 votes.",
+      "date": "2026-12-04",
+      "src": "Washington State Standard",
+      "u": "https://washingtonstatestandard.com/2026/11/26/election-fraud-or-honest-mistake-wa-officials-probe-use-of-checkmarks-to-fix-ballot-signature-issues/"
+    }
+  ]
+}

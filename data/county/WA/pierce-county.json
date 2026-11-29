@@ -1,47 +1,45 @@
 {
   "stories": [
     {
-      "h": "Pierce County probes checkmark-signed ballot cure forms",
-      "s": "The auditor is investigating about two dozen cure forms with checkmarks or slashes instead of signatures. Most came from the 25th District race, which is going to a Dec. 4 hand recount. Officials say no results were affected.",
-      "src": "Washington State Standard",
-      "u": "https://washingtonstatestandard.com/2026/11/26/election-fraud-or-honest-mistake-wa-officials-probe-use-of-checkmarks-to-fix-ballot-signature-issues/",
-      "t": "2026-11-26",
-      "impact": 3,
+      "h": "Tacoma police investigate man's death on South Fawcett as homicide",
+      "s": "Firefighters found a man dead around 4 a.m. in the 1300 block of South Fawcett Avenue with injuries of unknown origin. Detectives are investigating and asking anyone with information to call 911.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/detectives-seek-tips-after-man-found-dead-near-south-fawcett-avenue-in-tacoma-crime-pierce-county",
+      "t": "2026-11-28",
+      "impact": 2,
       "act": false
     },
     {
-      "h": "Tacoma police fatally shoot attempted-murder suspect in Fife",
-      "s": "Officers and SWAT shot and killed a man Wednesday on Pacific Highway East while arresting him over a weekend shooting. The state Office of Independent Investigations is leading the review.",
-      "src": "MyNorthwest",
-      "u": "https://mynorthwest.com/crime-blotter/tacoma-police-fatally-shoot-attempted-murder-suspect-in-fife/4304877",
-      "t": "2026-11-25",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Robbers in hazmat suits axe cases at Proctor jeweler",
-      "s": "Three masked people in red hazmat suits smashed display cases at Connections Fine Jewelry on Wednesday afternoon and fled in a white BMW. No one was hurt or arrested.",
-      "src": "MyNorthwest",
-      "u": "https://mynorthwest.com/crime-blotter/tacoma-hazmat-rob-jewelry/4305134",
-      "t": "2026-11-27",
+      "h": "Puyallup edges Graham-Kapowsin in OT, reaches 4A final",
+      "s": "Unbeaten Puyallup won 29-28 in overtime with a two-point conversion after Graham-Kapowsin missed a late extra point. Puyallup faces Lake Stevens for the 4A state title.",
+      "src": "Yahoo Sports (The News Tribune)",
+      "u": "https://sports.yahoo.com/high-school-sports/articles/state-semis-roundup-tumwater-routs-051955697.html",
+      "t": "2026-11-28",
       "impact": 2,
       "act": false
     }
   ],
   "coming": [
     {
-      "h": "Tacoma hearing on ending parking minimums citywide",
-      "s": "The City Council hears a proposal to eliminate minimum off-street parking requirements, no earlier than 5:15 p.m. Tuesday. Written comments are due by 5 p.m. Monday.",
+      "h": "Tacoma council hearing on off-street parking rules",
+      "s": "Public hearing on Planning Commission changes to Tacoma's off-street parking code, no earlier than 5:15 p.m. at 747 Market St. and on Zoom. Written comments are due 5 p.m. Nov. 30.",
       "date": "2026-12-01",
       "src": "City of Tacoma",
       "u": "https://tacoma.gov/parkingcodeupdate"
     },
     {
-      "h": "Touch tanks and tree lighting at Jerisich Dock",
-      "s": "Harbor WildWatch's free Touch Tanks and Tree Lighting event on the Gig Harbor waterfront, 5–7 p.m. Saturday. No RSVP is needed, and it runs rain or shine.",
+      "h": "Puyallup tree lighting and Santa Parade",
+      "s": "Tree lighting at 6:30 p.m. in Pioneer Park, with a Santa Parade and holiday night market.",
       "date": "2026-12-05",
-      "src": "Harbor WildWatch",
-      "u": "https://harborwildwatch.org/events/pier-into-the-night-264-882-262/"
+      "src": "South Sound Magazine",
+      "u": "https://www.southsoundmag.com/culture-life/christmas-tree-lightings-south-puget-sound-2026/article_bcd27865-ae81-4b02-9e64-a7f530042a0c.html"
+    },
+    {
+      "h": "Puyallup plays Lake Stevens for 4A football title",
+      "s": "Puyallup, 13-0, meets Lake Stevens for the 4A state championship at 7 p.m. at Husky Stadium.",
+      "date": "2026-12-05",
+      "src": "Yahoo Sports (The News Tribune)",
+      "u": "https://sports.yahoo.com/high-school-sports/articles/state-semis-roundup-tumwater-routs-051955697.html"
     }
   ]
 }

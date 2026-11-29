@@ -1,0 +1,70 @@
+{
+  "stories": [
+    {
+      "h": "Port of Seattle admits it got notice of SEA ICE arrest",
+      "s": "After saying it had no warning, the Port now says TSA gave it limited notice before ICE arrested a man on a jetway at Sea-Tac. The Port has ordered an independent investigation into how its employees handled the arrest.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/port-seattle-reverses-story-admits-advance-warning-was-given-ice-operation-sea/OQOI6QJEUNGWDBMHI5JNQL7DUA/",
+      "t": "2026-11-27",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Good To Go phone line back; toll website still down",
+      "s": "WSDOT took MyGoodToGo.com offline Nov. 22 after a cyber intrusion attempt, and it has no return date. Customers can pay by phone at 1-866-936-8246 and ask to waive late fees from the outage. Tolls are still being recorded.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/washingtons-good-go-customer-service-restored-after-cybersecurity-threat-website-remains-down/ZS25KGHO5FA3PN7DVXTPXPL2OU/",
+      "t": "2026-11-27",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Seattle home prices falling fastest among major US cities",
+      "s": "A First American analysis finds Seattle-area single-family prices fell more over the past year than in any other major U.S. city. Its economist cites uncertainty in tech jobs and buyers' sensitivity to mortgage rates.",
+      "src": "KUOW",
+      "u": "https://www.kuow.org/economy/2026-11-27/seattle-area-has-nations-fastest-dropping-home-prices-report-says",
+      "t": "2026-11-27",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Environmental group sues King County over West Point discharges",
+      "s": "Puget Soundkeeper Alliance has filed a federal suit claiming the West Point treatment plant discharges nitrogen and phosphorus into Puget Sound without valid permit coverage. It asks a court to stop the discharges and impose daily penalties.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/king-county-sued-over-alleged-clean-water-act-violations/EVRBTHVQ5NCPHFZZB4ZLU3BZNU/",
+      "t": "2026-11-26",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Light Up Duvall tree lighting",
+      "s": "Tree lighting at Depot Park from 5 to 8 p.m. with free Santa photos, a children's winter market and live music.",
+      "date": "2026-12-04",
+      "src": "Renton Reporter",
+      "u": "https://www.rentonreporter.com/2026/11/27/christmas-cheer-cavalcades-cocoa-where-to-find-your-next-favorite-holiday-celebration/"
+    },
+    {
+      "h": "Kent Winterfest parade and tree lighting",
+      "s": "Performances at Town Square Plaza start at 2:30 p.m., the parade steps off on Ramsay Way at 5 p.m., and the tree is lit at 6 p.m.",
+      "date": "2026-12-05",
+      "src": "Renton Reporter",
+      "u": "https://www.rentonreporter.com/2026/11/27/christmas-cheer-cavalcades-cocoa-where-to-find-your-next-favorite-holiday-celebration/"
+    },
+    {
+      "h": "Auburn Santa Parade and tree lighting",
+      "s": "Music at Auburn City Hall starts at 4 p.m., with the parade about 30 minutes later and the tree lighting after.",
+      "date": "2026-12-05",
+      "src": "Renton Reporter",
+      "u": "https://www.rentonreporter.com/2026/11/27/christmas-cheer-cavalcades-cocoa-where-to-find-your-next-favorite-holiday-celebration/"
+    },
+    {
+      "h": "Snoqualmie tree lighting and holiday market",
+      "s": "Holiday market on Railroad Ave. from 3 to 6 p.m. with jazz and Santa photos; the tree is lit at 5:30 p.m.",
+      "date": "2026-12-05",
+      "src": "Renton Reporter",
+      "u": "https://www.rentonreporter.com/2026/11/27/christmas-cheer-cavalcades-cocoa-where-to-find-your-next-favorite-holiday-celebration/"
+    }
+  ]
+}

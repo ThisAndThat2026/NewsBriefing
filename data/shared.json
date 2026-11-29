@@ -1,131 +1,140 @@
 {
   "us": [
     {
-      "h": "Cleanup begins as Thanksgiving storm outages slowly shrink",
-      "s": "Outages peaked above 900,000 Thursday and were still over 600,000 Friday morning, mostly in Pennsylvania and Missouri. The East Coast saw floods and water rescues, and heavy snow was still forecast for Montana and Wyoming.",
-      "src": "PBS NewsHour (AP)",
-      "u": "https://pbs.org/newshour/nation/heavy-rain-winds-down-as-power-remains-out-for-hundreds-of-thousands-on-the-east-coast",
-      "t": "2026-11-27",
-      "impact": 4,
+      "h": "Rain and storms threaten busiest post-Thanksgiving travel day",
+      "s": "Rain stretches from Arkansas to Maine Sunday, soaking the St. Louis-Chicago-Cleveland corridor, with possible severe storms in the South. TSA expects over 3 million screenings; AAA advises avoiding roads around noon and 8 p.m.",
+      "src": "AccuWeather",
+      "u": "https://www.accuweather.com/en/weather-forecasts/heading-home-after-thanksgiving-a-storm-will-follow-you-across-the-us/1965523",
+      "t": "2026-11-29",
+      "impact": 5,
       "act": true
     },
     {
-      "h": "Wall Street posts its best week in over a year",
-      "s": "The S&P 500 rose 1.6% in Friday's shortened session and gained 5.6% for the week, led by AI stocks. The Dow added about 592 points to close near 50,775, rebounding from the prior week's slump.",
-      "src": "Spectrum News (AP)",
-      "u": "https://spectrumlocalnews.com/us/snplus/business/2026/11/27/stocks-rally-wall-street-best-week-in-over-a-year",
-      "t": "2026-11-27",
+      "h": "Indiana's United Fidelity Bank fails, largest collapse since 2024",
+      "s": "Regulators shut the Evansville-based, $5.9 billion lender Friday. First Citizens Bank took over its deposits and 22 branches, so customers keep access to funds; the FDIC puts the cost at $1.83 billion.",
+      "src": "Yahoo Finance (Men's Journal)",
+      "u": "https://finance.yahoo.com/economy/policy/articles/5-9-billion-us-bank-122000175.html",
+      "t": "2026-11-28",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Thousands protest power bills, living costs in Puerto Rico",
-      "s": "One of the biggest protests in San Juan since Gov. Jenniffer González took office targeted record electricity rates, now about 34 cents per kWh. Demonstrators blocked a major highway and criticized grid operator Luma Energy.",
-      "src": "PBS NewsHour (AP)",
-      "u": "https://www.pbs.org/newshour/nation/protesters-take-to-the-streets-in-puerto-ricos-capital-as-standard-of-living-deteriorates",
-      "t": "2026-11-27",
+      "h": "Black Friday online sales hit record $13.1 billion",
+      "s": "Adobe data show online spending rose 11%, beating forecasts, while in-store visits slipped 2.2%. Cyber Monday is projected to bring $15.1 billion online.",
+      "src": "Fox Business",
+      "u": "https://www.foxbusiness.com/retail/black-friday-online-shopping-sales-beat-expectations",
+      "t": "2026-11-28",
       "impact": 3,
+      "act": false
+    },
+    {
+      "h": "EPA finds no lead in water after Iowa Army detonation",
+      "s": "Initial EPA results found no lead in 38 public water supply samples after Wednesday's lead azide blast at the Iowa Army Ammunition Plant; tap water, soil and dust results are still pending.",
+      "src": "KWQC",
+      "u": "https://www.kwqc.com/2026/11/28/epa-releases-initial-water-test-results-following-lead-azide-detonation/",
+      "t": "2026-11-28",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "ACLU sues to block subpoenas unmasking anonymous ICE critics",
+      "s": "An ACLU-backed class action alleges the Justice Department is using grand jury subpoenas to Meta, X and Bluesky to identify online critics of immigration enforcement. A hearing is set for Jan. 6.",
+      "src": "WCVB (AP)",
+      "u": "https://www.wcvb.com/article/aclu-trump-grand-jury-subpoenas-ice-critics/74552897",
+      "t": "2026-11-28",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Trump calls D.C. golf course flooding an 'act of God'",
+      "s": "Trump cited storm flooding at East Potomac Golf Links to press for his contested rebuild, which Judge Ana Reyes has blocked; a court hearing is set for Dec. 8.",
+      "src": "Newsweek",
+      "u": "https://www.newsweek.com/donald-trump-golf-course-legal-battle-12775758",
+      "t": "2026-11-28",
+      "impact": 2,
       "act": false
     }
   ],
   "world": [
     {
-      "h": "EU budget summit collapses without deal on 2028-34 plan",
-      "s": "Leaders failed to bridge splits over Costa's €1.78 trillion proposal, cancelling Friday talks. They meet again Dec. 17-18; a €45 billion Ukraine loan is tied to the outcome.",
+      "h": "Spain votes today in high-stakes general election",
+      "s": "About 38.6 million Spaniards are eligible to elect 350 deputies and 209 senators Sunday. Sánchez faces PP's Feijóo, and the far right could enter government for the first time since Franco.",
       "src": "Euronews",
-      "u": "https://www.euronews.com/2026/11/28/what-now-for-the-eu-budget-after-a-chaotic-inconclusive-summit",
+      "u": "https://www.euronews.com/2026/11/28/spain-heads-into-decisive-election-as-campaigning-falls-silent",
       "t": "2026-11-28",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Ukraine says Kharkiv counteroffensive retook 14 settlements",
-      "s": "Kyiv says 'Operation Bear Trap' has regained about 200 sq km in northern Kharkiv region, while Zelenskyy rejects a US-floated option to cede Donetsk's fortress belt.",
-      "src": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/27/ukraine-rejects-unfavourable-compromises-as-it-frees-more-territory",
-      "t": "2026-11-27",
+      "h": "Zelensky offers ceasefire along current front line",
+      "s": "Zelensky told Al Jazeera that Ukraine is ready for a ceasefire on the contact line to open talks, calling it a major compromise. Moscow still demands Donbas, and US-led talks have stalled.",
+      "src": "Kyiv Independent",
+      "u": "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/",
+      "t": "2026-11-29",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Saudi Arabia downs Houthi missile aimed at Riyadh",
-      "s": "Saudi air defences intercepted a Houthi cruise missile fired toward the Riyadh region, after Houthi media reported Saudi strikes on Sanaa that they said wounded 13.",
-      "src": "Malay Mail (AFP)",
-      "u": "https://www.malaymail.com/news/world/2026/11/28/houthi-missile-targeting-riyadh-intercepted-says-saudi-coalition/245138",
+      "h": "US disables blockade-running ship leaving Iranian port",
+      "s": "US forces hit the stern of the Palau-flagged Pacific Archer in the Gulf of Oman. CENTCOM says it has disabled six ships and turned back 158 since the blockade began in mid-July.",
+      "src": "Euronews",
+      "u": "https://www.euronews.com/2026/11/28/us-military-fires-at-a-ship-that-violated-blockade-of-iranian-ports",
       "t": "2026-11-28",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Russia claims 1,000-plus Ukrainian drones downed overnight",
+      "s": "For a second night, Moscow reported mass Ukrainian drone attacks on more than a dozen regions, including over 500 aimed at the Moscow area. Separately, Ukraine reported its first laser kill of a Russian jet drone.",
+      "src": "Euronews",
+      "u": "https://www.euronews.com/2026/11/29/russia-says-shot-down-1000-ukrainian-drones-overnight",
+      "t": "2026-11-29",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Conservatives sweep Labor from power in Australia's Victoria",
-      "s": "The Liberal-National coalition ended Labor's 12-year rule in Australia's second-most populous state; Jess Wilson, 36, is set to become its first female premier.",
-      "src": "ThePrint (Reuters)",
-      "u": "https://theprint.in/world/australias-conservatives-oust-labor-see-off-one-nation-in-victoria-state/3111935/",
-      "t": "2026-11-28",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Mexico files formal complaint over DEA cartel tip line",
-      "s": "President Sheinbaum called the DEA's anonymous Sinaloa tip line interference in Mexico's internal affairs, insisting on 'coordination, not subordination' with Washington.",
-      "src": "CP24 (AP)",
-      "u": "https://www.cp24.com/news/world/2026/11/27/mexico-files-formal-complaint-to-us-over-dea-tip-line/",
-      "t": "2026-11-27",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Serbia's student movement picks chemist for president",
-      "s": "The Student List, which won October's parliamentary vote, nominated Belgrade chemistry professor Radomir Saicic for the Dec. 27 presidential election, pledging rule of law and anti-corruption.",
+      "h": "El Niño floods batter Peru and Ecuador",
+      "s": "Ecuador reports 34 dead since August and 47,000 affected, with polling stations moved for Sunday's local elections. In Peru's Piura, record rain led to 400 rescues, and red alerts run through Monday.",
       "src": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/27/serbias-student-led-movement-nominates-chemistry-professor-for-presidency",
-      "t": "2026-11-27",
-      "impact": 2,
+      "u": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations",
+      "t": "2026-11-28",
+      "impact": 3,
       "act": false
     }
   ],
   "tech": [
     {
-      "h": "Hackers breached Air Force's Cloud One platform, sources say",
-      "s": "Intruders reached the control plane of the Air Force's flagship cloud, which supports pay, logistics and radar data, prompting a migration pause. The Pentagon says its systems are secure.",
-      "src": "Military Times (Reuters)",
-      "u": "https://www.militarytimes.com/news/your-military/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/",
-      "t": "2026-11-27",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "OpenAI countersues Apple over trade secrets, suppliers",
-      "s": "OpenAI filed suit in California accusing Apple of stealing trade secrets and blocking its access to hardware suppliers, escalating Apple's earlier lawsuit over OpenAI's device work.",
-      "src": "Investing.com (Reuters)",
-      "u": "https://www.investing.com/news/stock-market-news/openai-countersues-apple-for-stealing-trade-secrets-ft-reports-5053798",
-      "t": "2026-11-27",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Black Friday online sales head past $13 billion",
-      "s": "Adobe tracked $9.7 billion in US online spending by early evening, up 12.8%, and expects $15.1 billion on Cyber Monday, the season's biggest day.",
-      "src": "The Star (Reuters)",
-      "u": "https://www.thestar.com.my/tech/tech-news/2026/11/28/us-black-friday-online-sales-to-cross-13-billion-adobe-says",
+      "h": "Report: Iran used Starlink to run drone attacks on US",
+      "s": "Citing a classified document, the Washington Post says Iran used Starlink as backup communications to direct drone operations early in the war. SpaceX later tightened sales and paused a reseller program. The Pentagon says it is unaware of the report.",
+      "src": "TechCrunch",
+      "u": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
       "t": "2026-11-28",
       "impact": 3,
       "act": false
     },
     {
-      "h": "FIFA confirms cyberattack exposed personal, business data",
-      "s": "FIFA said criminals obtained a limited set of personal and business information; a new extortion group claims identity and immigration documents taken from its Microsoft environment.",
-      "src": "Help Net Security",
-      "u": "https://www.helpnetsecurity.com/2026/11/27/fifa-cyberattack-data-leak/",
-      "t": "2026-11-27",
+      "h": "Google to force AI agents onto MCP for Workspace",
+      "s": "From February 2027, AI agents must reach Gmail and other Workspace apps through MCP servers instead of the standard APIs. Fees for heavy users follow in April. Developers and customers are objecting to the costs and limits.",
+      "src": "Digital Today",
+      "u": "https://www.digitaltoday.co.kr/en/view/132105/google-ai-agents-must-use-mcp-to-access-gmail-drawing-backlash-from-companies-and-developers",
+      "t": "2026-11-29",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Nikkei says 5.4 million user records leaked",
-      "s": "Japan's Nikkei said an intrusion into a third-party marketing tool exposed subscriber emails and phone numbers in converted form; it says no payment data was taken.",
-      "src": "Tokyo Reporter",
-      "u": "https://www.tokyoreporter.com/japan-news/nikkei-hit-by-massive-data-breach-5-4-million-user-records-exposed-in-cyberattack/",
+      "h": "College Board hit by cyberattack during application season",
+      "s": "Hackers got into account-creation and financial-aid systems and exposed basic data, likely names and emails, for some users. New sign-ups are suspended, and the College Board says test scores were not accessed.",
+      "src": "FOX 13 Tampa Bay",
+      "u": "https://www.fox13news.com/news/college-board-cyberattack-exposes-user-data-disrupts-financial-aid-service",
+      "t": "2026-11-28",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Trump-backed WLFI crypto token plunges about 50%",
+      "s": "World Liberty Financial's token fell overnight to about $0.018, more than 90% below its launch level. The company blamed Binance's automatic closing of futures positions, and Binance says it is reviewing the trades.",
+      "src": "Yahoo Finance (Investing.com)",
+      "u": "https://finance.yahoo.com/markets/crypto/articles/trump-backed-world-liberty-crypto-185535795.html",
       "t": "2026-11-28",
       "impact": 2,
       "act": false
@@ -133,37 +142,37 @@
   ],
   "talking": [
     {
-      "h": "Storm-delayed 100th Macy's parade marches today",
-      "s": "After wind and rain forced it off Thanksgiving, the 100th Macy's parade runs Saturday from 8:30 a.m. to noon ET along its usual Manhattan route. It airs on NBC and Telemundo and streams on Peacock.",
-      "src": "ABC News",
-      "u": "https://abcnews.com/GMA/Living/weather-delayed-100th-macys-thanksgiving-day-parade/story?id=138486032",
+      "h": "Auburn stuns No. 6 Alabama 30-23 in Iron Bowl",
+      "s": "Auburn won in Tuscaloosa, dropping Alabama to 9-3 with no ranked wins and leaving its playoff fate to the selection committee.",
+      "src": "CBS Sports",
+      "u": "https://cbssports.com/college-football/news/alabama-auburn-live-updates-score-iron-bowl-college-football-week-13-2026/live",
       "t": "2026-11-28",
-      "impact": 3,
-      "act": true
-    },
-    {
-      "h": "Black Friday shoppers hunt deals, stock up on essentials",
-      "s": "Crowds lined up at stores while online spending reached $82.5 billion from Nov. 1 to 22, Adobe says. Shoppers are buying more basics like cleaning products. The NRF expects holiday spending to top $1 trillion.",
-      "src": "PBS NewsHour (AP)",
-      "u": "https://www.pbs.org/newshour/economy/before-sunrise-at-macys-a-familiar-black-friday-ritual-returns-despite-weeks-of-online-deals",
-      "t": "2026-11-27",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Eagles stun Cowboys, Bills edge Chiefs on Thanksgiving",
-      "s": "Philadelphia came back from 21 down to beat Dallas 39-38 on a 59-yard field goal after a failed Cowboys fourth-down try. Buffalo beat Kansas City 13-10 on a last-second kick and is now 10-1.",
-      "src": "PBS NewsHour (AP)",
-      "u": "https://www.pbs.org/newshour/nation/nfls-thanksgiving-tripleheader-has-impressive-comebacks-and-fantastic-finishes",
-      "t": "2026-11-27",
       "impact": 2,
       "act": false
     },
     {
-      "h": "Rivalry Saturday: Michigan-Ohio State, Iron Bowl, more",
-      "s": "College football's rivalry day includes Michigan at Ohio State at noon ET on Fox and Auburn at Alabama at 7:30 on ABC. Playoff and conference-title hopes are riding on several games.",
-      "src": "Yahoo Sports",
-      "u": "https://sports.yahoo.com/college-football/articles/college-football-today-rivalry-week-090200913.html",
+      "h": "Ohio State routs Michigan 45-0 in The Game",
+      "s": "Jeremiah Smith caught three touchdown passes as Ohio State outgained Michigan 484 yards to 150 in Columbus.",
+      "src": "Fox Sports",
+      "u": "https://www.foxsports.com/college-football/michigan-wolverines-vs-ohio-state-buckeyes-nov-28-2026-game-boxscore-44384",
+      "t": "2026-11-28",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Washington knocks Oregon out with double-overtime win",
+      "s": "The Huskies beat No. 14 Oregon 33-27 in Eugene, ending the Ducks' Big Ten title and playoff hopes; Indiana will face UCLA for the Big Ten crown.",
+      "src": "ClickOnDetroit (AP)",
+      "u": "https://www.clickondetroit.com/sports/2026/11/29/washington-beats-no-14-oregon-33-27-in-2ot-to-leave-ducks-out-of-big-ten-title-game/",
+      "t": "2026-11-28",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "WWE star Bronson Reed dies at 38",
+      "s": "WWE said Jermaine Haley, who wrestled as Bronson Reed, died Friday of medical complications, about three weeks after his last match at Crown Jewel in Saudi Arabia.",
+      "src": "ESPN",
+      "u": "https://www.espn.com/wwe/story/_/id/50617477/wwe-star-jermaine-haley-known-ring-bronson-reed-dies-38",
       "t": "2026-11-28",
       "impact": 2,
       "act": false
@@ -171,46 +180,46 @@
   ],
   "coming": [
     {
-      "h": "Holiday travelers head home Sunday",
-      "s": "Airports are expected to be busier Sunday, one of the busiest days for the trip home after Thanksgiving.",
-      "date": "2026-11-29",
-      "src": "PBS NewsHour",
-      "u": "https://www.pbs.org/newshour/show/news-wrap-crews-work-to-restore-power-for-thousands-after-thanksgiving-storm"
-    },
-    {
-      "h": "Cyber Monday expected to be year's top online day",
-      "s": "Adobe forecasts about $15.1 billion in U.S. online spending on Cyber Monday, up 6.2%, capping a projected $47.5 billion Cyber Week.",
+      "h": "Cyber Monday",
+      "s": "Adobe projects a record $15.1 billion in U.S. online spending, up 6.2% from last year.",
       "date": "2026-11-30",
-      "src": "Adobe",
-      "u": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
+      "src": "Fox Business",
+      "u": "https://www.foxbusiness.com/retail/black-friday-online-shopping-sales-beat-expectations"
     },
     {
-      "h": "Job openings report for October",
-      "s": "The Labor Department releases its JOLTS job openings and turnover data at 10 a.m. ET.",
+      "h": "October job openings (JOLTS) report",
+      "s": "Bureau of Labor Statistics releases job openings and turnover data at 10 a.m. ET.",
       "date": "2026-12-01",
       "src": "BLS",
-      "u": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+      "u": "https://www.bls.gov/schedule/news_release/current_year.asp"
+    },
+    {
+      "h": "Senate Democrats pick leader: Schumer vs. Van Hollen",
+      "s": "The Senate Democratic caucus votes Tuesday on its next majority leader, with Chuck Schumer facing a challenge from Sen. Chris Van Hollen.",
+      "date": "2026-12-01",
+      "src": "Yahoo News (The Hill)",
+      "u": "https://yahoo.com/news/politics/articles/sunday-shows-preview-huang-return-223504984.html"
     },
     {
       "h": "Supreme Court hears AR-15 ban challenges",
-      "s": "Justices hear arguments on whether bans on semiautomatic rifles in Cook County, Illinois, and Connecticut violate the Second Amendment. Asylum and excessive-fines cases are argued Nov. 30 and Dec. 1.",
+      "s": "Justices take up whether bans on AR-15-style rifles violate the Second Amendment in Viramontes v. Cook County, consolidated with Grant v. Higgins.",
       "date": "2026-12-02",
       "src": "SCOTUSblog",
       "u": "https://www.scotusblog.com/2026/09/court-announces-cases-it-will-hear-in-december-including-challenges-to-the-constitutionality-of-/"
     },
     {
       "h": "November jobs report",
-      "s": "The Labor Department's monthly employment report, with payrolls and the unemployment rate, comes out at 8:30 a.m. ET.",
+      "s": "BLS releases the November employment situation report at 8:30 a.m. ET.",
       "date": "2026-12-04",
       "src": "BLS",
-      "u": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+      "u": "https://www.bls.gov/schedule/news_release/current_year.asp"
     },
     {
-      "h": "Final SEC Championship Game in Atlanta",
-      "s": "The last SEC title game kicks off at 4 p.m. ET at Mercedes-Benz Stadium. Conference championship games end because the College Football Playoff is expanding to 24 teams.",
+      "h": "Georgia-Texas in final SEC Championship Game",
+      "s": "Georgia and Texas meet in a rematch at Mercedes-Benz Stadium in Atlanta, billed as the 35th and final SEC title game.",
       "date": "2026-12-05",
-      "src": "Atlanta News First",
-      "u": "https://www.atlantanewsfirst.com/2026/11/09/atlantas-sec-championship-tradition-ends-with-24-team-playoff-expansion/"
+      "src": "SEC",
+      "u": "https://www.secsports.com/news/2026/11/georgia-texas-set-for-rematch-in-35th-and-final-sec-football-championship-game"
     }
   ]
 }

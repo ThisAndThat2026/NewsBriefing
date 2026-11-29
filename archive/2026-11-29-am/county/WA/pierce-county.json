@@ -1,0 +1,47 @@
+{
+  "stories": [
+    {
+      "h": "Pierce County probes checkmark-signed ballot cure forms",
+      "s": "The auditor is investigating about two dozen cure forms with checkmarks or slashes instead of signatures. Most came from the 25th District race, which is going to a Dec. 4 hand recount. Officials say no results were affected.",
+      "src": "Washington State Standard",
+      "u": "https://washingtonstatestandard.com/2026/11/26/election-fraud-or-honest-mistake-wa-officials-probe-use-of-checkmarks-to-fix-ballot-signature-issues/",
+      "t": "2026-11-26",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Tacoma police fatally shoot attempted-murder suspect in Fife",
+      "s": "Officers and SWAT shot and killed a man Wednesday on Pacific Highway East while arresting him over a weekend shooting. The state Office of Independent Investigations is leading the review.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/crime-blotter/tacoma-police-fatally-shoot-attempted-murder-suspect-in-fife/4304877",
+      "t": "2026-11-25",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Robbers in hazmat suits axe cases at Proctor jeweler",
+      "s": "Three masked people in red hazmat suits smashed display cases at Connections Fine Jewelry on Wednesday afternoon and fled in a white BMW. No one was hurt or arrested.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/crime-blotter/tacoma-hazmat-rob-jewelry/4305134",
+      "t": "2026-11-27",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Tacoma hearing on ending parking minimums citywide",
+      "s": "The City Council hears a proposal to eliminate minimum off-street parking requirements, no earlier than 5:15 p.m. Tuesday. Written comments are due by 5 p.m. Monday.",
+      "date": "2026-12-01",
+      "src": "City of Tacoma",
+      "u": "https://tacoma.gov/parkingcodeupdate"
+    },
+    {
+      "h": "Touch tanks and tree lighting at Jerisich Dock",
+      "s": "Harbor WildWatch's free Touch Tanks and Tree Lighting event on the Gig Harbor waterfront, 5–7 p.m. Saturday. No RSVP is needed, and it runs rain or shine.",
+      "date": "2026-12-05",
+      "src": "Harbor WildWatch",
+      "u": "https://harborwildwatch.org/events/pier-into-the-night-264-882-262/"
+    }
+  ]
+}

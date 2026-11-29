@@ -1,131 +1,106 @@
 {
   "stories": [
     {
-      "h": "Dry Saturday, but coastal flood advisory for Puget Sound",
-      "s": "High tides bring a coastal flood advisory Saturday morning for inland Puget Sound and the San Juans, and a Mason County river flood warning runs to mid-morning. Rain and wind return Sunday night into Monday.",
-      "src": "FOX 13 Seattle",
-      "u": "https://www.fox13seattle.com/weather/seattle-weather-mainly-dry-weekend-rain-returning-monday",
+      "h": "Foggy Sunday morning, then windy, soaking storm hits Monday",
+      "s": "Dense fog may linger Sunday morning in western Washington. Monday brings heavy rain, coastal gusts over 50 mph and Puget Sound gusts of 30-40 mph. Passes turn wet and slippery Monday night into Tuesday, with snow levels near 4,000 feet.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/western-washington-faces-heavy-fog-sunday-before-monday-storms-arrive/CEEBKPZZB5A45PR3OKMNBIMHCM/",
+      "t": "2026-11-28",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Coastal flood watch for Seattle area Monday morning",
+      "s": "With king tides continuing, NWS Seattle has a coastal flood watch for the Seattle-area shoreline from 7 a.m. to 1 p.m. Monday. Low-lying waterfront areas should prepare for possible flooding during the late-morning high tide.",
+      "src": "National Weather Service Seattle",
+      "u": "https://forecast.weather.gov/MapClick.php?zoneid=WAZ315",
       "t": "2026-11-28",
       "impact": 3,
       "act": true
     },
     {
-      "h": "Port confirms ICE gave notice before Sea-Tac jet bridge arrests",
-      "s": "The Port of Seattle now says federal officials gave limited advance notice before agents detained a father and daughter on an Alaska Airlines jet bridge. Commissioners want an independent investigation; Rep. Jayapal is pressing DHS for answers.",
-      "src": "KOMO News",
-      "u": "https://komonews.com/news/local/port-of-seattle-confirms-ice-provided-notice-before-controversial-seatac-airport-arrest-homeland-security-alaska-jet-bridge-arrest-immigration-ice-detain-arrests-tsa",
-      "t": "2026-11-27",
+      "h": "Four killed in head-on crash on SR 240 near Richland",
+      "s": "A head-on collision between two vehicles around 3 a.m. Saturday on State Route 240, west of Richland in Benton County, killed four people, according to the State Patrol. The cause, including any role of impairment, is under investigation.",
+      "src": "NBC Right Now",
+      "u": "https://www.nbcrightnow.com/tricities/4-killed-in-early-morning-head-on-collision-on-state-route-240-near-richland/article_c3ba24b6-e538-459e-b874-0e2a58aac15e.html",
+      "t": "2026-11-28",
       "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Possible failed culvert closes SR 509 off-ramp in Seattle",
-      "s": "The southbound SR 509 exit to Myers Way and South Cloverdale Street is fully closed with no reopening estimate. Drivers heading to South Park or Highland Park should use earlier or later exits.",
-      "src": "FOX 13 Seattle",
-      "u": "https://www.fox13seattle.com/news/sr-509-potential-failed-culvert",
-      "t": "2026-11-27",
-      "impact": 2,
-      "act": true
-    },
-    {
-      "h": "Food court fight sparks false shooting scare at Alderwood Mall",
-      "s": "Black Friday shoppers fled the Lynnwood mall after a fight that knocked over chairs and tables sounded like gunfire. Police found no shooting and no injuries; some stores locked down on their own.",
-      "src": "FOX 13 Seattle",
-      "u": "https://www.fox13seattle.com/news/shoppers-flee-alderwood-mall-false-shooting",
-      "t": "2026-11-27",
-      "impact": 2,
-      "act": false
-    },
-    {
-      "h": "Douglas County solar plan would be state's largest",
-      "s": "A Utah company has applied to state regulators for a 200-megawatt solar farm with battery storage on about 2,900 acres near Trinidad, projected to generate $113 million in taxes over 40 years.",
-      "src": "KHQ",
-      "u": "https://www.khq.com/news/proposed-200-mw-facility-in-douglas-county-would-be-washingtons-largest-solar-producer-of-its/article_82c0476e-d761-4376-bad9-79464c8d2000.html",
-      "t": "2026-11-27",
-      "impact": 2,
-      "act": false
-    },
-    {
-      "h": "National Nordic Museum workers end three-day strike",
-      "s": "Union staff at the Ballard museum returned Friday after striking over the firing of an exhibit designer they say was retaliation for organizing. He hasn't been rehired; bargaining resumes Dec. 11.",
-      "src": "The Spokesman-Review (Seattle Times)",
-      "u": "https://www.spokesman.com/stories/2026/nov/27/national-nordic-museum-workers-return-to-work-afte/",
-      "t": "2026-11-27",
-      "impact": 2,
       "act": false
     }
   ],
   "talking": [
     {
-      "h": "Darnold starts, Purdy out for Seahawks-49ers showdown",
-      "s": "Sam Darnold, Charles Cross and Leonard Williams return Sunday, while Quenton Nelson, Abraham Lucas and Jarran Reed are out. San Francisco ruled out Brock Purdy with a sprained ankle, so Mac Jones starts.",
-      "src": "Seattle Sports (MyNorthwest)",
-      "u": "https://sports.mynorthwest.com/nfl/seattle-seahawks/sam-darnold-will-start-seahawks-rule-out-just-3-players-vs-49ers",
-      "t": "2026-11-27",
+      "h": "Huskies stun No. 12 Oregon 33-27 in double overtime",
+      "s": "A week after its last big upset, Washington won in Eugene. Demond Williams Jr. threw the winning touchdown to Decker DeGraaf in the second overtime, and the defense then held. The loss knocked Oregon out of the Big Ten title game.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/huskies-hold-defeat-ducks-overtime-upset-no-12-oregon-33-27/NSUB62522VCPDI324POJKS46KQ/",
+      "t": "2026-11-28",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Gonzaga blows second-half lead, falls to Creighton in OT",
-      "s": "The No. 22 Zags lost 97-89 in Las Vegas after going 18 of 30 at the line, handing Creighton its first win over Gonzaga since 1977 and a Players Era 16 title-game berth.",
-      "src": "The Spokesman-Review",
-      "u": "https://www.spokesman.com/stories/2026/nov/27/familiar-themes-emerge-down-the-stretch-for-gonzag/",
-      "t": "2026-11-27",
+      "h": "Backup QB Dugger runs WSU past San Diego State",
+      "s": "Julian Dugger replaced the injured Owen Eshelman early and ran for 185 yards as Washington State beat San Diego State 20-14 in its season finale. The Cougars finish 3-9.",
+      "src": "Seattle Sports (AP)",
+      "u": "https://sports.mynorthwest.com/ncaa/wsu/cougars-close-season-with-20-14-win-over-san-diego-st",
+      "t": "2026-11-28",
       "impact": 2,
       "act": false
     },
     {
-      "h": "Kakko's late goals lift Kraken past McDavid's Oilers",
-      "s": "Kaapo Kakko scored twice in the third period of a 4-2 comeback win that moved Seattle to 12-10-1, though goalie Philipp Grubauer left hurt. The teams meet again Saturday in Seattle.",
-      "src": "FOX 13 Seattle (AP)",
-      "u": "https://www.fox13seattle.com/sports/kakko-leads-kraken-4-2-comeback-win-over-oilers",
-      "t": "2026-11-27",
+      "h": "Kraken blow 2-0 lead, lose to Oilers in OT",
+      "s": "Edmonton tied the game with 9.2 seconds left in regulation, then Leon Draisaitl scored 10 seconds into overtime for a 3-2 win at Climate Pledge Arena. Seattle is 12-10-2, and Berkly Catton left the game injured.",
+      "src": "NHL.com",
+      "u": "https://www.nhl.com/oilers/news/edmonton-oilers-seattle-kraken-game-recap-november-28-2026-x7659",
+      "t": "2026-11-29",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Gonzaga goes 2-1 in Vegas after OT loss to Creighton",
+      "s": "The Zags beat Kansas State and Baylor at the Players Era event, then lost the final 97-89 in overtime to Creighton. They are 5-2 and play Creighton again Dec. 12.",
+      "src": "The Spokesman-Review",
+      "u": "https://www.spokesman.com/stories/2026/nov/28/nathan-de-sousas-emergence-and-four-other-takeaway/",
+      "t": "2026-11-28",
       "impact": 2,
       "act": false
     }
   ],
   "coming": [
     {
-      "h": "No. 24 Huskies at No. 12 Oregon",
-      "s": "Washington (7-4) can dent Oregon's playoff hopes at Autzen Stadium Saturday, 4:30 p.m. PT on NBC; the Ducks are favored by about two touchdowns.",
-      "date": "2026-11-28",
-      "src": "The Spokesman-Review (Seattle Times)",
-      "u": "https://www.spokesman.com/stories/2026/nov/27/washington-huskies-have-chance-to-spoil-oregons-cf/"
-    },
-    {
-      "h": "WSU closes season vs. San Diego State",
-      "s": "The 2-9 Cougars honor 12 seniors before a 3:30 p.m. kickoff in Pullman on The CW; WSU won't play in a bowl this year.",
-      "date": "2026-11-28",
-      "src": "The Spokesman-Review",
-      "u": "https://www.spokesman.com/stories/2026/nov/27/in-season-finale-wsu-looks-to-send-out-12-seniors-/"
-    },
-    {
-      "h": "Seahawks at 49ers, Mac Jones starting for SF",
-      "s": "Seattle visits the NFC West-leading 49ers Sunday with Darnold back; Purdy is out with an ankle sprain.",
+      "h": "Seahawks at 49ers, 1:25 p.m. on FOX",
+      "s": "Sam Darnold returns from injury for the 6-4 defending champions. Mac Jones starts for the 9-1 49ers in place of Brock Purdy, who has a sprained ankle. Seattle's wild-card position is at stake.",
       "date": "2026-11-29",
-      "src": "FOX 13 Seattle (AP)",
-      "u": "https://www.fox13seattle.com/sports/brock-purdy-out-49ers-matchup-seahawks"
+      "src": "NFL.com",
+      "u": "https://www.nfl.com/news/brock-purdy-ankle-out-49ers-seahawks-mac-jones-start"
     },
     {
       "h": "WSDOT reassesses closed North Cascades Highway",
-      "s": "Crews check the 37-mile SR 20 closure over Rainy and Washington passes Monday; WSDOT hasn't decided whether it becomes the season-long winter closure.",
+      "s": "SR 20 has been closed since snow slides on Thanksgiving night. Crews will check conditions Monday, and WSDOT has not yet decided whether this becomes the seasonal winter closure.",
       "date": "2026-11-30",
-      "src": "Whatcom News",
-      "u": "https://whatcom-news.com/north-cascades-highway-sr20-to-close-temporarily-thursday-due-to-snow-slides_240170/"
+      "src": "Wenatchee World",
+      "u": "https://www.wenatcheeworld.com/news/local/north-cascade-highway-closed-crews-to-reassess-monday/article_3d5dcfd5-f0bd-4e79-82ff-d1bfd99e4ba3.html"
     },
     {
-      "h": "Gonzaga hosts Eastern Oregon",
-      "s": "The Zags return home to McCarthey Athletic Center Tuesday against the NAIA Mountaineers after their overtime loss in Las Vegas.",
-      "date": "2026-12-01",
-      "src": "The Spokesman-Review",
-      "u": "https://www.spokesman.com/stories/2026/nov/27/familiar-themes-emerge-down-the-stretch-for-gonzag/"
+      "h": "Gonzaga hosts Eastern Oregon in Spokane",
+      "s": "The Zags return home to McCarthey Athletic Center after the Las Vegas tournament. The game airs on CBS Sports Network.",
+      "date": "2026-12-02",
+      "src": "CBS Sports",
+      "u": "https://www.cbssports.com/college-basketball/teams/GONZAG/gonzaga-bulldogs/schedule/"
     },
     {
-      "h": "Hand recount in 80-vote 25th District race",
-      "s": "Pierce County hand-recounts the House race in which Democrat Jenn Marie Strickling leads Republican Rep. Cyndy Jacobsen by 80 votes.",
+      "h": "Hand recount in 80-vote 25th District House race",
+      "s": "Pierce County starts a one-day hand recount at 8 a.m. in Tacoma in the race between Democrat Jenn Marie Strickling, who leads by 80 votes, and Republican Rep. Cyndy Jacobsen. Certification is set for Dec. 7.",
       "date": "2026-12-04",
-      "src": "Washington State Standard",
-      "u": "https://washingtonstatestandard.com/2026/11/26/election-fraud-or-honest-mistake-wa-officials-probe-use-of-checkmarks-to-fix-ballot-signature-issues/"
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/mandatory-hand-recount-is-scheduled-washingtons-25th-district-seat/OD3XDOIQGFAR7BQEYHCQ6NRC7E/"
+    },
+    {
+      "h": "Gonzaga faces UCLA at Honda Center",
+      "s": "Gonzaga plays UCLA in a nonconference game at Honda Center in Anaheim, broadcast on FOX.",
+      "date": "2026-12-05",
+      "src": "CBS Sports",
+      "u": "https://www.cbssports.com/college-basketball/teams/GONZAG/gonzaga-bulldogs/schedule/"
     }
   ]
 }

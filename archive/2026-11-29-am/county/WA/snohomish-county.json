@@ -1,0 +1,45 @@
+{
+  "stories": [
+    {
+      "h": "Snohomish County certifies election; tax supermajority charter amendment passes",
+      "s": "Certified results put turnout at 60.7%. Voters approved Prop. 5, which requires four of five council votes to raise taxes, along with financial-transparency and emergency-reserve charter amendments.",
+      "src": "Everett Post",
+      "u": "https://www.everettpost.com/local-news/crunching-the-numbers-on-snohomish-co-general-election-results-certified-by-canvassing-board/",
+      "t": "2026-11-25",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Food-court fight, not gunfire, sparks Black Friday panic at Alderwood",
+      "s": "Shoppers fled Alderwood Mall Friday evening after a fight knocked over tables and chairs. Lynnwood police found no shooting and no injuries. Separately, a pedestrian was killed on Highway 99, closing the northbound lanes.",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/11/27/lynnwood-shooting-2/",
+      "t": "2026-11-27",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "County Council hearing on wetlands and habitat rules",
+      "s": "Public hearing on Ordinance 26-076, which revises critical-areas rules after a state growth board remand. 10:30 a.m. Wednesday at the Drewel Building in Everett, and on Zoom.",
+      "date": "2026-12-02",
+      "src": "Snohomish County",
+      "u": "https://snohomishcountywa.gov/2134/Council-Hearings-Calendar"
+    },
+    {
+      "h": "Holiday Spark opens at Evergreen State Fair Park",
+      "s": "Free holiday festival in Monroe Dec. 3–6, running 5–8 p.m. on Thursday and Friday. Some activities cost extra, and parking is $5.",
+      "date": "2026-12-03",
+      "src": "Snohomish County",
+      "u": "https://snohomishcountywa.gov/m/newsflash/Home/Detail/3287"
+    },
+    {
+      "h": "Merrysville for the Holidays parade and tree lighting",
+      "s": "Holiday market, live reindeer and Santa photos start at 4 p.m. in Comeford Park. The Electric Lights Parade on State Avenue is at 6:30 p.m., and the tree lighting at 7:15.",
+      "date": "2026-12-05",
+      "src": "City of Marysville",
+      "u": "https://marysvillewa.gov/689/Merrysville-for-the-Holidays"
+    }
+  ]
+}
