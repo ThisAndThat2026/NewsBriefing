@@ -1,6 +1,15 @@
 {
   "stories": [
     {
+      "h": "Cabinet clears first international force deployment in Gaza",
+      "s": "Israel's security cabinet agreed to let the International Stabilization Force begin a pilot deployment in Gaza aimed solely at disarming Hamas, reversing an earlier pullback, a day before the Board of Peace meets Trump.",
+      "src": "Times of Israel",
+      "u": "https://timesofisrael.com/liveblog_entry/after-weeks-of-us-pressure-israel-to-allow-international-force-into-gaza-to-disarm-hamas",
+      "t": "2026-11-29",
+      "impact": 4,
+      "act": false
+    },
+    {
       "h": "Eisenkot, Netanyahu hold unity talks after 24-hour ultimatum",
       "s": "The two met for two hours Sunday at the Kirya in Tel Aviv, with Ron Dermer mediating, after Netanyahu offered to serve second in a rotation. No deal reported; Yashar also held talks with Bennett's party.",
       "src": "Jerusalem Post",

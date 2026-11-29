@@ -10,12 +10,12 @@
       "act": true
     },
     {
-      "h": "Coastal flood watch for Seattle area Monday morning",
-      "s": "With king tides continuing, NWS Seattle has a coastal flood watch for the Seattle-area shoreline from 7 a.m. to 1 p.m. Monday. Low-lying waterfront areas should prepare for possible flooding during the late-morning high tide.",
-      "src": "National Weather Service Seattle",
-      "u": "https://forecast.weather.gov/MapClick.php?zoneid=WAZ315",
-      "t": "2026-11-28",
-      "impact": 3,
+      "h": "Coastal flood warning: Puget Sound shores Monday",
+      "s": "NWS Seattle upgraded to a coastal flood warning for 7 a.m.–1 p.m. Monday. Shorelines from Whatcom to Pierce, including Seattle and Everett, could see 2.5–3 feet of water and road closures; avoid flooded roads.",
+      "src": "GovOneStop",
+      "u": "https://govonestop.com/nws/washington-severe-coastal-flood-warning-effective-11292026-1154",
+      "t": "2026-11-29",
+      "impact": 4,
       "act": true
     },
     {
