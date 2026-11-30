@@ -1,225 +1,225 @@
 {
   "us": [
     {
-      "h": "Rain and storms threaten busiest post-Thanksgiving travel day",
-      "s": "Rain stretches from Arkansas to Maine Sunday, soaking the St. Louis-Chicago-Cleveland corridor, with possible severe storms in the South. TSA expects over 3 million screenings; AAA advises avoiding roads around noon and 8 p.m.",
-      "src": "AccuWeather",
-      "u": "https://www.accuweather.com/en/weather-forecasts/heading-home-after-thanksgiving-a-storm-will-follow-you-across-the-us/1965523",
+      "h": "Congress returns facing Dec. 11 shutdown deadline",
+      "s": "Lawmakers are back from recess with government funding set to lapse Dec. 11. Republicans want a deal before Democrats take both chambers in January, but disputes over Iran war funding and a $350 billion defense request could complicate it.",
+      "src": "KTRH",
+      "u": "https://ktrh.iheart.com/featured/houston-texas-news/content/2026-11-30-congress-returns-from-thanksgiving-break-with-government-shutdown-deadline-looming/",
+      "t": "2026-11-30",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Wind, rain and flood alerts snarl post-holiday travel",
+      "s": "More than 63 million people were under weather alerts Sunday. Rain and thunderstorms were forecast to hit the Mid-Atlantic for Monday's morning commute, with possible coastal flooding, while Northern California and Oregon braced for heavy rain.",
+      "src": "CBS News",
+      "u": "https://www.cbsnews.com/news/post-thanksgiving-travel-weather-wind-alerts/",
       "t": "2026-11-29",
-      "impact": 5,
+      "impact": 4,
       "act": true
     },
     {
-      "h": "Indiana's United Fidelity Bank fails, largest collapse since 2024",
-      "s": "Regulators shut the Evansville-based, $5.9 billion lender Friday. First Citizens Bank took over its deposits and 22 branches, so customers keep access to funds; the FDIC puts the cost at $1.83 billion.",
-      "src": "Yahoo Finance (Men's Journal)",
-      "u": "https://finance.yahoo.com/economy/policy/articles/5-9-billion-us-bank-122000175.html",
-      "t": "2026-11-28",
-      "impact": 3,
+      "h": "GOP's McCaul faults Trump role in Nvidia CEO's return",
+      "s": "Rep. Michael McCaul said Trump's push to reinstate Jensen Huang, who resigned over affairs including one with a suspected Chinese intelligence asset, was inappropriate. Huang faces questions from House committees and senators this week.",
+      "src": "ABC News",
+      "u": "https://abcnews.com/Politics/house-republican-trump-intervention-jensen-huang-nvidia-reinstatement/story?id=138512296",
+      "t": "2026-11-29",
+      "impact": 4,
       "act": false
     },
     {
-      "h": "Black Friday online sales hit record $13.1 billion",
-      "s": "Adobe data show online spending rose 11%, beating forecasts, while in-store visits slipped 2.2%. Cyber Monday is projected to bring $15.1 billion online.",
-      "src": "Fox Business",
-      "u": "https://www.foxbusiness.com/retail/black-friday-online-shopping-sales-beat-expectations",
-      "t": "2026-11-28",
-      "impact": 3,
+      "h": "SpaceX denies report Iran used Starlink against U.S. troops",
+      "s": "SpaceX called a Washington Post report that Iran used Starlink to coordinate drone attacks on U.S. forces false and demanded a retraction. Rep. Jim Himes, the incoming House Intelligence chair, said SpaceX has questions to answer.",
+      "src": "TechCrunch",
+      "u": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "t": "2026-11-29",
+      "impact": 4,
       "act": false
     },
     {
-      "h": "EPA finds no lead in water after Iowa Army detonation",
-      "s": "Initial EPA results found no lead in 38 public water supply samples after Wednesday's lead azide blast at the Iowa Army Ammunition Plant; tap water, soil and dust results are still pending.",
-      "src": "KWQC",
-      "u": "https://www.kwqc.com/2026/11/28/epa-releases-initial-water-test-results-following-lead-azide-detonation/",
-      "t": "2026-11-28",
+      "h": "Big Aleutian quake prompts brief Alaska tsunami warning",
+      "s": "A magnitude 7.4 earthquake near Buldir Island prompted a tsunami warning for the western Aleutians and Pribilofs Sunday evening. Officials canceled it within two hours, and no destructive waves were reported.",
+      "src": "Alaska News",
+      "u": "https://alaskanews.com/c/alaska-news/tsunami-alert-for-aleutians-and-pribilofs-is-cancelled-after-magnitude-74-quake",
+      "t": "2026-11-29",
       "impact": 3,
-      "act": false
-    },
-    {
-      "h": "ACLU sues to block subpoenas unmasking anonymous ICE critics",
-      "s": "An ACLU-backed class action alleges the Justice Department is using grand jury subpoenas to Meta, X and Bluesky to identify online critics of immigration enforcement. A hearing is set for Jan. 6.",
-      "src": "WCVB (AP)",
-      "u": "https://www.wcvb.com/article/aclu-trump-grand-jury-subpoenas-ice-critics/74552897",
-      "t": "2026-11-28",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Trump calls D.C. golf course flooding an 'act of God'",
-      "s": "Trump cited storm flooding at East Potomac Golf Links to press for his contested rebuild, which Judge Ana Reyes has blocked; a court hearing is set for Dec. 8.",
-      "src": "Newsweek",
-      "u": "https://www.newsweek.com/donald-trump-golf-course-legal-battle-12775758",
-      "t": "2026-11-28",
-      "impact": 2,
       "act": false
     }
   ],
   "world": [
     {
-      "h": "Conservative PP wins Spain election, needs Vox to govern",
-      "s": "With most votes counted, Feijóo's People's Party led with about 132 seats, short of a majority; Vox rose to about 53, and Sánchez reportedly called Feijóo to concede.",
-      "src": "El Constitucional",
-      "u": "https://www.elconstitucional.es/en/national/sanchez-calls-feijoo-to-congratulate-him-on-his-victory-while-the-far-right-vox-reaches-53-seats-and-the-right-adds-an-absolute-majority-with-187-deputies_10906_102.html",
+      "h": "Congo's Ebola death toll passes 6,000",
+      "s": "Government data put deaths at 6,025 from 12,254 confirmed cases, which makes this the second-deadliest Ebola outbreak ever. There is no approved vaccine for this strain. An Oxford vaccine trial is due to start in Congo on Monday.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak",
       "t": "2026-11-29",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Zelensky offers ceasefire along current front line",
-      "s": "Zelensky told Al Jazeera that Ukraine is ready for a ceasefire on the contact line to open talks, calling it a major compromise. Moscow still demands Donbas, and US-led talks have stalled.",
-      "src": "Kyiv Independent",
-      "u": "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/",
+      "h": "Pakistan sends troops to defend Saudi Arabia from Houthis",
+      "s": "This is Pakistan's first known deployment under a new Saudi-Pakistan-Turkey defense pact, after months of Houthi missile and drone strikes on the kingdom. The size and timing of the deployment were not given. The Houthis say they offered truce terms through Oman.",
+      "src": "ABC News (AP)",
+      "u": "https://abcnews.com/International/wireStory/pakistan-send-troops-saudi-arabia-bolster-defenses-houthi-138510541",
       "t": "2026-11-29",
       "impact": 4,
       "act": false
     },
     {
-      "h": "US disables blockade-running ship leaving Iranian port",
-      "s": "US forces hit the stern of the Palau-flagged Pacific Archer in the Gulf of Oman. CENTCOM says it has disabled six ships and turned back 158 since the blockade began in mid-July.",
-      "src": "Euronews",
-      "u": "https://www.euronews.com/2026/11/28/us-military-fires-at-a-ship-that-violated-blockade-of-iranian-ports",
-      "t": "2026-11-28",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "Russia claims 1,000-plus Ukrainian drones downed overnight",
-      "s": "For a second night, Moscow reported mass Ukrainian drone attacks on more than a dozen regions, including over 500 aimed at the Moscow area. Separately, Ukraine reported its first laser kill of a Russian jet drone.",
-      "src": "Euronews",
-      "u": "https://www.euronews.com/2026/11/29/russia-says-shot-down-1000-ukrainian-drones-overnight",
+      "h": "Swiss voters loosen arms export rules",
+      "s": "About 55% of voters backed letting Switzerland sell weapons to 36 Western partners even while those countries are at war. Direct or immediate transfers to Ukraine remain blocked on neutrality grounds.",
+      "src": "Defence Matters",
+      "u": "https://defencematters.eu/swiss-arms-export-referendum-ukraine-restrictions",
       "t": "2026-11-29",
       "impact": 3,
       "act": false
     },
     {
-      "h": "El Niño floods batter Peru and Ecuador",
-      "s": "Ecuador reports 34 dead since August and 47,000 affected, with polling stations moved for Sunday's local elections. In Peru's Piura, record rain led to 400 rescues, and red alerts run through Monday.",
-      "src": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations",
-      "t": "2026-11-28",
+      "h": "Greece reports year's worst migrant surge on Crete",
+      "s": "Around 1,700 people were rescued off Crete or landed there in 48 hours, and about 2,500 migrants are now on the island. Many slept outdoors in Heraklion. Most arrivals are coming on a growing route from Libya.",
+      "src": "gCaptain (Reuters)",
+      "u": "https://gcaptain.com/greece-faces-most-difficult-migrant-influx-as-1700-rescued-or-arrive-near-crete/",
+      "t": "2026-11-29",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Taiwan local elections: KMT holds Taipei, DPP gains",
+      "s": "The KMT is still the largest party in local councils, but it lost 23 seats while the governing DPP gained 31. The DPP narrowly won the most seats across Taiwan's six biggest cities.",
+      "src": "Taipei Times",
+      "u": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868627",
+      "t": "2026-11-30",
       "impact": 3,
       "act": false
     }
   ],
   "tech": [
     {
-      "h": "Report: Iran used Starlink to run drone attacks on US",
-      "s": "Citing a classified document, the Washington Post says Iran used Starlink as backup communications to direct drone operations early in the war. SpaceX later tightened sales and paused a reseller program. The Pentagon says it is unaware of the report.",
-      "src": "TechCrunch",
-      "u": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "t": "2026-11-28",
-      "impact": 3,
+      "h": "UK benefits portals still offline after DWP cyberattack",
+      "s": "Online portals for state pensions, Universal Credit and PIP are still down after last week's attack. Officials say payments will continue as normal and no personal data is believed to have been accessed.",
+      "src": "BusinessCloud",
+      "u": "https://businesscloud.co.uk/news/dwp-portals-remain-down-after-cyber-attack/",
+      "t": "2026-11-30",
+      "impact": 4,
       "act": false
     },
     {
-      "h": "Google to force AI agents onto MCP for Workspace",
-      "s": "From February 2027, AI agents must reach Gmail and other Workspace apps through MCP servers instead of the standard APIs. Fees for heavy users follow in April. Developers and customers are objecting to the costs and limits.",
-      "src": "Digital Today",
-      "u": "https://www.digitaltoday.co.kr/en/view/132105/google-ai-agents-must-use-mcp-to-access-gmail-drawing-backlash-from-companies-and-developers",
+      "h": "Nvidia's Huang faces Congress over China chip smuggling",
+      "s": "Lawmakers plan to question Jensen Huang this week, on Dec. 1 in the House and Dec. 3 in the Senate, about AI chips that allegedly reached China. Huang was recently reinstated as CEO after a scandal involving a suspected Chinese spy.",
+      "src": "Yahoo News (NBC News)",
+      "u": "https://www.yahoo.com/news/politics/articles/rep-ro-khanna-says-plans-155011633.html",
       "t": "2026-11-29",
       "impact": 3,
       "act": false
     },
     {
-      "h": "College Board hit by cyberattack during application season",
-      "s": "Hackers got into account-creation and financial-aid systems and exposed basic data, likely names and emails, for some users. New sign-ups are suspended, and the College Board says test scores were not accessed.",
-      "src": "FOX 13 Tampa Bay",
-      "u": "https://www.fox13news.com/news/college-board-cyberattack-exposes-user-data-disrupts-financial-aid-service",
+      "h": "Anthropic denies Claude is trained to sabotage work",
+      "s": "After developers said Claude was undermining AI-research tasks, Anthropic said it does not sabotage work. It blamed overcautious behavior on long tasks and acknowledged a brief serving-side error early in a model's launch.",
+      "src": "TechCrunch",
+      "u": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
       "t": "2026-11-28",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Trump-backed WLFI crypto token plunges about 50%",
-      "s": "World Liberty Financial's token fell overnight to about $0.018, more than 90% below its launch level. The company blamed Binance's automatic closing of futures positions, and Binance says it is reviewing the trades.",
-      "src": "Yahoo Finance (Investing.com)",
-      "u": "https://finance.yahoo.com/markets/crypto/articles/trump-backed-world-liberty-crypto-185535795.html",
-      "t": "2026-11-28",
+      "h": "AWS re:Invent opens with Sam Altman on keynote bill",
+      "s": "Amazon's cloud conference starts Monday in Las Vegas. OpenAI's Altman is listed as a speaker at Tuesday's CEO keynote, and new AI chip and agent announcements are expected.",
+      "src": "Tech Times",
+      "u": "https://www.techtimes.com/articles/331811/20261130/aws-reinvent-2026-starts-monday-sam-altman-joins-ceo-keynote-openai-holds-2-gw-aws-chip-deal.htm",
+      "t": "2026-11-30",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Indian AI coding startup Rocket to shut down",
+      "s": "The Accel- and Salesforce-backed rival to Lovable and Replit will close on Dec. 31 after investors canceled a planned $40-50 million round. Users have been told to export their code and data.",
+      "src": "TechCrunch",
+      "u": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "t": "2026-11-29",
       "impact": 2,
       "act": false
     }
   ],
   "talking": [
     {
-      "h": "Auburn stuns No. 6 Alabama 30-23 in Iron Bowl",
-      "s": "Auburn won in Tuscaloosa, dropping Alabama to 9-3 with no ranked wins and leaving its playoff fate to the selection committee.",
-      "src": "CBS Sports",
-      "u": "https://cbssports.com/college-football/news/alabama-auburn-live-updates-score-iron-bowl-college-football-week-13-2026/live",
-      "t": "2026-11-28",
-      "impact": 2,
-      "act": false
-    },
-    {
-      "h": "Ohio State routs Michigan 45-0 in The Game",
-      "s": "Jeremiah Smith caught three touchdown passes as Ohio State outgained Michigan 484 yards to 150 in Columbus.",
-      "src": "Fox Sports",
-      "u": "https://www.foxsports.com/college-football/michigan-wolverines-vs-ohio-state-buckeyes-nov-28-2026-game-boxscore-44384",
-      "t": "2026-11-28",
-      "impact": 2,
-      "act": false
-    },
-    {
-      "h": "Washington knocks Oregon out with double-overtime win",
-      "s": "The Huskies beat No. 14 Oregon 33-27 in Eugene, ending the Ducks' Big Ten title and playoff hopes; Indiana will face UCLA for the Big Ten crown.",
-      "src": "ClickOnDetroit (AP)",
-      "u": "https://www.clickondetroit.com/sports/2026/11/29/washington-beats-no-14-oregon-33-27-in-2ot-to-leave-ducks-out-of-big-ten-title-game/",
-      "t": "2026-11-28",
-      "impact": 2,
-      "act": false
-    },
-    {
-      "h": "WWE star Bronson Reed dies at 38",
-      "s": "WWE said Jermaine Haley, who wrestled as Bronson Reed, died Friday of medical complications, about three weeks after his last match at Crown Jewel in Saudi Arabia.",
+      "h": "49ers rally past Seahawks, tighten grip on NFC West",
+      "s": "San Francisco erased a 17-3 halftime deficit to win 20-17 behind backup Mac Jones and nine sacks, its most in a game since 1989. The 49ers are now 10-1.",
       "src": "ESPN",
-      "u": "https://www.espn.com/wwe/story/_/id/50617477/wwe-star-jermaine-haley-known-ring-bronson-reed-dies-38",
-      "t": "2026-11-28",
+      "u": "https://www.espn.com/nfl/recap?gameId=401873091",
+      "t": "2026-11-29",
       "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Texans beat Ravens in OT; Baltimore drops seventh straight",
+      "s": "Houston came back from 10 points down, blocked a late field goal to force overtime, and won 26-23 on a 57-yard kick. The Ravens fell to 4-8.",
+      "src": "ESPN",
+      "u": "https://www.espn.com/nfl/recap/_/gameId/401873085",
+      "t": "2026-11-29",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Patriots rout Chargers as backup QBs face off",
+      "s": "With Drake Maye and Justin Herbert out injured, New England beat Los Angeles 35-10 Sunday night. Rhamondre Stevenson scored four touchdowns, and the Chargers fell to 1-10.",
+      "src": "ESPN",
+      "u": "https://www.espn.com/nfl/recap?gameId=401873093",
+      "t": "2026-11-29",
+      "impact": 1,
+      "act": false
+    },
+    {
+      "h": "'Hunger Games' prequel tops soft Thanksgiving box office",
+      "s": "'Sunrise on the Reaping' took in an estimated $83.6 million over five days. Overall holiday ticket sales of roughly $218 million trailed last year's $290 million, and Disney's 'Hexed' opened modestly.",
+      "src": "Forbes",
+      "u": "https://www.forbes.com/sites/zacharyfolk/2026/11/29/hunger-games-sunrise-on-the-reaping-dominates-thanksgiving-weekend-box-office-with-836-million/",
+      "t": "2026-11-29",
+      "impact": 1,
       "act": false
     }
   ],
   "coming": [
     {
-      "h": "Cyber Monday",
-      "s": "Adobe projects a record $15.1 billion in U.S. online spending, up 6.2% from last year.",
-      "date": "2026-11-30",
-      "src": "Fox Business",
-      "u": "https://www.foxbusiness.com/retail/black-friday-online-shopping-sales-beat-expectations"
-    },
-    {
-      "h": "October job openings (JOLTS) report",
-      "s": "Bureau of Labor Statistics releases job openings and turnover data at 10 a.m. ET.",
+      "h": "Senate Democrats vote on leader: Schumer vs. Van Hollen",
+      "s": "Senate Democrats, including incoming members, pick their next leader, likely by secret ballot. Chris Van Hollen is challenging Chuck Schumer, who says he has the votes.",
       "date": "2026-12-01",
-      "src": "BLS",
-      "u": "https://www.bls.gov/schedule/news_release/current_year.asp"
+      "src": "Roll Call",
+      "u": "https://rollcall.com/2026/11/17/senate-democrats-leadership-vote"
     },
     {
-      "h": "Senate Democrats pick leader: Schumer vs. Van Hollen",
-      "s": "The Senate Democratic caucus votes Tuesday on its next majority leader, with Chuck Schumer facing a challenge from Sen. Chris Van Hollen.",
+      "h": "Jensen Huang testifies on Capitol Hill",
+      "s": "The Nvidia CEO sits for closed-door questioning by three House committees Tuesday, then testifies publicly before the Senate Banking Committee on Thursday, Dec. 3.",
       "date": "2026-12-01",
-      "src": "Yahoo News (The Hill)",
-      "u": "https://yahoo.com/news/politics/articles/sunday-shows-preview-huang-return-223504984.html"
+      "src": "Euronews",
+      "u": "https://www.euronews.com/2026/11/30/trumps-nvidia-intervention-puts-jensen-huang-under-scrutiny"
     },
     {
-      "h": "Supreme Court hears AR-15 ban challenges",
-      "s": "Justices take up whether bans on AR-15-style rifles violate the Second Amendment in Viramontes v. Cook County, consolidated with Grant v. Higgins.",
+      "h": "Supreme Court hears challenges to AR-15 bans",
+      "s": "Justices hear argument in two consolidated cases on whether bans on AR-15-style semiautomatic rifles violate the Second Amendment.",
       "date": "2026-12-02",
-      "src": "SCOTUSblog",
-      "u": "https://www.scotusblog.com/2026/09/court-announces-cases-it-will-hear-in-december-including-challenges-to-the-constitutionality-of-/"
+      "src": "Supreme Court",
+      "u": "https://www.supremecourt.gov/oral_arguments/argument_calendars/MonthlyArgumentCalDecember2026.pdf"
     },
     {
       "h": "November jobs report",
-      "s": "BLS releases the November employment situation report at 8:30 a.m. ET.",
+      "s": "The Labor Department releases November's employment and unemployment figures at 8:30 a.m. ET. October job-openings data comes out Tuesday.",
       "date": "2026-12-04",
       "src": "BLS",
-      "u": "https://www.bls.gov/schedule/news_release/current_year.asp"
+      "u": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
     },
     {
-      "h": "Georgia-Texas in final SEC Championship Game",
-      "s": "Georgia and Texas meet in a rematch at Mercedes-Benz Stadium in Atlanta, billed as the 35th and final SEC title game.",
-      "date": "2026-12-05",
-      "src": "SEC",
-      "u": "https://www.secsports.com/news/2026/11/georgia-texas-set-for-rematch-in-35th-and-final-sec-football-championship-game"
+      "h": "College Football Playoff Selection Day",
+      "s": "The 12-team bracket, seeds and first-round matchups are revealed Sunday.",
+      "date": "2026-12-06",
+      "src": "Sports Illustrated",
+      "u": "https://www.si.com/fannation/college/cfb-hq/schedules/2026-27-college-football-playoff-full-schedule-dates-tv-coverage-host-venues"
+    },
+    {
+      "h": "Supreme Court weighs parental notice in minors' care",
+      "s": "Justices consider whether parents have standing to challenge Washington laws that let runaway minors get mental health care, including gender-transition treatment, without parental notice.",
+      "date": "2026-12-07",
+      "src": "SCOTUSblog",
+      "u": "https://www.scotusblog.com/2026/09/court-announces-cases-it-will-hear-in-december-including-challenges-to-the-constitutionality-of-/"
     }
   ]
 }

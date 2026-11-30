@@ -1,0 +1,45 @@
+{
+  "stories": [
+    {
+      "h": "Tacoma police investigate man's death on South Fawcett as homicide",
+      "s": "Firefighters found a man dead around 4 a.m. in the 1300 block of South Fawcett Avenue with injuries of unknown origin. Detectives are investigating and asking anyone with information to call 911.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/detectives-seek-tips-after-man-found-dead-near-south-fawcett-avenue-in-tacoma-crime-pierce-county",
+      "t": "2026-11-28",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Puyallup edges Graham-Kapowsin in OT, reaches 4A final",
+      "s": "Unbeaten Puyallup won 29-28 in overtime with a two-point conversion after Graham-Kapowsin missed a late extra point. Puyallup faces Lake Stevens for the 4A state title.",
+      "src": "Yahoo Sports (The News Tribune)",
+      "u": "https://sports.yahoo.com/high-school-sports/articles/state-semis-roundup-tumwater-routs-051955697.html",
+      "t": "2026-11-28",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Tacoma council hearing on off-street parking rules",
+      "s": "Public hearing on Planning Commission changes to Tacoma's off-street parking code, no earlier than 5:15 p.m. at 747 Market St. and on Zoom. Written comments are due 5 p.m. Nov. 30.",
+      "date": "2026-12-01",
+      "src": "City of Tacoma",
+      "u": "https://tacoma.gov/parkingcodeupdate"
+    },
+    {
+      "h": "Puyallup tree lighting and Santa Parade",
+      "s": "Tree lighting at 6:30 p.m. in Pioneer Park, with a Santa Parade and holiday night market.",
+      "date": "2026-12-05",
+      "src": "South Sound Magazine",
+      "u": "https://www.southsoundmag.com/culture-life/christmas-tree-lightings-south-puget-sound-2026/article_bcd27865-ae81-4b02-9e64-a7f530042a0c.html"
+    },
+    {
+      "h": "Puyallup plays Lake Stevens for 4A football title",
+      "s": "Puyallup, 13-0, meets Lake Stevens for the 4A state championship at 7 p.m. at Husky Stadium.",
+      "date": "2026-12-05",
+      "src": "Yahoo Sports (The News Tribune)",
+      "u": "https://sports.yahoo.com/high-school-sports/articles/state-semis-roundup-tumwater-routs-051955697.html"
+    }
+  ]
+}

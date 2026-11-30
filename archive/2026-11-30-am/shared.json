@@ -1,0 +1,225 @@
+{
+  "us": [
+    {
+      "h": "Rain and storms threaten busiest post-Thanksgiving travel day",
+      "s": "Rain stretches from Arkansas to Maine Sunday, soaking the St. Louis-Chicago-Cleveland corridor, with possible severe storms in the South. TSA expects over 3 million screenings; AAA advises avoiding roads around noon and 8 p.m.",
+      "src": "AccuWeather",
+      "u": "https://www.accuweather.com/en/weather-forecasts/heading-home-after-thanksgiving-a-storm-will-follow-you-across-the-us/1965523",
+      "t": "2026-11-29",
+      "impact": 5,
+      "act": true
+    },
+    {
+      "h": "Indiana's United Fidelity Bank fails, largest collapse since 2024",
+      "s": "Regulators shut the Evansville-based, $5.9 billion lender Friday. First Citizens Bank took over its deposits and 22 branches, so customers keep access to funds; the FDIC puts the cost at $1.83 billion.",
+      "src": "Yahoo Finance (Men's Journal)",
+      "u": "https://finance.yahoo.com/economy/policy/articles/5-9-billion-us-bank-122000175.html",
+      "t": "2026-11-28",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Black Friday online sales hit record $13.1 billion",
+      "s": "Adobe data show online spending rose 11%, beating forecasts, while in-store visits slipped 2.2%. Cyber Monday is projected to bring $15.1 billion online.",
+      "src": "Fox Business",
+      "u": "https://www.foxbusiness.com/retail/black-friday-online-shopping-sales-beat-expectations",
+      "t": "2026-11-28",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "EPA finds no lead in water after Iowa Army detonation",
+      "s": "Initial EPA results found no lead in 38 public water supply samples after Wednesday's lead azide blast at the Iowa Army Ammunition Plant; tap water, soil and dust results are still pending.",
+      "src": "KWQC",
+      "u": "https://www.kwqc.com/2026/11/28/epa-releases-initial-water-test-results-following-lead-azide-detonation/",
+      "t": "2026-11-28",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "ACLU sues to block subpoenas unmasking anonymous ICE critics",
+      "s": "An ACLU-backed class action alleges the Justice Department is using grand jury subpoenas to Meta, X and Bluesky to identify online critics of immigration enforcement. A hearing is set for Jan. 6.",
+      "src": "WCVB (AP)",
+      "u": "https://www.wcvb.com/article/aclu-trump-grand-jury-subpoenas-ice-critics/74552897",
+      "t": "2026-11-28",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Trump calls D.C. golf course flooding an 'act of God'",
+      "s": "Trump cited storm flooding at East Potomac Golf Links to press for his contested rebuild, which Judge Ana Reyes has blocked; a court hearing is set for Dec. 8.",
+      "src": "Newsweek",
+      "u": "https://www.newsweek.com/donald-trump-golf-course-legal-battle-12775758",
+      "t": "2026-11-28",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "world": [
+    {
+      "h": "Conservative PP wins Spain election, needs Vox to govern",
+      "s": "With most votes counted, Feijóo's People's Party led with about 132 seats, short of a majority; Vox rose to about 53, and Sánchez reportedly called Feijóo to concede.",
+      "src": "El Constitucional",
+      "u": "https://www.elconstitucional.es/en/national/sanchez-calls-feijoo-to-congratulate-him-on-his-victory-while-the-far-right-vox-reaches-53-seats-and-the-right-adds-an-absolute-majority-with-187-deputies_10906_102.html",
+      "t": "2026-11-29",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Zelensky offers ceasefire along current front line",
+      "s": "Zelensky told Al Jazeera that Ukraine is ready for a ceasefire on the contact line to open talks, calling it a major compromise. Moscow still demands Donbas, and US-led talks have stalled.",
+      "src": "Kyiv Independent",
+      "u": "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/",
+      "t": "2026-11-29",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "US disables blockade-running ship leaving Iranian port",
+      "s": "US forces hit the stern of the Palau-flagged Pacific Archer in the Gulf of Oman. CENTCOM says it has disabled six ships and turned back 158 since the blockade began in mid-July.",
+      "src": "Euronews",
+      "u": "https://www.euronews.com/2026/11/28/us-military-fires-at-a-ship-that-violated-blockade-of-iranian-ports",
+      "t": "2026-11-28",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Russia claims 1,000-plus Ukrainian drones downed overnight",
+      "s": "For a second night, Moscow reported mass Ukrainian drone attacks on more than a dozen regions, including over 500 aimed at the Moscow area. Separately, Ukraine reported its first laser kill of a Russian jet drone.",
+      "src": "Euronews",
+      "u": "https://www.euronews.com/2026/11/29/russia-says-shot-down-1000-ukrainian-drones-overnight",
+      "t": "2026-11-29",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "El Niño floods batter Peru and Ecuador",
+      "s": "Ecuador reports 34 dead since August and 47,000 affected, with polling stations moved for Sunday's local elections. In Peru's Piura, record rain led to 400 rescues, and red alerts run through Monday.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations",
+      "t": "2026-11-28",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "tech": [
+    {
+      "h": "Report: Iran used Starlink to run drone attacks on US",
+      "s": "Citing a classified document, the Washington Post says Iran used Starlink as backup communications to direct drone operations early in the war. SpaceX later tightened sales and paused a reseller program. The Pentagon says it is unaware of the report.",
+      "src": "TechCrunch",
+      "u": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "t": "2026-11-28",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Google to force AI agents onto MCP for Workspace",
+      "s": "From February 2027, AI agents must reach Gmail and other Workspace apps through MCP servers instead of the standard APIs. Fees for heavy users follow in April. Developers and customers are objecting to the costs and limits.",
+      "src": "Digital Today",
+      "u": "https://www.digitaltoday.co.kr/en/view/132105/google-ai-agents-must-use-mcp-to-access-gmail-drawing-backlash-from-companies-and-developers",
+      "t": "2026-11-29",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "College Board hit by cyberattack during application season",
+      "s": "Hackers got into account-creation and financial-aid systems and exposed basic data, likely names and emails, for some users. New sign-ups are suspended, and the College Board says test scores were not accessed.",
+      "src": "FOX 13 Tampa Bay",
+      "u": "https://www.fox13news.com/news/college-board-cyberattack-exposes-user-data-disrupts-financial-aid-service",
+      "t": "2026-11-28",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Trump-backed WLFI crypto token plunges about 50%",
+      "s": "World Liberty Financial's token fell overnight to about $0.018, more than 90% below its launch level. The company blamed Binance's automatic closing of futures positions, and Binance says it is reviewing the trades.",
+      "src": "Yahoo Finance (Investing.com)",
+      "u": "https://finance.yahoo.com/markets/crypto/articles/trump-backed-world-liberty-crypto-185535795.html",
+      "t": "2026-11-28",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "talking": [
+    {
+      "h": "Auburn stuns No. 6 Alabama 30-23 in Iron Bowl",
+      "s": "Auburn won in Tuscaloosa, dropping Alabama to 9-3 with no ranked wins and leaving its playoff fate to the selection committee.",
+      "src": "CBS Sports",
+      "u": "https://cbssports.com/college-football/news/alabama-auburn-live-updates-score-iron-bowl-college-football-week-13-2026/live",
+      "t": "2026-11-28",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Ohio State routs Michigan 45-0 in The Game",
+      "s": "Jeremiah Smith caught three touchdown passes as Ohio State outgained Michigan 484 yards to 150 in Columbus.",
+      "src": "Fox Sports",
+      "u": "https://www.foxsports.com/college-football/michigan-wolverines-vs-ohio-state-buckeyes-nov-28-2026-game-boxscore-44384",
+      "t": "2026-11-28",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Washington knocks Oregon out with double-overtime win",
+      "s": "The Huskies beat No. 14 Oregon 33-27 in Eugene, ending the Ducks' Big Ten title and playoff hopes; Indiana will face UCLA for the Big Ten crown.",
+      "src": "ClickOnDetroit (AP)",
+      "u": "https://www.clickondetroit.com/sports/2026/11/29/washington-beats-no-14-oregon-33-27-in-2ot-to-leave-ducks-out-of-big-ten-title-game/",
+      "t": "2026-11-28",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "WWE star Bronson Reed dies at 38",
+      "s": "WWE said Jermaine Haley, who wrestled as Bronson Reed, died Friday of medical complications, about three weeks after his last match at Crown Jewel in Saudi Arabia.",
+      "src": "ESPN",
+      "u": "https://www.espn.com/wwe/story/_/id/50617477/wwe-star-jermaine-haley-known-ring-bronson-reed-dies-38",
+      "t": "2026-11-28",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Cyber Monday",
+      "s": "Adobe projects a record $15.1 billion in U.S. online spending, up 6.2% from last year.",
+      "date": "2026-11-30",
+      "src": "Fox Business",
+      "u": "https://www.foxbusiness.com/retail/black-friday-online-shopping-sales-beat-expectations"
+    },
+    {
+      "h": "October job openings (JOLTS) report",
+      "s": "Bureau of Labor Statistics releases job openings and turnover data at 10 a.m. ET.",
+      "date": "2026-12-01",
+      "src": "BLS",
+      "u": "https://www.bls.gov/schedule/news_release/current_year.asp"
+    },
+    {
+      "h": "Senate Democrats pick leader: Schumer vs. Van Hollen",
+      "s": "The Senate Democratic caucus votes Tuesday on its next majority leader, with Chuck Schumer facing a challenge from Sen. Chris Van Hollen.",
+      "date": "2026-12-01",
+      "src": "Yahoo News (The Hill)",
+      "u": "https://yahoo.com/news/politics/articles/sunday-shows-preview-huang-return-223504984.html"
+    },
+    {
+      "h": "Supreme Court hears AR-15 ban challenges",
+      "s": "Justices take up whether bans on AR-15-style rifles violate the Second Amendment in Viramontes v. Cook County, consolidated with Grant v. Higgins.",
+      "date": "2026-12-02",
+      "src": "SCOTUSblog",
+      "u": "https://www.scotusblog.com/2026/09/court-announces-cases-it-will-hear-in-december-including-challenges-to-the-constitutionality-of-/"
+    },
+    {
+      "h": "November jobs report",
+      "s": "BLS releases the November employment situation report at 8:30 a.m. ET.",
+      "date": "2026-12-04",
+      "src": "BLS",
+      "u": "https://www.bls.gov/schedule/news_release/current_year.asp"
+    },
+    {
+      "h": "Georgia-Texas in final SEC Championship Game",
+      "s": "Georgia and Texas meet in a rematch at Mercedes-Benz Stadium in Atlanta, billed as the 35th and final SEC title game.",
+      "date": "2026-12-05",
+      "src": "SEC",
+      "u": "https://www.secsports.com/news/2026/11/georgia-texas-set-for-rematch-in-35th-and-final-sec-football-championship-game"
+    }
+  ]
+}

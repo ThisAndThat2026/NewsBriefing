@@ -1,56 +1,65 @@
 {
   "stories": [
     {
-      "h": "Cabinet clears first international force deployment in Gaza",
-      "s": "Israel's security cabinet agreed to let the International Stabilization Force begin a pilot deployment in Gaza aimed solely at disarming Hamas, reversing an earlier pullback, a day before the Board of Peace meets Trump.",
-      "src": "Times of Israel",
-      "u": "https://timesofisrael.com/liveblog_entry/after-weeks-of-us-pressure-israel-to-allow-international-force-into-gaza-to-disarm-hamas",
+      "h": "Netanyahu–Eisenkot unity talks collapse over rotation terms",
+      "s": "Netanyahu offered alternating one-year terms with Eisenkot going first; Eisenkot demanded three years first and Ben-Gvir's exclusion. Talks broke down, and Eisenkot is now racing to close deals with Bennett, the Democrats and UTJ.",
+      "src": "Ynetnews",
+      "u": "https://www.ynetnews.com/article/bj6jsrtkqx",
       "t": "2026-11-29",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Eisenkot cools on unity government after Netanyahu meeting",
-      "s": "After two hours of talks Sunday, no further meetings are planned. Eisenkot signaled he'll stick with his opposition allies, possibly forming a minority government, and has until Dec. 6 to win a Knesset majority.",
-      "src": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu",
-      "t": "2026-11-29",
+      "h": "Knesset votes today on repealing judicial overhaul laws",
+      "s": "Eisenkot's bloc is bringing two repeal bills to a first reading Monday. They would restore the attorney general's binding legal advice and reverse changes to the judicial appointments committee. Outgoing coalition members boycotted the committee vote.",
+      "src": "Ynetnews",
+      "u": "https://www.ynetnews.com/article/sjbvz6c1xl",
+      "t": "2026-11-30",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Herzog invites Netanyahu, prosecutors to talks on ending trial",
-      "s": "President Herzog invited both sides to his residence to seek agreements ending Netanyahu's corruption trial; the defense accepted. Judges recently said conviction was unlikely in Case 4000 and urged a deal in Case 1000.",
-      "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/herzog-invites-netanyahu-prosecution-for-talks-on-potential-deal-to-end-trial/",
-      "t": "2026-11-29",
+      "h": "Foreign peacekeepers could enter Gaza as early as January",
+      "s": "Sources say the stabilization force approved by Israel's cabinet could deploy in January, with troops expected from Morocco, Uganda, Burundi, Kosovo and Albania. Israel describes the mission narrowly, as disarming Hamas.",
+      "src": "Al-Monitor",
+      "u": "https://www.al-monitor.com/originals/2026/11/foreign-peacekeepers-expected-enter-gaza-soon-january-sources-say",
+      "t": "2026-11-30",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Board of Peace threatens to return Gaza mandate",
-      "s": "Envoy Nickolay Mladenov warned Netanyahu by letter the Board will hand back its Gaza oversight role unless Israel meets ceasefire commitments; the security cabinet was set to meet Sunday on steps including stabilization-force deployment.",
-      "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/board-of-peace-warns-pm-it-will-return-gaza-mandate-if-he-doesnt-uphold-commitments/",
-      "t": "2026-11-28",
-      "impact": 4,
+      "h": "Netanyahu's lawyers accept Herzog's offer to mediate trial talks",
+      "s": "Netanyahu's defense team says it will attend Herzog-hosted talks on ending his corruption trial, and the attorney general has already agreed. The formal response to the court is still expected to take at least a month.",
+      "src": "i24NEWS",
+      "u": "https://www.i24news.tv/en/news/israel/politics/artc-netanyahu-s-lawyers-accept-herzog-s-offer-to-host-talks-on-ending-trial",
+      "t": "2026-11-29",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Hamas calls for 'genuine ceasefire' after force approval",
+      "s": "After Israel cleared the stabilization force, Hamas restated its commitment to the truce and to a disarmament deal with mediators. It also called for a technocratic committee to run Gaza and for the blockade to end.",
+      "src": "WDIV ClickOnDetroit (AP)",
+      "u": "https://www.clickondetroit.com/news/world/2026/11/30/hamas-urges-real-ceasefire-in-gaza-and-repeats-commitment-to-disarm-and-other-mideast-news/",
+      "t": "2026-11-30",
+      "impact": 3,
       "act": false
     }
   ],
   "coming": [
     {
-      "h": "Mladenov briefs UN Security Council on Gaza",
-      "s": "Board of Peace envoy reports on progress toward Hamas disarmament and Trump's Gaza plan; Israel sought to show progress beforehand.",
-      "date": "2026-11-30",
-      "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/board-of-peace-warns-pm-it-will-return-gaza-mandate-if-he-doesnt-uphold-commitments/"
-    },
-    {
-      "h": "Eisenkot's coalition-forming mandate expires",
-      "s": "Deadline to form a government; Herzog can extend by up to 14 days. Eisenkot vowed to finish within the time left.",
+      "h": "Eisenkot's mandate to form government expires",
+      "s": "Herzog can grant up to 14 more days. If Eisenkot fails, the mandate can pass to another lawmaker.",
       "date": "2026-12-06",
       "src": "Times of Israel",
       "u": "https://www.timesofisrael.com/eisenkot-vows-to-form-government-within-8-days-accuses-likud-of-stalling-unity-talks/"
+    },
+    {
+      "h": "Target date to swear in Eisenkot-led government",
+      "s": "Eisenkot's camp is aiming to swear in a new government on Monday, December 7, if all coalition deals are signed and it wins a Knesset confidence vote.",
+      "date": "2026-12-07",
+      "src": "Ynetnews",
+      "u": "https://www.ynetnews.com/article/bjoha11qjme"
     }
   ]
 }

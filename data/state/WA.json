@@ -1,66 +1,84 @@
 {
   "stories": [
     {
-      "h": "Foggy Sunday morning, then windy, soaking storm hits Monday",
-      "s": "Dense fog may linger Sunday morning in western Washington. Monday brings heavy rain, coastal gusts over 50 mph and Puget Sound gusts of 30-40 mph. Passes turn wet and slippery Monday night into Tuesday, with snow levels near 4,000 feet.",
+      "h": "Storm's strongest winds arrive late Monday",
+      "s": "Gusts of 30–40 mph are expected around Puget Sound this afternoon and evening, stronger south of Seattle and over 50 mph on the coast. Expect downed limbs, scattered outages and 1–2 inches of coastal rain.",
       "src": "KIRO 7",
-      "u": "https://www.kiro7.com/news/local/western-washington-faces-heavy-fog-sunday-before-monday-storms-arrive/CEEBKPZZB5A45PR3OKMNBIMHCM/",
-      "t": "2026-11-28",
-      "impact": 4,
-      "act": true
-    },
-    {
-      "h": "Coastal flood warning: Puget Sound shores Monday",
-      "s": "NWS Seattle upgraded to a coastal flood warning for 7 a.m.–1 p.m. Monday. Shorelines from Whatcom to Pierce, including Seattle and Everett, could see 2.5–3 feet of water and road closures; avoid flooded roads.",
-      "src": "GovOneStop",
-      "u": "https://govonestop.com/nws/washington-severe-coastal-flood-warning-effective-11292026-1154",
+      "u": "https://www.kiro7.com/news/local/pinpoint-alert-pacific-storm-brings-strong-wind-potential-late-monday/AHV67EGHMBDCDAOCE46HFWFQ7Q/",
       "t": "2026-11-29",
       "impact": 4,
       "act": true
     },
     {
-      "h": "Four killed in head-on crash on SR 240 near Richland",
-      "s": "A head-on collision between two vehicles around 3 a.m. Saturday on State Route 240, west of Richland in Benton County, killed four people, according to the State Patrol. The cause, including any role of impairment, is under investigation.",
-      "src": "NBC Right Now",
-      "u": "https://www.nbcrightnow.com/tricities/4-killed-in-early-morning-head-on-collision-on-state-route-240-near-richland/article_c3ba24b6-e538-459e-b874-0e2a58aac15e.html",
-      "t": "2026-11-28",
+      "h": "Significant tidal flooding possible in South Sound, Hood Canal",
+      "s": "NWS Seattle's coastal flood warning runs 7 a.m. to 1 p.m. Monday for Thurston, Mason, Jefferson and Kitsap counties, with 2.5–3 feet of inundation possible. Expect road closures; don't drive through water.",
+      "src": "Forth (NWS alert)",
+      "u": "https://www.forth.news/lists/nws/ChYdBT25zpvuVaUFTvqqH",
+      "t": "2026-11-30",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Up to 8 inches of snow for Cascade passes",
+      "s": "Stevens, Snoqualmie and White passes could get 7–8 inches through Tuesday afternoon, mostly Monday and Monday night. Drivers crossing the mountains should plan for slushy, slick roads.",
+      "src": "Apple Valley News Now",
+      "u": "https://www.applevalleynewsnow.com/news/rain-likely-monday-up-to-8-snow-for-cascade-passes-on-monday-tuesday/article_5226d34a-cb09-4fc6-b294-987ac5555147.html",
+      "t": "2026-11-30",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Tsunami sirens wail on WA coast; no threat",
+      "s": "After an Alaska earthquake triggered an early tsunami warning Sunday evening, the state sounded coastal evacuation sirens. NWS Seattle later said there was no threat, and the state plans to review the decision.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/tsunami-evacuation-sirens-sound-across-coastal-washington-officials-say-no-threat-earthquake-evacuations-big-one-safety-threat-risk-flood-storm-school-point-information-nws",
+      "t": "2026-11-29",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "PSE, Avista seek steep multiyear electricity rate hikes",
+      "s": "Puget Sound Energy wants nearly 30% more over three years and Avista nearly 27% over four. Regulators expect to rule on Avista Dec. 15 and on PSE in late January.",
+      "src": "Lynnwood Times (Washington State Standard)",
+      "u": "https://lynnwoodtimes.com/2026/11/30/rate-increases/",
+      "t": "2026-11-30",
       "impact": 3,
       "act": false
     }
   ],
   "talking": [
     {
-      "h": "Huskies stun No. 12 Oregon 33-27 in double overtime",
-      "s": "A week after its last big upset, Washington won in Eugene. Demond Williams Jr. threw the winning touchdown to Decker DeGraaf in the second overtime, and the defense then held. The loss knocked Oregon out of the Big Ten title game.",
-      "src": "KIRO 7",
-      "u": "https://www.kiro7.com/news/local/huskies-hold-defeat-ducks-overtime-upset-no-12-oregon-33-27/NSUB62522VCPDI324POJKS46KQ/",
-      "t": "2026-11-28",
+      "h": "Seahawks blow 17-3 lead, fall 20-17 at 49ers",
+      "s": "Seattle led at halftime but gave up 17 straight points as San Francisco sacked Sam Darnold eight or nine times. Dallas visits for Monday Night Football Dec. 7.",
+      "src": "Yahoo Sports (SB Nation)",
+      "u": "https://sports.yahoo.com/nfl/articles/seahawks-49ers-score-6-5-004116328.html",
+      "t": "2026-11-30",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Backup QB Dugger runs WSU past San Diego State",
-      "s": "Julian Dugger replaced the injured Owen Eshelman early and ran for 185 yards as Washington State beat San Diego State 20-14 in its season finale. The Cougars finish 3-9.",
-      "src": "Seattle Sports (AP)",
-      "u": "https://sports.mynorthwest.com/ncaa/wsu/cougars-close-season-with-20-14-win-over-san-diego-st",
+      "h": "Huskies stun No. 12 Oregon in double overtime",
+      "s": "Demond Williams Jr. accounted for four touchdowns as UW won 33-27 in Eugene, moving to 8-4 and knocking the Ducks out of the Big Ten title game.",
+      "src": "KOMO (AP)",
+      "u": "https://komonews.com/sports/huskies/washington-huskies-stun-rival-ducks-in-double-overtime-oregon-college-football-playoff-hopes-demond-williams-jedd-fisch",
       "t": "2026-11-28",
       "impact": 2,
       "act": false
     },
     {
-      "h": "Kraken blow 2-0 lead, lose to Oilers in OT",
-      "s": "Edmonton tied the game with 9.2 seconds left in regulation, then Leon Draisaitl scored 10 seconds into overtime for a 3-2 win at Climate Pledge Arena. Seattle is 12-10-2, and Berkly Catton left the game injured.",
-      "src": "NHL.com",
-      "u": "https://www.nhl.com/oilers/news/edmonton-oilers-seattle-kraken-game-recap-november-28-2026-x7659",
+      "h": "Lakewood marks 17 years since officers' killings",
+      "s": "Officers from around the region gathered Sunday at the former coffee shop where four Lakewood officers were ambushed in 2009, honoring Renninger, Owen, Griswold and Rich.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/lakewood-community-gathers-to-commemorate-4-police-officers-murdered-in-coffee-shop-lakewood-4-police-department-rennunger-owen-griswold-rich-attack-maurice-clemmons-manhunt-getaway-accomplice-trial-conviction-memorial",
       "t": "2026-11-29",
       "impact": 2,
       "act": false
     },
     {
-      "h": "Gonzaga goes 2-1 in Vegas after OT loss to Creighton",
-      "s": "The Zags beat Kansas State and Baylor at the Players Era event, then lost the final 97-89 in overtime to Creighton. They are 5-2 and play Creighton again Dec. 12.",
-      "src": "The Spokesman-Review",
-      "u": "https://www.spokesman.com/stories/2026/nov/28/nathan-de-sousas-emergence-and-four-other-takeaway/",
+      "h": "Ski season starts at Crystal Mountain",
+      "s": "Crystal opened Saturday with limited weekend-only lift service. Stevens Pass and White Pass are aiming for Dec. 4, while Summit at Snoqualmie targets Dec. 26.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/crystal-mountain-ski-resort-washington-state-skiing-season-starts-saturday-with-chinook-express-running-weekends-only-snowboarding",
       "t": "2026-11-28",
       "impact": 2,
       "act": false
@@ -68,39 +86,39 @@
   ],
   "coming": [
     {
-      "h": "Seahawks at 49ers, 1:25 p.m. on FOX",
-      "s": "Sam Darnold returns from injury for the 6-4 defending champions. Mac Jones starts for the 9-1 49ers in place of Brock Purdy, who has a sprained ankle. Seattle's wild-card position is at stake.",
-      "date": "2026-11-29",
-      "src": "NFL.com",
-      "u": "https://www.nfl.com/news/brock-purdy-ankle-out-49ers-seahawks-mac-jones-start"
-    },
-    {
-      "h": "WSDOT reassesses closed North Cascades Highway",
-      "s": "SR 20 has been closed since snow slides on Thanksgiving night. Crews will check conditions Monday, and WSDOT has not yet decided whether this becomes the seasonal winter closure.",
-      "date": "2026-11-30",
-      "src": "Wenatchee World",
-      "u": "https://www.wenatcheeworld.com/news/local/north-cascade-highway-closed-crews-to-reassess-monday/article_3d5dcfd5-f0bd-4e79-82ff-d1bfd99e4ba3.html"
-    },
-    {
-      "h": "Gonzaga hosts Eastern Oregon in Spokane",
-      "s": "The Zags return home to McCarthey Athletic Center after the Las Vegas tournament. The game airs on CBS Sports Network.",
-      "date": "2026-12-02",
-      "src": "CBS Sports",
-      "u": "https://www.cbssports.com/college-basketball/teams/GONZAG/gonzaga-bulldogs/schedule/"
-    },
-    {
-      "h": "Hand recount in 80-vote 25th District House race",
-      "s": "Pierce County starts a one-day hand recount at 8 a.m. in Tacoma in the race between Democrat Jenn Marie Strickling, who leads by 80 votes, and Republican Rep. Cyndy Jacobsen. Certification is set for Dec. 7.",
+      "h": "Stevens Pass aims to open for skiing",
+      "s": "Stevens Pass targets Dec. 4 if conditions allow, and Crystal Mountain expects to resume limited lift service the same day.",
       "date": "2026-12-04",
-      "src": "KIRO 7",
-      "u": "https://www.kiro7.com/news/local/mandatory-hand-recount-is-scheduled-washingtons-25th-district-seat/OD3XDOIQGFAR7BQEYHCQ6NRC7E/"
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/crystal-mountain-ski-resort-washington-state-skiing-season-starts-saturday-with-chinook-express-running-weekends-only-snowboarding"
     },
     {
-      "h": "Gonzaga faces UCLA at Honda Center",
-      "s": "Gonzaga plays UCLA in a nonconference game at Honda Center in Anaheim, broadcast on FOX.",
+      "h": "Seattle Symphony Holiday Pops",
+      "s": "Holiday Pops plays Benaroya Hall Dec. 4–6, starting the symphony's December holiday series.",
+      "date": "2026-12-04",
+      "src": "Visit Seattle",
+      "u": "https://visitseattle.org/press/press-releases/holidays2026/"
+    },
+    {
+      "h": "Great Figgy Pudding caroling contest at Pike Place",
+      "s": "The 41st Great Figgy Pudding Caroling Competition takes over Pike Place Market.",
       "date": "2026-12-05",
-      "src": "CBS Sports",
-      "u": "https://www.cbssports.com/college-basketball/teams/GONZAG/gonzaga-bulldogs/schedule/"
+      "src": "Visit Seattle",
+      "u": "https://visitseattle.org/press/press-releases/holidays2026/"
+    },
+    {
+      "h": "Ravenna's Candy Cane Lane lights up",
+      "s": "The free neighborhood light display on Park Road NE opens Dec. 5 and runs through Jan. 1.",
+      "date": "2026-12-05",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/must-see-holiday-events"
+    },
+    {
+      "h": "Seahawks vs. Cowboys on Monday Night Football",
+      "s": "Seattle plays Dallas at 5:15 p.m. PT on ABC and ESPN.",
+      "date": "2026-12-07",
+      "src": "Yahoo Sports (SB Nation)",
+      "u": "https://sports.yahoo.com/nfl/articles/seahawks-49ers-score-6-5-004116328.html"
     }
   ]
 }

@@ -1,45 +1,63 @@
 {
   "stories": [
     {
-      "h": "Tacoma police investigate man's death on South Fawcett as homicide",
-      "s": "Firefighters found a man dead around 4 a.m. in the 1300 block of South Fawcett Avenue with injuries of unknown origin. Detectives are investigating and asking anyone with information to call 911.",
+      "h": "Strongest storm gusts expected south of Seattle Monday",
+      "s": "Isolated gusts above 40 mph are possible around the South Sound late today and could cause scattered outages. A coastal flood warning covers Puget Sound shorelines around the morning high tide.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/pinpoint-alert-pacific-storm-brings-strong-wind-potential-late-monday/AHV67EGHMBDCDAOCE46HFWFQ7Q/",
+      "t": "2026-11-29",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Tacoma Eastside shooting is city's third homicide in five days",
+      "s": "One person died and another was hospitalized after a shooting near East 44th and East Q streets Sunday afternoon. It follows deaths on South Fawcett Avenue Saturday and near Schuster Parkway Wednesday.",
       "src": "KOMO",
-      "u": "https://komonews.com/news/local/detectives-seek-tips-after-man-found-dead-near-south-fawcett-avenue-in-tacoma-crime-pierce-county",
-      "t": "2026-11-28",
+      "u": "https://komonews.com/news/local/police-investigating-death-in-eastside-neighborhood-3rd-homicide-in-5-days",
+      "t": "2026-11-29",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Tacoma man arrested in wrench and bat attacks",
+      "s": "Police say a man hit someone with a wrench and took his car on Pacific Avenue, then beat a woman with a bat about 75 minutes later. He was booked on assault and robbery charges.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/tacoma-police-arrest-man-accused-attacking-2-people-with-wrench-bat-separate-incidents/AMPWEXH4PJDCBCPNJBEBEZ2WOQ/",
+      "t": "2026-11-29",
       "impact": 2,
       "act": false
     },
     {
-      "h": "Puyallup edges Graham-Kapowsin in OT, reaches 4A final",
-      "s": "Unbeaten Puyallup won 29-28 in overtime with a two-point conversion after Graham-Kapowsin missed a late extra point. Puyallup faces Lake Stevens for the 4A state title.",
-      "src": "Yahoo Sports (The News Tribune)",
-      "u": "https://sports.yahoo.com/high-school-sports/articles/state-semis-roundup-tumwater-routs-051955697.html",
-      "t": "2026-11-28",
+      "h": "Lakewood marks 17 years since four officers were killed",
+      "s": "Police, families and neighbors gathered at the former Forza Coffee site Sunday to honor Sgt. Mark Renninger and officers Ronald Owen, Tina Griswold and Greg Rich.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/lakewood-community-gathers-to-commemorate-4-police-officers-murdered-in-coffee-shop-lakewood-4-police-department-rennunger-owen-griswold-rich-attack-maurice-clemmons-manhunt-getaway-accomplice-trial-conviction-memorial",
+      "t": "2026-11-29",
       "impact": 2,
       "act": false
     }
   ],
   "coming": [
     {
-      "h": "Tacoma council hearing on off-street parking rules",
-      "s": "Public hearing on Planning Commission changes to Tacoma's off-street parking code, no earlier than 5:15 p.m. at 747 Market St. and on Zoom. Written comments are due 5 p.m. Nov. 30.",
-      "date": "2026-12-01",
-      "src": "City of Tacoma",
-      "u": "https://tacoma.gov/parkingcodeupdate"
+      "h": "Victorian Country Christmas at Puyallup fairgrounds",
+      "s": "The holiday show runs Dec. 3-6 at the Washington State Fairgrounds, 10 a.m.-8 p.m.",
+      "date": "2026-12-03",
+      "src": "Visit Pierce County",
+      "u": "https://www.visitpiercecounty.com/events/holiday-magic/"
     },
     {
-      "h": "Puyallup tree lighting and Santa Parade",
-      "s": "Tree lighting at 6:30 p.m. in Pioneer Park, with a Santa Parade and holiday night market.",
+      "h": "Lakewood Holiday Parade of Lights and tree lighting",
+      "s": "Lakewood's parade of lights and tree lighting, 4-7 p.m. at Lakewood City Hall.",
       "date": "2026-12-05",
-      "src": "South Sound Magazine",
-      "u": "https://www.southsoundmag.com/culture-life/christmas-tree-lightings-south-puget-sound-2026/article_bcd27865-ae81-4b02-9e64-a7f530042a0c.html"
+      "src": "Visit Pierce County",
+      "u": "https://www.visitpiercecounty.com/events/holiday-magic/"
     },
     {
-      "h": "Puyallup plays Lake Stevens for 4A football title",
-      "s": "Puyallup, 13-0, meets Lake Stevens for the 4A state championship at 7 p.m. at Husky Stadium.",
-      "date": "2026-12-05",
-      "src": "Yahoo Sports (The News Tribune)",
-      "u": "https://sports.yahoo.com/high-school-sports/articles/state-semis-roundup-tumwater-routs-051955697.html"
+      "h": "Puyallup Holiday Market and Santa Parade",
+      "s": "A holiday market and Santa parade in downtown Puyallup, noon-7 p.m.",
+      "date": "2026-12-06",
+      "src": "Visit Pierce County",
+      "u": "https://www.visitpiercecounty.com/events/holiday-magic/"
     }
   ]
 }

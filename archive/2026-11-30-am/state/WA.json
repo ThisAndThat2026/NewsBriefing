@@ -1,0 +1,106 @@
+{
+  "stories": [
+    {
+      "h": "Foggy Sunday morning, then windy, soaking storm hits Monday",
+      "s": "Dense fog may linger Sunday morning in western Washington. Monday brings heavy rain, coastal gusts over 50 mph and Puget Sound gusts of 30-40 mph. Passes turn wet and slippery Monday night into Tuesday, with snow levels near 4,000 feet.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/western-washington-faces-heavy-fog-sunday-before-monday-storms-arrive/CEEBKPZZB5A45PR3OKMNBIMHCM/",
+      "t": "2026-11-28",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Coastal flood warning: Puget Sound shores Monday",
+      "s": "NWS Seattle upgraded to a coastal flood warning for 7 a.m.–1 p.m. Monday. Shorelines from Whatcom to Pierce, including Seattle and Everett, could see 2.5–3 feet of water and road closures; avoid flooded roads.",
+      "src": "GovOneStop",
+      "u": "https://govonestop.com/nws/washington-severe-coastal-flood-warning-effective-11292026-1154",
+      "t": "2026-11-29",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Four killed in head-on crash on SR 240 near Richland",
+      "s": "A head-on collision between two vehicles around 3 a.m. Saturday on State Route 240, west of Richland in Benton County, killed four people, according to the State Patrol. The cause, including any role of impairment, is under investigation.",
+      "src": "NBC Right Now",
+      "u": "https://www.nbcrightnow.com/tricities/4-killed-in-early-morning-head-on-collision-on-state-route-240-near-richland/article_c3ba24b6-e538-459e-b874-0e2a58aac15e.html",
+      "t": "2026-11-28",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "talking": [
+    {
+      "h": "Huskies stun No. 12 Oregon 33-27 in double overtime",
+      "s": "A week after its last big upset, Washington won in Eugene. Demond Williams Jr. threw the winning touchdown to Decker DeGraaf in the second overtime, and the defense then held. The loss knocked Oregon out of the Big Ten title game.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/huskies-hold-defeat-ducks-overtime-upset-no-12-oregon-33-27/NSUB62522VCPDI324POJKS46KQ/",
+      "t": "2026-11-28",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Backup QB Dugger runs WSU past San Diego State",
+      "s": "Julian Dugger replaced the injured Owen Eshelman early and ran for 185 yards as Washington State beat San Diego State 20-14 in its season finale. The Cougars finish 3-9.",
+      "src": "Seattle Sports (AP)",
+      "u": "https://sports.mynorthwest.com/ncaa/wsu/cougars-close-season-with-20-14-win-over-san-diego-st",
+      "t": "2026-11-28",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Kraken blow 2-0 lead, lose to Oilers in OT",
+      "s": "Edmonton tied the game with 9.2 seconds left in regulation, then Leon Draisaitl scored 10 seconds into overtime for a 3-2 win at Climate Pledge Arena. Seattle is 12-10-2, and Berkly Catton left the game injured.",
+      "src": "NHL.com",
+      "u": "https://www.nhl.com/oilers/news/edmonton-oilers-seattle-kraken-game-recap-november-28-2026-x7659",
+      "t": "2026-11-29",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Gonzaga goes 2-1 in Vegas after OT loss to Creighton",
+      "s": "The Zags beat Kansas State and Baylor at the Players Era event, then lost the final 97-89 in overtime to Creighton. They are 5-2 and play Creighton again Dec. 12.",
+      "src": "The Spokesman-Review",
+      "u": "https://www.spokesman.com/stories/2026/nov/28/nathan-de-sousas-emergence-and-four-other-takeaway/",
+      "t": "2026-11-28",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Seahawks at 49ers, 1:25 p.m. on FOX",
+      "s": "Sam Darnold returns from injury for the 6-4 defending champions. Mac Jones starts for the 9-1 49ers in place of Brock Purdy, who has a sprained ankle. Seattle's wild-card position is at stake.",
+      "date": "2026-11-29",
+      "src": "NFL.com",
+      "u": "https://www.nfl.com/news/brock-purdy-ankle-out-49ers-seahawks-mac-jones-start"
+    },
+    {
+      "h": "WSDOT reassesses closed North Cascades Highway",
+      "s": "SR 20 has been closed since snow slides on Thanksgiving night. Crews will check conditions Monday, and WSDOT has not yet decided whether this becomes the seasonal winter closure.",
+      "date": "2026-11-30",
+      "src": "Wenatchee World",
+      "u": "https://www.wenatcheeworld.com/news/local/north-cascade-highway-closed-crews-to-reassess-monday/article_3d5dcfd5-f0bd-4e79-82ff-d1bfd99e4ba3.html"
+    },
+    {
+      "h": "Gonzaga hosts Eastern Oregon in Spokane",
+      "s": "The Zags return home to McCarthey Athletic Center after the Las Vegas tournament. The game airs on CBS Sports Network.",
+      "date": "2026-12-02",
+      "src": "CBS Sports",
+      "u": "https://www.cbssports.com/college-basketball/teams/GONZAG/gonzaga-bulldogs/schedule/"
+    },
+    {
+      "h": "Hand recount in 80-vote 25th District House race",
+      "s": "Pierce County starts a one-day hand recount at 8 a.m. in Tacoma in the race between Democrat Jenn Marie Strickling, who leads by 80 votes, and Republican Rep. Cyndy Jacobsen. Certification is set for Dec. 7.",
+      "date": "2026-12-04",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/mandatory-hand-recount-is-scheduled-washingtons-25th-district-seat/OD3XDOIQGFAR7BQEYHCQ6NRC7E/"
+    },
+    {
+      "h": "Gonzaga faces UCLA at Honda Center",
+      "s": "Gonzaga plays UCLA in a nonconference game at Honda Center in Anaheim, broadcast on FOX.",
+      "date": "2026-12-05",
+      "src": "CBS Sports",
+      "u": "https://www.cbssports.com/college-basketball/teams/GONZAG/gonzaga-bulldogs/schedule/"
+    }
+  ]
+}

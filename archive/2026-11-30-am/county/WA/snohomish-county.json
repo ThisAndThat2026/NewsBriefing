@@ -1,0 +1,77 @@
+{
+  "stories": [
+    {
+      "h": "Everett intersection widening will displace some residents",
+      "s": "Everett plans to widen Pacific Avenue at West Marine View Drive, which will remove homes or an apartment building depending on the design chosen. Construction, estimated at about $15 million, is expected around 2029, with relocation costs covered.",
+      "src": "The Daily Herald",
+      "u": "https://www.heraldnet.com/2026/11/28/widening-of-an-everett-intersection-to-displace-residents/",
+      "t": "2026-11-28",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Edmonds approves $308 million two-year budget",
+      "s": "The Edmonds council unanimously passed its 2027-28 budget, which projects reserves for the first time in years after the 2023 fiscal emergency. It includes a 1% property tax increase, and a bid to shore up arts funding failed 3-4.",
+      "src": "The Daily Herald",
+      "u": "https://www.heraldnet.com/2026/11/27/edmonds-city-council-approves-308-million-budget-for-2027-28/",
+      "t": "2026-11-27",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Police seek man who stabbed 82-year-old in Lynnwood home",
+      "s": "A man broke into a home on 48th Avenue West on Nov. 24, searched it for cash and stabbed the 82-year-old woman who lives there. She is in stable condition. Police released video and want doorbell footage from 8 to 11 p.m.",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/11/26/lynnwood-home-invasion/",
+      "t": "2026-11-26",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Nazi symbols, slurs among rising Lake Stevens park vandalism",
+      "s": "Graffiti that included Nazi symbols and racial slurs covered Cavalero Hill Park's skate park. Days later, teens damaged a newly renovated restroom at North Cove Park. The city is asking residents to report vandalism.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/vandalism-graffiti-lake-stevens-parks-leave-thousands-cleanup-costs/DZ3DTIKUIJHGVABPVB7JVXXQBM/",
+      "t": "2026-11-26",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Holiday Spark at Evergreen State Fair Park",
+      "s": "Holiday light event at the Evergreen State Fair Park in Monroe, Dec. 3-6.",
+      "date": "2026-12-03",
+      "src": "Discover Snohomish County",
+      "u": "https://www.discoversnohomishcounty.com/blog/holidayguide/"
+    },
+    {
+      "h": "Mountlake Terrace tree lighting",
+      "s": "Tree lighting at Mountlake Terrace City Hall.",
+      "date": "2026-12-04",
+      "src": "Discover Snohomish County",
+      "u": "https://www.discoversnohomishcounty.com/blog/holidayguide/"
+    },
+    {
+      "h": "Lake Stevens plays Puyallup for 4A football title",
+      "s": "Lake Stevens beat Skyview 28-12 to reach the 4A state final against unbeaten Puyallup. Kickoff is 7 p.m. at Husky Stadium.",
+      "date": "2026-12-05",
+      "src": "The Daily Herald",
+      "u": "https://www.heraldnet.com/2026/11/28/lake-stevens-football-tops-skyview-to-reach-4a-title-game/"
+    },
+    {
+      "h": "Merrysville for the Holidays",
+      "s": "Marysville's holiday celebration at Comeford Park.",
+      "date": "2026-12-05",
+      "src": "Discover Snohomish County",
+      "u": "https://www.discoversnohomishcounty.com/blog/holidayguide/"
+    },
+    {
+      "h": "Christmas Ship Festival in Edmonds",
+      "s": "Christmas Ship Festival stop at the Edmonds Marina.",
+      "date": "2026-12-06",
+      "src": "Discover Snohomish County",
+      "u": "https://www.discoversnohomishcounty.com/blog/holidayguide/"
+    }
+  ]
+}
