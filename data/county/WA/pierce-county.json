@@ -1,6 +1,15 @@
 {
   "stories": [
     {
+      "h": "Wind outages hit about 13,000 Pierce County customers",
+      "s": "Gusts topping 50 mph in Tacoma knocked out power across the city's Central, North End and West End areas Monday afternoon. Tacoma Public Utilities has no restoration estimate yet; stronger gusts are forecast tonight.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/local/tacoma-power-outage-high-wind/4306339",
+      "t": "2026-11-30",
+      "impact": 4,
+      "act": true
+    },
+    {
       "h": "Strongest storm gusts expected south of Seattle Monday",
       "s": "Isolated gusts above 40 mph are possible around the South Sound late today and could cause scattered outages. A coastal flood warning covers Puget Sound shorelines around the morning high tide.",
       "src": "KIRO 7",
