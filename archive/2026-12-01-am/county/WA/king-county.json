@@ -1,0 +1,49 @@
+{
+  "stories": [
+    {
+      "h": "Monday storm brings gusty winds, coastal flood warning to Seattle",
+      "s": "A coastal flood warning covers Puget Sound shorelines today, with the worst water expected around the morning high tide. Gusts of 30-40 mph peak late afternoon and evening and could down limbs and cut power.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/pinpoint-alert-pacific-storm-brings-strong-wind-potential-late-monday/AHV67EGHMBDCDAOCE46HFWFQ7Q/",
+      "t": "2026-11-29",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "SR 509 off-ramp to Cloverdale Street reopens after washout",
+      "s": "The southbound SR 509 exit to S Cloverdale St. in south Seattle, shut Friday after rain washed out ground near a possibly failed culvert, has reopened.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/chokepoints/southbound-sr-509-off-ramp/4305265",
+      "t": "2026-11-28",
+      "impact": 2,
+      "act": true
+    },
+    {
+      "h": "SeaTac demands Port disclose what it knew of ICE operation",
+      "s": "SeaTac wants a full timeline and a corrected statement after the Port admitted staff got limited advance notice of the airport immigration arrests. The Port Commission has called for an independent investigation.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/city-of-seatac-demands-truth-on-sea-airport-immigration-operation-and-port-actions",
+      "t": "2026-11-29",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Seattle's 2027 council races begin with West Seattle matchup",
+      "s": "Councilmember Rob Saka is seeking reelection in District 1, and school board president Gina Topp is challenging him. All seven district seats are up in 2027, in Seattle's first ranked-choice primary.",
+      "src": "KUOW",
+      "u": "https://www.kuow.org/elections/2026-11-30/seattles-2027-election-season-kicks-off-with-two-west-seattle-candidates",
+      "t": "2026-11-30",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Winterfest ice sculpting at Seattle Center",
+      "s": "Carvers create original ice sculptures at noon at the Mural Amphitheatre as part of Seattle Center Winterfest, which also has the Winterfest Train & Village and Armory stage shows.",
+      "date": "2026-12-05",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/winterfest-at-seattle-center-open-free-tickets-winterfest-village-train-what-to-do-in-seattle-for-the-holidays"
+    }
+  ]
+}

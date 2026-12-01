@@ -1,0 +1,124 @@
+{
+  "stories": [
+    {
+      "h": "Storm's strongest winds arrive late Monday",
+      "s": "Gusts of 30–40 mph are expected around Puget Sound this afternoon and evening, stronger south of Seattle and over 50 mph on the coast. Expect downed limbs, scattered outages and 1–2 inches of coastal rain.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/pinpoint-alert-pacific-storm-brings-strong-wind-potential-late-monday/AHV67EGHMBDCDAOCE46HFWFQ7Q/",
+      "t": "2026-11-29",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Significant tidal flooding possible in South Sound, Hood Canal",
+      "s": "NWS Seattle's coastal flood warning runs 7 a.m. to 1 p.m. Monday for Thurston, Mason, Jefferson and Kitsap counties, with 2.5–3 feet of inundation possible. Expect road closures; don't drive through water.",
+      "src": "Forth (NWS alert)",
+      "u": "https://www.forth.news/lists/nws/ChYdBT25zpvuVaUFTvqqH",
+      "t": "2026-11-30",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Up to 8 inches of snow for Cascade passes",
+      "s": "Stevens, Snoqualmie and White passes could get 7–8 inches through Tuesday afternoon, mostly Monday and Monday night. Drivers crossing the mountains should plan for slushy, slick roads.",
+      "src": "Apple Valley News Now",
+      "u": "https://www.applevalleynewsnow.com/news/rain-likely-monday-up-to-8-snow-for-cascade-passes-on-monday-tuesday/article_5226d34a-cb09-4fc6-b294-987ac5555147.html",
+      "t": "2026-11-30",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Tsunami sirens wail on WA coast; no threat",
+      "s": "After an Alaska earthquake triggered an early tsunami warning Sunday evening, the state sounded coastal evacuation sirens. NWS Seattle later said there was no threat, and the state plans to review the decision.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/tsunami-evacuation-sirens-sound-across-coastal-washington-officials-say-no-threat-earthquake-evacuations-big-one-safety-threat-risk-flood-storm-school-point-information-nws",
+      "t": "2026-11-29",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "PSE, Avista seek steep multiyear electricity rate hikes",
+      "s": "Puget Sound Energy wants nearly 30% more over three years and Avista nearly 27% over four. Regulators expect to rule on Avista Dec. 15 and on PSE in late January.",
+      "src": "Lynnwood Times (Washington State Standard)",
+      "u": "https://lynnwoodtimes.com/2026/11/30/rate-increases/",
+      "t": "2026-11-30",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "talking": [
+    {
+      "h": "Seahawks blow 17-3 lead, fall 20-17 at 49ers",
+      "s": "Seattle led at halftime but gave up 17 straight points as San Francisco sacked Sam Darnold eight or nine times. Dallas visits for Monday Night Football Dec. 7.",
+      "src": "Yahoo Sports (SB Nation)",
+      "u": "https://sports.yahoo.com/nfl/articles/seahawks-49ers-score-6-5-004116328.html",
+      "t": "2026-11-30",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Huskies stun No. 12 Oregon in double overtime",
+      "s": "Demond Williams Jr. accounted for four touchdowns as UW won 33-27 in Eugene, moving to 8-4 and knocking the Ducks out of the Big Ten title game.",
+      "src": "KOMO (AP)",
+      "u": "https://komonews.com/sports/huskies/washington-huskies-stun-rival-ducks-in-double-overtime-oregon-college-football-playoff-hopes-demond-williams-jedd-fisch",
+      "t": "2026-11-28",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Lakewood marks 17 years since officers' killings",
+      "s": "Officers from around the region gathered Sunday at the former coffee shop where four Lakewood officers were ambushed in 2009, honoring Renninger, Owen, Griswold and Rich.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/lakewood-community-gathers-to-commemorate-4-police-officers-murdered-in-coffee-shop-lakewood-4-police-department-rennunger-owen-griswold-rich-attack-maurice-clemmons-manhunt-getaway-accomplice-trial-conviction-memorial",
+      "t": "2026-11-29",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Ski season starts at Crystal Mountain",
+      "s": "Crystal opened Saturday with limited weekend-only lift service. Stevens Pass and White Pass are aiming for Dec. 4, while Summit at Snoqualmie targets Dec. 26.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/crystal-mountain-ski-resort-washington-state-skiing-season-starts-saturday-with-chinook-express-running-weekends-only-snowboarding",
+      "t": "2026-11-28",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Stevens Pass aims to open for skiing",
+      "s": "Stevens Pass targets Dec. 4 if conditions allow, and Crystal Mountain expects to resume limited lift service the same day.",
+      "date": "2026-12-04",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/crystal-mountain-ski-resort-washington-state-skiing-season-starts-saturday-with-chinook-express-running-weekends-only-snowboarding"
+    },
+    {
+      "h": "Seattle Symphony Holiday Pops",
+      "s": "Holiday Pops plays Benaroya Hall Dec. 4–6, starting the symphony's December holiday series.",
+      "date": "2026-12-04",
+      "src": "Visit Seattle",
+      "u": "https://visitseattle.org/press/press-releases/holidays2026/"
+    },
+    {
+      "h": "Great Figgy Pudding caroling contest at Pike Place",
+      "s": "The 41st Great Figgy Pudding Caroling Competition takes over Pike Place Market.",
+      "date": "2026-12-05",
+      "src": "Visit Seattle",
+      "u": "https://visitseattle.org/press/press-releases/holidays2026/"
+    },
+    {
+      "h": "Ravenna's Candy Cane Lane lights up",
+      "s": "The free neighborhood light display on Park Road NE opens Dec. 5 and runs through Jan. 1.",
+      "date": "2026-12-05",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/must-see-holiday-events"
+    },
+    {
+      "h": "Seahawks vs. Cowboys on Monday Night Football",
+      "s": "Seattle plays Dallas at 5:15 p.m. PT on ABC and ESPN.",
+      "date": "2026-12-07",
+      "src": "Yahoo Sports (SB Nation)",
+      "u": "https://sports.yahoo.com/nfl/articles/seahawks-49ers-score-6-5-004116328.html"
+    }
+  ]
+}

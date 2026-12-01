@@ -1,65 +1,58 @@
 {
   "stories": [
     {
-      "h": "Netanyahu–Eisenkot unity talks collapse over rotation terms",
-      "s": "Netanyahu offered alternating one-year terms with Eisenkot going first; Eisenkot demanded three years first and Ben-Gvir's exclusion. Talks broke down, and Eisenkot is now racing to close deals with Bennett, the Democrats and UTJ.",
-      "src": "Ynetnews",
-      "u": "https://www.ynetnews.com/article/bj6jsrtkqx",
-      "t": "2026-11-29",
+      "h": "Eisenkot signs coalition deal with Bennett and Lapid",
+      "s": "Eisenkot's Yashar reached a coalition agreement with B'Yachad, reportedly making Bennett finance minister and Lapid foreign minister. The bloc holds 48 seats; B'Yachad's commitment reportedly hinges on a haredi draft framework still being negotiated with UTJ.",
+      "src": "Times of Israel",
+      "u": "https://www.timesofisrael.com/liveblog_entry/yashar-and-byachad-reach-coalition-agreement-in-significant-step-toward-formation-of-a-government/",
+      "t": "2026-12-01",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Knesset advances repeal of judicial selection law",
-      "s": "Lawmakers passed a first reading Monday evening, 60-43, of a bill reversing the 2025 change to the Judicial Selection Committee. A vote on the attorney general bill was expected later amid a filibuster. Further readings are still needed.",
-      "src": "JFeed",
-      "u": "https://www.jfeed.com/news-israel/knesset-judicial-selection-committee-repeal-vote",
-      "t": "2026-11-30",
+      "h": "Report: US discouraged Netanyahu from striking Iran this week",
+      "s": "AP, citing regional officials, reported Netanyahu sought US backing for an Iran strike this week and was told to wait for a new Israeli government. The Prime Minister's Office called the report fake news.",
+      "src": "Jerusalem Post",
+      "u": "https://www.jpost.com/israel-news/article-916729",
+      "t": "2026-12-01",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Foreign peacekeepers could enter Gaza as early as January",
-      "s": "Sources say the stabilization force approved by Israel's cabinet could deploy in January, with troops expected from Morocco, Uganda, Burundi, Kosovo and Albania. Israel describes the mission narrowly, as disarming Hamas.",
-      "src": "Al-Monitor",
-      "u": "https://www.al-monitor.com/originals/2026/11/foreign-peacekeepers-expected-enter-gaza-soon-january-sources-say",
-      "t": "2026-11-30",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "Netanyahu's lawyers accept Herzog's offer to mediate trial talks",
-      "s": "Netanyahu's defense team says it will attend Herzog-hosted talks on ending his corruption trial, and the attorney general has already agreed. The formal response to the court is still expected to take at least a month.",
-      "src": "i24NEWS",
-      "u": "https://www.i24news.tv/en/news/israel/politics/artc-netanyahu-s-lawyers-accept-herzog-s-offer-to-host-talks-on-ending-trial",
-      "t": "2026-11-29",
+      "h": "Knesset advances repeal of law weakening attorney general",
+      "s": "In a first reading overnight, lawmakers voted 53-35 to repeal the July law letting ministers ignore the attorney general's opinions; the outgoing government boycotted. A judicial selection repeal also advanced. Both need two more readings.",
+      "src": "Times of Israel",
+      "u": "https://www.timesofisrael.com/knesset-advances-bills-repealing-legislation-weakening-ag-politicizing-judicial-selection",
+      "t": "2026-12-01",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Hamas calls for 'genuine ceasefire' after force approval",
-      "s": "After Israel cleared the stabilization force, Hamas restated its commitment to the truce and to a disarmament deal with mediators. It also called for a technocratic committee to run Gaza and for the blockade to end.",
-      "src": "WDIV ClickOnDetroit (AP)",
-      "u": "https://www.clickondetroit.com/news/world/2026/11/30/hamas-urges-real-ceasefire-in-gaza-and-repeats-commitment-to-disarm-and-other-mideast-news/",
+      "h": "Three killed in Gaza as stabilization force awaits start date",
+      "s": "Gaza officials said Israeli fire killed three people, including two children; the IDF said it was checking. Moroccan and Ugandan troops are expected first in the international force, but no deployment date is set.",
+      "src": "RTÉ",
+      "u": "https://rte.ie/news/2026/1130/1601098-west-bank-israel-investigates-journalists",
       "t": "2026-11-30",
       "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Israel funds repair of torched West Bank church",
+      "s": "Foreign and Interior Minister Gideon Sa'ar announced NIS 1 million to restore the Greek Catholic church in Taiba damaged in an arson attack, and pledged to pursue those responsible.",
+      "src": "Jerusalem Post",
+      "u": "https://www.jpost.com/israel-news/article-916728",
+      "t": "2026-12-01",
+      "impact": 2,
       "act": false
     }
   ],
   "coming": [
     {
       "h": "Eisenkot's mandate to form government expires",
-      "s": "Herzog can grant up to 14 more days. If Eisenkot fails, the mandate can pass to another lawmaker.",
+      "s": "His 28-day period ends Sunday. Herzog can extend it by up to 14 days, to December 20, if no government is sworn in first.",
       "date": "2026-12-06",
       "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/eisenkot-vows-to-form-government-within-8-days-accuses-likud-of-stalling-unity-talks/"
-    },
-    {
-      "h": "Target date to swear in Eisenkot-led government",
-      "s": "Eisenkot's camp is aiming to swear in a new government on Monday, December 7, if all coalition deals are signed and it wins a Knesset confidence vote.",
-      "date": "2026-12-07",
-      "src": "Ynetnews",
-      "u": "https://www.ynetnews.com/article/bjoha11qjme"
+      "u": "https://www.timesofisrael.com/eisenkot-hopes-to-get-his-government-sworn-in-next-week-regardless-of-netanyahu-trial-drama/"
     }
   ]
 }

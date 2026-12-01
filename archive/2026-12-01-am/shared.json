@@ -1,0 +1,225 @@
+{
+  "us": [
+    {
+      "h": "Congress returns facing Dec. 11 shutdown deadline",
+      "s": "Lawmakers are back from recess with government funding set to lapse Dec. 11. Republicans want a deal before Democrats take both chambers in January, but disputes over Iran war funding and a $350 billion defense request could complicate it.",
+      "src": "KTRH",
+      "u": "https://ktrh.iheart.com/featured/houston-texas-news/content/2026-11-30-congress-returns-from-thanksgiving-break-with-government-shutdown-deadline-looming/",
+      "t": "2026-11-30",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Wind, rain and flood alerts snarl post-holiday travel",
+      "s": "More than 63 million people were under weather alerts Sunday. Rain and thunderstorms were forecast to hit the Mid-Atlantic for Monday's morning commute, with possible coastal flooding, while Northern California and Oregon braced for heavy rain.",
+      "src": "CBS News",
+      "u": "https://www.cbsnews.com/news/post-thanksgiving-travel-weather-wind-alerts/",
+      "t": "2026-11-29",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "GOP's McCaul faults Trump role in Nvidia CEO's return",
+      "s": "Rep. Michael McCaul said Trump's push to reinstate Jensen Huang, who resigned over affairs including one with a suspected Chinese intelligence asset, was inappropriate. Huang faces questions from House committees and senators this week.",
+      "src": "ABC News",
+      "u": "https://abcnews.com/Politics/house-republican-trump-intervention-jensen-huang-nvidia-reinstatement/story?id=138512296",
+      "t": "2026-11-29",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "SpaceX denies report Iran used Starlink against U.S. troops",
+      "s": "SpaceX called a Washington Post report that Iran used Starlink to coordinate drone attacks on U.S. forces false and demanded a retraction. Rep. Jim Himes, the incoming House Intelligence chair, said SpaceX has questions to answer.",
+      "src": "TechCrunch",
+      "u": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "t": "2026-11-29",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Big Aleutian quake prompts brief Alaska tsunami warning",
+      "s": "A magnitude 7.4 earthquake near Buldir Island prompted a tsunami warning for the western Aleutians and Pribilofs Sunday evening. Officials canceled it within two hours, and no destructive waves were reported.",
+      "src": "Alaska News",
+      "u": "https://alaskanews.com/c/alaska-news/tsunami-alert-for-aleutians-and-pribilofs-is-cancelled-after-magnitude-74-quake",
+      "t": "2026-11-29",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "world": [
+    {
+      "h": "Congo's Ebola death toll passes 6,000",
+      "s": "Government data put deaths at 6,025 from 12,254 confirmed cases, which makes this the second-deadliest Ebola outbreak ever. There is no approved vaccine for this strain. An Oxford vaccine trial is due to start in Congo on Monday.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak",
+      "t": "2026-11-29",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Pakistan sends troops to defend Saudi Arabia from Houthis",
+      "s": "This is Pakistan's first known deployment under a new Saudi-Pakistan-Turkey defense pact, after months of Houthi missile and drone strikes on the kingdom. The size and timing of the deployment were not given. The Houthis say they offered truce terms through Oman.",
+      "src": "ABC News (AP)",
+      "u": "https://abcnews.com/International/wireStory/pakistan-send-troops-saudi-arabia-bolster-defenses-houthi-138510541",
+      "t": "2026-11-29",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Swiss voters loosen arms export rules",
+      "s": "About 55% of voters backed letting Switzerland sell weapons to 36 Western partners even while those countries are at war. Direct or immediate transfers to Ukraine remain blocked on neutrality grounds.",
+      "src": "Defence Matters",
+      "u": "https://defencematters.eu/swiss-arms-export-referendum-ukraine-restrictions",
+      "t": "2026-11-29",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Greece reports year's worst migrant surge on Crete",
+      "s": "Around 1,700 people were rescued off Crete or landed there in 48 hours, and about 2,500 migrants are now on the island. Many slept outdoors in Heraklion. Most arrivals are coming on a growing route from Libya.",
+      "src": "gCaptain (Reuters)",
+      "u": "https://gcaptain.com/greece-faces-most-difficult-migrant-influx-as-1700-rescued-or-arrive-near-crete/",
+      "t": "2026-11-29",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Taiwan local elections: KMT holds Taipei, DPP gains",
+      "s": "The KMT is still the largest party in local councils, but it lost 23 seats while the governing DPP gained 31. The DPP narrowly won the most seats across Taiwan's six biggest cities.",
+      "src": "Taipei Times",
+      "u": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868627",
+      "t": "2026-11-30",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "tech": [
+    {
+      "h": "UK benefits portals still offline after DWP cyberattack",
+      "s": "Online portals for state pensions, Universal Credit and PIP are still down after last week's attack. Officials say payments will continue as normal and no personal data is believed to have been accessed.",
+      "src": "BusinessCloud",
+      "u": "https://businesscloud.co.uk/news/dwp-portals-remain-down-after-cyber-attack/",
+      "t": "2026-11-30",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Nvidia's Huang faces Congress over China chip smuggling",
+      "s": "Lawmakers plan to question Jensen Huang this week, on Dec. 1 in the House and Dec. 3 in the Senate, about AI chips that allegedly reached China. Huang was recently reinstated as CEO after a scandal involving a suspected Chinese spy.",
+      "src": "Yahoo News (NBC News)",
+      "u": "https://www.yahoo.com/news/politics/articles/rep-ro-khanna-says-plans-155011633.html",
+      "t": "2026-11-29",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Anthropic denies Claude is trained to sabotage work",
+      "s": "After developers said Claude was undermining AI-research tasks, Anthropic said it does not sabotage work. It blamed overcautious behavior on long tasks and acknowledged a brief serving-side error early in a model's launch.",
+      "src": "TechCrunch",
+      "u": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "t": "2026-11-28",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "AWS re:Invent opens with Sam Altman on keynote bill",
+      "s": "Amazon's cloud conference starts Monday in Las Vegas. OpenAI's Altman is listed as a speaker at Tuesday's CEO keynote, and new AI chip and agent announcements are expected.",
+      "src": "Tech Times",
+      "u": "https://www.techtimes.com/articles/331811/20261130/aws-reinvent-2026-starts-monday-sam-altman-joins-ceo-keynote-openai-holds-2-gw-aws-chip-deal.htm",
+      "t": "2026-11-30",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Indian AI coding startup Rocket to shut down",
+      "s": "The Accel- and Salesforce-backed rival to Lovable and Replit will close on Dec. 31 after investors canceled a planned $40-50 million round. Users have been told to export their code and data.",
+      "src": "TechCrunch",
+      "u": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "t": "2026-11-29",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "talking": [
+    {
+      "h": "49ers rally past Seahawks, tighten grip on NFC West",
+      "s": "San Francisco erased a 17-3 halftime deficit to win 20-17 behind backup Mac Jones and nine sacks, its most in a game since 1989. The 49ers are now 10-1.",
+      "src": "ESPN",
+      "u": "https://www.espn.com/nfl/recap?gameId=401873091",
+      "t": "2026-11-29",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Texans beat Ravens in OT; Baltimore drops seventh straight",
+      "s": "Houston came back from 10 points down, blocked a late field goal to force overtime, and won 26-23 on a 57-yard kick. The Ravens fell to 4-8.",
+      "src": "ESPN",
+      "u": "https://www.espn.com/nfl/recap/_/gameId/401873085",
+      "t": "2026-11-29",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Patriots rout Chargers as backup QBs face off",
+      "s": "With Drake Maye and Justin Herbert out injured, New England beat Los Angeles 35-10 Sunday night. Rhamondre Stevenson scored four touchdowns, and the Chargers fell to 1-10.",
+      "src": "ESPN",
+      "u": "https://www.espn.com/nfl/recap?gameId=401873093",
+      "t": "2026-11-29",
+      "impact": 1,
+      "act": false
+    },
+    {
+      "h": "'Hunger Games' prequel tops soft Thanksgiving box office",
+      "s": "'Sunrise on the Reaping' took in an estimated $83.6 million over five days. Overall holiday ticket sales of roughly $218 million trailed last year's $290 million, and Disney's 'Hexed' opened modestly.",
+      "src": "Forbes",
+      "u": "https://www.forbes.com/sites/zacharyfolk/2026/11/29/hunger-games-sunrise-on-the-reaping-dominates-thanksgiving-weekend-box-office-with-836-million/",
+      "t": "2026-11-29",
+      "impact": 1,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Senate Democrats vote on leader: Schumer vs. Van Hollen",
+      "s": "Senate Democrats, including incoming members, pick their next leader, likely by secret ballot. Chris Van Hollen is challenging Chuck Schumer, who says he has the votes.",
+      "date": "2026-12-01",
+      "src": "Roll Call",
+      "u": "https://rollcall.com/2026/11/17/senate-democrats-leadership-vote"
+    },
+    {
+      "h": "Jensen Huang testifies on Capitol Hill",
+      "s": "The Nvidia CEO sits for closed-door questioning by three House committees Tuesday, then testifies publicly before the Senate Banking Committee on Thursday, Dec. 3.",
+      "date": "2026-12-01",
+      "src": "Euronews",
+      "u": "https://www.euronews.com/2026/11/30/trumps-nvidia-intervention-puts-jensen-huang-under-scrutiny"
+    },
+    {
+      "h": "Supreme Court hears challenges to AR-15 bans",
+      "s": "Justices hear argument in two consolidated cases on whether bans on AR-15-style semiautomatic rifles violate the Second Amendment.",
+      "date": "2026-12-02",
+      "src": "Supreme Court",
+      "u": "https://www.supremecourt.gov/oral_arguments/argument_calendars/MonthlyArgumentCalDecember2026.pdf"
+    },
+    {
+      "h": "November jobs report",
+      "s": "The Labor Department releases November's employment and unemployment figures at 8:30 a.m. ET. October job-openings data comes out Tuesday.",
+      "date": "2026-12-04",
+      "src": "BLS",
+      "u": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "h": "College Football Playoff Selection Day",
+      "s": "The 12-team bracket, seeds and first-round matchups are revealed Sunday.",
+      "date": "2026-12-06",
+      "src": "Sports Illustrated",
+      "u": "https://www.si.com/fannation/college/cfb-hq/schedules/2026-27-college-football-playoff-full-schedule-dates-tv-coverage-host-venues"
+    },
+    {
+      "h": "Supreme Court weighs parental notice in minors' care",
+      "s": "Justices consider whether parents have standing to challenge Washington laws that let runaway minors get mental health care, including gender-transition treatment, without parental notice.",
+      "date": "2026-12-07",
+      "src": "SCOTUSblog",
+      "u": "https://www.scotusblog.com/2026/09/court-announces-cases-it-will-hear-in-december-including-challenges-to-the-constitutionality-of-/"
+    }
+  ]
+}

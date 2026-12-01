@@ -1,46 +1,46 @@
 {
   "stories": [
     {
-      "h": "Storm's strongest winds arrive late Monday",
-      "s": "Gusts of 30–40 mph are expected around Puget Sound this afternoon and evening, stronger south of Seattle and over 50 mph on the coast. Expect downed limbs, scattered outages and 1–2 inches of coastal rain.",
-      "src": "KIRO 7",
-      "u": "https://www.kiro7.com/news/local/pinpoint-alert-pacific-storm-brings-strong-wind-potential-late-monday/AHV67EGHMBDCDAOCE46HFWFQ7Q/",
-      "t": "2026-11-29",
+      "h": "WA leaders defend assault weapons ban before Supreme Court",
+      "s": "Gov. Ferguson and AG Nick Brown hold a Seattle press event today ahead of Wednesday's Supreme Court arguments in two consolidated cases. The ruling could decide whether Washington and other states can keep assault-weapon bans.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/local/wa-assault-weapons-ban/4306563",
+      "t": "2026-12-01",
       "impact": 4,
-      "act": true
+      "act": false
     },
     {
-      "h": "Significant tidal flooding possible in South Sound, Hood Canal",
-      "s": "NWS Seattle's coastal flood warning runs 7 a.m. to 1 p.m. Monday for Thurston, Mason, Jefferson and Kitsap counties, with 2.5–3 feet of inundation possible. Expect road closures; don't drive through water.",
-      "src": "Forth (NWS alert)",
-      "u": "https://www.forth.news/lists/nws/ChYdBT25zpvuVaUFTvqqH",
-      "t": "2026-11-30",
-      "impact": 4,
-      "act": true
-    },
-    {
-      "h": "Up to 8 inches of snow for Cascade passes",
-      "s": "Stevens, Snoqualmie and White passes could get 7–8 inches through Tuesday afternoon, mostly Monday and Monday night. Drivers crossing the mountains should plan for slushy, slick roads.",
-      "src": "Apple Valley News Now",
-      "u": "https://www.applevalleynewsnow.com/news/rain-likely-monday-up-to-8-snow-for-cascade-passes-on-monday-tuesday/article_5226d34a-cb09-4fc6-b294-987ac5555147.html",
+      "h": "I-638 girls' sports form leaves doctors, families unsure",
+      "s": "The initiative barring transgender girls from girls' school sports takes effect Thursday, and the WIAA wants provider-signed sex attestation forms for winter athletes by early December. Medical groups and health systems are split on whether to sign.",
+      "src": "The Chronicle (Seattle Times)",
+      "u": "https://www.chronline.com/stories/washington-health-providers-confused-concerned-over-i-638-school-sports-form,412492",
       "t": "2026-11-30",
       "impact": 3,
       "act": true
     },
     {
-      "h": "Tsunami sirens wail on WA coast; no threat",
-      "s": "After an Alaska earthquake triggered an early tsunami warning Sunday evening, the state sounded coastal evacuation sirens. NWS Seattle later said there was no threat, and the state plans to review the decision.",
-      "src": "KOMO",
-      "u": "https://komonews.com/news/local/tsunami-evacuation-sirens-sound-across-coastal-washington-officials-say-no-threat-earthquake-evacuations-big-one-safety-threat-risk-flood-storm-school-point-information-nws",
-      "t": "2026-11-29",
+      "h": "Ferguson wants to end data center tax breaks",
+      "s": "The governor's 2027–29 budget would scrap the last tax exemption for new data center facilities, worth over $25 million a year, and require developers to cover their power costs, meet water standards and disclose usage.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/mynorthwest-politics/ferguson-data-center/4306359",
+      "t": "2026-11-30",
       "impact": 3,
       "act": false
     },
     {
-      "h": "PSE, Avista seek steep multiyear electricity rate hikes",
-      "s": "Puget Sound Energy wants nearly 30% more over three years and Avista nearly 27% over four. Regulators expect to rule on Avista Dec. 15 and on PSE in late January.",
-      "src": "Lynnwood Times (Washington State Standard)",
-      "u": "https://lynnwoodtimes.com/2026/11/30/rate-increases/",
+      "h": "State apologizes for false tsunami siren alarm",
+      "s": "Emergency Management says it set off coastal tsunami sirens by mistake Sunday, causing evacuations and floods of 911 calls. It apologized and is running an after-action review but hasn't explained what went wrong.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/washington-emergency-management-apologizes-for-panic-after-tsunami-siren-error-coastal-communities-evacuation",
+      "t": "2026-11-30",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Windstorm outages ease; weaker storm due late week",
+      "s": "About 20,000 Puget Sound customers lost power Monday afternoon, falling to roughly 10,500 by 8 p.m. Winds and rain eased overnight, and a second, weaker Pacific storm could arrive Thursday or Friday.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/strong-winds-power-outages-western-wa",
       "t": "2026-11-30",
       "impact": 3,
       "act": false
@@ -48,77 +48,61 @@
   ],
   "talking": [
     {
-      "h": "Seahawks blow 17-3 lead, fall 20-17 at 49ers",
-      "s": "Seattle led at halftime but gave up 17 straight points as San Francisco sacked Sam Darnold eight or nine times. Dallas visits for Monday Night Football Dec. 7.",
-      "src": "Yahoo Sports (SB Nation)",
-      "u": "https://sports.yahoo.com/nfl/articles/seahawks-49ers-score-6-5-004116328.html",
+      "h": "Seahawks stick with Darnold after 49ers collapse",
+      "s": "Mike Macdonald says Sam Darnold remains the starter despite two second-half interceptions in Sunday's loss, calling the offense's problems team-wide. Guard Quenton Nelson may return to practice this week.",
+      "src": "Seahawks.com",
+      "u": "https://www.seahawks.com/news/seahawks-sticking-with-sam-darnold-at-his-best-he-s-a-pretty-dang-good-quarterback-that-led-us-to-a-championship",
       "t": "2026-11-30",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Huskies stun No. 12 Oregon in double overtime",
-      "s": "Demond Williams Jr. accounted for four touchdowns as UW won 33-27 in Eugene, moving to 8-4 and knocking the Ducks out of the Big Ten title game.",
-      "src": "KOMO (AP)",
-      "u": "https://komonews.com/sports/huskies/washington-huskies-stun-rival-ducks-in-double-overtime-oregon-college-football-playoff-hopes-demond-williams-jedd-fisch",
-      "t": "2026-11-28",
       "impact": 2,
       "act": false
     },
     {
-      "h": "Lakewood marks 17 years since officers' killings",
-      "s": "Officers from around the region gathered Sunday at the former coffee shop where four Lakewood officers were ambushed in 2009, honoring Renninger, Owen, Griswold and Rich.",
-      "src": "KOMO",
-      "u": "https://komonews.com/news/local/lakewood-community-gathers-to-commemorate-4-police-officers-murdered-in-coffee-shop-lakewood-4-police-department-rennunger-owen-griswold-rich-attack-maurice-clemmons-manhunt-getaway-accomplice-trial-conviction-memorial",
-      "t": "2026-11-29",
+      "h": "No. 19 Huskies await bowl after upset run",
+      "s": "After beating Indiana and Oregon in overtime, 8-4 UW is projected for the Las Vegas, Sun, Holiday or Poinsettia bowls. Matchups will be set Sunday after the playoff selection show.",
+      "src": "Seattle Sports",
+      "u": "https://sports.mynorthwest.com/ncaa/uw/latest-bowl-projections-uw-huskies-after-toppling-oregon",
+      "t": "2026-11-30",
       "impact": 2,
       "act": false
     },
     {
-      "h": "Ski season starts at Crystal Mountain",
-      "s": "Crystal opened Saturday with limited weekend-only lift service. Stevens Pass and White Pass are aiming for Dec. 4, while Summit at Snoqualmie targets Dec. 26.",
-      "src": "KOMO",
-      "u": "https://komonews.com/news/local/crystal-mountain-ski-resort-washington-state-skiing-season-starts-saturday-with-chinook-express-running-weekends-only-snowboarding",
-      "t": "2026-11-28",
+      "h": "Sounders reshape roster with year-end moves",
+      "s": "Seattle picked up five player options, declined three, and passed on buying Nikola Petković, who may go to Charlotte. The club could have close to $9 million in allocation money next year.",
+      "src": "Sounder at Heart",
+      "u": "https://sounderatheart.com/2026/12/sounders-announce-year-end-roster-moves",
+      "t": "2026-11-30",
       "impact": 2,
       "act": false
     }
   ],
   "coming": [
     {
-      "h": "Stevens Pass aims to open for skiing",
-      "s": "Stevens Pass targets Dec. 4 if conditions allow, and Crystal Mountain expects to resume limited lift service the same day.",
-      "date": "2026-12-04",
-      "src": "KOMO",
-      "u": "https://komonews.com/news/local/crystal-mountain-ski-resort-washington-state-skiing-season-starts-saturday-with-chinook-express-running-weekends-only-snowboarding"
+      "h": "Supreme Court hears assault weapons ban cases",
+      "s": "Oral arguments in two consolidated challenges to state and local assault-weapon restrictions, with Washington's ban at stake.",
+      "date": "2026-12-02",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/local/wa-assault-weapons-ban/4306563"
     },
     {
-      "h": "Seattle Symphony Holiday Pops",
-      "s": "Holiday Pops plays Benaroya Hall Dec. 4–6, starting the symphony's December holiday series.",
-      "date": "2026-12-04",
-      "src": "Visit Seattle",
-      "u": "https://visitseattle.org/press/press-releases/holidays2026/"
+      "h": "I-638 school sports rules take effect",
+      "s": "The initiative restricting girls' K-12 sports by sex assigned at birth is set to take effect Thursday, despite a pending legal challenge.",
+      "date": "2026-12-03",
+      "src": "The Chronicle (Seattle Times)",
+      "u": "https://www.chronline.com/stories/washington-health-providers-confused-concerned-over-i-638-school-sports-form,412492"
     },
     {
-      "h": "Great Figgy Pudding caroling contest at Pike Place",
-      "s": "The 41st Great Figgy Pudding Caroling Competition takes over Pike Place Market.",
-      "date": "2026-12-05",
-      "src": "Visit Seattle",
-      "u": "https://visitseattle.org/press/press-releases/holidays2026/"
+      "h": "Huskies learn bowl destination",
+      "s": "UW's bowl and opponent will be set Sunday after conference title games and the College Football Playoff selection show.",
+      "date": "2026-12-06",
+      "src": "Seattle Sports",
+      "u": "https://sports.mynorthwest.com/ncaa/uw/latest-bowl-projections-uw-huskies-after-toppling-oregon"
     },
     {
-      "h": "Ravenna's Candy Cane Lane lights up",
-      "s": "The free neighborhood light display on Park Road NE opens Dec. 5 and runs through Jan. 1.",
-      "date": "2026-12-05",
-      "src": "FOX 13 Seattle",
-      "u": "https://www.fox13seattle.com/news/must-see-holiday-events"
-    },
-    {
-      "h": "Seahawks vs. Cowboys on Monday Night Football",
-      "s": "Seattle plays Dallas at 5:15 p.m. PT on ABC and ESPN.",
+      "h": "Seahawks host Cowboys on Monday Night Football",
+      "s": "Seattle tries to rebound from the 49ers loss with Sam Darnold still at quarterback.",
       "date": "2026-12-07",
-      "src": "Yahoo Sports (SB Nation)",
-      "u": "https://sports.yahoo.com/nfl/articles/seahawks-49ers-score-6-5-004116328.html"
+      "src": "Seahawks.com",
+      "u": "https://www.seahawks.com/news/seahawks-sticking-with-sam-darnold-at-his-best-he-s-a-pretty-dang-good-quarterback-that-led-us-to-a-championship"
     }
   ]
 }

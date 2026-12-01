@@ -1,0 +1,72 @@
+{
+  "stories": [
+    {
+      "h": "Wind outages hit about 13,000 Pierce County customers",
+      "s": "Gusts topping 50 mph in Tacoma knocked out power across the city's Central, North End and West End areas Monday afternoon. Tacoma Public Utilities has no restoration estimate yet; stronger gusts are forecast tonight.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/local/tacoma-power-outage-high-wind/4306339",
+      "t": "2026-11-30",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Strongest storm gusts expected south of Seattle Monday",
+      "s": "Isolated gusts above 40 mph are possible around the South Sound late today and could cause scattered outages. A coastal flood warning covers Puget Sound shorelines around the morning high tide.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/pinpoint-alert-pacific-storm-brings-strong-wind-potential-late-monday/AHV67EGHMBDCDAOCE46HFWFQ7Q/",
+      "t": "2026-11-29",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Tacoma Eastside shooting is city's third homicide in five days",
+      "s": "One person died and another was hospitalized after a shooting near East 44th and East Q streets Sunday afternoon. It follows deaths on South Fawcett Avenue Saturday and near Schuster Parkway Wednesday.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/police-investigating-death-in-eastside-neighborhood-3rd-homicide-in-5-days",
+      "t": "2026-11-29",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Tacoma man arrested in wrench and bat attacks",
+      "s": "Police say a man hit someone with a wrench and took his car on Pacific Avenue, then beat a woman with a bat about 75 minutes later. He was booked on assault and robbery charges.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/tacoma-police-arrest-man-accused-attacking-2-people-with-wrench-bat-separate-incidents/AMPWEXH4PJDCBCPNJBEBEZ2WOQ/",
+      "t": "2026-11-29",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Lakewood marks 17 years since four officers were killed",
+      "s": "Police, families and neighbors gathered at the former Forza Coffee site Sunday to honor Sgt. Mark Renninger and officers Ronald Owen, Tina Griswold and Greg Rich.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/lakewood-community-gathers-to-commemorate-4-police-officers-murdered-in-coffee-shop-lakewood-4-police-department-rennunger-owen-griswold-rich-attack-maurice-clemmons-manhunt-getaway-accomplice-trial-conviction-memorial",
+      "t": "2026-11-29",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Victorian Country Christmas at Puyallup fairgrounds",
+      "s": "The holiday show runs Dec. 3-6 at the Washington State Fairgrounds, 10 a.m.-8 p.m.",
+      "date": "2026-12-03",
+      "src": "Visit Pierce County",
+      "u": "https://www.visitpiercecounty.com/events/holiday-magic/"
+    },
+    {
+      "h": "Lakewood Holiday Parade of Lights and tree lighting",
+      "s": "Lakewood's parade of lights and tree lighting, 4-7 p.m. at Lakewood City Hall.",
+      "date": "2026-12-05",
+      "src": "Visit Pierce County",
+      "u": "https://www.visitpiercecounty.com/events/holiday-magic/"
+    },
+    {
+      "h": "Puyallup Holiday Market and Santa Parade",
+      "s": "A holiday market and Santa parade in downtown Puyallup, noon-7 p.m.",
+      "date": "2026-12-06",
+      "src": "Visit Pierce County",
+      "u": "https://www.visitpiercecounty.com/events/holiday-magic/"
+    }
+  ]
+}
