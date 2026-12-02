@@ -1,0 +1,40 @@
+{
+  "stories": [
+    {
+      "h": "Port weighs suing SeaTac over airport permit freeze",
+      "s": "SeaTac's emergency moratorium halts new airport construction permits through May 24 while the city studies air quality, noise and traffic. The Port calls it legally dubious; flights aren't affected, and a hearing is set Jan. 12.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/seatac-pauses-new-airport-development-permits-6-months/6TGHBD5OMVBXDGYY3BKD4Y6644/",
+      "t": "2026-11-30",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "King County homelessness funding stuck amid HUD fight",
+      "s": "About $65 million a year in federal money for long-term housing for roughly 4,500 formerly homeless people is uncertain as HUD signals an appeal of court rulings. Providers say they can't plan for next year.",
+      "src": "The Spokesman-Review (Seattle Times)",
+      "u": "https://www.spokesman.com/stories/2026/nov/28/fight-over-federal-homelessness-dollars-leaves-kin/",
+      "t": "2026-11-28",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Man dies after standoff at Wallingford Ivar's",
+      "s": "A man accused of threatening his ex-girlfriend barricaded himself in Ivar's Salmon House, where he worked, on Monday. SWAT found him dead of a self-inflicted gunshot wound; NE Northlake Way was closed for hours.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/seattle-police-swat-wallingford",
+      "t": "2026-11-30",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Winterfest ice sculpting at Seattle Center",
+      "s": "Free ice-carving demonstrations, noon to 2 p.m. at the Mural Amphitheatre, every Saturday during Winterfest.",
+      "date": "2026-12-05",
+      "src": "ParentMap",
+      "u": "https://www.parentmap.com/calendar/48509/2026-12-05/"
+    }
+  ]
+}

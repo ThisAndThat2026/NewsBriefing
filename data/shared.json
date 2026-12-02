@@ -1,234 +1,234 @@
 {
   "us": [
     {
-      "h": "Rare top-level flash flood risk hits Los Angeles",
-      "s": "Forecasters warn of potentially catastrophic flooding and debris flows across Southern California Tuesday, with 3 to 5 inches of rain and more in the hills. Over 26 million are under flood watches; LA's mayor urged people to avoid driving.",
-      "src": "The Weather Channel",
-      "u": "https://weather.com/2026/12/01/forecast/regional/high-risk-flood-threat-severe-storms-southwest-los-angeles",
-      "t": "2026-12-01",
-      "impact": 5,
-      "act": true
+      "h": "Record storm floods Southern California; one man presumed dead",
+      "s": "Nearly 10 inches of rain fell in Thousand Oaks, mud and debris flows hit Ventura County, and a person swept away at Lake Sherwood is presumed dead. Rain was expected to end by late Wednesday morning.",
+      "src": "ABC7 Los Angeles",
+      "u": "https://abc7.com/live-updates/live-updates-powerful-storm-expected-hit-socal-evacuation-warning-issued-la-burn-areas/20101082/",
+      "t": "2026-12-02",
+      "impact": 4,
+      "act": false
     },
     {
-      "h": "Schumer keeps Senate Democratic leadership, beats Van Hollen",
-      "s": "Senate Democrats re-elected Chuck Schumer as their leader in a secret ballot Tuesday, so he'll run the chamber as majority leader in the next Congress. Van Hollen, backed by progressive groups, had argued the party needed a new face after Schumer's decade in charge.",
-      "src": "PBS News",
-      "u": "https://www.pbs.org/newshour/politics/schumer-is-reelected-democratic-leader-defeating-an-insurgent-challenge-from-van-hollen",
+      "h": "Warren Buffett, Berkshire Hathaway's builder, dies at 96",
+      "s": "Berkshire Hathaway announced Tuesday evening that Buffett died peacefully. He had handed the CEO job to Greg Abel at the end of 2025 and the chair to his son Howard in September 2026.",
+      "src": "Fox Business",
+      "u": "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96",
       "t": "2026-12-01",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Nvidia's Huang questioned under oath by House panels",
-      "s": "Two House committees interview Jensen Huang privately Tuesday about his tie to a suspected Chinese spy and whether Nvidia chips reached China illegally. The Intelligence Committee was dropped from the session, angering its Democratic leader.",
-      "src": "ABC News (AP)",
-      "u": "https://abcnews.com/Technology/wireStory/nvidias-jensen-huang-questioning-capitol-hill-probes-begin-138554696",
+      "h": "Supreme Court hears challenges to AR-15 bans today",
+      "s": "The justices hear challenges to Cook County, Illinois, and Connecticut bans on semiautomatic rifles Wednesday. The Trump administration sides with gun-rights advocates before a conservative majority that expanded gun rights in 2022.",
+      "src": "NBC Washington (AP)",
+      "u": "https://www.nbcwashington.com/news/national-international/supreme-court-arguments-assault-weapons-bans-connecticut-chicago/4190263/",
+      "t": "2026-12-02",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Sweeping energy permitting overhaul heads to Trump",
+      "s": "The House passed the bipartisan permitting bill 249-176 after Senate approval in November. It speeds approvals for renewable and fossil projects and makes data centers pay for new power generation and transmission.",
+      "src": "CBS News",
+      "u": "https://www.cbsnews.com/news/house-permitting-reform-bill/",
       "t": "2026-12-01",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Ten days to shutdown deadline, no spending bills done",
-      "s": "None of the 12 annual funding bills has become law before the Dec. 11 deadline, so another stopgap is under discussion. The White House wants $5 billion for Golden Dome; some Democrats want limits on Iran war funding.",
-      "src": "WJLA",
-      "u": "https://wjla.com/news/local/congress-government-shutdown-deadling-holidays-capitol-hill-extension-funding-gap-givernment-operations-defense-spending-iran-military-washington-dc-local-maryland",
+      "h": "Congress faces Dec. 11 shutdown deadline with no bills done",
+      "s": "None of the 12 annual spending bills is law yet. Some Democrats want any stopgap to restrict Iran war funding, and the White House is seeking extra defense money, including $5 billion for Golden Dome.",
+      "src": "The National Desk",
+      "u": "https://thenationaldesk.com/news/americas-news-now/congress-government-shutdown-deadling-holidays-capitol-hill-extension-funding-gap-givernment-operations-defense-spending-iran-military-washington-dc-local-maryland",
       "t": "2026-12-01",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Judge halts Fort Hood shooter's firing-squad execution",
-      "s": "A federal judge in Kansas stayed Nidal Hasan's execution, set for Thursday, so he can file a habeas challenge by June 1. It would have been the first U.S. military execution since 1961. The Justice Department has appealed.",
-      "src": "San Antonio Report",
-      "u": "https://sanantonioreport.org/fort-hood-shooters-petition-to-stay-his-execution-granted-by-district-court-judge/",
-      "t": "2026-11-30",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "MAHA ally Sara Brenner named acting FDA chief",
-      "s": "HHS Secretary Kennedy named Brenner after acting commissioner Kyle Diamantas resigned, effective Friday. The White House had pulled its permanent nominee earlier in November, and a new confirmation will be hard once Democrats control the Senate.",
-      "src": "STAT",
-      "u": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/",
-      "t": "2026-11-30",
+      "h": "House passes second Epstein files bill, 419-4",
+      "s": "Rep. Thomas Massie's bill would let courts review Justice Department withholding of Epstein files and let states and victims petition to force more releases. Four Republicans voted no.",
+      "src": "Yahoo News (Louisville Courier Journal)",
+      "u": "https://www.yahoo.com/news/politics/articles/us-house-passes-second-epstein-231429082.html",
+      "t": "2026-12-01",
       "impact": 3,
       "act": false
     }
   ],
   "world": [
     {
-      "h": "Iran says three tankers hit mines near Hormuz",
-      "s": "Iran's Revolutionary Guards navy said three unnamed oil tankers struck mines north of Oman's Musandam peninsula while using a route Iran deems unauthorized; one caught fire. The claims were not independently confirmed.",
-      "src": "Insurance Journal (Reuters)",
-      "u": "https://www.insurancejournal.com/news/international/2026/12/01/894064.htm",
-      "t": "2026-12-01",
+      "h": "Poland presses NATO to down Russian missiles early",
+      "s": "After three Russian cruise missiles landed in Poland on Nov. 20, Warsaw urged NATO to destroy missiles and drones before they reach Europe. Rutte said there is no consensus among the 32 members.",
+      "src": "ClickOnDetroit (AP)",
+      "u": "https://www.clickondetroit.com/news/world/2026/12/02/poland-urges-nato-to-consider-destroying-russian-missiles-and-drones-before-they-land-in-europe/",
+      "t": "2026-12-02",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Russian daytime strikes kill four in Kyiv",
-      "s": "Attacks hit the capital shortly after Zelenskyy warned of a missile barrage, wounding at least 20 and forcing all Dnipro bridges shut. Strikes also killed one in Zaporizhzhia and injured at least 15 in Izyum.",
+      "h": "Russian strike on Kharkiv bus station kills six",
+      "s": "A Russian attack hit a Kharkiv bus station and killed six people. Overnight strikes on energy sites cut power in eight Ukrainian regions, and a Ukrainian drone strike killed three in Russia's Bryansk region.",
+      "src": "RTÉ",
+      "u": "https://www.rte.ie/news/world/2026/1202/1601394-ukraine-russia/",
+      "t": "2026-12-02",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "UAE quits four-nation Sudan peace group",
+      "s": "The UAE left the Quad on Sudan with immediate effect after its peace proposal failed to win consensus. The US, Saudi Arabia and Egypt remain in the group trying to end the army-RSF war.",
       "src": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv",
-      "t": "2026-12-01",
-      "impact": 4,
+      "u": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan",
+      "t": "2026-12-02",
+      "impact": 3,
       "act": false
     },
     {
-      "h": "Kim Jong Un meets Xi on first state visit",
-      "s": "North Korea's leader arrived in Beijing by armored train and held about two hours of talks with Xi, who called for more cross-border cooperation. It is the first North Korean state visit to China since 1982.",
-      "src": "ABC News (Australia)",
-      "u": "https://www.abc.net.au/news/2026-12-01/kim-jong-un-visits-china-for-first-state-visit/107449288",
+      "h": "Over 100 migrants die as boat capsizes off Mauritania",
+      "s": "A boat that left Senegal for Europe capsized near Nouadhibou, killing at least 100 people, and officials say the toll could rise. Crossings toward the Canary Islands have surged this year.",
+      "src": "Dawn (Reuters)",
+      "u": "https://www.dawn.com/news/2048455/100-migrants-die-as-boat-sinks-off-mauritania",
+      "t": "2026-12-02",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Kabila-led rebels advance in eastern Congo",
+      "s": "Rebels of the FRN group, led by former president Joseph Kabila, reportedly took two towns north of Uvira. Thousands of civilians fled, some crossing into Burundi.",
+      "src": "Nile Post (BBC)",
+      "u": "https://nilepost.co.ug/news/392167/thousands-flee-to-burundi-as-kabila-led-rebels-advance-in-dr-congo",
       "t": "2026-12-01",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Estonia barricades its Russia border for six months",
-      "s": "Troops are laying concrete blocks and razor wire after Estonia shut its last road crossings, blaming Moscow for a sabotage attempt on a drone maker. The route handled about 760,000 crossings this year; Russia denies involvement.",
-      "src": "Cyprus Mail (Reuters)",
-      "u": "https://cyprus-mail.com/2026/12/01/estonia-seals-russia-border-with-concrete-blocks-razor-wire-amid-sabotage-fears",
-      "t": "2026-12-01",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Congo starts vaccine trial against deadly Ebola strain",
-      "s": "First doses of an Oxford-Serum Institute candidate were given in Ituri province to up to 200 high-risk volunteers. The Bundibugyo outbreak has killed over 6,000; WHO hopes for early results in January.",
+      "h": "Pentagon says China tested space-based weapon",
+      "s": "The Pentagon confirmed China recently tested an orbiting weapon, reportedly in late October and able to strike other satellites. Beijing says it opposes weaponizing space.",
       "src": "Euronews",
-      "u": "https://www.euronews.com/2026/12/01/vaccine-trials-begin-against-ebola-strain-behind-dr-congos-worst-outbreak",
-      "t": "2026-12-01",
+      "u": "https://www.euronews.com/2026/12/02/china-recently-conducted-space-based-weapons-system-test-pentagon-says",
+      "t": "2026-12-02",
       "impact": 3,
       "act": false
     }
   ],
   "tech": [
     {
-      "h": "Canada detects AI-assisted intrusion in government networks",
-      "s": "Ottawa said it found unauthorized activity apparently using AI tools over several weeks, and some public websites and services may go offline briefly for patches. An export-permit system was breached Nov. 25.",
-      "src": "The Hill (AP)",
-      "u": "https://thehill.com/homenews/ap/ap-technology/ap-canada-detects-a-suspected-ai-assisted-cyberattack-and-warns-some-services-may-be-taken-offline/amp/",
-      "t": "2026-12-01",
+      "h": "Justice Department subpoenas Nvidia in chip-smuggling probe",
+      "s": "The DOJ served Nvidia with subpoenas as a witness in a criminal probe of Singapore firm Megaspeed, accused of moving Nvidia computing power to China. Nvidia's general counsel faces House interviews Wednesday.",
+      "src": "Yahoo News (NBC News)",
+      "u": "https://www.yahoo.com/news/politics/articles/justice-dept-served-nvidia-subpoenas-044156178.html",
+      "t": "2026-12-02",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Anthropic delays next model, asks Congress for AI limits",
-      "s": "Dario Amodei said pretraining of the next model is pushed to at least January to harden security and alignment. He urged a federal law with pre-training risk checks, government testing and waiting periods on self-improving AI.",
-      "src": "The Next Web",
-      "u": "https://thenextweb.com/news/anthropic-next-model-delay-amodei-speed-limit-congress",
-      "t": "2026-11-30",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "OpenAI reportedly struggling to close $20B round",
-      "s": "Per the Financial Times, investors are balking at the $1.25 trillion valuation of a round already cut from $30 billion. About $11 billion was committed at a first close; Anthropic's weaker-than-hoped IPO is cited as a drag.",
-      "src": "The Next Web",
-      "u": "https://thenextweb.com/news/openai-20-billion-funding-round-struggles",
+      "h": "Amazon releases Ergo, a 1.1-trillion-parameter open-weights model",
+      "s": "At re:Invent, AWS launched Ergo, an open-weights coding and agent model with a 1M-token context window. It costs $1 per million input tokens on Bedrock and runs on Trainium3 chips.",
+      "src": "VentureBeat",
+      "u": "https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips",
       "t": "2026-12-01",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Apple says OpenAI took at least 481 trade secrets",
-      "s": "An amended suit in San Jose accuses OpenAI, its io hardware unit and ex-Apple staff, including hardware chief Tang Tan, of taking product and supplier secrets. OpenAI denies it and has countersued.",
-      "src": "Yahoo Finance UK (Business Insider)",
-      "u": "https://uk.finance.yahoo.com/news/apple-says-openai-stole-least-050101439.html",
-      "t": "2026-11-30",
+      "h": "Canada confirms data stolen in AI-assisted government hack",
+      "s": "Ottawa said about 125,000 documents from its export permit system were affected and roughly 4,600 people and organizations were notified. Officials say attackers appeared to use AI tools and remain unidentified.",
+      "src": "SecurityWeek",
+      "u": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
+      "t": "2026-12-02",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Nvidia mandates GPU tracking for foreign cloud providers",
-      "s": "Ahead of Jensen Huang's congressional testimony on chip smuggling, Nvidia said non-US neoclouds must use its Fleet Intelligence attestation service, and it is adding compliance, security and intelligence chiefs reporting to Huang.",
-      "src": "The Register",
-      "u": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464",
-      "t": "2026-11-30",
+      "h": "Nvidia and SpaceX unveil orbital AI data-center rack",
+      "s": "Nvidia announced Kyber Galaxy, a compact Vera Rubin-class rack co-designed with SpaceX for data centers in orbit. Launches are planned to begin in 2027.",
+      "src": "Yahoo Finance",
+      "u": "https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-designed-with-spacex-125723910.html",
+      "t": "2026-12-01",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Google reportedly plans agentic Search for 2027",
+      "s": "An internal Google strategy document reportedly describes turning Search into a personal agent that can email, shop and call businesses, tied into Gemini, Chrome, Android and Workspace. Google declined to comment.",
+      "src": "The Decoder",
+      "u": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+      "t": "2026-12-01",
       "impact": 3,
       "act": false
     }
   ],
   "talking": [
     {
-      "h": "MLB lockout looms as labor deal expires tonight",
-      "s": "Baseball's labor contract ends at 11:59 p.m. ET, and owners are expected to lock out players over their salary cap demand. Trades and free-agent signings would freeze, and winter meetings would likely be canceled.",
-      "src": "ESPN",
-      "u": "https://www.espn.com/mlb/story/_/id/50647854/2026-mlb-lockout-deadline-faq-salary-cap",
+      "h": "MLB owners lock out players as labor deal expires",
+      "s": "The lockout began at 12:01 a.m. ET Wednesday after talks in Scottsdale failed. Owners are pushing for payroll limits the union calls a salary cap. Free agency is frozen except for minor league deals.",
+      "src": "Yahoo Sports (SB Nation)",
+      "u": "https://sports.yahoo.com/mlb/articles/mlb-owners-lock-players-collective-004441422.html",
+      "t": "2026-12-02",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Spotify Wrapped: Bad Bunny tops world, Drake tops U.S.",
+      "s": "Bad Bunny was Spotify's most-streamed artist globally for a record fifth year. Drake led U.S. listening, Ella Langley's Choosin' Texas was the top U.S. song, and Morgan Wallen had the top U.S. album.",
+      "src": "KOCO (AP)",
+      "u": "https://www.koco.com/article/spotify-wrapped-2026/74587437",
+      "t": "2026-12-02",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Alabama drops out of playoff picture, Iowa enters",
+      "s": "The penultimate College Football Playoff rankings have Georgia first, unbeaten Utah second, and Texas third. Alabama fell from No. 6 to No. 13, and Iowa entered at No. 10.",
+      "src": "CBS Sports",
+      "u": "https://cbssports.com/college-football/news/college-football-playoff-rankings-top-25-week-14-2026",
       "t": "2026-12-01",
-      "impact": 2,
-      "act": false
-    },
-    {
-      "h": "Cyber Monday on pace for first $15 billion day",
-      "s": "Adobe projected U.S. online sales of up to $15.7 billion, about 10% above last year, after $13.1 billion on Black Friday. Salesforce said traffic sent from AI chatbots more than doubled.",
-      "src": "Boston Globe (AP)",
-      "u": "https://www.bostonglobe.com/2026/11/30/business/cyber-monday/",
-      "t": "2026-11-30",
-      "impact": 2,
-      "act": false
-    },
-    {
-      "h": "Hologram tree headlines White House holiday decor",
-      "s": "Melania Trump unveiled an \"America in Bloom\" theme that turns rooms into a winter garden, including a life-size hologram Christmas tree in the Red Room and an 18-foot tree in the Blue Room.",
-      "src": "CBS News",
-      "u": "https://www.cbsnews.com/news/white-house-hologram-christmas-tree-melania-trump/",
-      "t": "2026-11-30",
-      "impact": 1,
-      "act": false
-    },
-    {
-      "h": "Hubbard's 198 yards power Panthers past Bucs",
-      "s": "Chuba Hubbard ran for career highs of 198 yards and three touchdowns as Carolina won 38-20 on Monday night. The 6-5 Panthers now lead the NFC South by three games.",
-      "src": "ESPN",
-      "u": "https://www.espn.com/nfl/story/_/id/50651265/chuba-hubbard-runs-away-bucs-panthers-increase-nfc-south-lead",
-      "t": "2026-12-01",
-      "impact": 1,
+      "impact": 3,
       "act": false
     }
   ],
   "coming": [
     {
-      "h": "Supreme Court hears challenges to AR-15 bans",
-      "s": "Justices hear argument in two consolidated cases on whether bans on AR-15-style semiautomatic rifles violate the Second Amendment.",
-      "date": "2026-12-02",
-      "src": "Supreme Court",
-      "u": "https://www.supremecourt.gov/oral_arguments/argument_calendars/MonthlyArgumentCalDecember2026.pdf"
-    },
-    {
-      "h": "Huang testifies publicly to Senate Banking",
-      "s": "After Tuesday's closed House session and a Wednesday interview of Nvidia's general counsel, the CEO faces a public Senate hearing Thursday.",
+      "h": "Nvidia's Jensen Huang testifies publicly before Senate Banking",
+      "s": "The televised hearing at 10 a.m. ET focuses on how advanced Nvidia chips reached China. It follows a closed-door House interview in which Republican chairs called Huang evasive.",
       "date": "2026-12-03",
-      "src": "ABC News (AP)",
-      "u": "https://abcnews.com/Technology/wireStory/nvidias-jensen-huang-questioning-capitol-hill-probes-begin-138554696"
-    },
-    {
-      "h": "Storm moves east: Plains Thursday, East Coast Friday",
-      "s": "The Southern California storm is forecast to bring severe storms to the Gulf Coast Thursday, then rain from the Southeast to New York and New England on Friday. Forecasts may shift.",
-      "date": "2026-12-03",
-      "src": "The Weather Channel",
-      "u": "https://weather.com/2026/12/01/forecast/national/cross-country-storm-southern-california-monday-forecast-this-week"
+      "src": "The Motley Fool",
+      "u": "https://www.fool.com/investing/2026/12/02/should-you-buy-nvidia-stock-before-jensen-huang-s-dec-3-senate-hearing-here-s-what-i-m-doing/"
     },
     {
       "h": "November jobs report",
-      "s": "The Labor Department releases November's employment and unemployment figures at 8:30 a.m. ET.",
+      "s": "The Bureau of Labor Statistics releases the November Employment Situation report Friday at 8:30 a.m. ET. November CPI follows Dec. 10.",
       "date": "2026-12-04",
-      "src": "BLS",
-      "u": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+      "src": "Bureau of Labor Statistics",
+      "u": "https://www.bls.gov/schedule/news_release/current_year.asp"
     },
     {
-      "h": "College Football Playoff Selection Day",
-      "s": "The 12-team bracket, seeds and first-round matchups are revealed Sunday.",
+      "h": "Georgia vs. Texas in SEC Championship Game",
+      "s": "No. 1 Georgia and No. 3 Texas meet at 4 p.m. ET at Mercedes-Benz Stadium in Atlanta in a rematch with playoff seeding at stake.",
+      "date": "2026-12-05",
+      "src": "Yahoo Sports (SEC Country)",
+      "u": "https://sports.yahoo.com/college-football/articles/georgia-texas-set-sec-championship-161128206.html"
+    },
+    {
+      "h": "College Football Playoff field revealed",
+      "s": "The final rankings and playoff selections are announced Sunday between noon and 3 p.m. ET on ESPN.",
       "date": "2026-12-06",
-      "src": "Sports Illustrated",
-      "u": "https://www.si.com/fannation/college/cfb-hq/schedules/2026-27-college-football-playoff-full-schedule-dates-tv-coverage-host-venues"
+      "src": "NCAA.com",
+      "u": "https://www.ncaa.com/news/football/article/2026-12-01/when-do-college-football-playoff-rankings-come-out"
     },
     {
-      "h": "Supreme Court weighs parental notice in minors' care",
-      "s": "Justices consider whether parents have standing to challenge Washington laws that let runaway minors get mental health care, including gender-transition treatment, without parental notice.",
-      "date": "2026-12-07",
-      "src": "SCOTUSblog",
-      "u": "https://www.scotusblog.com/2026/09/court-announces-cases-it-will-hear-in-december-including-challenges-to-the-constitutionality-of-/"
+      "h": "Supreme Court weighs Arizona voter citizenship-proof law",
+      "s": "In RNC v. Mi Familia Vota, the justices consider whether federal law bars Arizona from requiring proof of citizenship to register and from purging noncitizens within 90 days of an election.",
+      "date": "2026-12-08",
+      "src": "Denver Gazette",
+      "u": "https://www.denvergazette.com/2026/11/30/supreme-court-returns-from-thanksgiving-with-busy-december-schedule/"
+    },
+    {
+      "h": "Supreme Court hears third-country deportation case",
+      "s": "The justices hear DHS v. D.V.D., on deporting migrants to third countries, plus an Ohio man's religious-freedom challenge over home Sabbath prayer gatherings.",
+      "date": "2026-12-09",
+      "src": "Denver Gazette",
+      "u": "https://www.denvergazette.com/2026/11/30/supreme-court-returns-from-thanksgiving-with-busy-december-schedule/"
     }
   ]
 }

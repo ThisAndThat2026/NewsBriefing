@@ -1,0 +1,32 @@
+{
+  "stories": [
+    {
+      "h": "Outage hits 2,200 PUD customers in Everett's Eastmont",
+      "s": "A late-Monday outage northeast of Silver Lake cut power to more than 2,200 Snohomish PUD customers; the cause was under investigation. Earlier tree-related outages near Monroe and in Edmonds were restored.",
+      "src": "Everett Post",
+      "u": "https://www.everettpost.com/local-news/downed-trees-knock-out-power-to-about-800-snohomish-pud-customers/",
+      "t": "2026-11-30",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Sam Low launches run for county assessor",
+      "s": "Term-limited Councilmember Sam Low, just reelected to the state House, is running for Snohomish County Assessor in 2027 against longtime appraisal manager Quinten Schmit, who has the outgoing assessor's endorsement.",
+      "src": "Everett Post",
+      "u": "https://www.everettpost.com/local-news/term-limited-county-councilmember-launches-campaign-for-assessor/",
+      "t": "2026-11-30",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Community Transit adds trips in Dec. 12 schedule change",
+      "s": "Route 220 gains weekday trips every 40 minutes between Arlington and Smokey Point, Route 271 adds weekend runs, and several routes shift times by more than five minutes.",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/11/30/schedules/",
+      "t": "2026-11-30",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": []
+}

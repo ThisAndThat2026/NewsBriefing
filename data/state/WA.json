@@ -1,108 +1,108 @@
 {
   "stories": [
     {
-      "h": "WA leaders defend assault weapons ban before Supreme Court",
-      "s": "Gov. Ferguson and AG Nick Brown hold a Seattle press event today ahead of Wednesday's Supreme Court arguments in two consolidated cases. The ruling could decide whether Washington and other states can keep assault-weapon bans.",
-      "src": "MyNorthwest",
-      "u": "https://mynorthwest.com/local/wa-assault-weapons-ban/4306563",
+      "h": "Ferguson freezes manager raises, limits state hiring and travel",
+      "s": "Facing a projected $3B–$5B gap in the 2027–29 budget, the governor froze raises for non-union managers and exempt staff and restricted hiring, travel, contracts and purchases at the agencies he controls.",
+      "src": "Yahoo News (Washington State Standard)",
+      "u": "https://www.yahoo.com/news/politics/articles/budget-belt-tightens-citing-shortfall-012828216.html",
       "t": "2026-12-01",
       "impact": 4,
       "act": false
     },
     {
-      "h": "I-638 girls' sports form leaves doctors, families unsure",
-      "s": "The initiative barring transgender girls from girls' school sports takes effect Thursday, and the WIAA wants provider-signed sex attestation forms for winter athletes by early December. Medical groups and health systems are split on whether to sign.",
-      "src": "The Chronicle (Seattle Times)",
-      "u": "https://www.chronline.com/stories/washington-health-providers-confused-concerned-over-i-638-school-sports-form,412492",
-      "t": "2026-11-30",
-      "impact": 3,
-      "act": true
-    },
-    {
-      "h": "Ferguson wants to end data center tax breaks",
-      "s": "The governor's 2027–29 budget would scrap the last tax exemption for new data center facilities, worth over $25 million a year, and require developers to cover their power costs, meet water standards and disclose usage.",
+      "h": "Judge lets female athletes join I-638 lawsuit",
+      "s": "A King County judge allowed Female Athletes United to join the state in defending I-638 against the ACLU's challenge. The case goes to court Thursday, the day the law takes effect.",
       "src": "MyNorthwest",
-      "u": "https://mynorthwest.com/mynorthwest-politics/ferguson-data-center/4306359",
-      "t": "2026-11-30",
+      "u": "https://mynorthwest.com/local/i-638-female-athletes-lawsuit/4306652",
+      "t": "2026-12-01",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Amazon corporate layoffs reach Washington offices",
+      "s": "Amazon cut corporate jobs Tuesday. A WARN notice lists 95 Washington layoffs in Seattle, Bellevue, Redmond, Sumner and Pasco, with separations from Dec. 7 to Jan. 25.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/local/amazon-layoff-corporate-employees/4306898",
+      "t": "2026-12-01",
       "impact": 3,
       "act": false
     },
     {
-      "h": "State apologizes for false tsunami siren alarm",
-      "s": "Emergency Management says it set off coastal tsunami sirens by mistake Sunday, causing evacuations and floods of 911 calls. It apologized and is running an after-action review but hasn't explained what went wrong.",
-      "src": "KOMO",
-      "u": "https://komonews.com/news/local/washington-emergency-management-apologizes-for-panic-after-tsunami-siren-error-coastal-communities-evacuation",
-      "t": "2026-11-30",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Windstorm outages ease; weaker storm due late week",
-      "s": "About 20,000 Puget Sound customers lost power Monday afternoon, falling to roughly 10,500 by 8 p.m. Winds and rain eased overnight, and a second, weaker Pacific storm could arrive Thursday or Friday.",
-      "src": "FOX 13 Seattle",
-      "u": "https://www.fox13seattle.com/news/strong-winds-power-outages-western-wa",
-      "t": "2026-11-30",
+      "h": "Rain returns tonight; stormier pattern possible next week",
+      "s": "NWS Seattle expects lowland rain and light pass snow late Wednesday into Thursday, then a drier Friday through Monday. Heavy rain, strong wind and mountain snow are possible starting around Dec. 8.",
+      "src": "National Weather Service Seattle",
+      "u": "https://forecast.weather.gov/product.php?site=sew&issuedby=sew&product=AFD&format=CI&version=1&glossary=1",
+      "t": "2026-12-01",
       "impact": 3,
       "act": false
     }
   ],
   "talking": [
     {
-      "h": "Seahawks stick with Darnold after 49ers collapse",
-      "s": "Mike Macdonald says Sam Darnold remains the starter despite two second-half interceptions in Sunday's loss, calling the offense's problems team-wide. Guard Quenton Nelson may return to practice this week.",
-      "src": "Seahawks.com",
-      "u": "https://www.seahawks.com/news/seahawks-sticking-with-sam-darnold-at-his-best-he-s-a-pretty-dang-good-quarterback-that-led-us-to-a-championship",
-      "t": "2026-11-30",
-      "impact": 2,
-      "act": false
-    },
-    {
-      "h": "No. 19 Huskies await bowl after upset run",
-      "s": "After beating Indiana and Oregon in overtime, 8-4 UW is projected for the Las Vegas, Sun, Holiday or Poinsettia bowls. Matchups will be set Sunday after the playoff selection show.",
+      "h": "Seahawks put Drew Lock on IR, stick with Darnold",
+      "s": "Backup QB Lock, 4-0 as a starter, went on injured reserve with a right elbow injury and will miss at least four games. Coach Macdonald is keeping Sam Darnold as the starter.",
       "src": "Seattle Sports",
-      "u": "https://sports.mynorthwest.com/ncaa/uw/latest-bowl-projections-uw-huskies-after-toppling-oregon",
-      "t": "2026-11-30",
+      "u": "https://sports.mynorthwest.com/nfl/seattle-seahawks/seattle-seahawks-place-qb-drew-lock-on-ir-with-elbow-injury",
+      "t": "2026-12-01",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "NBA's Silver hopes to decide Seattle expansion by year-end",
+      "s": "Commissioner Adam Silver said he hopes to resolve expansion in Seattle and Las Vegas by the end of 2026. A group led by Kraken owner Samantha Holloway is seen as Seattle's leading bidder.",
+      "src": "The Everett Herald (The Athletic)",
+      "u": "https://www.heraldnet.com/2026/12/01/nba-commissioner-expects-seattle-las-vegas-decisions-soon/",
+      "t": "2026-12-01",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Huskies climb to No. 22 in playoff rankings",
+      "s": "After an 8-4 regular season capped by a double-overtime win over Oregon, UW rose to 22nd in the College Football Playoff poll. Bowl matchups will be announced Dec. 6.",
+      "src": "Yahoo Sports (Roundtable Sports)",
+      "u": "https://sports.yahoo.com/college-football/articles/uw-football-washington-huskies-rise-095050287.html",
+      "t": "2026-12-02",
       "impact": 2,
       "act": false
     },
     {
-      "h": "Sounders reshape roster with year-end moves",
-      "s": "Seattle picked up five player options, declined three, and passed on buying Nikola Petković, who may go to Charlotte. The club could have close to $9 million in allocation money next year.",
-      "src": "Sounder at Heart",
-      "u": "https://sounderatheart.com/2026/12/sounders-announce-year-end-roster-moves",
-      "t": "2026-11-30",
+      "h": "Mariners land Caballero before MLB lockout hits",
+      "s": "Seattle got utilityman José Caballero from the Yankees for reliever Michael Rucker and prospect Nathan Taylor. An MLB lockout began at 12:01 a.m. Wednesday, halting free-agent signings and trades.",
+      "src": "The Everett Herald (The Athletic)",
+      "u": "https://www.heraldnet.com/2026/12/01/mariners-acquire-jos-caballero-for-reliever-prospect/",
+      "t": "2026-12-01",
       "impact": 2,
       "act": false
     }
   ],
   "coming": [
     {
-      "h": "Supreme Court hears assault weapons ban cases",
-      "s": "Oral arguments in two consolidated challenges to state and local assault-weapon restrictions, with Washington's ban at stake.",
-      "date": "2026-12-02",
+      "h": "I-638 girls' sports rules take effect; court hearing",
+      "s": "The initiative takes effect, and winter athletes must have sex attestation forms on file. The ACLU's legal challenge is heard in King County court the same day.",
+      "date": "2026-12-03",
       "src": "MyNorthwest",
-      "u": "https://mynorthwest.com/local/wa-assault-weapons-ban/4306563"
+      "u": "https://mynorthwest.com/local/i-638-female-athletes-lawsuit/4306652"
     },
     {
-      "h": "I-638 school sports rules take effect",
-      "s": "The initiative restricting girls' K-12 sports by sex assigned at birth is set to take effect Thursday, despite a pending legal challenge.",
+      "h": "Kraken host Stars at Climate Pledge",
+      "s": "Seattle (12-11-2) hosts Dallas in the second game of a back-to-back set, after losing 4-2 to the Stars on Tuesday.",
       "date": "2026-12-03",
-      "src": "The Chronicle (Seattle Times)",
-      "u": "https://www.chronline.com/stories/washington-health-providers-confused-concerned-over-i-638-school-sports-form,412492"
+      "src": "NHL.com",
+      "u": "https://www.nhl.com/news/dallas-stars-seattle-kraken-game-recap-december-1-2026"
     },
     {
       "h": "Huskies learn bowl destination",
-      "s": "UW's bowl and opponent will be set Sunday after conference title games and the College Football Playoff selection show.",
+      "s": "Bowl matchups are announced, and No. 22 Washington is waiting to learn its opponent.",
       "date": "2026-12-06",
-      "src": "Seattle Sports",
-      "u": "https://sports.mynorthwest.com/ncaa/uw/latest-bowl-projections-uw-huskies-after-toppling-oregon"
+      "src": "Yahoo Sports (Roundtable Sports)",
+      "u": "https://sports.yahoo.com/college-football/articles/uw-football-washington-huskies-rise-095050287.html"
     },
     {
       "h": "Seahawks host Cowboys on Monday Night Football",
-      "s": "Seattle tries to rebound from the 49ers loss with Sam Darnold still at quarterback.",
+      "s": "Seattle hosts 5-7 Dallas with Darnold at quarterback. The Seahawks are 6.5-point favorites.",
       "date": "2026-12-07",
-      "src": "Seahawks.com",
-      "u": "https://www.seahawks.com/news/seahawks-sticking-with-sam-darnold-at-his-best-he-s-a-pretty-dang-good-quarterback-that-led-us-to-a-championship"
+      "src": "Yardbarker",
+      "u": "https://www.yardbarker.com/nfl/articles/seahawks_place_drew_lock_on_injured_reserve_after_naming_sam_darnold_starter_for_cowboys_game/s1_13132_44648857"
     }
   ]
 }

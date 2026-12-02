@@ -1,0 +1,234 @@
+{
+  "us": [
+    {
+      "h": "Rare top-level flash flood risk hits Los Angeles",
+      "s": "Forecasters warn of potentially catastrophic flooding and debris flows across Southern California Tuesday, with 3 to 5 inches of rain and more in the hills. Over 26 million are under flood watches; LA's mayor urged people to avoid driving.",
+      "src": "The Weather Channel",
+      "u": "https://weather.com/2026/12/01/forecast/regional/high-risk-flood-threat-severe-storms-southwest-los-angeles",
+      "t": "2026-12-01",
+      "impact": 5,
+      "act": true
+    },
+    {
+      "h": "Schumer keeps Senate Democratic leadership, beats Van Hollen",
+      "s": "Senate Democrats re-elected Chuck Schumer as their leader in a secret ballot Tuesday, so he'll run the chamber as majority leader in the next Congress. Van Hollen, backed by progressive groups, had argued the party needed a new face after Schumer's decade in charge.",
+      "src": "PBS News",
+      "u": "https://www.pbs.org/newshour/politics/schumer-is-reelected-democratic-leader-defeating-an-insurgent-challenge-from-van-hollen",
+      "t": "2026-12-01",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Nvidia's Huang questioned under oath by House panels",
+      "s": "Two House committees interview Jensen Huang privately Tuesday about his tie to a suspected Chinese spy and whether Nvidia chips reached China illegally. The Intelligence Committee was dropped from the session, angering its Democratic leader.",
+      "src": "ABC News (AP)",
+      "u": "https://abcnews.com/Technology/wireStory/nvidias-jensen-huang-questioning-capitol-hill-probes-begin-138554696",
+      "t": "2026-12-01",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Ten days to shutdown deadline, no spending bills done",
+      "s": "None of the 12 annual funding bills has become law before the Dec. 11 deadline, so another stopgap is under discussion. The White House wants $5 billion for Golden Dome; some Democrats want limits on Iran war funding.",
+      "src": "WJLA",
+      "u": "https://wjla.com/news/local/congress-government-shutdown-deadling-holidays-capitol-hill-extension-funding-gap-givernment-operations-defense-spending-iran-military-washington-dc-local-maryland",
+      "t": "2026-12-01",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Judge halts Fort Hood shooter's firing-squad execution",
+      "s": "A federal judge in Kansas stayed Nidal Hasan's execution, set for Thursday, so he can file a habeas challenge by June 1. It would have been the first U.S. military execution since 1961. The Justice Department has appealed.",
+      "src": "San Antonio Report",
+      "u": "https://sanantonioreport.org/fort-hood-shooters-petition-to-stay-his-execution-granted-by-district-court-judge/",
+      "t": "2026-11-30",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "MAHA ally Sara Brenner named acting FDA chief",
+      "s": "HHS Secretary Kennedy named Brenner after acting commissioner Kyle Diamantas resigned, effective Friday. The White House had pulled its permanent nominee earlier in November, and a new confirmation will be hard once Democrats control the Senate.",
+      "src": "STAT",
+      "u": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/",
+      "t": "2026-11-30",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "world": [
+    {
+      "h": "Iran says three tankers hit mines near Hormuz",
+      "s": "Iran's Revolutionary Guards navy said three unnamed oil tankers struck mines north of Oman's Musandam peninsula while using a route Iran deems unauthorized; one caught fire. The claims were not independently confirmed.",
+      "src": "Insurance Journal (Reuters)",
+      "u": "https://www.insurancejournal.com/news/international/2026/12/01/894064.htm",
+      "t": "2026-12-01",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Russian daytime strikes kill four in Kyiv",
+      "s": "Attacks hit the capital shortly after Zelenskyy warned of a missile barrage, wounding at least 20 and forcing all Dnipro bridges shut. Strikes also killed one in Zaporizhzhia and injured at least 15 in Izyum.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv",
+      "t": "2026-12-01",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Kim Jong Un meets Xi on first state visit",
+      "s": "North Korea's leader arrived in Beijing by armored train and held about two hours of talks with Xi, who called for more cross-border cooperation. It is the first North Korean state visit to China since 1982.",
+      "src": "ABC News (Australia)",
+      "u": "https://www.abc.net.au/news/2026-12-01/kim-jong-un-visits-china-for-first-state-visit/107449288",
+      "t": "2026-12-01",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Estonia barricades its Russia border for six months",
+      "s": "Troops are laying concrete blocks and razor wire after Estonia shut its last road crossings, blaming Moscow for a sabotage attempt on a drone maker. The route handled about 760,000 crossings this year; Russia denies involvement.",
+      "src": "Cyprus Mail (Reuters)",
+      "u": "https://cyprus-mail.com/2026/12/01/estonia-seals-russia-border-with-concrete-blocks-razor-wire-amid-sabotage-fears",
+      "t": "2026-12-01",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Congo starts vaccine trial against deadly Ebola strain",
+      "s": "First doses of an Oxford-Serum Institute candidate were given in Ituri province to up to 200 high-risk volunteers. The Bundibugyo outbreak has killed over 6,000; WHO hopes for early results in January.",
+      "src": "Euronews",
+      "u": "https://www.euronews.com/2026/12/01/vaccine-trials-begin-against-ebola-strain-behind-dr-congos-worst-outbreak",
+      "t": "2026-12-01",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "tech": [
+    {
+      "h": "Canada detects AI-assisted intrusion in government networks",
+      "s": "Ottawa said it found unauthorized activity apparently using AI tools over several weeks, and some public websites and services may go offline briefly for patches. An export-permit system was breached Nov. 25.",
+      "src": "The Hill (AP)",
+      "u": "https://thehill.com/homenews/ap/ap-technology/ap-canada-detects-a-suspected-ai-assisted-cyberattack-and-warns-some-services-may-be-taken-offline/amp/",
+      "t": "2026-12-01",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Anthropic delays next model, asks Congress for AI limits",
+      "s": "Dario Amodei said pretraining of the next model is pushed to at least January to harden security and alignment. He urged a federal law with pre-training risk checks, government testing and waiting periods on self-improving AI.",
+      "src": "The Next Web",
+      "u": "https://thenextweb.com/news/anthropic-next-model-delay-amodei-speed-limit-congress",
+      "t": "2026-11-30",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "OpenAI reportedly struggling to close $20B round",
+      "s": "Per the Financial Times, investors are balking at the $1.25 trillion valuation of a round already cut from $30 billion. About $11 billion was committed at a first close; Anthropic's weaker-than-hoped IPO is cited as a drag.",
+      "src": "The Next Web",
+      "u": "https://thenextweb.com/news/openai-20-billion-funding-round-struggles",
+      "t": "2026-12-01",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Apple says OpenAI took at least 481 trade secrets",
+      "s": "An amended suit in San Jose accuses OpenAI, its io hardware unit and ex-Apple staff, including hardware chief Tang Tan, of taking product and supplier secrets. OpenAI denies it and has countersued.",
+      "src": "Yahoo Finance UK (Business Insider)",
+      "u": "https://uk.finance.yahoo.com/news/apple-says-openai-stole-least-050101439.html",
+      "t": "2026-11-30",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Nvidia mandates GPU tracking for foreign cloud providers",
+      "s": "Ahead of Jensen Huang's congressional testimony on chip smuggling, Nvidia said non-US neoclouds must use its Fleet Intelligence attestation service, and it is adding compliance, security and intelligence chiefs reporting to Huang.",
+      "src": "The Register",
+      "u": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464",
+      "t": "2026-11-30",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "talking": [
+    {
+      "h": "MLB lockout looms as labor deal expires tonight",
+      "s": "Baseball's labor contract ends at 11:59 p.m. ET, and owners are expected to lock out players over their salary cap demand. Trades and free-agent signings would freeze, and winter meetings would likely be canceled.",
+      "src": "ESPN",
+      "u": "https://www.espn.com/mlb/story/_/id/50647854/2026-mlb-lockout-deadline-faq-salary-cap",
+      "t": "2026-12-01",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Cyber Monday on pace for first $15 billion day",
+      "s": "Adobe projected U.S. online sales of up to $15.7 billion, about 10% above last year, after $13.1 billion on Black Friday. Salesforce said traffic sent from AI chatbots more than doubled.",
+      "src": "Boston Globe (AP)",
+      "u": "https://www.bostonglobe.com/2026/11/30/business/cyber-monday/",
+      "t": "2026-11-30",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Hologram tree headlines White House holiday decor",
+      "s": "Melania Trump unveiled an \"America in Bloom\" theme that turns rooms into a winter garden, including a life-size hologram Christmas tree in the Red Room and an 18-foot tree in the Blue Room.",
+      "src": "CBS News",
+      "u": "https://www.cbsnews.com/news/white-house-hologram-christmas-tree-melania-trump/",
+      "t": "2026-11-30",
+      "impact": 1,
+      "act": false
+    },
+    {
+      "h": "Hubbard's 198 yards power Panthers past Bucs",
+      "s": "Chuba Hubbard ran for career highs of 198 yards and three touchdowns as Carolina won 38-20 on Monday night. The 6-5 Panthers now lead the NFC South by three games.",
+      "src": "ESPN",
+      "u": "https://www.espn.com/nfl/story/_/id/50651265/chuba-hubbard-runs-away-bucs-panthers-increase-nfc-south-lead",
+      "t": "2026-12-01",
+      "impact": 1,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Supreme Court hears challenges to AR-15 bans",
+      "s": "Justices hear argument in two consolidated cases on whether bans on AR-15-style semiautomatic rifles violate the Second Amendment.",
+      "date": "2026-12-02",
+      "src": "Supreme Court",
+      "u": "https://www.supremecourt.gov/oral_arguments/argument_calendars/MonthlyArgumentCalDecember2026.pdf"
+    },
+    {
+      "h": "Huang testifies publicly to Senate Banking",
+      "s": "After Tuesday's closed House session and a Wednesday interview of Nvidia's general counsel, the CEO faces a public Senate hearing Thursday.",
+      "date": "2026-12-03",
+      "src": "ABC News (AP)",
+      "u": "https://abcnews.com/Technology/wireStory/nvidias-jensen-huang-questioning-capitol-hill-probes-begin-138554696"
+    },
+    {
+      "h": "Storm moves east: Plains Thursday, East Coast Friday",
+      "s": "The Southern California storm is forecast to bring severe storms to the Gulf Coast Thursday, then rain from the Southeast to New York and New England on Friday. Forecasts may shift.",
+      "date": "2026-12-03",
+      "src": "The Weather Channel",
+      "u": "https://weather.com/2026/12/01/forecast/national/cross-country-storm-southern-california-monday-forecast-this-week"
+    },
+    {
+      "h": "November jobs report",
+      "s": "The Labor Department releases November's employment and unemployment figures at 8:30 a.m. ET.",
+      "date": "2026-12-04",
+      "src": "BLS",
+      "u": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "h": "College Football Playoff Selection Day",
+      "s": "The 12-team bracket, seeds and first-round matchups are revealed Sunday.",
+      "date": "2026-12-06",
+      "src": "Sports Illustrated",
+      "u": "https://www.si.com/fannation/college/cfb-hq/schedules/2026-27-college-football-playoff-full-schedule-dates-tv-coverage-host-venues"
+    },
+    {
+      "h": "Supreme Court weighs parental notice in minors' care",
+      "s": "Justices consider whether parents have standing to challenge Washington laws that let runaway minors get mental health care, including gender-transition treatment, without parental notice.",
+      "date": "2026-12-07",
+      "src": "SCOTUSblog",
+      "u": "https://www.scotusblog.com/2026/09/court-announces-cases-it-will-hear-in-december-including-challenges-to-the-constitutionality-of-/"
+    }
+  ]
+}

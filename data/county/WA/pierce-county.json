@@ -1,70 +1,63 @@
 {
   "stories": [
     {
-      "h": "25th District recount set amid ballot checkmark probe",
-      "s": "A hand recount starts Dec. 4 with Democrat Jenn Marie Strickling leading Rep. Cyndy Jacobsen by 80 votes. Officials are investigating cure forms signed with checkmarks but say no results were affected.",
-      "src": "KIRO 7",
-      "u": "https://www.kiro7.com/news/local/checkmarks-ballot-cure-forms-spark-investigation-pierce-county/2E3GGOGSOZFSZLWNMU5YN3QAKQ/",
+      "h": "Tacoma Fred Meyer at James Center to close",
+      "s": "Kroger filed a WARN notice to close the store near South 19th and Mildred as early as Jan. 31, affecting about 113 workers who will be offered jobs at other locations.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/fred-meyer-announces-tacoma-store-closure-warn-notification-cashiers-clerks-department-leaders-whole-foods-customers-tacoma-pierce-county-residents-database",
       "t": "2026-12-01",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Four arrested in deadly Tacoma Eastside shooting",
-      "s": "Police booked four suspects for murder and assault after Sunday's shooting near East 44th and Q streets that killed one man and wounded three. Police say there's no ongoing threat.",
-      "src": "FOX 13 Seattle",
-      "u": "https://www.fox13seattle.com/news/one-killed-three-hurt-tacoma-shooting",
-      "t": "2026-11-30",
+      "h": "Two teens held in deadly Salishan shootout",
+      "s": "A judge kept two 17-year-olds in juvenile detention, one accused of murder and one of assault, after Sunday's shooting killed one person. It was Tacoma's third homicide in under a week.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/17-year-old-boys-held-in-custody-for-tacoma-shooting-that-killed-1-injured-3-salishan-eastside-teen-crime",
+      "t": "2026-12-01",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Arrest made in South Fawcett Avenue homicide",
-      "s": "Tacoma police booked a man for first-degree murder in the death of a man found Saturday on S. Fawcett Ave. It's unclear whether the two knew each other.",
-      "src": "KIRO 7",
-      "u": "https://www.kiro7.com/news/local/man-arrested-tacoma-homicide/MADWQ5YDV5HA7FZ3I2AA4MZW74/",
+      "h": "Puyallup officer pulls driver from burning car",
+      "s": "After a head-on crash at 31st Avenue SE and South Meridian Tuesday evening, an officer pulled a trapped driver from a burning car. The driver's injuries weren't life-threatening.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/puyallup-officer-pulls-driver-from-burning-car-after-head-on-crash-central-pierce-fire-rescue-first-responders-non-life-threatening-injuries-evaluation-passenger-compartment",
       "t": "2026-12-01",
       "impact": 2,
       "act": false
     },
     {
-      "h": "Fife adopts warehouse tax for road projects",
-      "s": "Starting Oct. 1, 2027, Fife will tax warehouses by square footage, from 12 cents per square foot for smaller spaces down to 5 cents for the largest, to fund transportation work.",
-      "src": "Yahoo News (The News Tribune)",
-      "u": "https://www.yahoo.com/news/politics/articles/tax-warehouses-help-fund-pierce-130000626.html",
-      "t": "2026-11-29",
+      "h": "Puyallup man, 72, on life support after hammer attack",
+      "s": "Police arrested the victim's 57-year-old roommate, who has a prior attempted-murder conviction, after the man was found with severe head wounds Monday. The two had argued earlier.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/puyallup-assault-leaves-72-year-old-on-life-support-roommate-jailed-pending-charges-pierce-county-crime-felons-murder-conviction",
+      "t": "2026-12-01",
       "impact": 2,
       "act": false
     }
   ],
   "coming": [
     {
-      "h": "Victorian Country Christmas opens in Puyallup",
-      "s": "The holiday show runs Dec. 3–6, 10 a.m.–8 p.m., at the Washington State Fairgrounds.",
-      "date": "2026-12-03",
-      "src": "Visit Tacoma-Pierce County",
-      "u": "https://visitpiercecounty.com/events/holiday-magic/"
-    },
-    {
-      "h": "Hand recount in 25th Legislative District",
-      "s": "Pierce County elections staff hand-count ballots in the 80-vote race between Strickling and Jacobsen.",
+      "h": "Hand recount in 25th District House race",
+      "s": "Pierce County hand-recounts the race Strickling leads by 80 votes, starting at 8 a.m. at the Tacoma elections center. Certification is set for Dec. 7.",
       "date": "2026-12-04",
       "src": "KIRO 7",
-      "u": "https://www.kiro7.com/news/local/checkmarks-ballot-cure-forms-spark-investigation-pierce-county/2E3GGOGSOZFSZLWNMU5YN3QAKQ/"
+      "u": "https://www.kiro7.com/news/local/mandatory-hand-recount-is-scheduled-washingtons-25th-district-seat/OD3XDOIQGFAR7BQEYHCQ6NRC7E/"
     },
     {
-      "h": "Lakewood Holiday Parade of Lights",
-      "s": "Parade of lights and tree lighting, 4–7 p.m. at Lakewood City Hall.",
+      "h": "Lakewood Holiday Parade of Lights and tree lighting",
+      "s": "A parade from Park Lodge Elementary ends with a tree lighting at Lakewood City Hall, 4–7 p.m.",
       "date": "2026-12-05",
-      "src": "Visit Tacoma-Pierce County",
-      "u": "https://visitpiercecounty.com/events/holiday-magic/"
+      "src": "Seattle's Child",
+      "u": "https://www.seattleschild.com/events/holiday-parade-of-lights-tree-lighting-lakewood/"
     },
     {
-      "h": "Puyallup Holiday Market and Santa Parade",
-      "s": "Downtown Puyallup holiday market and Santa parade, noon–7 p.m.",
-      "date": "2026-12-06",
-      "src": "Visit Tacoma-Pierce County",
-      "u": "https://visitpiercecounty.com/events/holiday-magic/"
+      "h": "Christmas Regale at Fort Nisqually",
+      "s": "Ornament making, a yule log and Father Christmas at Fort Nisqually Living History Museum, 11 a.m.–4 p.m. Tickets must be bought in advance.",
+      "date": "2026-12-05",
+      "src": "The Tacoma Ledger",
+      "u": "https://thetacomaledger.com/2026/11/20/holiday-events-offered-in-tacoma"
     }
   ]
 }
