@@ -1,234 +1,243 @@
 {
   "us": [
     {
-      "h": "Record storm floods Southern California; one man presumed dead",
-      "s": "Nearly 10 inches of rain fell in Thousand Oaks, mud and debris flows hit Ventura County, and a person swept away at Lake Sherwood is presumed dead. Rain was expected to end by late Wednesday morning.",
-      "src": "ABC7 Los Angeles",
-      "u": "https://abc7.com/live-updates/live-updates-powerful-storm-expected-hit-socal-evacuation-warning-issued-la-burn-areas/20101082/",
+      "h": "Tech giants back NSA call for urgent encryption upgrades",
+      "s": "Eight firms, including OpenAI, Anthropic, Google, Apple and Microsoft, endorsed federal guidance to adopt NIST post-quantum encryption after AI labs reported discoveries affecting some cryptography. Officials say current encryption isn't yet broken.",
+      "src": "The Boston Globe",
+      "u": "https://www.bostonglobe.com/2026/12/03/business/us-tech-companies-upgrade-encryption/",
+      "t": "2026-12-03",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Conservative justices appear skeptical of AR-15 bans",
+      "s": "At Wednesday's arguments over Connecticut's and Cook County's assault-weapons bans, the Supreme Court's conservative majority signaled doubts, while liberal justices stressed the rifles' dangers. Similar laws in 10 other states could be affected; a ruling is expected by June.",
+      "src": "The Spokesman-Review (Reuters)",
+      "u": "https://www.spokesman.com/stories/2026/dec/02/us-supreme-court-conservatives-skeptical-of-bans-o/",
       "t": "2026-12-02",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Warren Buffett, Berkshire Hathaway's builder, dies at 96",
-      "s": "Berkshire Hathaway announced Tuesday evening that Buffett died peacefully. He had handed the CEO job to Greg Abel at the end of 2025 and the chair to his son Howard in September 2026.",
-      "src": "Fox Business",
-      "u": "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96",
-      "t": "2026-12-01",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "Supreme Court hears challenges to AR-15 bans today",
-      "s": "The justices hear challenges to Cook County, Illinois, and Connecticut bans on semiautomatic rifles Wednesday. The Trump administration sides with gun-rights advocates before a conservative majority that expanded gun rights in 2022.",
-      "src": "NBC Washington (AP)",
-      "u": "https://www.nbcwashington.com/news/national-international/supreme-court-arguments-assault-weapons-bans-connecticut-chicago/4190263/",
+      "h": "Trump reportedly sounds out possible Hegseth replacements",
+      "s": "Citing a Washington Post report, Forbes says Trump asked associates over Thanksgiving who could succeed Defense Secretary Pete Hegseth, with CIA chief John Ratcliffe, Gov. Ron DeSantis and Sen. Dan Sullivan mentioned. Hegseth says he isn't leaving.",
+      "src": "Forbes",
+      "u": "https://forbes.com/sites/antoniopequenoiv/2026/12/02/trump-has-asked-aides-about-a-potential-hegseth-replacement-report-says",
       "t": "2026-12-02",
-      "impact": 4,
+      "impact": 3,
       "act": false
     },
     {
-      "h": "Sweeping energy permitting overhaul heads to Trump",
-      "s": "The House passed the bipartisan permitting bill 249-176 after Senate approval in November. It speeds approvals for renewable and fossil projects and makes data centers pay for new power generation and transmission.",
-      "src": "CBS News",
-      "u": "https://www.cbsnews.com/news/house-permitting-reform-bill/",
-      "t": "2026-12-01",
-      "impact": 4,
+      "h": "Army sets Fort Hood shooter's firing-squad execution for Saturday",
+      "s": "After a federal appeals panel lifted a lower-court pause, the Army scheduled Nidal Hasan's execution for Dec. 5 at Fort Hood. His lawyers have asked the Supreme Court to intervene. It would be the first U.S. military execution since 1961.",
+      "src": "ABC News",
+      "u": "https://abcnews.com/amp/Politics/appeals-court-clears-nidal-hasan-execution/story?id=138615379",
+      "t": "2026-12-03",
+      "impact": 3,
       "act": false
     },
     {
-      "h": "Congress faces Dec. 11 shutdown deadline with no bills done",
-      "s": "None of the 12 annual spending bills is law yet. Some Democrats want any stopgap to restrict Iran war funding, and the White House is seeking extra defense money, including $5 billion for Golden Dome.",
-      "src": "The National Desk",
-      "u": "https://thenationaldesk.com/news/americas-news-now/congress-government-shutdown-deadling-holidays-capitol-hill-extension-funding-gap-givernment-operations-defense-spending-iran-military-washington-dc-local-maryland",
-      "t": "2026-12-01",
-      "impact": 4,
+      "h": "Uncounted ballots flip Ohio House race to Democrat",
+      "s": "Lucas County election officials missed 2,567 early ballots in their original count; adding them gives Democrat David Fournier the 44th District seat. Ohio's secretary of state sent a team to oversee the county and called the error unacceptable.",
+      "src": "WTVG 13abc",
+      "u": "https://www.13abc.com/2026/12/02/state-election-officials-arrive-lucas-county-oversight-following-errors-deemed-wholly-unacceptable/",
+      "t": "2026-12-02",
+      "impact": 3,
       "act": false
     },
     {
-      "h": "House passes second Epstein files bill, 419-4",
-      "s": "Rep. Thomas Massie's bill would let courts review Justice Department withholding of Epstein files and let states and victims petition to force more releases. Four Republicans voted no.",
-      "src": "Yahoo News (Louisville Courier Journal)",
-      "u": "https://www.yahoo.com/news/politics/articles/us-house-passes-second-epstein-231429082.html",
-      "t": "2026-12-01",
+      "h": "Judge tosses Trump suit over Maine transgender athlete policy",
+      "s": "A federal judge dismissed the administration's Title IX case, finding Maine was never clearly told that federal school funding required barring transgender girls from girls' sports. The Justice Department is considering an appeal.",
+      "src": "ABC News (AP)",
+      "u": "https://abcnews.com/US/wireStory/judge-tosses-trump-lawsuit-maine-transgender-athletes-138613090",
+      "t": "2026-12-02",
       "impact": 3,
       "act": false
     }
   ],
   "world": [
     {
-      "h": "Poland presses NATO to down Russian missiles early",
-      "s": "After three Russian cruise missiles landed in Poland on Nov. 20, Warsaw urged NATO to destroy missiles and drones before they reach Europe. Rutte said there is no consensus among the 32 members.",
-      "src": "ClickOnDetroit (AP)",
-      "u": "https://www.clickondetroit.com/news/world/2026/12/02/poland-urges-nato-to-consider-destroying-russian-missiles-and-drones-before-they-land-in-europe/",
-      "t": "2026-12-02",
+      "h": "Russian missile hits Kyiv mall, killing at least four",
+      "s": "A strike on a shopping center in Kyiv's Obolon district killed at least four and injured 12, following two days of daytime attacks that also damaged the German embassy and Britain's ambassador residence.",
+      "src": "Yahoo News (Kyiv Independent)",
+      "u": "https://www.yahoo.com/news/world/articles/russia-strikes-shopping-center-kyiv-083900300.html",
+      "t": "2026-12-03",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Russian strike on Kharkiv bus station kills six",
-      "s": "A Russian attack hit a Kharkiv bus station and killed six people. Overnight strikes on energy sites cut power in eight Ukrainian regions, and a Ukrainian drone strike killed three in Russia's Bryansk region.",
-      "src": "RTÉ",
-      "u": "https://www.rte.ie/news/world/2026/1202/1601394-ukraine-russia/",
-      "t": "2026-12-02",
+      "h": "Iran says tanker hit mine leaving Strait of Hormuz",
+      "s": "Iran's Revolutionary Guards claimed an unnamed oil tanker exploded and burned after striking a mine while exiting by a route Tehran deems unauthorized, allegedly under U.S. air cover. Iran also said it downed a U.S. drone.",
+      "src": "Yahoo News (Reuters)",
+      "u": "https://www.yahoo.com/news/world/articles/irans-revolutionary-guards-tanker-hit-105648452.html",
+      "t": "2026-12-03",
       "impact": 4,
       "act": false
     },
     {
-      "h": "UAE quits four-nation Sudan peace group",
-      "s": "The UAE left the Quad on Sudan with immediate effect after its peace proposal failed to win consensus. The US, Saudi Arabia and Egypt remain in the group trying to end the army-RSF war.",
-      "src": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan",
-      "t": "2026-12-02",
+      "h": "WMO: El Niño is strongest on record, will last into 2027",
+      "s": "The UN weather agency says the current El Niño is the most intense since 1950 and almost certainly persists through March, extending extreme weather risks; floods and drought have already prompted emergencies across Latin America and Fiji.",
+      "src": "ABC News",
+      "u": "https://abcnews.com/US/el-nino-reaches-record-strength-continue-bring-impacts/story?id=138617268",
+      "t": "2026-12-03",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Denmark joins France's nuclear deterrence umbrella",
+      "s": "Danish leader Mette Frederiksen is signing a nuclear deterrence cooperation pledge with Macron in Paris, citing Russian sabotage and strained U.S. ties. About a dozen European allies have joined; no French warheads will be based in Denmark.",
+      "src": "AOL (Reuters)",
+      "u": "https://www.aol.com/articles/denmark-says-sign-nuclear-deterrence-055539000.html",
+      "t": "2026-12-03",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Over 100 migrants die as boat capsizes off Mauritania",
-      "s": "A boat that left Senegal for Europe capsized near Nouadhibou, killing at least 100 people, and officials say the toll could rise. Crossings toward the Canary Islands have surged this year.",
-      "src": "Dawn (Reuters)",
-      "u": "https://www.dawn.com/news/2048455/100-migrants-die-as-boat-sinks-off-mauritania",
-      "t": "2026-12-02",
+      "h": "Houthi missile debris injures four in central Riyadh",
+      "s": "Saudi air defenses downed a Houthi cruise missile overnight, but falling debris struck an office tower in Riyadh's Olaya area, injuring four, amid an escalating wave of Houthi missile and drone attacks on the kingdom.",
+      "src": "Arab News",
+      "u": "https://www.arabnews.com/saudi-arabia/four-injured-as-debris-from-intercepted-houthi-missile-falls-on-riyadh-tower-3015004",
+      "t": "2026-12-03",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Kabila-led rebels advance in eastern Congo",
-      "s": "Rebels of the FRN group, led by former president Joseph Kabila, reportedly took two towns north of Uvira. Thousands of civilians fled, some crossing into Burundi.",
-      "src": "Nile Post (BBC)",
-      "u": "https://nilepost.co.ug/news/392167/thousands-flee-to-burundi-as-kabila-led-rebels-advance-in-dr-congo",
-      "t": "2026-12-01",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Pentagon says China tested space-based weapon",
-      "s": "The Pentagon confirmed China recently tested an orbiting weapon, reportedly in late October and able to strike other satellites. Beijing says it opposes weaponizing space.",
-      "src": "Euronews",
-      "u": "https://www.euronews.com/2026/12/02/china-recently-conducted-space-based-weapons-system-test-pentagon-says",
-      "t": "2026-12-02",
-      "impact": 3,
+      "h": "Norway ousts Nobel Peace committee chief; Trump pounces",
+      "s": "Norway's ruling Labour party declined to renew Jørgen Watne Frydnes as Nobel Peace Prize committee chair. Trump, who was passed over for the prize, said the move shows the award is politically controlled.",
+      "src": "Arab News Pakistan (AFP)",
+      "u": "https://www.arabnews.pk/world/trump-says-nobel-committee-chiefs-ouster-proves-award-highly-political-3008872",
+      "t": "2026-12-03",
+      "impact": 2,
       "act": false
     }
   ],
   "tech": [
     {
-      "h": "Justice Department subpoenas Nvidia in chip-smuggling probe",
-      "s": "The DOJ served Nvidia with subpoenas as a witness in a criminal probe of Singapore firm Megaspeed, accused of moving Nvidia computing power to China. Nvidia's general counsel faces House interviews Wednesday.",
-      "src": "Yahoo News (NBC News)",
-      "u": "https://www.yahoo.com/news/politics/articles/justice-dept-served-nvidia-subpoenas-044156178.html",
+      "h": "China's tech giants shift Nvidia budgets to homegrown chips",
+      "s": "Tencent, Alibaba and ByteDance are moving part of their 2027 Nvidia spending to domestic suppliers like Huawei after new U.S. curbs on remote access to overseas Nvidia computing, sources say.",
+      "src": "Yahoo Finance (Reuters)",
+      "u": "https://ca.finance.yahoo.com/news/exclusive-tencent-alibaba-bytedance-shift-041900032.html",
       "t": "2026-12-02",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Amazon releases Ergo, a 1.1-trillion-parameter open-weights model",
-      "s": "At re:Invent, AWS launched Ergo, an open-weights coding and agent model with a 1M-token context window. It costs $1 per million input tokens on Bedrock and runs on Trainium3 chips.",
-      "src": "VentureBeat",
-      "u": "https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips",
-      "t": "2026-12-01",
+      "h": "Report: Nvidia chips trained satellite Iran used against U.S.",
+      "s": "Documents reviewed by CNBC link Nvidia A800 chips to AI training for a Chinese-made satellite the IRGC bought and reportedly used to image U.S. bases. Nvidia says those chips were legally shipped before 2023.",
+      "src": "International Business Times",
+      "u": "https://www.ibtimes.com/nvidia-chips-iranian-satellite-military-target-identification-3810462",
+      "t": "2026-12-03",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Canada confirms data stolen in AI-assisted government hack",
-      "s": "Ottawa said about 125,000 documents from its export permit system were affected and roughly 4,600 people and organizations were notified. Officials say attackers appeared to use AI tools and remain unidentified.",
-      "src": "SecurityWeek",
-      "u": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
+      "h": "OpenAI models ace UK's hardest AI hacking test",
+      "s": "The UK AI Security Institute says GPT-6.2 Astra autonomously broke into its toughest simulated corporate network in about five hours, a feat officials hadn't expected until next year.",
+      "src": "Euronews",
+      "u": "https://www.euronews.com/2026/12/02/openai-models-crack-uks-toughest-hacking-test-in-five-hours",
       "t": "2026-12-02",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Nvidia and SpaceX unveil orbital AI data-center rack",
-      "s": "Nvidia announced Kyber Galaxy, a compact Vera Rubin-class rack co-designed with SpaceX for data centers in orbit. Launches are planned to begin in 2027.",
-      "src": "Yahoo Finance",
-      "u": "https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-designed-with-spacex-125723910.html",
-      "t": "2026-12-01",
+      "h": "Parents sue Google to pull Gemini from classrooms",
+      "s": "A class action by parents in eight states, filed in Texas federal court, asks that Gemini be removed from Google's school products or made parent-controlled, arguing it undermines students' critical thinking. Google says schools control the tools.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/2/us-parents-sue-google-demanding-removal-of-gemini-ai-from-schools",
+      "t": "2026-12-02",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Google reportedly plans agentic Search for 2027",
-      "s": "An internal Google strategy document reportedly describes turning Search into a personal agent that can email, shop and call businesses, tied into Gemini, Chrome, Android and Workspace. Google declined to comment.",
-      "src": "The Decoder",
-      "u": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
-      "t": "2026-12-01",
-      "impact": 3,
+      "h": "Salesforce sinks 10% despite earnings beat",
+      "s": "Salesforce topped estimates with 13% revenue growth to $11.6 billion and announced an OpenAI partnership, but a soft fourth-quarter outlook sent shares down more than 10% after hours.",
+      "src": "The Motley Fool",
+      "u": "https://www.fool.com/investing/2026/12/03/salesforce-beat-earnings-wall-street-still-isn-t-buying-it",
+      "t": "2026-12-03",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Databricks eyes $232 billion valuation in new round",
+      "s": "The data and AI company is reportedly negotiating a $2–3 billion raise led by TPG, about 20% above its August valuation, keeping it among the world's most valuable private firms.",
+      "src": "PYMNTS",
+      "u": "https://www.pymnts.com/news/investment-tracker/2026/databricks-new-funding-round-targets-232-billion-valuation/",
+      "t": "2026-12-03",
+      "impact": 2,
       "act": false
     }
   ],
   "talking": [
     {
-      "h": "MLB owners lock out players as labor deal expires",
-      "s": "The lockout began at 12:01 a.m. ET Wednesday after talks in Scottsdale failed. Owners are pushing for payroll limits the union calls a salary cap. Free agency is frozen except for minor league deals.",
-      "src": "Yahoo Sports (SB Nation)",
-      "u": "https://sports.yahoo.com/mlb/articles/mlb-owners-lock-players-collective-004441422.html",
+      "h": "California sues Kalshi, calling it an illegal sportsbook",
+      "s": "Attorney General Rob Bonta's suit says the prediction market's sports contracts amount to gambling, which California bans, and claims it markets to 18-year-olds. Kalshi says only federal regulators oversee it. More than a dozen states have now sued.",
+      "src": "ESPN",
+      "u": "https://www.espn.com/sports-betting/story/_/id/50665779/california-sues-kalshi-illegal-sports-gambling-platform",
       "t": "2026-12-02",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Spotify Wrapped: Bad Bunny tops world, Drake tops U.S.",
-      "s": "Bad Bunny was Spotify's most-streamed artist globally for a record fifth year. Drake led U.S. listening, Ella Langley's Choosin' Texas was the top U.S. song, and Morgan Wallen had the top U.S. album.",
-      "src": "KOCO (AP)",
-      "u": "https://www.koco.com/article/spotify-wrapped-2026/74587437",
+      "h": "Three NFL teams sit at 1-10 entering December",
+      "s": "The Chargers, Dolphins and Titans have each won only one of 11 games, the first time three teams in a single conference have been that bad this late. Seattle's Jaxon Smith-Njigba is on pace for 2,000 receiving yards.",
+      "src": "ABC News (AP)",
+      "u": "https://abcnews.com/Sports/wireStory/nfl-enters-december-rarity-3-1-win-teams-138599283",
       "t": "2026-12-02",
-      "impact": 3,
+      "impact": 2,
       "act": false
     },
     {
-      "h": "Alabama drops out of playoff picture, Iowa enters",
-      "s": "The penultimate College Football Playoff rankings have Georgia first, unbeaten Utah second, and Texas third. Alabama fell from No. 6 to No. 13, and Iowa entered at No. 10.",
-      "src": "CBS Sports",
-      "u": "https://cbssports.com/college-football/news/college-football-playoff-rankings-top-25-week-14-2026",
-      "t": "2026-12-01",
-      "impact": 3,
+      "h": "Joan Baez defends photo that preceded judge's firing",
+      "s": "The folk singer said immigration hearings are public after a judge she posed with at an October Arizona hearing was fired. Judge Victoria Levin is suing, blaming the photo; the Justice Department notes courtroom photos are banned.",
+      "src": "KSAT (AP)",
+      "u": "https://www.ksat.com/news/national/2026/12/02/folk-singer-joan-baez-defends-attendance-at-immigration-hearing-and-posing-with-judge/",
+      "t": "2026-12-02",
+      "impact": 2,
       "act": false
     }
   ],
   "coming": [
     {
-      "h": "Nvidia's Jensen Huang testifies publicly before Senate Banking",
-      "s": "The televised hearing at 10 a.m. ET focuses on how advanced Nvidia chips reached China. It follows a closed-door House interview in which Republican chairs called Huang evasive.",
+      "h": "Trump to sign energy permitting overhaul",
+      "s": "Trump plans to sign the bipartisan bill today. It speeds environmental reviews for energy and infrastructure projects, makes lawsuits harder and requires new AI data centers to plan for their power needs.",
       "date": "2026-12-03",
-      "src": "The Motley Fool",
-      "u": "https://www.fool.com/investing/2026/12/02/should-you-buy-nvidia-stock-before-jensen-huang-s-dec-3-senate-hearing-here-s-what-i-m-doing/"
+      "src": "KSAT (AP)",
+      "u": "https://www.ksat.com/business/2026/12/03/trump-will-sign-a-fast-track-permitting-bill-promising-15-trillion-in-energy-investment/"
     },
     {
       "h": "November jobs report",
-      "s": "The Bureau of Labor Statistics releases the November Employment Situation report Friday at 8:30 a.m. ET. November CPI follows Dec. 10.",
+      "s": "The Labor Department publishes November hiring data at 8:30 a.m. ET Friday. Economists expect about 90,000 new jobs and 4.1% unemployment.",
       "date": "2026-12-04",
-      "src": "Bureau of Labor Statistics",
-      "u": "https://www.bls.gov/schedule/news_release/current_year.asp"
+      "src": "Kiplinger",
+      "u": "https://www.kiplinger.com/investing/economy/jobs-report-november-2026-what-to-expect"
     },
     {
-      "h": "Georgia vs. Texas in SEC Championship Game",
-      "s": "No. 1 Georgia and No. 3 Texas meet at 4 p.m. ET at Mercedes-Benz Stadium in Atlanta in a rematch with playoff seeding at stake.",
+      "h": "Conference title games, including Georgia vs. Texas",
+      "s": "Saturday brings the SEC (Georgia-Texas), Big Ten (Indiana-UCLA), ACC (Miami-Wake Forest) and other championship games, with playoff byes and seeding at stake.",
       "date": "2026-12-05",
-      "src": "Yahoo Sports (SEC Country)",
-      "u": "https://sports.yahoo.com/college-football/articles/georgia-texas-set-sec-championship-161128206.html"
+      "src": "Yahoo Sports",
+      "u": "https://sports.yahoo.com/college-football/articles/college-football-playoff-scenarios-conference-200014807.html"
     },
     {
       "h": "College Football Playoff field revealed",
-      "s": "The final rankings and playoff selections are announced Sunday between noon and 3 p.m. ET on ESPN.",
+      "s": "The 12-team field and seeding are announced Sunday. The top four seeds get first-round byes, and seeds 5 through 8 host first-round games.",
       "date": "2026-12-06",
-      "src": "NCAA.com",
-      "u": "https://www.ncaa.com/news/football/article/2026-12-01/when-do-college-football-playoff-rankings-come-out"
+      "src": "Yahoo Sports",
+      "u": "https://sports.yahoo.com/college-football/articles/college-football-playoff-scenarios-conference-200014807.html"
     },
     {
-      "h": "Supreme Court weighs Arizona voter citizenship-proof law",
-      "s": "In RNC v. Mi Familia Vota, the justices consider whether federal law bars Arizona from requiring proof of citizenship to register and from purging noncitizens within 90 days of an election.",
+      "h": "Supreme Court hears Arizona voter citizenship-proof case",
+      "s": "In RNC v. Mi Familia Vota, the justices consider whether federal voter-registration law allows Arizona to demand documentary proof of citizenship and to purge suspected noncitizens just before federal elections.",
       "date": "2026-12-08",
-      "src": "Denver Gazette",
-      "u": "https://www.denvergazette.com/2026/11/30/supreme-court-returns-from-thanksgiving-with-busy-december-schedule/"
+      "src": "Brennan Center for Justice",
+      "u": "https://www.brennancenter.org/our-work/research-reports/republican-national-committee-v-mi-familia-vota"
     },
     {
-      "h": "Supreme Court hears third-country deportation case",
-      "s": "The justices hear DHS v. D.V.D., on deporting migrants to third countries, plus an Ohio man's religious-freedom challenge over home Sabbath prayer gatherings.",
+      "h": "Fed announces December rate decision",
+      "s": "The Federal Reserve's policy committee meets Dec. 8 and 9 and announces its interest-rate decision Wednesday. Friday's jobs report is expected to shape the outcome.",
       "date": "2026-12-09",
-      "src": "Denver Gazette",
-      "u": "https://www.denvergazette.com/2026/11/30/supreme-court-returns-from-thanksgiving-with-busy-december-schedule/"
+      "src": "TheStreet",
+      "u": "https://thestreet.com/fed/fed-december-interest-rate-decision-november-jobs-report"
     }
   ]
 }

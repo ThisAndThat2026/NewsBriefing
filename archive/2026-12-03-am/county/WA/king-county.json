@@ -1,0 +1,70 @@
+{
+  "stories": [
+    {
+      "h": "I-5 express lanes close this weekend for Revive I-5",
+      "s": "WSDOT will fully close the I-5 express lanes Dec. 4–7 for drainage work. Long-term Ship Canal Bridge lane reductions begin around late February 2027.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/revive-i-5-returns-in-early-2027-with-long-term-ship-canal-bridge-lane-reductions-inrerstate-highway-road-traffic-route-delay-commute-wsdot-construction-repair",
+      "t": "2026-12-01",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Seattle, King County shake up regional homelessness authority",
+      "s": "Zahilay and Mayor Wilson named Mark Ellerbrook interim KCRHA CEO, pending board approval. The city and county will take over service contracts, and the authority will focus on data and federal funding.",
+      "src": "KUOW",
+      "u": "https://www.kuow.org/governing/2026-12-01/how-king-countys-top-boss-is-tackling-homelessness",
+      "t": "2026-12-01",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Trespassers arrested at shuttered Wild Waves",
+      "s": "Federal Way police arrested four people for trespassing at the closed theme park after TikTok videos showed people climbing its rides. The site is slated to become a warehouse.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/wild-waves-trespassing-videos",
+      "t": "2026-11-30",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "School board president Gina Topp challenges Councilmember Saka",
+      "s": "Seattle School Board President Gina Topp launched a 2027 run for City Council District 1 in West Seattle. Incumbent Rob Saka announced his reelection bid the same day.",
+      "src": "KUOW",
+      "u": "https://www.kuow.org/elections/2026-11-30/seattles-2027-election-season-kicks-off-with-two-west-seattle-candidates",
+      "t": "2026-11-30",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Free First Thursday and Pioneer Square Art Walk",
+      "s": "Many Seattle museums offer free admission, and Pioneer Square holds its monthly art walk.",
+      "date": "2026-12-03",
+      "src": "Secret Seattle",
+      "u": "https://secretseattle.co/things-to-do-seattle-december-2026/"
+    },
+    {
+      "h": "I-5 express lanes fully closed",
+      "s": "WSDOT closes the express lanes from Dec. 4 through Dec. 7 for Ship Canal Bridge drainage work.",
+      "date": "2026-12-04",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/revive-i-5-returns-in-early-2027-with-long-term-ship-canal-bridge-lane-reductions-inrerstate-highway-road-traffic-route-delay-commute-wsdot-construction-repair"
+    },
+    {
+      "h": "Free holiday film night at Seattle Center",
+      "s": "The Symetra Holiday Film Series screens free movies at the Seattle Center Armory starting at 6:30 p.m.",
+      "date": "2026-12-04",
+      "src": "Secret Seattle",
+      "u": "https://secretseattle.co/things-to-do-seattle-december-2026/"
+    },
+    {
+      "h": "Winter Solstice Holiday Market at Magnuson Park",
+      "s": "A two-day holiday market at Hangar 30 in Magnuson Park, running Dec. 5–6.",
+      "date": "2026-12-05",
+      "src": "Secret Seattle",
+      "u": "https://secretseattle.co/things-to-do-seattle-december-2026/"
+    }
+  ]
+}

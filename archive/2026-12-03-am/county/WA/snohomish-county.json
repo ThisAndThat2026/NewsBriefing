@@ -1,0 +1,56 @@
+{
+  "stories": [
+    {
+      "h": "Snohomish PUD holds 2027 electric rates flat",
+      "s": "The PUD approved a $771 million electric budget with no rate increase, its first since 2021, and credited a new BPA purchasing setup. A water rate vote is set for Dec. 15.",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/01/snoco-pud-approves-2027-electric-budget-without-rate-increase/",
+      "t": "2026-12-01",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "County Council takes up wider stream buffers today",
+      "s": "The council holds a hearing at 10:30 a.m. Wednesday on a revised critical areas ordinance that widens some stream buffers. The state requires the county to comply by Dec. 17.",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/11/30/disputed-critical-areas-rule-returns-to-snohomish-county-council-wednesday/",
+      "t": "2026-11-30",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Everett schools win approval for IB program",
+      "s": "Cascade High School will offer International Baccalaureate courses to students districtwide starting fall 2027, with transportation provided. It's the district's first IB program.",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/01/everett-public-schools-gets-approved-for-ib-program/",
+      "t": "2026-12-01",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Driver arrested in south Everett e-scooter hit-and-run",
+      "s": "Deputies arrested a 29-year-old Bothell woman after an SUV struck a scooter rider near Mariner High School Sunday night. The 26-year-old victim suffered a collapsed lung.",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/01/woman-accused-of-hit-and-run-after-e-scooter-crash-in-everett/",
+      "t": "2026-12-01",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Christmas House free gift shop opens in Everett",
+      "s": "Low-income Snohomish County families can pick free gifts for kids at the North Everett Boys and Girls Club from Dec. 3 to Dec. 19, with income limits.",
+      "date": "2026-12-03",
+      "src": "Snohomish County Tribune",
+      "u": "https://www.snoho.com/news/2026/dec/02/christmas-house-a-free-shop-in-everett-wants-every-child-to-have-a-present/"
+    },
+    {
+      "h": "Everett IB program info night",
+      "s": "The first information night on Cascade High's new IB program is at 6 p.m. at Heatherwood Middle School.",
+      "date": "2026-12-03",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/01/everett-public-schools-gets-approved-for-ib-program/"
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "us": [
+    {
+      "h": "Record storm floods Southern California; one man presumed dead",
+      "s": "Nearly 10 inches of rain fell in Thousand Oaks, mud and debris flows hit Ventura County, and a person swept away at Lake Sherwood is presumed dead. Rain was expected to end by late Wednesday morning.",
+      "src": "ABC7 Los Angeles",
+      "u": "https://abc7.com/live-updates/live-updates-powerful-storm-expected-hit-socal-evacuation-warning-issued-la-burn-areas/20101082/",
+      "t": "2026-12-02",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Warren Buffett, Berkshire Hathaway's builder, dies at 96",
+      "s": "Berkshire Hathaway announced Tuesday evening that Buffett died peacefully. He had handed the CEO job to Greg Abel at the end of 2025 and the chair to his son Howard in September 2026.",
+      "src": "Fox Business",
+      "u": "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96",
+      "t": "2026-12-01",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Supreme Court hears challenges to AR-15 bans today",
+      "s": "The justices hear challenges to Cook County, Illinois, and Connecticut bans on semiautomatic rifles Wednesday. The Trump administration sides with gun-rights advocates before a conservative majority that expanded gun rights in 2022.",
+      "src": "NBC Washington (AP)",
+      "u": "https://www.nbcwashington.com/news/national-international/supreme-court-arguments-assault-weapons-bans-connecticut-chicago/4190263/",
+      "t": "2026-12-02",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Sweeping energy permitting overhaul heads to Trump",
+      "s": "The House passed the bipartisan permitting bill 249-176 after Senate approval in November. It speeds approvals for renewable and fossil projects and makes data centers pay for new power generation and transmission.",
+      "src": "CBS News",
+      "u": "https://www.cbsnews.com/news/house-permitting-reform-bill/",
+      "t": "2026-12-01",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Congress faces Dec. 11 shutdown deadline with no bills done",
+      "s": "None of the 12 annual spending bills is law yet. Some Democrats want any stopgap to restrict Iran war funding, and the White House is seeking extra defense money, including $5 billion for Golden Dome.",
+      "src": "The National Desk",
+      "u": "https://thenationaldesk.com/news/americas-news-now/congress-government-shutdown-deadling-holidays-capitol-hill-extension-funding-gap-givernment-operations-defense-spending-iran-military-washington-dc-local-maryland",
+      "t": "2026-12-01",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "House passes second Epstein files bill, 419-4",
+      "s": "Rep. Thomas Massie's bill would let courts review Justice Department withholding of Epstein files and let states and victims petition to force more releases. Four Republicans voted no.",
+      "src": "Yahoo News (Louisville Courier Journal)",
+      "u": "https://www.yahoo.com/news/politics/articles/us-house-passes-second-epstein-231429082.html",
+      "t": "2026-12-01",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "world": [
+    {
+      "h": "Poland presses NATO to down Russian missiles early",
+      "s": "After three Russian cruise missiles landed in Poland on Nov. 20, Warsaw urged NATO to destroy missiles and drones before they reach Europe. Rutte said there is no consensus among the 32 members.",
+      "src": "ClickOnDetroit (AP)",
+      "u": "https://www.clickondetroit.com/news/world/2026/12/02/poland-urges-nato-to-consider-destroying-russian-missiles-and-drones-before-they-land-in-europe/",
+      "t": "2026-12-02",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Russian strike on Kharkiv bus station kills six",
+      "s": "A Russian attack hit a Kharkiv bus station and killed six people. Overnight strikes on energy sites cut power in eight Ukrainian regions, and a Ukrainian drone strike killed three in Russia's Bryansk region.",
+      "src": "RTÉ",
+      "u": "https://www.rte.ie/news/world/2026/1202/1601394-ukraine-russia/",
+      "t": "2026-12-02",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "UAE quits four-nation Sudan peace group",
+      "s": "The UAE left the Quad on Sudan with immediate effect after its peace proposal failed to win consensus. The US, Saudi Arabia and Egypt remain in the group trying to end the army-RSF war.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan",
+      "t": "2026-12-02",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Over 100 migrants die as boat capsizes off Mauritania",
+      "s": "A boat that left Senegal for Europe capsized near Nouadhibou, killing at least 100 people, and officials say the toll could rise. Crossings toward the Canary Islands have surged this year.",
+      "src": "Dawn (Reuters)",
+      "u": "https://www.dawn.com/news/2048455/100-migrants-die-as-boat-sinks-off-mauritania",
+      "t": "2026-12-02",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Kabila-led rebels advance in eastern Congo",
+      "s": "Rebels of the FRN group, led by former president Joseph Kabila, reportedly took two towns north of Uvira. Thousands of civilians fled, some crossing into Burundi.",
+      "src": "Nile Post (BBC)",
+      "u": "https://nilepost.co.ug/news/392167/thousands-flee-to-burundi-as-kabila-led-rebels-advance-in-dr-congo",
+      "t": "2026-12-01",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Pentagon says China tested space-based weapon",
+      "s": "The Pentagon confirmed China recently tested an orbiting weapon, reportedly in late October and able to strike other satellites. Beijing says it opposes weaponizing space.",
+      "src": "Euronews",
+      "u": "https://www.euronews.com/2026/12/02/china-recently-conducted-space-based-weapons-system-test-pentagon-says",
+      "t": "2026-12-02",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "tech": [
+    {
+      "h": "Justice Department subpoenas Nvidia in chip-smuggling probe",
+      "s": "The DOJ served Nvidia with subpoenas as a witness in a criminal probe of Singapore firm Megaspeed, accused of moving Nvidia computing power to China. Nvidia's general counsel faces House interviews Wednesday.",
+      "src": "Yahoo News (NBC News)",
+      "u": "https://www.yahoo.com/news/politics/articles/justice-dept-served-nvidia-subpoenas-044156178.html",
+      "t": "2026-12-02",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Amazon releases Ergo, a 1.1-trillion-parameter open-weights model",
+      "s": "At re:Invent, AWS launched Ergo, an open-weights coding and agent model with a 1M-token context window. It costs $1 per million input tokens on Bedrock and runs on Trainium3 chips.",
+      "src": "VentureBeat",
+      "u": "https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips",
+      "t": "2026-12-01",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Canada confirms data stolen in AI-assisted government hack",
+      "s": "Ottawa said about 125,000 documents from its export permit system were affected and roughly 4,600 people and organizations were notified. Officials say attackers appeared to use AI tools and remain unidentified.",
+      "src": "SecurityWeek",
+      "u": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
+      "t": "2026-12-02",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Nvidia and SpaceX unveil orbital AI data-center rack",
+      "s": "Nvidia announced Kyber Galaxy, a compact Vera Rubin-class rack co-designed with SpaceX for data centers in orbit. Launches are planned to begin in 2027.",
+      "src": "Yahoo Finance",
+      "u": "https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-designed-with-spacex-125723910.html",
+      "t": "2026-12-01",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Google reportedly plans agentic Search for 2027",
+      "s": "An internal Google strategy document reportedly describes turning Search into a personal agent that can email, shop and call businesses, tied into Gemini, Chrome, Android and Workspace. Google declined to comment.",
+      "src": "The Decoder",
+      "u": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+      "t": "2026-12-01",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "talking": [
+    {
+      "h": "MLB owners lock out players as labor deal expires",
+      "s": "The lockout began at 12:01 a.m. ET Wednesday after talks in Scottsdale failed. Owners are pushing for payroll limits the union calls a salary cap. Free agency is frozen except for minor league deals.",
+      "src": "Yahoo Sports (SB Nation)",
+      "u": "https://sports.yahoo.com/mlb/articles/mlb-owners-lock-players-collective-004441422.html",
+      "t": "2026-12-02",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Spotify Wrapped: Bad Bunny tops world, Drake tops U.S.",
+      "s": "Bad Bunny was Spotify's most-streamed artist globally for a record fifth year. Drake led U.S. listening, Ella Langley's Choosin' Texas was the top U.S. song, and Morgan Wallen had the top U.S. album.",
+      "src": "KOCO (AP)",
+      "u": "https://www.koco.com/article/spotify-wrapped-2026/74587437",
+      "t": "2026-12-02",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Alabama drops out of playoff picture, Iowa enters",
+      "s": "The penultimate College Football Playoff rankings have Georgia first, unbeaten Utah second, and Texas third. Alabama fell from No. 6 to No. 13, and Iowa entered at No. 10.",
+      "src": "CBS Sports",
+      "u": "https://cbssports.com/college-football/news/college-football-playoff-rankings-top-25-week-14-2026",
+      "t": "2026-12-01",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Nvidia's Jensen Huang testifies publicly before Senate Banking",
+      "s": "The televised hearing at 10 a.m. ET focuses on how advanced Nvidia chips reached China. It follows a closed-door House interview in which Republican chairs called Huang evasive.",
+      "date": "2026-12-03",
+      "src": "The Motley Fool",
+      "u": "https://www.fool.com/investing/2026/12/02/should-you-buy-nvidia-stock-before-jensen-huang-s-dec-3-senate-hearing-here-s-what-i-m-doing/"
+    },
+    {
+      "h": "November jobs report",
+      "s": "The Bureau of Labor Statistics releases the November Employment Situation report Friday at 8:30 a.m. ET. November CPI follows Dec. 10.",
+      "date": "2026-12-04",
+      "src": "Bureau of Labor Statistics",
+      "u": "https://www.bls.gov/schedule/news_release/current_year.asp"
+    },
+    {
+      "h": "Georgia vs. Texas in SEC Championship Game",
+      "s": "No. 1 Georgia and No. 3 Texas meet at 4 p.m. ET at Mercedes-Benz Stadium in Atlanta in a rematch with playoff seeding at stake.",
+      "date": "2026-12-05",
+      "src": "Yahoo Sports (SEC Country)",
+      "u": "https://sports.yahoo.com/college-football/articles/georgia-texas-set-sec-championship-161128206.html"
+    },
+    {
+      "h": "College Football Playoff field revealed",
+      "s": "The final rankings and playoff selections are announced Sunday between noon and 3 p.m. ET on ESPN.",
+      "date": "2026-12-06",
+      "src": "NCAA.com",
+      "u": "https://www.ncaa.com/news/football/article/2026-12-01/when-do-college-football-playoff-rankings-come-out"
+    },
+    {
+      "h": "Supreme Court weighs Arizona voter citizenship-proof law",
+      "s": "In RNC v. Mi Familia Vota, the justices consider whether federal law bars Arizona from requiring proof of citizenship to register and from purging noncitizens within 90 days of an election.",
+      "date": "2026-12-08",
+      "src": "Denver Gazette",
+      "u": "https://www.denvergazette.com/2026/11/30/supreme-court-returns-from-thanksgiving-with-busy-december-schedule/"
+    },
+    {
+      "h": "Supreme Court hears third-country deportation case",
+      "s": "The justices hear DHS v. D.V.D., on deporting migrants to third countries, plus an Ohio man's religious-freedom challenge over home Sabbath prayer gatherings.",
+      "date": "2026-12-09",
+      "src": "Denver Gazette",
+      "u": "https://www.denvergazette.com/2026/11/30/supreme-court-returns-from-thanksgiving-with-busy-december-schedule/"
+    }
+  ]
+}

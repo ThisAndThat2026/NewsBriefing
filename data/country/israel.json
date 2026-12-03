@@ -1,65 +1,63 @@
 {
   "stories": [
     {
-      "h": "Eisenkot pushes to swear in government before Sunday deadline",
-      "s": "Channel 12 reports that Eisenkot wants his government sworn in before his mandate expires Sunday, even with no deal with UTJ. That could mean a minority government relying on Arab parties.",
-      "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/liveblog_entry/eisenkot-aiming-to-swear-in-government-before-mandate-expires-sunday-even-without-utj-report/",
-      "t": "2026-12-02",
-      "impact": 5,
+      "h": "Six Bennett lawmakers defect to pursue Eisenkot government",
+      "s": "Hours after Naftali Bennett refused to back a minority government relying on the Joint List, all six other MKs in his faction split from him and opened their own coalition talks with Gadi Eisenkot, leaving Bennett isolated.",
+      "src": "Ynet News",
+      "u": "https://www.ynetnews.com/article/hyvn9cc17x",
+      "t": "2026-12-03",
+      "impact": 4,
       "act": false
     },
     {
-      "h": "Rubio says Trump sees no need to strike Iran now",
-      "s": "Speaking at a NATO meeting in Brussels, US Secretary of State Rubio said the US blockade and economic pressure are working well enough that Trump sees no need for military action against Iran at this point.",
+      "h": "Eisenkot weighs asking Herzog for more time",
+      "s": "With his mandate expiring Sunday, Eisenkot is reportedly considering requesting an extension of up to 14 days, though he fears extra time would help Netanyahu peel away partners. Some of his own Yashar MKs oppose Arab-backed rule.",
       "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/liveblog_entry/rubio-trump-sees-no-reason-to-attack-iran-right-now/",
+      "u": "https://www.timesofisrael.com/liveblog_entry/eisenkot-weighing-asking-herzog-for-more-time-to-form-government-reports/",
+      "t": "2026-12-03",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Mossad chief reportedly opposes Iran strike without US",
+      "s": "Channel 12 reports Mossad head Gofman now joins IDF chief Zamir in opposing a unilateral Israeli attack on Iran, judging the costs too high, amid reports Netanyahu lobbied Washington for a strike. The Mossad declined comment.",
+      "src": "Times of Israel",
+      "u": "https://www.timesofisrael.com/liveblog_entry/mossad-chief-said-to-join-zamir-in-opposing-unilateral-strike-on-iran/",
       "t": "2026-12-02",
       "impact": 4,
       "act": false
     },
     {
-      "h": "13 settlers arrested as six West Bank outposts are cleared",
-      "s": "Israeli security forces evacuated six outposts overnight and arrested 13 settlers in a crackdown on extremist violence. It came after settlers torched churches in Taybeh and Aboud, and Pope Leo condemned the attacks.",
-      "src": "The New Arab",
-      "u": "https://www.newarab.com/news/israel-damage-control-mode-after-settler-terror-churches",
+      "h": "Israel, Lebanon military talks to resume next week",
+      "s": "After months of stalled US-mediated negotiations, Israeli and Lebanese military delegations will meet again next week, reportedly by video link, on Hezbollah disarmament and southern Lebanon zones where Israeli troops would withdraw.",
+      "src": "Jerusalem Post",
+      "u": "https://www.jpost.com/israel-news/article-916919",
       "t": "2026-12-02",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Israel warns Hanukkah events abroad may be terror targets",
-      "s": "The National Security Council warned that Iran, its proxies or local attackers could target Hanukkah gatherings abroad. It advised Israelis traveling overseas to attend only events at closed, secured venues.",
-      "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/liveblog_entry/israel-warns-that-hanukkah-events-abroad-may-be-terror-targets-a-year-after-bondi-massacre",
-      "t": "2026-12-02",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Stocks rise and shekel gains on Eisenkot coalition progress",
-      "s": "The TA-125 rose 2.3% and the insurance index 5.7% after Eisenkot's deal with B'Yachad. The shekel strengthened 0.9% to about 3.25 per dollar.",
-      "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/liveblog_entry/shares-surge-shekel-strengthens-as-eisenkot-closes-in-on-forming-government/",
-      "t": "2026-12-01",
-      "impact": 3,
+      "h": "Tel Aviv stocks jump nearly 2% after Bennett revolt",
+      "s": "Israeli shares climbed about 1.8-1.9% on the main indexes Thursday morning and the shekel firmed to around 3.25 per dollar, as investors bet the faction split improves Eisenkot's chances of forming a government.",
+      "src": "Ynet News",
+      "u": "https://www.ynetnews.com/business/article/byi95iryqe",
+      "t": "2026-12-03",
+      "impact": 2,
       "act": false
     }
   ],
   "coming": [
     {
       "h": "Hanukkah begins",
-      "s": "The eight-day holiday starts Friday evening. Israeli authorities have warned of heightened terror risk at Hanukkah events abroad.",
-      "date": "2026-12-04",
-      "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/liveblog_entry/israel-warns-that-hanukkah-events-abroad-may-be-terror-targets-a-year-after-bondi-massacre"
+      "s": "The eight-day festival of lights starts at sundown, with first candle lighting Friday evening.",
+      "date": "2026-12-04"
     },
     {
-      "h": "Eisenkot's mandate to form a government expires",
-      "s": "Eisenkot must form a government by Sunday or ask President Herzog for a 14-day extension. A Knesset confidence vote could follow within a day of him notifying Herzog.",
+      "h": "Eisenkot's coalition mandate expires",
+      "s": "Eisenkot must tell President Herzog he has a government or request an extension of up to 14 days; failure could shift the mandate toward Netanyahu.",
       "date": "2026-12-06",
       "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/liveblog_entry/eisenkot-aiming-to-swear-in-government-before-mandate-expires-sunday-even-without-utj-report/"
+      "u": "https://www.timesofisrael.com/liveblog_entry/eisenkot-weighing-asking-herzog-for-more-time-to-form-government-reports/"
     }
   ]
 }

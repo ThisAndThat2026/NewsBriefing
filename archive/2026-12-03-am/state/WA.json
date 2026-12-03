@@ -1,0 +1,108 @@
+{
+  "stories": [
+    {
+      "h": "Ferguson freezes manager raises, limits state hiring and travel",
+      "s": "Facing a projected $3B–$5B gap in the 2027–29 budget, the governor froze raises for non-union managers and exempt staff and restricted hiring, travel, contracts and purchases at the agencies he controls.",
+      "src": "Yahoo News (Washington State Standard)",
+      "u": "https://www.yahoo.com/news/politics/articles/budget-belt-tightens-citing-shortfall-012828216.html",
+      "t": "2026-12-01",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Judge lets female athletes join I-638 lawsuit",
+      "s": "A King County judge allowed Female Athletes United to join the state in defending I-638 against the ACLU's challenge. The case goes to court Thursday, the day the law takes effect.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/local/i-638-female-athletes-lawsuit/4306652",
+      "t": "2026-12-01",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Amazon corporate layoffs reach Washington offices",
+      "s": "Amazon cut corporate jobs Tuesday. A WARN notice lists 95 Washington layoffs in Seattle, Bellevue, Redmond, Sumner and Pasco, with separations from Dec. 7 to Jan. 25.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/local/amazon-layoff-corporate-employees/4306898",
+      "t": "2026-12-01",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Rain returns tonight; stormier pattern possible next week",
+      "s": "NWS Seattle expects lowland rain and light pass snow late Wednesday into Thursday, then a drier Friday through Monday. Heavy rain, strong wind and mountain snow are possible starting around Dec. 8.",
+      "src": "National Weather Service Seattle",
+      "u": "https://forecast.weather.gov/product.php?site=sew&issuedby=sew&product=AFD&format=CI&version=1&glossary=1",
+      "t": "2026-12-01",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "talking": [
+    {
+      "h": "Seahawks put Drew Lock on IR, stick with Darnold",
+      "s": "Backup QB Lock, 4-0 as a starter, went on injured reserve with a right elbow injury and will miss at least four games. Coach Macdonald is keeping Sam Darnold as the starter.",
+      "src": "Seattle Sports",
+      "u": "https://sports.mynorthwest.com/nfl/seattle-seahawks/seattle-seahawks-place-qb-drew-lock-on-ir-with-elbow-injury",
+      "t": "2026-12-01",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "NBA's Silver hopes to decide Seattle expansion by year-end",
+      "s": "Commissioner Adam Silver said he hopes to resolve expansion in Seattle and Las Vegas by the end of 2026. A group led by Kraken owner Samantha Holloway is seen as Seattle's leading bidder.",
+      "src": "The Everett Herald (The Athletic)",
+      "u": "https://www.heraldnet.com/2026/12/01/nba-commissioner-expects-seattle-las-vegas-decisions-soon/",
+      "t": "2026-12-01",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Huskies climb to No. 22 in playoff rankings",
+      "s": "After an 8-4 regular season capped by a double-overtime win over Oregon, UW rose to 22nd in the College Football Playoff poll. Bowl matchups will be announced Dec. 6.",
+      "src": "Yahoo Sports (Roundtable Sports)",
+      "u": "https://sports.yahoo.com/college-football/articles/uw-football-washington-huskies-rise-095050287.html",
+      "t": "2026-12-02",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Mariners land Caballero before MLB lockout hits",
+      "s": "Seattle got utilityman José Caballero from the Yankees for reliever Michael Rucker and prospect Nathan Taylor. An MLB lockout began at 12:01 a.m. Wednesday, halting free-agent signings and trades.",
+      "src": "The Everett Herald (The Athletic)",
+      "u": "https://www.heraldnet.com/2026/12/01/mariners-acquire-jos-caballero-for-reliever-prospect/",
+      "t": "2026-12-01",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "I-638 girls' sports rules take effect; court hearing",
+      "s": "The initiative takes effect, and winter athletes must have sex attestation forms on file. The ACLU's legal challenge is heard in King County court the same day.",
+      "date": "2026-12-03",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/local/i-638-female-athletes-lawsuit/4306652"
+    },
+    {
+      "h": "Kraken host Stars at Climate Pledge",
+      "s": "Seattle (12-11-2) hosts Dallas in the second game of a back-to-back set, after losing 4-2 to the Stars on Tuesday.",
+      "date": "2026-12-03",
+      "src": "NHL.com",
+      "u": "https://www.nhl.com/news/dallas-stars-seattle-kraken-game-recap-december-1-2026"
+    },
+    {
+      "h": "Huskies learn bowl destination",
+      "s": "Bowl matchups are announced, and No. 22 Washington is waiting to learn its opponent.",
+      "date": "2026-12-06",
+      "src": "Yahoo Sports (Roundtable Sports)",
+      "u": "https://sports.yahoo.com/college-football/articles/uw-football-washington-huskies-rise-095050287.html"
+    },
+    {
+      "h": "Seahawks host Cowboys on Monday Night Football",
+      "s": "Seattle hosts 5-7 Dallas with Darnold at quarterback. The Seahawks are 6.5-point favorites.",
+      "date": "2026-12-07",
+      "src": "Yardbarker",
+      "u": "https://www.yardbarker.com/nfl/articles/seahawks_place_drew_lock_on_injured_reserve_after_naming_sam_darnold_starter_for_cowboys_game/s1_13132_44648857"
+    }
+  ]
+}
