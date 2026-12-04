@@ -1,6 +1,15 @@
 {
   "stories": [
     {
+      "h": "Judge temporarily blocks I-638 girls' sports law",
+      "s": "King County Superior Court Judge Maureen McKee issued a preliminary injunction Thursday stopping the state from enforcing I-638, which limits girls' K-12 sports to students born female, while a constitutional challenge goes forward. TransFamilies, the state teachers' union and parents brought the suit.",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/03/initiative-638-3/",
+      "t": "2026-12-03",
+      "impact": 4,
+      "act": false
+    },
+    {
       "h": "Amazon puts $2B into Leo satellite sites in Bellevue, Seattle",
       "s": "Amazon will turn Boeing's former Bellevue Woodlands campus into its Leo satellite R&D hub and mission control, and build a factory at the Port of Seattle. About 1,400 jobs are expected, with both sites running by 2028.",
       "src": "KOMO News",
@@ -17,15 +26,6 @@
       "t": "2026-12-02",
       "impact": 3,
       "act": false
-    },
-    {
-      "h": "Seattle students plan walkout today over I-638",
-      "s": "Seattle Public Schools told families students plan a Thursday walkout protesting the transgender sports initiative. The district isn't sponsoring it and will mark absences unexcused. A King County court hearing on blocking the law is also Thursday morning.",
-      "src": "FOX 13 Seattle",
-      "u": "https://www.fox13seattle.com/news/seattle-students-walkout-initiative-638",
-      "t": "2026-12-02",
-      "impact": 3,
-      "act": true
     },
     {
       "h": "School bus pushed off road in Federal Way crash",
