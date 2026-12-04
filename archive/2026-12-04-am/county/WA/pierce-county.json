@@ -1,0 +1,54 @@
+{
+  "stories": [
+    {
+      "h": "Tacoma schools join suit over state K-12 funding",
+      "s": "Tacoma, Lake Washington and Yakima districts sued Washington, saying unfunded mandates leave a combined $47 million gap. Tacoma says the state covered only $810,000 of its $4.6 million substitute-teacher costs.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/washington-school-districts-sue-state-citing-47m-funding-gap/ABBLKR3Y2ZBDHC7NG4GOWJGO5M/",
+      "t": "2026-12-02",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Two 17-year-olds charged as adults in Tacoma shootout",
+      "s": "Pierce County prosecutors charged one teen with second-degree murder and assault, bail $1 million, and another with assault, bail $450,000, over last weekend's shooting that killed one and wounded three.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/crime-blotter/tacoma-shooting-3/4307321",
+      "t": "2026-12-02",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Milgard to lay off 131 at Fife plant",
+      "s": "Window maker Milgard filed a state notice to permanently cut 131 jobs, mostly production assemblers, at its Fife factory and customer care center, citing relocation. Separations run February through April 2027.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/local/fife-layoff-manufacturing/4307244",
+      "t": "2026-12-02",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Gig Harbor tree lighting at Skansie Brothers Park",
+      "s": "Gig Harbor lights its tree Saturday afternoon with cookies and cocoa; Sumner's Santa Parade and Orting's holiday festival are the same day.",
+      "date": "2026-12-05",
+      "src": "Visit Pierce County",
+      "u": "https://www.visitpiercecounty.com/events/holiday-magic/"
+    },
+    {
+      "h": "Puyallup Holiday Market and Santa Parade",
+      "s": "Downtown Puyallup hosts a holiday market and Santa parade Sunday from noon to 7 p.m.; Fircrest's market and tree lighting runs the same day.",
+      "date": "2026-12-06",
+      "src": "Visit Pierce County",
+      "u": "https://www.visitpiercecounty.com/events/holiday-magic/"
+    },
+    {
+      "h": "SR 162 bridge near South Prairie closes for a week",
+      "s": "WSDOT closes the Spiketon Creek Bridge on SR 162 between Buckley and South Prairie from 9 a.m. Dec. 7 to Dec. 14 for repairs; detour via SR 165, SR 410 and Mundy Loss Road adds about 15 minutes.",
+      "date": "2026-12-07",
+      "src": "Yahoo News (Tacoma News Tribune)",
+      "u": "https://www.yahoo.com/news/us/articles/pierce-county-bridge-close-week-130000072.html"
+    }
+  ]
+}

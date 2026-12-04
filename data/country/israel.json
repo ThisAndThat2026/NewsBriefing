@@ -1,63 +1,65 @@
 {
   "stories": [
     {
-      "h": "Six Bennett lawmakers defect to pursue Eisenkot government",
-      "s": "Hours after Naftali Bennett refused to back a minority government relying on the Joint List, all six other MKs in his faction split from him and opened their own coalition talks with Gadi Eisenkot, leaving Bennett isolated.",
+      "h": "Eisenkot's own party revolts over Haredi draft deal",
+      "s": "At a Thursday night faction meeting, Yashar MKs including Knesset Speaker Kahana and Yoram Cohen blasted a proposed conscription exemption for UTJ as a sellout. UTJ's rabbis are due to answer Saturday, a day before Eisenkot's mandate expires.",
       "src": "Ynet News",
-      "u": "https://www.ynetnews.com/article/hyvn9cc17x",
-      "t": "2026-12-03",
+      "u": "https://www.ynetnews.com/article/skx4dgex7l",
+      "t": "2026-12-04",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Eisenkot weighs asking Herzog for more time",
-      "s": "With his mandate expiring Sunday, Eisenkot is reportedly considering requesting an extension of up to 14 days, though he fears extra time would help Netanyahu peel away partners. Some of his own Yashar MKs oppose Arab-backed rule.",
+      "h": "Netanyahu offers Oct. 7 state inquiry for unity government",
+      "s": "Reversing years of opposition, Netanyahu pledged a state commission of inquiry into October 7 under a mutually agreed judge, plus a judicial overhaul freeze and serving second in a rotation, if a unity government is formed.",
       "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/liveblog_entry/eisenkot-weighing-asking-herzog-for-more-time-to-form-government-reports/",
-      "t": "2026-12-03",
+      "u": "https://www.timesofisrael.com/liveblog_entry/in-u-turn-netanyahu-pledges-to-establish-oct-7-commission-of-inquiry-under-unity-government",
+      "t": "2026-12-04",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Mossad chief reportedly opposes Iran strike without US",
-      "s": "Channel 12 reports Mossad head Gofman now joins IDF chief Zamir in opposing a unilateral Israeli attack on Iran, judging the costs too high, amid reports Netanyahu lobbied Washington for a strike. The Mossad declined comment.",
+      "h": "Report: Netanyahu urges Trump to back sweeping Iran strikes",
+      "s": "NYT reporter Jonathan Swan says Netanyahu has proposed an operation hitting Iran's energy and civilian infrastructure that could kill thousands of civilians. Trump is still weighing options, with Vice President Vance reportedly opposed.",
       "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/liveblog_entry/mossad-chief-said-to-join-zamir-in-opposing-unilateral-strike-on-iran/",
-      "t": "2026-12-02",
+      "u": "https://www.timesofisrael.com/liveblog_entry/netanyahu-pushing-trump-to-approve-military-op-that-would-see-thousands-of-iranian-civilians-killed-report/",
+      "t": "2026-12-04",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Israel, Lebanon military talks to resume next week",
-      "s": "After months of stalled US-mediated negotiations, Israeli and Lebanese military delegations will meet again next week, reportedly by video link, on Hezbollah disarmament and southern Lebanon zones where Israeli troops would withdraw.",
+      "h": "Gaza floods spark clash over aid obstacles",
+      "s": "As winter storms flood Gaza, the Trump-chaired Board of Peace told Hamas not to disrupt aid after COGAT aired unverified claims Hamas blocks drains. UN chief Guterres urged Israel to remove obstacles to relief.",
       "src": "Jerusalem Post",
-      "u": "https://www.jpost.com/israel-news/article-916919",
-      "t": "2026-12-02",
+      "u": "https://www.jpost.com/middle-east/article-917092",
+      "t": "2026-12-04",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Tel Aviv stocks jump nearly 2% after Bennett revolt",
-      "s": "Israeli shares climbed about 1.8-1.9% on the main indexes Thursday morning and the shekel firmed to around 3.25 per dollar, as investors bet the faction split improves Eisenkot's chances of forming a government.",
-      "src": "Ynet News",
-      "u": "https://www.ynetnews.com/business/article/byi95iryqe",
-      "t": "2026-12-03",
+      "h": "IDF searches for armed suspects in southern Syria",
+      "s": "Israeli forces launched ground and air searches Friday after several armed suspects were spotted approaching the buffer zone in southern Syria. Their identities are unknown.",
+      "src": "Jerusalem Post",
+      "u": "https://www.jpost.com/israel-news/defense-news/article-917116",
+      "t": "2026-12-04",
       "impact": 2,
       "act": false
     }
   ],
   "coming": [
     {
-      "h": "Hanukkah begins",
-      "s": "The eight-day festival of lights starts at sundown, with first candle lighting Friday evening.",
-      "date": "2026-12-04"
+      "h": "UTJ rabbis to rule on Eisenkot coalition deal",
+      "s": "United Torah Judaism's rabbinical leadership is expected to respond to the draft agreement with Yashar, a decision that could make or break Eisenkot's coalition.",
+      "date": "2026-12-05",
+      "src": "Ynet News",
+      "u": "https://www.ynetnews.com/article/skx4dgex7l"
     },
     {
       "h": "Eisenkot's coalition mandate expires",
-      "s": "Eisenkot must tell President Herzog he has a government or request an extension of up to 14 days; failure could shift the mandate toward Netanyahu.",
+      "s": "Eisenkot, who met President Herzog Friday for an update, must present a government or request a two-week extension by Sunday.",
       "date": "2026-12-06",
       "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/liveblog_entry/eisenkot-weighing-asking-herzog-for-more-time-to-form-government-reports/"
+      "u": "https://www.timesofisrael.com/liveblog_entry/amid-marathon-coalition-negotiations-eisenkot-meets-with-herzog-for-update/"
     }
   ]
 }

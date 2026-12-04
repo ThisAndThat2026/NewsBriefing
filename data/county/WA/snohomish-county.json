@@ -1,72 +1,12 @@
 {
   "stories": [
-    {
-      "h": "Everett gives final OK to $144M downtown stadium",
-      "s": "The council voted 6-1 to approve bonds, leases and land deals for a 5,000-seat stadium for the AquaSox and a planned USL soccer team. Costs have nearly doubled since 2025; move-in is targeted for 2028.",
-      "src": "The Everett Herald",
-      "u": "https://www.heraldnet.com/2026/12/02/everett-council-gives-final-approval-for-144m-downtown-stadium/",
-      "t": "2026-12-02",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "Arlington schools put tech levy on February ballot",
-      "s": "Arlington voters will decide Feb. 9 on a five-year, $10.6 million technology levy starting in 2028, estimated at about 23 cents per $1,000 of assessed value.",
-      "src": "The Everett Herald",
-      "u": "https://www.heraldnet.com/2026/12/02/arlington-schools-sends-tech-levy-to-february-election-ballot/",
-      "t": "2026-12-02",
-      "impact": 2,
-      "act": false
-    },
-    {
-      "h": "Lynnwood weighs more police at Alderwood after scare",
-      "s": "After a Black Friday fight sparked false reports of gunfire and a stampede at Alderwood Mall, Lynnwood's mayor met with police and mall managers about temporarily boosting officer presence. No one was hurt.",
-      "src": "The Everett Herald",
-      "u": "https://www.heraldnet.com/2026/12/01/lynnwood-discusses-adding-officers-at-alderwood-mall-after-shooting-scare/",
-      "t": "2026-12-01",
-      "impact": 2,
-      "act": false
-    },
-    {
-      "h": "State admits tsunami sirens sounded in error",
-      "s": "Sirens blared Sunday evening along Snohomish County's coast after an Aleutian quake, though there was no threat. State emergency officials say they triggered them too early and will review the decision.",
-      "src": "The Everett Herald",
-      "u": "https://www.heraldnet.com/2026/12/01/tsunami-alarms-rang-in-snohomish-county-despite-no-threat-sunday/",
-      "t": "2026-12-01",
-      "impact": 2,
-      "act": false
-    },
-    {
-      "h": "Everett police renew plea in 26-year-old disappearance",
-      "s": "On the anniversary of Sharon Anderson's 2000 disappearance, Everett police asked for tips. Her SUV was found at Everett Mall Way; detectives presume she is dead.",
-      "src": "KIRO 7",
-      "u": "https://www.kiro7.com/news/local/what-happened-sharon-anderson-everett-police-hoping-solve-26-year-old-cold-case/ZG23XBDPMVEJHJAPW7KV23G7ZQ/",
-      "t": "2026-12-03",
-      "impact": 1,
-      "act": false
-    }
+    {"h": "Everett adopts 2027 budget with new public safety tax", "s": "Everett's council unanimously passed a $765.6 million 2027 budget and, 6-1, a 0.1% public safety sales tax starting April 1, expected to raise $3.6 million next year.", "src": "Lynnwood Times", "u": "https://lynnwoodtimes.com/2026/12/03/everett-budget/", "t": "2026-12-03", "impact": 3, "act": false},
+    {"h": "Somers lets county budget pass without signature", "s": "Snohomish County Executive Dave Somers neither signed nor vetoed the council's $3.3 billion 2027-29 budget, calling it unsustainable and too reliant on reserves; it takes effect as adopted.", "src": "Everett Post", "u": "https://www.everettpost.com/local-news/sno-co-executive-refuses-to-sign-or-veto-2027-29-county-budget-in-symbolic-opposition/", "t": "2026-12-03", "impact": 3, "act": false},
+    {"h": "Everett eyes annexing Eastmont, Mariner areas", "s": "Everett is exploring annexing about 4,500 acres with roughly 48,000 residents southeast of the city and near Mariner, which could push its population past 130,000 by mid-2027.", "src": "Snohomish County Tribune", "u": "https://www.snoho.com/news/2026/dec/03/everett-looks-to-annex-eastward-meeting-is-dec-8/", "t": "2026-12-03", "impact": 3, "act": false},
+    {"h": "Man arrested after damaging downtown Everett library", "s": "Police say a man told not to sleep in the main library threw furniture and equipment, broke a front-door window and hit a staffer with a backpack. The library stayed open with temporary plexiglass.", "src": "My Everett News", "u": "https://myeverettnews.com/2026/12/03/out-of-control-man-damages-downtown-everett-library/", "t": "2026-12-03", "impact": 2, "act": false}
   ],
   "coming": [
-    {
-      "h": "Mountlake Terrace tree lighting",
-      "s": "Mountlake Terrace lights its holiday tree at City Hall Friday.",
-      "date": "2026-12-04",
-      "src": "Discover Snohomish County",
-      "u": "https://www.discoversnohomishcounty.com/blog/holidayguide/"
-    },
-    {
-      "h": "Holiday on the Bay at Port of Everett",
-      "s": "The Port of Everett hosts its Holiday on the Bay celebration Saturday, with Edmonds' holiday market and tree lightings in Bothell, Stanwood and Brier the same day.",
-      "date": "2026-12-05",
-      "src": "Discover Snohomish County",
-      "u": "https://www.discoversnohomishcounty.com/blog/holidayguide/"
-    },
-    {
-      "h": "Menorah lighting at Lynnwood light rail station",
-      "s": "A menorah lighting is planned Sunday at the Lynnwood City Center rail station; Edmonds holds its Christmas Ship Festival at the marina the same day.",
-      "date": "2026-12-06",
-      "src": "Discover Snohomish County",
-      "u": "https://www.discoversnohomishcounty.com/blog/holidayguide/"
-    }
+    {"h": "Cirque Musica Holiday Wonderland at Angel of the Winds", "s": "The touring holiday circus-and-orchestra show plays Everett's Angel of the Winds Arena Friday night; tickets via Ticketmaster.", "date": "2026-12-04", "src": "My Everett News", "u": "https://myeverettnews.com/2026/12/02/cirque-musica-holiday-wonderland-in-everett-friday/"},
+    {"h": "Everett annexation info webinar", "s": "City officials host an online public meeting Tuesday at 9 a.m. on the proposed Eastmont and Mariner annexations; RSVP through the city's economic development office.", "date": "2026-12-08", "src": "Snohomish County Tribune", "u": "https://www.snoho.com/news/2026/dec/03/everett-looks-to-annex-eastward-meeting-is-dec-8/"}
   ]
 }

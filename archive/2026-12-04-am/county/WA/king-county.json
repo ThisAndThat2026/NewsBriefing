@@ -1,0 +1,63 @@
+{
+  "stories": [
+    {
+      "h": "Judge temporarily blocks I-638 girls' sports law",
+      "s": "King County Superior Court Judge Maureen McKee issued a preliminary injunction Thursday stopping the state from enforcing I-638, which limits girls' K-12 sports to students born female, while a constitutional challenge goes forward. TransFamilies, the state teachers' union and parents brought the suit.",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/03/initiative-638-3/",
+      "t": "2026-12-03",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Amazon puts $2B into Leo satellite sites in Bellevue, Seattle",
+      "s": "Amazon will turn Boeing's former Bellevue Woodlands campus into its Leo satellite R&D hub and mission control, and build a factory at the Port of Seattle. About 1,400 jobs are expected, with both sites running by 2028.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/amazon-leo-satellite-program-2-billion-investment-jobs-bellevue-port-of-seattle-announcement-jeff-bezos-starlink-economy-manufacuring-space-technology-ai",
+      "t": "2026-12-02",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Families fight Highline plan to close Maritime High",
+      "s": "Parents and students crowded a Highline school board meeting opposing the superintendent's plan to shut Maritime High after this school year. Enrollment is just over 80, and the district faces budget cuts. The board votes Dec. 9.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/parents-try-save-maritime-high-school",
+      "t": "2026-12-02",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "School bus pushed off road in Federal Way crash",
+      "s": "A four-vehicle collision on Pacific Highway South Wednesday morning sent a student-carrying school bus off the road and through a billboard. No students were hurt; two other drivers had minor injuries.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/local/federal-way-school-bus-crash/4307167",
+      "t": "2026-12-02",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Westbound SR 520 closed Montlake to I-5",
+      "s": "Westbound SR 520 shuts around the clock from 11 p.m. Friday to 5 a.m. Monday for Portage Bay Bridge work; drivers must exit at Montlake or Lake Washington Boulevard. E Roanoke St also closes.",
+      "date": "2026-12-04",
+      "src": "WSDOT SR 520 Construction Corner",
+      "u": "https://sr520construction.com/westbound-sr-520-closed-between-montlake-boulevard-and-i-5-dec-4-7/"
+    },
+    {
+      "h": "Renton's Clam Lights opening night",
+      "s": "Gene Coulon Memorial Beach Park kicks off its Clam Lights display Friday evening with Santa, a boat parade and the Argosy Christmas Ship; lights stay up nightly through Jan. 3.",
+      "date": "2026-12-04",
+      "src": "City of Renton",
+      "u": "https://www.rentonwa.gov/Government/Newsroom/City-news/December-2026-Events"
+    },
+    {
+      "h": "Highline board votes on closing Maritime High",
+      "s": "The Highline school board takes public testimony and votes Wednesday at 6 p.m. on closing Maritime High School at the end of the school year.",
+      "date": "2026-12-09",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/parents-try-save-maritime-high-school"
+    }
+  ]
+}
