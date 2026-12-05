@@ -1,65 +1,49 @@
 {
   "stories": [
     {
-      "h": "Eisenkot's own party revolts over Haredi draft deal",
-      "s": "At a Thursday night faction meeting, Yashar MKs including Knesset Speaker Kahana and Yoram Cohen blasted a proposed conscription exemption for UTJ as a sellout. UTJ's rabbis are due to answer Saturday, a day before Eisenkot's mandate expires.",
-      "src": "Ynet News",
-      "u": "https://www.ynetnews.com/article/skx4dgex7l",
-      "t": "2026-12-04",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "Netanyahu offers Oct. 7 state inquiry for unity government",
-      "s": "Reversing years of opposition, Netanyahu pledged a state commission of inquiry into October 7 under a mutually agreed judge, plus a judicial overhaul freeze and serving second in a rotation, if a unity government is formed.",
+      "h": "Eisenkot vows minority 'emergency government' if broader talks fail",
+      "s": "With his mandate expiring Sunday, Eisenkot says he will bring a minority government to a Knesset vote if needed. UTJ's answer on a draft-exemption deal won't come before Saturday night; Netanyahu offered unity concessions, which Eisenkot dismissed.",
       "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/liveblog_entry/in-u-turn-netanyahu-pledges-to-establish-oct-7-commission-of-inquiry-under-unity-government",
+      "u": "https://www.timesofisrael.com/eisenkot-im-trying-for-broad-coalition-will-set-up-emergency-government-if-needed/",
       "t": "2026-12-04",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Report: Netanyahu urges Trump to back sweeping Iran strikes",
-      "s": "NYT reporter Jonathan Swan says Netanyahu has proposed an operation hitting Iran's energy and civilian infrastructure that could kill thousands of civilians. Trump is still weighing options, with Vice President Vance reportedly opposed.",
-      "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/liveblog_entry/netanyahu-pushing-trump-to-approve-military-op-that-would-see-thousands-of-iranian-civilians-killed-report/",
-      "t": "2026-12-04",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "Gaza floods spark clash over aid obstacles",
-      "s": "As winter storms flood Gaza, the Trump-chaired Board of Peace told Hamas not to disrupt aid after COGAT aired unverified claims Hamas blocks drains. UN chief Guterres urged Israel to remove obstacles to relief.",
+      "h": "IDF kills six gunmen near southern Syria buffer zone",
+      "s": "Troops, helicopters and drones engaged armed men approaching Israel's security zone in Syria; one helicopter took light fire and a drone was downed. The IDF says Iran or ISIS may be behind it and holds Damascus responsible.",
       "src": "Jerusalem Post",
-      "u": "https://www.jpost.com/middle-east/article-917092",
-      "t": "2026-12-04",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "IDF kills six armed men near Syria buffer zone",
-      "s": "After a manhunt in southern Syria, Israeli forces using drones, tanks and helicopters killed six gunmen; the group downed an army drone and lightly damaged a helicopter. No Israelis were hurt, and Golan residents face no new restrictions.",
-      "src": "The Jerusalem Post",
       "u": "https://www.jpost.com/israel-news/defense-news/article-917116",
       "t": "2026-12-04",
       "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Gaza stabilization force could arrive within a month or two",
+      "s": "Board of Peace chief Nickolay Mladenov says Israel has approved the international force, which could deploy in 30–60 days, and Hamas has agreed to a phased disarmament. Flooded tent camps and continued strikes persist.",
+      "src": "Arab News (AP)",
+      "u": "https://www.arabnews.com/middle-east/board-of-peace-head-international-force-could-enter-gaza-in-a-month-3015275",
+      "t": "2026-12-04",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Syria's Sharaa hopes for security pact with next Israeli government",
+      "s": "Speaking in Doha, Syria's president said Damascus would respond positively if Israel's incoming government changes course, criticizing outgoing policy across Gaza, the West Bank, Lebanon and southern Syria.",
+      "src": "Times of Israel",
+      "u": "https://www.timesofisrael.com/liveblog_entry/sharaa-voices-hope-for-deal-with-new-israeli-government-urges-it-to-correct-the-mistakes-of-outgoing-one",
+      "t": "2026-12-05",
+      "impact": 2,
       "act": false
     }
   ],
   "coming": [
     {
-      "h": "UTJ rabbis to rule on Eisenkot coalition deal",
-      "s": "United Torah Judaism's rabbinical leadership is expected to respond to the draft agreement with Yashar, a decision that could make or break Eisenkot's coalition.",
-      "date": "2026-12-05",
-      "src": "Ynet News",
-      "u": "https://www.ynetnews.com/article/skx4dgex7l"
-    },
-    {
-      "h": "Eisenkot's coalition mandate expires",
-      "s": "Eisenkot, who met President Herzog Friday for an update, must present a government or request a two-week extension by Sunday.",
-      "date": "2026-12-06",
+      "h": "Possible swearing-in of Eisenkot government",
+      "s": "Hebrew media report Eisenkot aims to swear in a government as early as Monday, after his initial mandate ends Sunday; he could instead seek a 14-day extension from Herzog.",
+      "date": "2026-12-07",
       "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/liveblog_entry/amid-marathon-coalition-negotiations-eisenkot-meets-with-herzog-for-update/"
+      "u": "https://www.timesofisrael.com/eisenkot-im-trying-for-broad-coalition-will-set-up-emergency-government-if-needed/"
     }
   ]
 }

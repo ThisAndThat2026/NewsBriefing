@@ -1,0 +1,110 @@
+{
+  "stories": [
+    {
+      "h": "Judge pauses I-638 limits on transgender girls in sports",
+      "s": "A King County judge temporarily blocked the voter-approved law the day it took effect, while the constitutional challenge continues. Alliance Defending Freedom, backing the measure, vowed a fast appeal.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/i-638-supporters-vow-appeal-after-judge-pauses-transgender-sports-law-enforcement-lawsuit-temporary-lets-go-washington-aclu-american-civil-liberties-union-king-county",
+      "t": "2026-12-03",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Fog and slick spots this morning, storms next week",
+      "s": "Patchy freezing fog may make roads slick Friday morning, then the weekend stays mostly dry. A wetter, windier pattern starts Tuesday, with a foot or more of snow possible in the Cascades.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/quiet-weekend-ahead-before-weather-turns-wet-windy-with-mountain-snow/MPDXQPL265F4TG5PAWM4SAO2QY/",
+      "t": "2026-12-04",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Washington certifies 2026 election results",
+      "s": "Gov. Bob Ferguson signed certification of the midterm results, including three statewide initiatives and all 10 congressional races. About 63% of the 5.17 million eligible voters cast ballots.",
+      "src": "MyNorthwest (KIRO Newsradio)",
+      "u": "https://mynorthwest.com/mynorthwest-politics/washington-election/4307739",
+      "t": "2026-12-03",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Audit: $42M data center tax break built nothing new",
+      "s": "A legislative audit found the Puget Sound urban data center exemption only paid for equipment upgrades at existing sites, not new construction, and recommended letting it expire in 2028.",
+      "src": "KUOW",
+      "u": "https://www.kuow.org/topics/business/2026-12-03/42-million-tax-break-attracts-zero-data-centers-to-puget-sound-audit-finds",
+      "t": "2026-12-03",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Father, daughter seized at Sea-Tac sue over ICE detention",
+      "s": "Agents arrested the Mountlake Terrace pair on an airport jet bridge before Thanksgiving. Both filed habeas petitions in federal court, and Port of Seattle officials want an independent investigation.",
+      "src": "KUOW",
+      "u": "https://www.kuow.org/immigration/2026-12-03/father-and-daughter-arrested-at-sea-tac-airport-sue-government-for-unlawful-ice-detention",
+      "t": "2026-12-03",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "talking": [
+    {
+      "h": "Seattle students walk out over I-638",
+      "s": "Hundreds of Seattle Public Schools students left class Thursday to rally at City Hall Park against the girls' sports law, while supporters of the measure held a press conference nearby.",
+      "src": "KUOW",
+      "u": "https://www.kuow.org/law/2026-12-03/seattle-public-schools-students-walk-out-in-protest-of-i-638",
+      "t": "2026-12-03",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Spokane police chief a finalist for Seattle job",
+      "s": "Kevin Hall, Spokane's chief for just over two years, is the only outside candidate among three finalists to lead Seattle police. A decision is expected in January.",
+      "src": "The Spokesman-Review",
+      "u": "https://www.spokesman.com/stories/2026/dec/03/spokane-police-chief-named-finalist-to-lead-seattl/",
+      "t": "2026-12-03",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Reykdal backs school funding suit, eyes governor's race",
+      "s": "State schools chief Chris Reykdal said he wholeheartedly supports the districts' lawsuit against the state he works for, and did not rule out challenging Gov. Bob Ferguson.",
+      "src": "KUOW",
+      "u": "https://www.kuow.org/education/2026-12-03/washingtons-state-superintendent-praises-latest-school-funding-lawsuit",
+      "t": "2026-12-03",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Kraken hold off Stars 4-3",
+      "s": "Seattle scored four goals in the first 25 minutes at Climate Pledge Arena, but goalie Nikke Kokko left late with an apparent injury in his season debut.",
+      "src": "KOMO",
+      "u": "https://komonews.com/sports/seattle-kraken/kraken-score-4-goals-early-and-hold-off-stars-4-3-national-hockey-league-nhl-climate-pledge-arena-joey-daccord-jagger-firkus-casey-desmith-nikke-kokko",
+      "t": "2026-12-03",
+      "impact": 1,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Seahawks host Cowboys on Monday Night Football",
+      "s": "Kickoff at Lumen Field is 5:15 p.m. on ESPN, with Sam Darnold starting at quarterback.",
+      "date": "2026-12-07",
+      "src": "Seahawks.com",
+      "u": "https://www.seahawks.com/game-day/2026/reg-week13/seahawks-vs-cowboys/how-to-watch"
+    },
+    {
+      "h": "Stormy stretch expected to begin",
+      "s": "A series of systems could bring heavy rain, gusty lowland winds and at least a foot of Cascade and Olympic snow Tuesday through Thursday; flood risk depends on snow levels.",
+      "date": "2026-12-08",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/quiet-weekend-ahead-before-weather-turns-wet-windy-with-mountain-snow/MPDXQPL265F4TG5PAWM4SAO2QY/"
+    },
+    {
+      "h": "Spokane council weighs winter eviction pause",
+      "s": "A vote is expected on a proposal barring removal of tenants evicted for nonpayment from Nov. 1 to March 1, provided they keep paying upcoming rent.",
+      "date": "2026-12-09",
+      "src": "The Spokesman-Review",
+      "u": "https://www.spokesman.com/stories/2026/dec/03/spokane-council-eyes-limited-eviction-moratorium-f/"
+    }
+  ]
+}

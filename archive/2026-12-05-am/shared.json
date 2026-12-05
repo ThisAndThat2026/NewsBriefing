@@ -1,0 +1,191 @@
+{
+  "us": [
+    {
+      "h": "Economy unexpectedly loses 6,000 jobs in November",
+      "s": "Payrolls fell by 6,000 against economists' forecast of about 90,000 gains, and September and October were revised down by a combined 78,000. The unemployment rate dipped to 4%.",
+      "src": "Fox Business",
+      "u": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026",
+      "t": "2026-12-04",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Iran war limits snarl talks to avert Dec. 11 shutdown",
+      "s": "Negotiators are weighing curbs on offensive action against Iran, which Democrats want, alongside extra Pentagon money Republicans seek. Thune says bill text must be ready by the weekend; it would be Trump's fourth shutdown of this term.",
+      "src": "Yahoo News",
+      "u": "https://www.yahoo.com/news/politics/article/with-a-government-shutdown-deadline-looming-congress-struggles-to-settle-a-dispute-over-iran-war-funding-222528763.html",
+      "t": "2026-12-03",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Trump signs sweeping energy permitting overhaul into law",
+      "s": "The bipartisan law speeds environmental reviews for fossil-fuel and renewable projects, limits court challenges, makes data centers pay for new power capacity, and bars future presidents from revoking permits already issued.",
+      "src": "CBS News",
+      "u": "https://www.cbsnews.com/news/trump-signs-bipartisan-permitting-reform-bill-energy-projects-baaja/",
+      "t": "2026-12-03",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Tornado threat for Texas, Oklahoma, Arkansas on Saturday",
+      "s": "Severe storms with possible strong tornadoes, hail and flooding are expected Saturday from Dallas-Fort Worth to Little Rock and Shreveport, shifting to the Southeast Sunday. Heavy mountain snow hits Utah and Colorado.",
+      "src": "The Weather Channel",
+      "u": "https://weather.com/2026/12/04/storms/severe/severe-weather-forecast-south-texas-tornadoes",
+      "t": "2026-12-04",
+      "impact": 4,
+      "act": true
+    }
+  ],
+  "world": [
+    {
+      "h": "Five killed in incident at Russian nuclear weapons research center",
+      "s": "Russia's VNIIEF institute in Sarov, part of Rosatom, said five staff died in an incident it didn't detail. It says there is no threat to people or the environment; radiation readings are reported normal.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre",
+      "t": "2026-12-04",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Iran claims three more tankers hit mines in Hormuz",
+      "s": "Iran's Revolutionary Guard navy said three tankers struck mines trying to transit the strait, while two others turned back. The claim couldn't be independently verified. Some oil still moves under U.S. naval escort or by pipeline.",
+      "src": "KPRC Click2Houston (AP)",
+      "u": "https://www.click2houston.com/news/world/2026/12/04/iran-says-3-tankers-struck-mines-in-strait-of-hormuz-and-other-mideast-news/",
+      "t": "2026-12-04",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Russia strikes Ukraine's power grid again, cutting electricity",
+      "s": "A large overnight Russian attack damaged energy facilities in the Kyiv, Kharkiv and Dnipropetrovsk regions, leaving customers in four regions without power and forcing emergency blackouts in Dnipro and Kharkiv.",
+      "src": "Ukrinform",
+      "u": "https://www.ukrinform.net/rubric-economy/4191655-significant-outages-reported-in-four-regions-following-russian-attacks-ukrenergo.html",
+      "t": "2026-12-04",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Rubio privately tells NATO Russia isn't serious about peace",
+      "s": "Sources say the secretary of state told allies in Brussels that Moscow isn't committed to a deal, which conflicts with the White House's public line. Envoys Kushner and Witkoff met European security advisers Thursday.",
+      "src": "Yahoo News (Reuters)",
+      "u": "https://www.yahoo.com/news/articles/rubio-says-russia-not-serious-214548670.html",
+      "t": "2026-12-03",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Eisenkot nears forming government to replace Netanyahu",
+      "s": "Gadi Eisenkot's allies say they've agreed on principles for a new Israeli government as he courts ultra-Orthodox lawmakers. His mandate expires Sunday unless he requests a two-week extension.",
+      "src": "Arab News (AFP)",
+      "u": "https://www.arabnews.com/middle-east/eisenkot-vows-to-restore-israels-image-as-he-finalizes-government-3015201",
+      "t": "2026-12-04",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "U.S. general: 500 international troops could enter Gaza soon",
+      "s": "The commander of the Gaza stabilization force said about 500 troops could deploy within 60 days after deals with Morocco, Kosovo and Albania, but offered few details on how they'd operate alongside Israel's military.",
+      "src": "PBS NewsHour (AP)",
+      "u": "https://www.pbs.org/newshour/world/u-s-general-says-500-troops-could-deploy-to-gaza-within-60-days-and-other-middle-east-news",
+      "t": "2026-12-03",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "tech": [
+    {
+      "h": "Senators grill Nvidia's Huang; he admits chips are smuggled",
+      "s": "At a combative Senate Banking hearing, Huang said computers with Nvidia chips are being smuggled to China and that he should have been more careful about Alice Huang. The panel voted to subpoena Commerce Secretary Lutnick.",
+      "src": "CBS News",
+      "u": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
+      "t": "2026-12-03",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Report of stalled OpenAI revenue sinks AI stocks",
+      "s": "The Wall Street Journal reported that OpenAI's annualized revenue has been flat near $50 billion, about 20% under its internal target, after a lukewarm reception for GPT-6.2. Nasdaq futures, Nvidia and Asian chip stocks fell.",
+      "src": "TNW",
+      "u": "https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall",
+      "t": "2026-12-04",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "DoorDash says AI-assisted hackers took customer data",
+      "s": "Attackers using automated AI tools accessed names, emails, phone numbers and delivery addresses between Oct. 22 and Nov. 25. Payment cards and passwords weren't exposed. DoorDash advises users to watch for phishing.",
+      "src": "SecurityWeek",
+      "u": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+      "t": "2026-12-04",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Bill Gates urges Congress to make AI its top priority",
+      "s": "In a letter to current and incoming lawmakers, Gates warned AI will soon outperform people at most tasks. He laid out a 100-day plan covering job-loss preparation, pre-release safety testing and protections for minors.",
+      "src": "Yahoo Finance",
+      "u": "https://finance.yahoo.com/technology/article/bill-gates-warns-congress-ai-will-soon-beat-people-at-most-tasks-and-erase-many-jobs-for-good-080200172.html",
+      "t": "2026-12-04",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "talking": [
+    {
+      "h": "Bitcoin plunges to two-year low on encryption fears",
+      "s": "Bitcoin fell almost 14% Thursday to near $51,000 after the NSA and big tech firms urged a fast move to quantum-resistant encryption. Industry figures insist major crypto networks face no immediate threat.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings",
+      "t": "2026-12-03",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "TMZ gets new alleged ransom note in Nancy Guthrie case",
+      "s": "TMZ's Harvey Levin said someone claiming major information about the missing mother of Savannah Guthrie sent a new note. He withheld its contents and said tips would go to the FBI. She vanished from Tucson in January.",
+      "src": "Yahoo News",
+      "u": "https://www.yahoo.com/news/us/live/nancy-guthrie-case-latest-updates-tmz-receives-new-alleged-ransom-note-claiming-significant-information-211344797.html",
+      "t": "2026-12-03",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Fort Hood shooter's firing-squad execution scheduled",
+      "s": "The Army has set Nidal Hasan's execution for 1 p.m. CT Saturday at Fort Hood, the first military execution since 1961. The Supreme Court has yet to act on his emergency appeal.",
+      "date": "2026-12-05",
+      "src": "Yahoo News (Kansas City Star)",
+      "u": "https://www.yahoo.com/news/us/articles/fort-hood-shooter-nidal-hasan-203218110.html"
+    },
+    {
+      "h": "Eisenkot's deadline to form Israeli government",
+      "s": "Eisenkot's mandate to assemble a coalition runs out Sunday, though he can ask for a 14-day extension.",
+      "date": "2026-12-06",
+      "src": "Arab News (AFP)",
+      "u": "https://www.arabnews.com/middle-east/eisenkot-vows-to-restore-israels-image-as-he-finalizes-government-3015201"
+    },
+    {
+      "h": "Supreme Court hears Arizona voter citizenship-proof case",
+      "s": "In RNC v. Mi Familia Vota, the justices consider whether Arizona can demand documentary proof of citizenship to register and purge suspected noncitizens close to federal elections.",
+      "date": "2026-12-08",
+      "src": "Brennan Center for Justice",
+      "u": "https://www.brennancenter.org/our-work/research-reports/republican-national-committee-v-mi-familia-vota"
+    },
+    {
+      "h": "Fed rate decision",
+      "s": "The Fed's two-day meeting ends Wednesday. Markets expect a quarter-point hike, its second in four months, as inflation runs near 3.8%.",
+      "date": "2026-12-09",
+      "src": "ABC7 Los Angeles",
+      "u": "https://abc7.com/story/jobs-report-provide-snapshot-hiring-fed-weighs-interest-rate-hike/20113244/"
+    },
+    {
+      "h": "Government funding runs out",
+      "s": "Federal funding expires at the end of Dec. 11. A shutdown starts then unless Congress passes a stopgap bill.",
+      "date": "2026-12-11",
+      "src": "Yahoo News",
+      "u": "https://www.yahoo.com/news/politics/article/with-a-government-shutdown-deadline-looming-congress-struggles-to-settle-a-dispute-over-iran-war-funding-222528763.html"
+    }
+  ]
+}

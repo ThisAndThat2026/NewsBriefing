@@ -1,0 +1,12 @@
+{
+  "stories": [
+    {"h": "Everett adopts 2027 budget with new public safety tax", "s": "Everett's council unanimously passed a $765.6 million 2027 budget and, 6-1, a 0.1% public safety sales tax starting April 1, expected to raise $3.6 million next year.", "src": "Lynnwood Times", "u": "https://lynnwoodtimes.com/2026/12/03/everett-budget/", "t": "2026-12-03", "impact": 3, "act": false},
+    {"h": "Somers lets county budget pass without signature", "s": "Snohomish County Executive Dave Somers neither signed nor vetoed the council's $3.3 billion 2027-29 budget, calling it unsustainable and too reliant on reserves; it takes effect as adopted.", "src": "Everett Post", "u": "https://www.everettpost.com/local-news/sno-co-executive-refuses-to-sign-or-veto-2027-29-county-budget-in-symbolic-opposition/", "t": "2026-12-03", "impact": 3, "act": false},
+    {"h": "Everett eyes annexing Eastmont, Mariner areas", "s": "Everett is exploring annexing about 4,500 acres with roughly 48,000 residents southeast of the city and near Mariner, which could push its population past 130,000 by mid-2027.", "src": "Snohomish County Tribune", "u": "https://www.snoho.com/news/2026/dec/03/everett-looks-to-annex-eastward-meeting-is-dec-8/", "t": "2026-12-03", "impact": 3, "act": false},
+    {"h": "Man arrested after damaging downtown Everett library", "s": "Police say a man told not to sleep in the main library threw furniture and equipment, broke a front-door window and hit a staffer with a backpack. The library stayed open with temporary plexiglass.", "src": "My Everett News", "u": "https://myeverettnews.com/2026/12/03/out-of-control-man-damages-downtown-everett-library/", "t": "2026-12-03", "impact": 2, "act": false}
+  ],
+  "coming": [
+    {"h": "Cirque Musica Holiday Wonderland at Angel of the Winds", "s": "The touring holiday circus-and-orchestra show plays Everett's Angel of the Winds Arena Friday night; tickets via Ticketmaster.", "date": "2026-12-04", "src": "My Everett News", "u": "https://myeverettnews.com/2026/12/02/cirque-musica-holiday-wonderland-in-everett-friday/"},
+    {"h": "Everett annexation info webinar", "s": "City officials host an online public meeting Tuesday at 9 a.m. on the proposed Eastmont and Mariner annexations; RSVP through the city's economic development office.", "date": "2026-12-08", "src": "Snohomish County Tribune", "u": "https://www.snoho.com/news/2026/dec/03/everett-looks-to-annex-eastward-meeting-is-dec-8/"}
+  ]
+}

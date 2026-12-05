@@ -1,110 +1,101 @@
 {
   "stories": [
     {
-      "h": "Judge pauses I-638 limits on transgender girls in sports",
-      "s": "A King County judge temporarily blocked the voter-approved law the day it took effect, while the constitutional challenge continues. Alliance Defending Freedom, backing the measure, vowed a fast appeal.",
+      "h": "State, ADF seek Supreme Court review of I-638 pause",
+      "s": "A day after a King County judge blocked the voter-approved trans girls' sports ban statewide, outside counsel for the state and Alliance Defending Freedom asked Washington's Supreme Court to review the injunction. Timing is uncertain.",
       "src": "KOMO",
-      "u": "https://komonews.com/news/local/i-638-supporters-vow-appeal-after-judge-pauses-transgender-sports-law-enforcement-lawsuit-temporary-lets-go-washington-aclu-american-civil-liberties-union-king-county",
-      "t": "2026-12-03",
-      "impact": 4,
+      "u": "https://komonews.com/news/local/washington-attorney-general-seeks-state-supreme-court-review-of-i-638-ruling-transgender-girls-sports-preliminary-injunction",
+      "t": "2026-12-04",
+      "impact": 3,
       "act": false
     },
     {
-      "h": "Fog and slick spots this morning, storms next week",
-      "s": "Patchy freezing fog may make roads slick Friday morning, then the weekend stays mostly dry. A wetter, windier pattern starts Tuesday, with a foot or more of snow possible in the Cascades.",
-      "src": "KIRO 7",
-      "u": "https://www.kiro7.com/news/local/quiet-weekend-ahead-before-weather-turns-wet-windy-with-mountain-snow/MPDXQPL265F4TG5PAWM4SAO2QY/",
+      "h": "WA certifies midterm; Democrats win House supermajority",
+      "s": "Ferguson and Hobbs signed off on the election: about 3.2 million voted (near 63%), drop-box use hit a record 79%, and Democrats gained 10 House seats for a 69-of-98 supermajority.",
+      "src": "Spokesman-Review (Washington State Standard)",
+      "u": "https://www.spokesman.com/stories/2026/dec/04/curtain-comes-down-on-washingtons-historic-midterm/",
+      "t": "2026-12-04",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Weekend closures: I-5 express lanes, westbound SR 520",
+      "s": "WSDOT shut the I-5 express lanes and westbound SR 520 between Montlake and I-5 from Friday 11 p.m. until 5 a.m. Monday for repairs; expect detours and heavier Seattle traffic.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/weekend-roadwork-slow-traffic-through-seattle-interstate-i5-state-route-520-washington-state-department-of-transportation-wsdot-aurora-tunnel-montlake-lake-washington-travel",
       "t": "2026-12-04",
       "impact": 3,
       "act": true
     },
     {
-      "h": "Washington certifies 2026 election results",
-      "s": "Gov. Bob Ferguson signed certification of the midterm results, including three statewide initiatives and all 10 congressional races. About 63% of the 5.17 million eligible voters cast ballots.",
-      "src": "MyNorthwest (KIRO Newsradio)",
-      "u": "https://mynorthwest.com/mynorthwest-politics/washington-election/4307739",
-      "t": "2026-12-03",
+      "h": "Detained immigrants sue over warrantless ICE arrests in WA",
+      "s": "Four detainees, joined by United Farm Workers and backed by the ACLU of Washington, filed suit in Seattle federal court seeking class status and claiming agents routinely arrest people without warrants or required justification.",
+      "src": "Spokesman-Review",
+      "u": "https://www.spokesman.com/stories/2026/dec/04/wa-immigrant-detainees-sue-trump-administration-ov/",
+      "t": "2026-12-04",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Audit: $42M data center tax break built nothing new",
-      "s": "A legislative audit found the Puget Sound urban data center exemption only paid for equipment upgrades at existing sites, not new construction, and recommended letting it expire in 2028.",
-      "src": "KUOW",
-      "u": "https://www.kuow.org/topics/business/2026-12-03/42-million-tax-break-attracts-zero-data-centers-to-puget-sound-audit-finds",
-      "t": "2026-12-03",
-      "impact": 3,
+      "h": "Boeing 737 ramp-up slowed by Wichita fuselage problems",
+      "s": "Quality fixes at the Kansas fuselage plant are lagging, delaying Boeing's 737 rate goals; Renton wing production is also a bottleneck as a new Everett line comes online.",
+      "src": "Spokesman-Review (Bloomberg)",
+      "u": "https://www.spokesman.com/stories/2026/dec/04/boeings-path-to-profit-threatened-by-737-factory-d/",
+      "t": "2026-12-04",
+      "impact": 2,
       "act": false
     },
     {
-      "h": "Father, daughter seized at Sea-Tac sue over ICE detention",
-      "s": "Agents arrested the Mountlake Terrace pair on an airport jet bridge before Thanksgiving. Both filed habeas petitions in federal court, and Port of Seattle officials want an independent investigation.",
-      "src": "KUOW",
-      "u": "https://www.kuow.org/immigration/2026-12-03/father-and-daughter-arrested-at-sea-tac-airport-sue-government-for-unlawful-ice-detention",
-      "t": "2026-12-03",
-      "impact": 3,
+      "h": "Ecology warns drought is now Washington's normal",
+      "s": "State drought lead told lawmakers WA has declared drought in seven of ten years; low reservoirs make a Yakima Basin drought likely, and El Niño could bring a warm winter.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/pacific-northwest-weather/snow-drought-2/4308216",
+      "t": "2026-12-04",
+      "impact": 2,
       "act": false
     }
   ],
   "talking": [
     {
-      "h": "Seattle students walk out over I-638",
-      "s": "Hundreds of Seattle Public Schools students left class Thursday to rally at City Hall Park against the girls' sports law, while supporters of the measure held a press conference nearby.",
-      "src": "KUOW",
-      "u": "https://www.kuow.org/law/2026-12-03/seattle-public-schools-students-walk-out-in-protest-of-i-638",
-      "t": "2026-12-03",
+      "h": "GOP chair Walsh blasts I-638 ruling as 'travesty'",
+      "s": "State Republican chair Jim Walsh attacked the injunction blocking the girls' sports initiative and proposed limiting governors' power to appoint judges to vacancies, via a bill or constitutional amendment.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/john-curley/wa-i-638-ruling-girls-sports/4308100",
+      "t": "2026-12-04",
       "impact": 2,
       "act": false
     },
     {
-      "h": "Spokane police chief a finalist for Seattle job",
-      "s": "Kevin Hall, Spokane's chief for just over two years, is the only outside candidate among three finalists to lead Seattle police. A decision is expected in January.",
-      "src": "The Spokesman-Review",
-      "u": "https://www.spokesman.com/stories/2026/dec/03/spokane-police-chief-named-finalist-to-lead-seattl/",
-      "t": "2026-12-03",
-      "impact": 2,
-      "act": false
-    },
-    {
-      "h": "Reykdal backs school funding suit, eyes governor's race",
-      "s": "State schools chief Chris Reykdal said he wholeheartedly supports the districts' lawsuit against the state he works for, and did not rule out challenging Gov. Bob Ferguson.",
-      "src": "KUOW",
-      "u": "https://www.kuow.org/education/2026-12-03/washingtons-state-superintendent-praises-latest-school-funding-lawsuit",
-      "t": "2026-12-03",
-      "impact": 2,
-      "act": false
-    },
-    {
-      "h": "Kraken hold off Stars 4-3",
-      "s": "Seattle scored four goals in the first 25 minutes at Climate Pledge Arena, but goalie Nikke Kokko left late with an apparent injury in his season debut.",
-      "src": "KOMO",
-      "u": "https://komonews.com/sports/seattle-kraken/kraken-score-4-goals-early-and-hold-off-stars-4-3-national-hockey-league-nhl-climate-pledge-arena-joey-daccord-jagger-firkus-casey-desmith-nikke-kokko",
-      "t": "2026-12-03",
+      "h": "Seahawks backup QB Drew Lock out for season",
+      "s": "Lock, undefeated as a fill-in starter this year, will have season-ending surgery, leaving Seattle thinner at quarterback ahead of Monday night's home game against Dallas.",
+      "src": "Yahoo Sports (Seahawks Wire)",
+      "u": "https://sports.yahoo.com/nfl/articles/seahawks-qb-drew-lock-undergo-200414770.html",
+      "t": "2026-12-04",
       "impact": 1,
       "act": false
     }
   ],
   "coming": [
     {
-      "h": "Seahawks host Cowboys on Monday Night Football",
-      "s": "Kickoff at Lumen Field is 5:15 p.m. on ESPN, with Sam Darnold starting at quarterback.",
+      "h": "Pierce County certifies 25th District House recount",
+      "s": "After a hand recount, Democrat Jenn Marie Strickling leads Rep. Cyndy Jacobsen by 79 votes; certification would flip the Tacoma-area seat to Democrats for the first time since 2012.",
       "date": "2026-12-07",
-      "src": "Seahawks.com",
+      "src": "KOMO",
+      "u": "https://komonews.com/newsletter-daily/recount-underway-in-tacoma-in-tight-race-for-state-house-of-representatives-seat"
+    },
+    {
+      "h": "Seahawks host Cowboys on Monday Night Football",
+      "s": "Seattle (6-5) plays Dallas (5-7) at Lumen Field, 5:15 p.m. PT on ESPN.",
+      "date": "2026-12-07",
+      "src": "Seattle Seahawks",
       "u": "https://www.seahawks.com/game-day/2026/reg-week13/seahawks-vs-cowboys/how-to-watch"
     },
     {
-      "h": "Stormy stretch expected to begin",
-      "s": "A series of systems could bring heavy rain, gusty lowland winds and at least a foot of Cascade and Olympic snow Tuesday through Thursday; flood risk depends on snow levels.",
-      "date": "2026-12-08",
-      "src": "KIRO 7",
-      "u": "https://www.kiro7.com/news/local/quiet-weekend-ahead-before-weather-turns-wet-windy-with-mountain-snow/MPDXQPL265F4TG5PAWM4SAO2QY/"
-    },
-    {
-      "h": "Spokane council weighs winter eviction pause",
-      "s": "A vote is expected on a proposal barring removal of tenants evicted for nonpayment from Nov. 1 to March 1, provided they keep paying upcoming rent.",
-      "date": "2026-12-09",
-      "src": "The Spokesman-Review",
-      "u": "https://www.spokesman.com/stories/2026/dec/03/spokane-council-eyes-limited-eviction-moratorium-f/"
+      "h": "Amazon layoffs of ~95 WA workers begin",
+      "s": "Amazon's WARN notice puts the first separations at Seattle, Bellevue, Redmond, Pasco and Sumner sites on Dec. 7, continuing through Jan. 25.",
+      "date": "2026-12-07",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/amazon-tech-seattle-employment-to-cut-95-jobs-across-multiple-washington-locations-redmond-bellevue-pasco-in-december-and-january"
     }
   ]
 }

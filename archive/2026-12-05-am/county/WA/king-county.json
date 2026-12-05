@@ -1,0 +1,58 @@
+{
+  "stories": [
+    {
+      "h": "I-5 express lanes, westbound SR 520 shut this weekend",
+      "s": "WSDOT is closing Seattle's I-5 express lanes and westbound SR 520 from Montlake to I-5 from 11 p.m. Friday to 5 a.m. Monday for repairs; the SR 99 tunnel also closes overnight Friday.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/weekend-roadwork-slow-traffic-through-seattle-interstate-i5-state-route-520-washington-state-department-of-transportation-wsdot-aurora-tunnel-montlake-lake-washington-travel",
+      "t": "2026-12-04",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Seattle police chief search down to three finalists",
+      "s": "Mayor Katie Wilson named SPD East Precinct Capt. James Britt, former SPD assistant chief Eric Greening and Spokane Chief Kevin Hall as finalists. She plans interviews in coming weeks and a pick this month.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/search-for-new-seattle-police-chief-narrowed-to-3-candidates-who-are-they-law-enforcement-seattle-mayor-katie-wilson-crime",
+      "t": "2026-12-03",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "King County widens protections for immigrant residents",
+      "s": "County-funded service providers can no longer aid civil immigration enforcement and must protect client data. The county is also funding legal, housing and food aid plus $300,000 to help immigrants keep health coverage.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/king-county-expands-protections-for-immigrants-housing-health-care-ice-activity-refugees-trump-federal-funds-court-access-worker-employer-safety-language-emergency-legal-aid-food",
+      "t": "2026-12-03",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Wet, windy pattern and heavy pass snow likely next week",
+      "s": "After a mostly dry, foggy weekend with light showers Sunday, forecasters expect a stormier stretch starting about Tuesday, with heavy rain, gusty lowland wind and a foot or more of Cascade snow.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/quiet-weekend-ahead-before-weather-turns-wet-windy-with-mountain-snow/MPDXQPL265F4TG5PAWM4SAO2QY/",
+      "t": "2026-12-04",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Bellevue holiday shoplifting sting tallies 63 arrests",
+      "s": "Bellevue police say their six-week 'Stop the Lift' operation made 63 arrests in its first two weeks, up 40% from last year, though overall shoplifting is slowly declining.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/crime-blotter/bellevue-shoplifting-arrests/4307764",
+      "t": "2026-12-03",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "I-5 express lanes, westbound SR 520 close all weekend",
+      "s": "From 11 p.m. Friday to 5 a.m. Monday, Seattle's I-5 express lanes and westbound SR 520 between Montlake and I-5 are closed; the SR 99 tunnel also closes 10 p.m. Friday to 6 a.m. Saturday.",
+      "date": "2026-12-04",
+      "src": "WSDOT",
+      "u": "https://wsdot.wa.gov/about/news/2026/i-5-express-lanes-and-westbound-sr-520-closed-seattle-weekend-dec-4-7"
+    }
+  ]
+}
