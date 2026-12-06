@@ -1,45 +1,45 @@
 {
-  "stories": [
-    {
-      "h": "Eisenkot to tell Herzog he has formed a government",
-      "s": "With his mandate ending Sunday, Eisenkot is expected to declare success without an extension or a UTJ decision. His minority coalition would need Ra'am and the Joint List to back it or abstain; swearing-in would be due by Wednesday.",
-      "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/eisenkot-set-to-declare-sunday-he-can-form-government-despite-missing-pieces/",
-      "t": "2026-12-06",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "Israeli strike in Gaza City kills senior Hamas commander",
-      "s": "An overnight airstrike on a Gaza City apartment killed six people, including two children, Palestinian sources say. The IDF and Shin Bet say the target was senior Qassam commander Nafiz Sobaih, accusing Hamas of obstructing ceasefire disarmament terms.",
-      "src": "Xinhua",
-      "u": "https://english.news.cn/20261206/7fa865da290e4daebb4fbd1c6ba824b4/c.html",
-      "t": "2026-12-06",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "IDF steps up crackdown on settler violence in West Bank",
-      "s": "Central Command gained wider powers to bar suspects from the West Bank, seized equipment worth up to NIS 250,000 in a day, and cleared eight Shiloh Valley outposts. A new Border Police unit is taking over the mission.",
-      "src": "Jerusalem Post",
-      "u": "https://www.jpost.com/israel-news/defense-news/article-917177",
-      "t": "2026-12-05",
-      "impact": 3,
-      "act": false
-    }
-  ],
-  "coming": [
-    {
-      "h": "Deadline to swear in Eisenkot government",
-      "s": "Once Eisenkot tells Herzog he has a government, he has until Wednesday to win a Knesset confidence vote and swear it in.",
-      "date": "2026-12-09",
-      "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/eisenkot-set-to-declare-sunday-he-can-form-government-despite-missing-pieces/"
-    },
-    {
-      "h": "Hanukkah ends",
-      "s": "The eighth and final day of Hanukkah; the last candle is lit the evening before.",
-      "date": "2026-12-12"
-    }
-  ]
+ "stories": [
+  {
+   "h": "Eisenkot says he has formed government to oust Netanyahu",
+   "s": "Eisenkot told President Herzog late Sunday he has assembled an emergency government, though he gave no details. His bloc is short of a 61-seat majority without UTJ's seven seats, and he has a week to win a Knesset confidence vote.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel",
+   "t": "2026-12-06",
+   "impact": 5,
+   "act": false
+  },
+  {
+   "h": "Israeli strike in Gaza City kills senior Hamas commander",
+   "s": "An overnight airstrike on a Gaza City apartment killed six people, including two children, Palestinian sources say. The IDF and Shin Bet say the target was senior Qassam commander Nafiz Sobaih, accusing Hamas of obstructing ceasefire disarmament terms.",
+   "src": "Xinhua",
+   "u": "https://english.news.cn/20261206/7fa865da290e4daebb4fbd1c6ba824b4/c.html",
+   "t": "2026-12-06",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "IDF steps up crackdown on settler violence in West Bank",
+   "s": "Central Command gained wider powers to bar suspects from the West Bank, seized equipment worth up to NIS 250,000 in a day, and cleared eight Shiloh Valley outposts. A new Border Police unit is taking over the mission.",
+   "src": "Jerusalem Post",
+   "u": "https://www.jpost.com/israel-news/defense-news/article-917177",
+   "t": "2026-12-05",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Deadline to swear in Eisenkot government",
+   "s": "Once Eisenkot tells Herzog he has a government, he has until Wednesday to win a Knesset confidence vote and swear it in.",
+   "date": "2026-12-09",
+   "src": "Times of Israel",
+   "u": "https://www.timesofisrael.com/eisenkot-set-to-declare-sunday-he-can-form-government-despite-missing-pieces/"
+  },
+  {
+   "h": "Hanukkah ends",
+   "s": "The eighth and final day of Hanukkah; the last candle is lit the evening before.",
+   "date": "2026-12-12"
+  }
+ ]
 }
