@@ -1,6 +1,15 @@
 {
   "stories": [
     {
+      "h": "Southbound SR 509 shut for miles after early shooting",
+      "s": "A roughly two-mile stretch of southbound SR 509 between South Cloverdale Street and South 128th Street was closed Sunday morning after a 4 a.m. shooting sent three women to the hospital, one critically. No reopening time given; use alternate routes.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/southbound-sr-99-sr-509-closed-seattle-due-ongoing-incident/GBGHIYX4XNDRHFMHG2BEGZPHWQ/",
+      "t": "2026-12-06",
+      "impact": 3,
+      "act": true
+    },
+    {
       "h": "Class action targets ICE warrantless arrests, including Sea-Tac case",
       "s": "ACLU of Washington and immigrant-rights lawyers sued DHS on behalf of a class including King and Yakima county residents, arguing arrests made without warrants are unconstitutional; a woman detained at Sea-Tac is a named plaintiff.",
       "src": "KUOW",
