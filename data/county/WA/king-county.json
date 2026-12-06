@@ -1,13 +1,13 @@
 {
   "stories": [
     {
-      "h": "Southbound SR 509 shut for miles after early shooting",
-      "s": "A roughly two-mile stretch of southbound SR 509 between South Cloverdale Street and South 128th Street was closed Sunday morning after a 4 a.m. shooting sent three women to the hospital, one critically. No reopening time given; use alternate routes.",
-      "src": "KIRO 7",
-      "u": "https://www.kiro7.com/news/local/southbound-sr-99-sr-509-closed-seattle-due-ongoing-incident/GBGHIYX4XNDRHFMHG2BEGZPHWQ/",
+      "h": "SR 509 drive-by shooting kills one; lanes reopened",
+      "s": "A woman died and two others were hurt when someone in a purple Dodge Challenger fired into their car on southbound SR 509 in south Seattle early Sunday. The highway has reopened; State Patrol is seeking witnesses.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/south-seattle-shooting-kills-1",
       "t": "2026-12-06",
       "impact": 3,
-      "act": true
+      "act": false
     },
     {
       "h": "Class action targets ICE warrantless arrests, including Sea-Tac case",
