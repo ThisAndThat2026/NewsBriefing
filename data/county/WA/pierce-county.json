@@ -1,49 +1,56 @@
 {
   "stories": [
     {
-      "h": "Tacoma sues to pause voter-approved tenant measure",
-      "s": "The city asked Pierce County Superior Court to halt the Safe Homes for All initiative and rule whether it conflicts with the charter and state law; existing renter protections stay in force.",
-      "src": "City of Tacoma",
-      "u": "https://tacoma.gov/news/city-of-tacoma-seeks-legal-clarity-on-measure-no-1/",
+      "h": "Hand recount keeps Strickling ahead in 25th District",
+      "s": "After about 200 workers hand-counted roughly 58,000 ballots Friday, Democrat Jenn Marie Strickling leads Rep. Cyndy Jacobsen by 79 votes; certification Monday would flip the seat for the first time since 2012.",
+      "src": "KOMO",
+      "u": "https://komonews.com/newsletter-daily/recount-underway-in-tacoma-in-tight-race-for-state-house-of-representatives-seat",
+      "t": "2026-12-04",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Tacoma schools join lawsuit over state education funding",
+      "s": "Tacoma Public Schools, with Lake Washington and Yakima districts, sued in King County, arguing the state underfunds basic education and forces levy money to cover core costs.",
+      "src": "OPB (Washington State Standard)",
+      "u": "https://www.opb.org/article/2026/12/03/3-washington-school-districts-sue-state-failing-fund-public-education/",
       "t": "2026-12-03",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Not-guilty plea in Chinese Reconciliation Park killing",
-      "s": "A 20-year-old accused of fatally shooting a 26-year-old at the Tacoma park on Nov. 25 is held on $1.5 million bail; investigators doubt his self-defense account.",
-      "src": "FOX 13 Seattle",
-      "u": "https://www.fox13seattle.com/news/tacoma-mother-confronts-accused-killer",
+      "h": "Peninsula athletes can compete without sex-proof form",
+      "s": "With Initiative 638 blocked by a King County judge, Peninsula School District says girls who skipped the attestation form remain eligible under the old rules while the lawsuit continues.",
+      "src": "Gig Harbor Now",
+      "u": "https://www.gigharbornow.org/news/sports/initiative-638-transgender-sports-peninsula-school-district/",
       "t": "2026-12-04",
       "impact": 2,
       "act": false
     },
     {
-      "h": "Ex-Tacoma man admits 2022 power substation attacks",
-      "s": "Zachary Rosenthal pleaded guilty in federal court to attacks on substations in Washington, including Puyallup, and Oregon, meant to cut power for burglaries. Sentencing is set for April 2027.",
-      "src": "FOX 13 Seattle",
-      "u": "https://www.fox13seattle.com/news/tacoma-man-guilty-substation-attacks",
+      "h": "Bomb threat empties Henderson Bay High in Gig Harbor",
+      "s": "A caller claimed three devices were on campus Friday; police, deputies and bomb technicians found nothing, nobody was hurt, and students returned to class. Gig Harbor police are investigating.",
+      "src": "Gig Harbor Now",
+      "u": "https://www.gigharbornow.org/news/education/henderson-bay-high-school-evacuated-following-bomb-threat/",
       "t": "2026-12-04",
       "impact": 2,
-      "act": false
-    },
-    {
-      "h": "Escapee critically hurt fleeing deputy near Puyallup",
-      "s": "A man wanted for escaping community custody flipped his car on Riverside Drive East after speeding away from a Pierce County deputy early Thursday.",
-      "src": "KOMO",
-      "u": "https://komonews.com/news/local/escapee-in-critical-condition-after-crashing-car-during-pursuit-with-deputy-in-puyallup",
-      "t": "2026-12-03",
-      "impact": 1,
       "act": false
     }
   ],
   "coming": [
     {
+      "h": "25th District recount results to be certified",
+      "s": "Pierce County's canvassing board certifies the hand recount Monday morning, then sends results to the Secretary of State and governor.",
+      "date": "2026-12-07",
+      "src": "KOMO",
+      "u": "https://komonews.com/newsletter-daily/recount-underway-in-tacoma-in-tight-race-for-state-house-of-representatives-seat"
+    },
+    {
       "h": "Tacoma council votes on ballot-measure fiscal notes",
-      "s": "Council expected Tuesday to vote on requiring neutral fiscal impact statements for initiatives; tenant-measure backers plan a rally in opposition.",
+      "s": "Council takes up an ordinance having the city manager prepare fiscal impact statements for initiatives, amid the city's lawsuit to pause the voter-approved tenant measure; opponents plan a rally.",
       "date": "2026-12-08",
-      "src": "Yahoo News (The News Tribune)",
-      "u": "https://www.yahoo.com/news/politics/articles/tacoma-goes-court-pause-renters-213138485.html"
+      "src": "KNKX",
+      "u": "https://www.knkx.org/law/2026-12-04/city-of-tacoma-asks-judge-pause-tenant-rights-initiative-safe-homes-for-all"
     }
   ]
 }

@@ -1,0 +1,49 @@
+{
+  "stories": [
+    {
+      "h": "Tacoma sues to pause voter-approved tenant measure",
+      "s": "The city asked Pierce County Superior Court to halt the Safe Homes for All initiative and rule whether it conflicts with the charter and state law; existing renter protections stay in force.",
+      "src": "City of Tacoma",
+      "u": "https://tacoma.gov/news/city-of-tacoma-seeks-legal-clarity-on-measure-no-1/",
+      "t": "2026-12-03",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Not-guilty plea in Chinese Reconciliation Park killing",
+      "s": "A 20-year-old accused of fatally shooting a 26-year-old at the Tacoma park on Nov. 25 is held on $1.5 million bail; investigators doubt his self-defense account.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/tacoma-mother-confronts-accused-killer",
+      "t": "2026-12-04",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Ex-Tacoma man admits 2022 power substation attacks",
+      "s": "Zachary Rosenthal pleaded guilty in federal court to attacks on substations in Washington, including Puyallup, and Oregon, meant to cut power for burglaries. Sentencing is set for April 2027.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/tacoma-man-guilty-substation-attacks",
+      "t": "2026-12-04",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Escapee critically hurt fleeing deputy near Puyallup",
+      "s": "A man wanted for escaping community custody flipped his car on Riverside Drive East after speeding away from a Pierce County deputy early Thursday.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/escapee-in-critical-condition-after-crashing-car-during-pursuit-with-deputy-in-puyallup",
+      "t": "2026-12-03",
+      "impact": 1,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Tacoma council votes on ballot-measure fiscal notes",
+      "s": "Council expected Tuesday to vote on requiring neutral fiscal impact statements for initiatives; tenant-measure backers plan a rally in opposition.",
+      "date": "2026-12-08",
+      "src": "Yahoo News (The News Tribune)",
+      "u": "https://www.yahoo.com/news/politics/articles/tacoma-goes-court-pause-renters-213138485.html"
+    }
+  ]
+}

@@ -1,202 +1,202 @@
 {
   "us": [
     {
-      "h": "Severe storms, tornadoes threaten South tonight and Sunday",
-      "s": "An enhanced (level 3 of 5) risk covers north and northeast Texas, southeast Oklahoma, southwest Arkansas and northwest Louisiana from late afternoon into the night; Sunday the threat moves to Mississippi, Alabama, Tennessee and northwest Georgia, with flash flooding possible.",
-      "src": "WeatherBug",
-      "u": "https://www.weatherbug.com/news/December-Tornado-Threat-Targets-the-South-Could-El-Ni%C3%B1o-Bring-More-Storms-This-Winter",
-      "t": "2026-12-04",
+      "h": "Tornado threat shifts to Alabama, Tennessee Sunday",
+      "s": "Tornado warnings hit central Mississippi early Sunday. An enhanced (level 3 of 5) risk covers north Alabama and Tennessee, with strong tornadoes, 60-70 mph winds and flash flooding possible into the evening. All of Tennessee is under a flood watch.",
+      "src": "WBRC",
+      "u": "https://www.wbrc.com/2026/12/06/first-alert-weather-day-multiple-rounds-strong-severe-storms-sunday/",
+      "t": "2026-12-06",
       "impact": 4,
       "act": true
     },
     {
-      "h": "Fort Hood shooter's firing-squad execution still on for today",
-      "s": "The Supreme Court refused to intervene, and a Kansas court denied Nidal Hasan's request early Saturday; his lawyers appealed again. The 1 p.m. CST execution at Fort Hood would be the military's first by firing squad since World War II.",
-      "src": "KWTX",
-      "u": "https://www.kwtx.com/2026/12/05/army-firing-squad-set-execute-nidal-hasan-fatally-shooting-13-fort-hood/",
+      "h": "Schumer won't seek another Senate term in 2028",
+      "s": "The 76-year-old Senate Democratic leader's office confirmed he will retire when his term ends. He plans to lead his caucus until then, which opens a rare New York seat and a race to succeed him as leader.",
+      "src": "ABC7 New York",
+      "u": "https://abc7ny.com/post/sen-chuck-schumer-stand-reelection-2028-office-says/20124356/",
+      "t": "2026-12-06",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Iran war limits become key to averting shutdown",
+      "s": "Senate Democrats want a stopgap to bar offensive operations against Iran without congressional approval. Some Republicans are open to the idea. Thune hoped for a weekend deal, and Trump must sign off.",
+      "src": "KPRC Click2Houston (AP)",
+      "u": "https://www.click2houston.com/business/2026/12/05/democrats-see-new-leverage-to-restrict-trumps-war-in-iran-as-a-possible-government-shutdown-looms/",
+      "t": "2026-12-05",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Army executes Fort Hood shooter by firing squad",
+      "s": "Nidal Hasan, who killed 13 people in 2009, died Saturday at Fort Hood after the Supreme Court rejected a final appeal minutes earlier. It was the first U.S. military execution since 1961, and about 55 people watched.",
+      "src": "PBS NewsHour (AP)",
+      "u": "https://www.pbs.org/newshour/nation/army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood",
       "t": "2026-12-05",
       "impact": 3,
       "act": false
     },
     {
-      "h": "John Bolton gets six months for keeping classified material",
-      "s": "A federal judge in Maryland sentenced the former national security adviser, who pleaded guilty in June to one count, to six months plus supervised release and a $2.25 million fine. Prosecutors wanted five years; he reports Feb. 8, 2027.",
-      "src": "CBS News",
-      "u": "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/",
-      "t": "2026-12-04",
+      "h": "Judge voids policy that let refugees be detained",
+      "s": "A federal judge in Boston struck down a DHS rule that would have sent refugees seeking green cards back into custody after one year. He found it unlawful under the 1980 Refugee Act, protecting potentially tens of thousands of people.",
+      "src": "PBS NewsHour (AP)",
+      "u": "https://www.pbs.org/newshour/politics/judge-strikes-down-trump-administration-policy-that-allows-detention-of-refugees-in-country-legally",
+      "t": "2026-12-05",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Fast-growing 'Perijove' COVID variant behind rising infections",
-      "s": "The PJ.2.1 strain now makes up about one in five U.S. infections as cases climb in 46 states and D.C. Experts see no sign of more severe illness; symptoms match earlier strains, and vaccines still protect against serious disease.",
-      "src": "Yahoo Health",
-      "u": "https://health.yahoo.com/general/article/the-new-perijove-covid-variant-raises-some-familiar-questions-what-are-the-symptoms-and-how-concerned-should-you-be-193717874.html",
-      "t": "2026-12-04",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Trump names UN Ambassador Mike Waltz as press secretary",
-      "s": "Trump announced late Friday on Truth Social that Waltz, his former national security adviser and now UN envoy, will become White House press secretary starting in January.",
-      "src": "CBS News",
-      "u": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/",
-      "t": "2026-12-04",
+      "h": "ICE officer shoots Honduran man in San Antonio",
+      "s": "A 48-year-old man is critical but stable after an ICE officer shot him during a traffic stop. ICE says he fled and fought an officer, while a witness says he was shot in the back while running. ICE and police are investigating separately.",
+      "src": "PBS NewsHour (AP)",
+      "u": "https://www.pbs.org/newshour/nation/man-shot-by-ice-in-san-antonio-in-critical-but-stable-condition-hispanic-civil-rights-group-says",
+      "t": "2026-12-05",
       "impact": 2,
       "act": false
     }
   ],
   "world": [
     {
-      "h": "Iran says mines hit three tankers in Hormuz",
-      "s": "Iran's Revolutionary Guard navy claimed three tankers struck mines and caught fire, which could not be verified. U.S. Central Command said it destroyed an Iranian sea drone trying to lay mines, the second such strike this week.",
-      "src": "KSAT (AP)",
-      "u": "https://www.ksat.com/news/world/2026/12/04/iran-says-3-tankers-struck-mines-in-strait-of-hormuz-and-other-mideast-news/",
-      "t": "2026-12-04",
+      "h": "Iran's Guards claim five more tankers ablaze in Hormuz",
+      "s": "The IRGC says five crude tankers using routes Tehran bans exploded and burned in the eastern strait; the claim is unverified. Separately, UKMTO reported a ship hit by a projectile in the Gulf of Oman, crew safe.",
+      "src": "Gulf News (AFP)",
+      "u": "https://gulfnews.com/world/mena/irans-guards-say-five-tankers-catch-fire-in-hormuz-strait-1.500772686",
+      "t": "2026-12-06",
       "impact": 4,
       "act": false
     },
     {
-      "h": "US F-16 goes down near Hormuz; pilot rescued",
-      "s": "An American F-16 crashed off Oman near the Strait of Hormuz, and an uncrewed boat picked up the pilot, who is in good condition. U.S. officials are probing possible friendly fire but haven't ruled out an Iranian missile.",
-      "src": "CBS News",
-      "u": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
-      "t": "2026-12-05",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "Russian ballistic missiles kill 2, wound 17 in Kyiv",
-      "s": "An overnight barrage into Saturday partly destroyed six homes in Kyiv's Dniprovskyi district, hours after a drone hit the city center. Moscow said it targeted military-industrial and energy sites in several regions.",
-      "src": "News4JAX (AP)",
-      "u": "https://www.news4jax.com/news/world/2026/12/05/russia-pummels-kyiv-with-ballistic-missiles-killing-2-and-wounding-17/",
-      "t": "2026-12-05",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "At least 62 killed in Indonesia's Papua riots",
-      "s": "Police say unrest that erupted after an arson attack on a Papuan student dorm in Sulawesi has left at least 62 dead and 69 injured. More than 11,000 people were evacuated and about 1,900 extra police were sent in.",
+      "h": "Saudi coalition vows 'decisive' response as Houthis threaten Riyadh",
+      "s": "After Houthi missile and drone attacks on Saudi targets, the coalition told civilians to leave a Sanaa fuel depot; the Houthis threatened Aramco's headquarters and warned airlines off Saudi airspace. Iran says it is trying to mediate.",
       "src": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest",
-      "t": "2026-12-04",
+      "u": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
+      "t": "2026-12-05",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Russian strikes kill 13, injure 62 across Ukraine",
+      "s": "Ukrainian officials reported deaths in Zaporizhzhia, Donetsk, Kharkiv, Rivne and Khmelnytskyi regions over a day, including a drone strike near a Christmas tree crowd; Russia also sent 127 drones overnight, most downed.",
+      "src": "Kyiv Independent",
+      "u": "https://kyivindependent.com/russian-attacks-kill-13-and-injure-62-over-past-day-as-drones-target-crowd-near-christmas-tree/",
+      "t": "2026-12-06",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Lebanon's president appeals for calm amid Hezbollah street protests",
+      "s": "Hezbollah supporters have blocked Beirut roads over a court referral of an explosives-smuggling case; the prime minister says over 80 soldiers and security personnel have been hurt, and clashes escalated Saturday night.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests",
+      "t": "2026-12-06",
       "impact": 3,
       "act": false
     },
     {
-      "h": "US, Europe, Ukraine coordinate before next Russia talks",
-      "s": "EU, NATO, Ukrainian and major European officials met virtually with U.S. envoys Kushner and Witkoff on postwar security guarantees. No date is set for the next round, and Britain and France accuse Moscow of stalling.",
-      "src": "Kyiv Independent",
-      "u": "https://kyivindependent.com/officials-from-europe-ukraine-us-meet-to-align-positions-ahead-of-peace-talks-with-russia/",
+      "h": "Nepal raises August Himalayan flood death toll to 5,366",
+      "s": "Nepal declared thousands still missing from August's glacier-collapse floods dead, pushing the official toll past 5,000; searches and identification continue amid wrecked roads, bridges and villages.",
+      "src": "The Columbian (NYT)",
+      "u": "https://www.columbian.com/news/2026/dec/05/nepals-official-death-toll-from-floods-grows-to-5366/",
       "t": "2026-12-05",
-      "impact": 2,
+      "impact": 3,
       "act": false
     }
   ],
   "tech": [
     {
-      "h": "Nvidia misses quarterly filing deadline, flags control weaknesses",
-      "s": "Nvidia told the SEC its 10-Q is delayed by the board's probe of CEO Jensen Huang and a former executive, plus a Taiwan shipments review. It reported material weaknesses and withdrew reliance on earlier control assessments.",
-      "src": "SEC",
-      "u": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm",
-      "t": "2026-12-04",
+      "h": "Nvidia reviewing Taiwan chip shipments for US export compliance",
+      "s": "A filing says Nvidia is re-examining some controlled-product shipments in Taiwan after reports its Blackwell chips reached a Shanghai data center; Taiwan is weighing tighter export controls. Taiwan-based customers supply over a quarter of revenue.",
+      "src": "Taipei Times (Bloomberg)",
+      "u": "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868960",
+      "t": "2026-12-06",
       "impact": 4,
       "act": false
     },
     {
-      "h": "AI sell-off sinks Nasdaq 2.4%; Nvidia falls 7.8%",
-      "s": "Tech led Friday's losses after reports of Nvidia's filing delay and a WSJ report that OpenAI's annualized revenue stalled near $50 billion. CoreWeave, Nebius and Oracle dropped 9% to 12%; the S&P 500 fell 1.5%.",
-      "src": "Kiplinger",
-      "u": "https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today",
-      "t": "2026-12-04",
+      "h": "OpenAI, Anthropic: AI-found crypto weaknesses not an immediate threat",
+      "s": "In a joint statement, the labs said their researchers found long-existing mathematical weaknesses in some internet cryptography but restricted the findings; major tech firms backed a faster government shift to post-quantum encryption.",
+      "src": "TechCrunch",
+      "u": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+      "t": "2026-12-05",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Bitcoin briefly drops below $43,000, lowest since early 2024",
-      "s": "Quantum-encryption fears pushed bitcoin to $42,715 Friday, down about 14% in a day, before it recovered above $45,000. Core developers say they aim to draft protocol fixes by the end of January.",
-      "src": "Yahoo Finance",
-      "u": "https://finance.yahoo.com/markets/crypto/article/bitcoin-plunges-below-43000-as-quantum-computing-fears-mount-235705075.html",
-      "t": "2026-12-04",
+      "h": "AI-assisted hack of Canada's military-export portal exposes contractors",
+      "s": "Global Affairs says an AI-driven intrusion into its NEXCOL export-permit system stole data on about 4,600 people or firms and accessed 125,000 documents; the attacker hasn't been publicly named.",
+      "src": "CP24 (CTV News)",
+      "u": "https://www.cp24.com/news/canada/2026/12/05/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+      "t": "2026-12-05",
       "impact": 3,
       "act": false
     },
     {
-      "h": "House releases transcript of Huang's closed-door testimony",
-      "s": "Lawmakers made public the Nvidia CEO's Dec. 1 interview about his ties to Alice Huang and chips diverted to China. They called his answers troubling, and Congress is weighing tougher controls on the company.",
-      "src": "Yahoo News (Reuters)",
-      "u": "https://www.yahoo.com/news/politics/articles/us-lawmakers-release-transcript-nvidia-000009576.html",
-      "t": "2026-12-04",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "DoorDash says hackers used AI to steal customer data",
-      "s": "DoorDash says it detected and stopped a breach that exposed data on customers in the U.S., Canada, Australia and New Zealand. It has notified those affected and is working with law enforcement.",
-      "src": "Spectrum News",
-      "u": "https://spectrumnews1.com/wi/milwaukee/business/2026/12/04/doordash-security-breach",
-      "t": "2026-12-04",
+      "h": "MI6 chief urges West-China AI crisis hotlines",
+      "s": "Speaking in Doha, Blaise Metreweli warned of catastrophic AI risks including weapons development and attacks on cryptography, predicted broad cyber disruption, and called self-improving AI imminent.",
+      "src": "Business Standard (Bloomberg)",
+      "u": "https://www.business-standard.com/world-news/uk-mi6-chief-urges-crisis-hotlines-to-address-unprecedented-ai-danger-126120500428_1.html",
+      "t": "2026-12-05",
       "impact": 3,
       "act": false
     }
   ],
   "talking": [
     {
-      "h": "Sen. Kennedy's zingers dominate Huang hearing buzz",
-      "s": "Clips of Louisiana Sen. John Kennedy questioning Nvidia's CEO, including an Elvis jab and pointed questions about Huang's affair with an employee, spread widely after the Senate Banking hearing.",
-      "src": "Yahoo News",
-      "u": "https://www.yahoo.com/news/politics/article/sen-john-kennedy-throws-zingers-at-nvidia-ceo-jensen-huang-in-heated-hearing-do-you-think-elvis-is-still-alive-165308135.html",
-      "t": "2026-12-04",
+      "h": "Mangione tells judge he is 'not a hero'",
+      "s": "In a letter filed before his federal sentencing this month, Luigi Mangione apologized for killing UnitedHealthcare's CEO. Prosecutors want life in prison, while his lawyers ask for 25 years.",
+      "src": "PBS NewsHour (AP)",
+      "u": "https://www.pbs.org/newshour/nation/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo",
+      "t": "2026-12-05",
       "impact": 2,
       "act": false
     },
     {
-      "h": "Utah rallies from 19 down to win Big 12 title",
-      "s": "No. 2 Utah beat No. 9 Texas Tech 34-33, scoring the winning touchdown with three seconds left to stay unbeaten. The College Football Playoff bracket will be revealed Sunday.",
-      "src": "Salt Lake Tribune",
-      "u": "https://www.sltrib.com/sports/utah-utes/2026/12/04/utah-rallies-past-texas-tech-win/",
-      "t": "2026-12-04",
+      "h": "Georgia beats Texas, locks top playoff seed",
+      "s": "No. 1 Georgia beat No. 3 Texas 34-17 for its third straight SEC title. Texas may lose its first-round bye. Indiana and Wake Forest also won their conference titles ahead of Sunday's bracket reveal.",
+      "src": "Yahoo Sports",
+      "u": "https://sports.yahoo.com/college-football/live/no-1-georgia-wins-third-consecutive-sec-title-to-lock-up-top-seed-in-college-football-playoff-with-34-17-win-over-no-3-texas-004746075.html",
+      "t": "2026-12-05",
       "impact": 2,
       "act": false
     },
     {
-      "h": "Championship Saturday: No. 1 Georgia vs. No. 3 Texas",
-      "s": "Saturday's slate (ET) includes the SEC title game in Atlanta at 4 p.m. on ABC, Wake Forest vs. Miami for the ACC at noon and UCLA vs. Indiana for the Big Ten at 8 p.m. on Fox.",
-      "src": "Yahoo Sports (NBC Sports)",
-      "u": "https://sports.yahoo.com/college-football/articles/2026-college-football-conference-championship-110000677.html",
-      "t": "2026-12-04",
+      "h": "Trump renames national forest for John Wayne",
+      "s": "Days after Orange County voted to drop the actor's name from its airport over past racist remarks, Trump ordered that San Bernardino National Forest be renamed for Wayne. He also sought a John Wayne Peak.",
+      "src": "PBS NewsHour (AP)",
+      "u": "https://www.pbs.org/newshour/nation/trump-renames-california-national-forest-after-john-wayne-days-after-airport-removal",
+      "t": "2026-12-05",
       "impact": 2,
       "act": false
     }
   ],
   "coming": [
     {
-      "h": "Fed decision; quarter-point hike widely expected",
-      "s": "The Fed meets Dec. 8-9, with Chair Kevin Warsh's decision due Wednesday. Markets expect a quarter-point increase despite November's weak jobs report.",
+      "h": "Fed rate decision; hike widely expected",
+      "s": "The Fed meets Dec. 8-9. Chair Kevin Warsh announces the decision and holds a press conference Wednesday. Markets expect a hike and are debating a quarter or half point.",
       "date": "2026-12-09",
-      "src": "Mortgage Professional America",
-      "u": "https://www.mpamag.com/us/mortgage-industry/industry-trends/fed-rate-hike-all-but-certain-but-warshs-tone-is-the-wild-card/599992"
+      "src": "J.P. Morgan Chase",
+      "u": "https://www.chase.com/personal/investments/learning-and-insights/article/will-the-federal-reserve-hike-rates-at-december-2026-fomc-meeting"
     },
     {
       "h": "November inflation (CPI) report",
-      "s": "The Bureau of Labor Statistics releases November consumer prices at 8:30 a.m. ET, the day after the Fed decision.",
+      "s": "The Bureau of Labor Statistics releases November consumer prices and real earnings at 8:30 a.m. ET Thursday, the day after the Fed decision.",
       "date": "2026-12-10",
       "src": "BLS",
-      "u": "https://www.bls.gov/schedule/news_release/current_year.asp"
+      "u": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
     },
     {
-      "h": "Nobel Prize ceremonies in Stockholm and Oslo",
-      "s": "This year's laureates receive their prizes on Dec. 10, the anniversary of Alfred Nobel's death.",
-      "date": "2026-12-10",
-      "src": "Nobel Prize",
-      "u": "https://www.nobelprize.org/ceremonies/nobel-prize-award-ceremony-2026/"
-    },
-    {
-      "h": "Government funding runs out at week's end",
-      "s": "Funding expires Dec. 11. Thune set up Senate votes next week on a stopgap, with talks pairing limits on the Iran war with added Pentagon money. A one-week backup bill is also under discussion.",
+      "h": "Federal funding expires; shutdown possible",
+      "s": "The current stopgap runs through Dec. 11, and a lapse could begin Dec. 12. None of the 12 annual spending bills has become law, and limits on the Iran war remain the main sticking point.",
       "date": "2026-12-11",
-      "src": "Bloomberg Government",
-      "u": "https://news.bgov.com/bloomberg-government-news/gop-warms-to-iran-war-restrictions-on-stopgap-shutdown-tracker"
+      "src": "IBTimes UK",
+      "u": "https://www.ibtimes.co.uk/congress-shutdown-deadline-iran-war-funding-dispute-1836057"
+    },
+    {
+      "h": "Hanukkah ends at nightfall Saturday",
+      "s": "The eight-night Festival of Lights, which began at sundown Dec. 4, concludes at nightfall on Dec. 12.",
+      "date": "2026-12-12",
+      "src": "FOX 5 New York",
+      "u": "https://www.fox5ny.com/news/hanukkah-2026-when-is-how-is-celebrated"
     }
   ]
 }

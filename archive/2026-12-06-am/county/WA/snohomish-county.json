@@ -1,0 +1,41 @@
+{
+  "stories": [
+    {
+      "h": "Somers lets county budget take effect unsigned",
+      "s": "Executive Dave Somers neither signed nor vetoed the council's $3.37 billion 2027-28 budget, warning it drains reserves; the council held property tax increases to 1% a year versus his larger request.",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/03/dave-somers-lets-the-county-2027-28-go-through-without-his-signature/",
+      "t": "2026-12-03",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Everett green-lights $144 million downtown ballpark",
+      "s": "The council approved building the AquaSox and soccer stadium, targeting completion by May 2028; Broadway businesses are split, with most on the affected east side leaving.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/everett-community-split-new-ballpark",
+      "t": "2026-12-04",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Man's body found on West Casino Road in Everett",
+      "s": "Everett major-crimes detectives are investigating after a man in his 40s was found dead Friday morning in south Everett; cause of death is not yet known.",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/04/everett-police-investigating-body-found-on-west-casino-road-on-friday/",
+      "t": "2026-12-04",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Lynnwood-area burglary suspect who fired shots arrested",
+      "s": "A man accused of shooting at a homeowner who interrupted a garage break-in was found hiding near a pond after a two-hour search with K-9s and a helicopter Friday morning.",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/04/search-for-lynnwood-burglary-suspect-ends-in-arrest/",
+      "t": "2026-12-04",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": []
+}

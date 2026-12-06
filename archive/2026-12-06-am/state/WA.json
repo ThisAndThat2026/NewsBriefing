@@ -1,0 +1,101 @@
+{
+  "stories": [
+    {
+      "h": "State, ADF seek Supreme Court review of I-638 pause",
+      "s": "A day after a King County judge blocked the voter-approved trans girls' sports ban statewide, outside counsel for the state and Alliance Defending Freedom asked Washington's Supreme Court to review the injunction. Timing is uncertain.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/washington-attorney-general-seeks-state-supreme-court-review-of-i-638-ruling-transgender-girls-sports-preliminary-injunction",
+      "t": "2026-12-04",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "WA certifies midterm; Democrats win House supermajority",
+      "s": "Ferguson and Hobbs signed off on the election: about 3.2 million voted (near 63%), drop-box use hit a record 79%, and Democrats gained 10 House seats for a 69-of-98 supermajority.",
+      "src": "Spokesman-Review (Washington State Standard)",
+      "u": "https://www.spokesman.com/stories/2026/dec/04/curtain-comes-down-on-washingtons-historic-midterm/",
+      "t": "2026-12-04",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Weekend closures: I-5 express lanes, westbound SR 520",
+      "s": "WSDOT shut the I-5 express lanes and westbound SR 520 between Montlake and I-5 from Friday 11 p.m. until 5 a.m. Monday for repairs; expect detours and heavier Seattle traffic.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/weekend-roadwork-slow-traffic-through-seattle-interstate-i5-state-route-520-washington-state-department-of-transportation-wsdot-aurora-tunnel-montlake-lake-washington-travel",
+      "t": "2026-12-04",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Detained immigrants sue over warrantless ICE arrests in WA",
+      "s": "Four detainees, joined by United Farm Workers and backed by the ACLU of Washington, filed suit in Seattle federal court seeking class status and claiming agents routinely arrest people without warrants or required justification.",
+      "src": "Spokesman-Review",
+      "u": "https://www.spokesman.com/stories/2026/dec/04/wa-immigrant-detainees-sue-trump-administration-ov/",
+      "t": "2026-12-04",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Boeing 737 ramp-up slowed by Wichita fuselage problems",
+      "s": "Quality fixes at the Kansas fuselage plant are lagging, delaying Boeing's 737 rate goals; Renton wing production is also a bottleneck as a new Everett line comes online.",
+      "src": "Spokesman-Review (Bloomberg)",
+      "u": "https://www.spokesman.com/stories/2026/dec/04/boeings-path-to-profit-threatened-by-737-factory-d/",
+      "t": "2026-12-04",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Ecology warns drought is now Washington's normal",
+      "s": "State drought lead told lawmakers WA has declared drought in seven of ten years; low reservoirs make a Yakima Basin drought likely, and El Niño could bring a warm winter.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/pacific-northwest-weather/snow-drought-2/4308216",
+      "t": "2026-12-04",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "talking": [
+    {
+      "h": "GOP chair Walsh blasts I-638 ruling as 'travesty'",
+      "s": "State Republican chair Jim Walsh attacked the injunction blocking the girls' sports initiative and proposed limiting governors' power to appoint judges to vacancies, via a bill or constitutional amendment.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/john-curley/wa-i-638-ruling-girls-sports/4308100",
+      "t": "2026-12-04",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Seahawks backup QB Drew Lock out for season",
+      "s": "Lock, undefeated as a fill-in starter this year, will have season-ending surgery, leaving Seattle thinner at quarterback ahead of Monday night's home game against Dallas.",
+      "src": "Yahoo Sports (Seahawks Wire)",
+      "u": "https://sports.yahoo.com/nfl/articles/seahawks-qb-drew-lock-undergo-200414770.html",
+      "t": "2026-12-04",
+      "impact": 1,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Pierce County certifies 25th District House recount",
+      "s": "After a hand recount, Democrat Jenn Marie Strickling leads Rep. Cyndy Jacobsen by 79 votes; certification would flip the Tacoma-area seat to Democrats for the first time since 2012.",
+      "date": "2026-12-07",
+      "src": "KOMO",
+      "u": "https://komonews.com/newsletter-daily/recount-underway-in-tacoma-in-tight-race-for-state-house-of-representatives-seat"
+    },
+    {
+      "h": "Seahawks host Cowboys on Monday Night Football",
+      "s": "Seattle (6-5) plays Dallas (5-7) at Lumen Field, 5:15 p.m. PT on ESPN.",
+      "date": "2026-12-07",
+      "src": "Seattle Seahawks",
+      "u": "https://www.seahawks.com/game-day/2026/reg-week13/seahawks-vs-cowboys/how-to-watch"
+    },
+    {
+      "h": "Amazon layoffs of ~95 WA workers begin",
+      "s": "Amazon's WARN notice puts the first separations at Seattle, Bellevue, Redmond, Pasco and Sumner sites on Dec. 7, continuing through Jan. 25.",
+      "date": "2026-12-07",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/amazon-tech-seattle-employment-to-cut-95-jobs-across-multiple-washington-locations-redmond-bellevue-pasco-in-december-and-january"
+    }
+  ]
+}

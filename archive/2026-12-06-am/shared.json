@@ -1,0 +1,202 @@
+{
+  "us": [
+    {
+      "h": "Severe storms, tornadoes threaten South tonight and Sunday",
+      "s": "An enhanced (level 3 of 5) risk covers north and northeast Texas, southeast Oklahoma, southwest Arkansas and northwest Louisiana from late afternoon into the night; Sunday the threat moves to Mississippi, Alabama, Tennessee and northwest Georgia, with flash flooding possible.",
+      "src": "WeatherBug",
+      "u": "https://www.weatherbug.com/news/December-Tornado-Threat-Targets-the-South-Could-El-Ni%C3%B1o-Bring-More-Storms-This-Winter",
+      "t": "2026-12-04",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Fort Hood shooter's firing-squad execution still on for today",
+      "s": "The Supreme Court refused to intervene, and a Kansas court denied Nidal Hasan's request early Saturday; his lawyers appealed again. The 1 p.m. CST execution at Fort Hood would be the military's first by firing squad since World War II.",
+      "src": "KWTX",
+      "u": "https://www.kwtx.com/2026/12/05/army-firing-squad-set-execute-nidal-hasan-fatally-shooting-13-fort-hood/",
+      "t": "2026-12-05",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "John Bolton gets six months for keeping classified material",
+      "s": "A federal judge in Maryland sentenced the former national security adviser, who pleaded guilty in June to one count, to six months plus supervised release and a $2.25 million fine. Prosecutors wanted five years; he reports Feb. 8, 2027.",
+      "src": "CBS News",
+      "u": "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/",
+      "t": "2026-12-04",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Fast-growing 'Perijove' COVID variant behind rising infections",
+      "s": "The PJ.2.1 strain now makes up about one in five U.S. infections as cases climb in 46 states and D.C. Experts see no sign of more severe illness; symptoms match earlier strains, and vaccines still protect against serious disease.",
+      "src": "Yahoo Health",
+      "u": "https://health.yahoo.com/general/article/the-new-perijove-covid-variant-raises-some-familiar-questions-what-are-the-symptoms-and-how-concerned-should-you-be-193717874.html",
+      "t": "2026-12-04",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Trump names UN Ambassador Mike Waltz as press secretary",
+      "s": "Trump announced late Friday on Truth Social that Waltz, his former national security adviser and now UN envoy, will become White House press secretary starting in January.",
+      "src": "CBS News",
+      "u": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/",
+      "t": "2026-12-04",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "world": [
+    {
+      "h": "Iran says mines hit three tankers in Hormuz",
+      "s": "Iran's Revolutionary Guard navy claimed three tankers struck mines and caught fire, which could not be verified. U.S. Central Command said it destroyed an Iranian sea drone trying to lay mines, the second such strike this week.",
+      "src": "KSAT (AP)",
+      "u": "https://www.ksat.com/news/world/2026/12/04/iran-says-3-tankers-struck-mines-in-strait-of-hormuz-and-other-mideast-news/",
+      "t": "2026-12-04",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "US F-16 goes down near Hormuz; pilot rescued",
+      "s": "An American F-16 crashed off Oman near the Strait of Hormuz, and an uncrewed boat picked up the pilot, who is in good condition. U.S. officials are probing possible friendly fire but haven't ruled out an Iranian missile.",
+      "src": "CBS News",
+      "u": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
+      "t": "2026-12-05",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Russian ballistic missiles kill 2, wound 17 in Kyiv",
+      "s": "An overnight barrage into Saturday partly destroyed six homes in Kyiv's Dniprovskyi district, hours after a drone hit the city center. Moscow said it targeted military-industrial and energy sites in several regions.",
+      "src": "News4JAX (AP)",
+      "u": "https://www.news4jax.com/news/world/2026/12/05/russia-pummels-kyiv-with-ballistic-missiles-killing-2-and-wounding-17/",
+      "t": "2026-12-05",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "At least 62 killed in Indonesia's Papua riots",
+      "s": "Police say unrest that erupted after an arson attack on a Papuan student dorm in Sulawesi has left at least 62 dead and 69 injured. More than 11,000 people were evacuated and about 1,900 extra police were sent in.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest",
+      "t": "2026-12-04",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "US, Europe, Ukraine coordinate before next Russia talks",
+      "s": "EU, NATO, Ukrainian and major European officials met virtually with U.S. envoys Kushner and Witkoff on postwar security guarantees. No date is set for the next round, and Britain and France accuse Moscow of stalling.",
+      "src": "Kyiv Independent",
+      "u": "https://kyivindependent.com/officials-from-europe-ukraine-us-meet-to-align-positions-ahead-of-peace-talks-with-russia/",
+      "t": "2026-12-05",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "tech": [
+    {
+      "h": "Nvidia misses quarterly filing deadline, flags control weaknesses",
+      "s": "Nvidia told the SEC its 10-Q is delayed by the board's probe of CEO Jensen Huang and a former executive, plus a Taiwan shipments review. It reported material weaknesses and withdrew reliance on earlier control assessments.",
+      "src": "SEC",
+      "u": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm",
+      "t": "2026-12-04",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "AI sell-off sinks Nasdaq 2.4%; Nvidia falls 7.8%",
+      "s": "Tech led Friday's losses after reports of Nvidia's filing delay and a WSJ report that OpenAI's annualized revenue stalled near $50 billion. CoreWeave, Nebius and Oracle dropped 9% to 12%; the S&P 500 fell 1.5%.",
+      "src": "Kiplinger",
+      "u": "https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today",
+      "t": "2026-12-04",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Bitcoin briefly drops below $43,000, lowest since early 2024",
+      "s": "Quantum-encryption fears pushed bitcoin to $42,715 Friday, down about 14% in a day, before it recovered above $45,000. Core developers say they aim to draft protocol fixes by the end of January.",
+      "src": "Yahoo Finance",
+      "u": "https://finance.yahoo.com/markets/crypto/article/bitcoin-plunges-below-43000-as-quantum-computing-fears-mount-235705075.html",
+      "t": "2026-12-04",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "House releases transcript of Huang's closed-door testimony",
+      "s": "Lawmakers made public the Nvidia CEO's Dec. 1 interview about his ties to Alice Huang and chips diverted to China. They called his answers troubling, and Congress is weighing tougher controls on the company.",
+      "src": "Yahoo News (Reuters)",
+      "u": "https://www.yahoo.com/news/politics/articles/us-lawmakers-release-transcript-nvidia-000009576.html",
+      "t": "2026-12-04",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "DoorDash says hackers used AI to steal customer data",
+      "s": "DoorDash says it detected and stopped a breach that exposed data on customers in the U.S., Canada, Australia and New Zealand. It has notified those affected and is working with law enforcement.",
+      "src": "Spectrum News",
+      "u": "https://spectrumnews1.com/wi/milwaukee/business/2026/12/04/doordash-security-breach",
+      "t": "2026-12-04",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "talking": [
+    {
+      "h": "Sen. Kennedy's zingers dominate Huang hearing buzz",
+      "s": "Clips of Louisiana Sen. John Kennedy questioning Nvidia's CEO, including an Elvis jab and pointed questions about Huang's affair with an employee, spread widely after the Senate Banking hearing.",
+      "src": "Yahoo News",
+      "u": "https://www.yahoo.com/news/politics/article/sen-john-kennedy-throws-zingers-at-nvidia-ceo-jensen-huang-in-heated-hearing-do-you-think-elvis-is-still-alive-165308135.html",
+      "t": "2026-12-04",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Utah rallies from 19 down to win Big 12 title",
+      "s": "No. 2 Utah beat No. 9 Texas Tech 34-33, scoring the winning touchdown with three seconds left to stay unbeaten. The College Football Playoff bracket will be revealed Sunday.",
+      "src": "Salt Lake Tribune",
+      "u": "https://www.sltrib.com/sports/utah-utes/2026/12/04/utah-rallies-past-texas-tech-win/",
+      "t": "2026-12-04",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Championship Saturday: No. 1 Georgia vs. No. 3 Texas",
+      "s": "Saturday's slate (ET) includes the SEC title game in Atlanta at 4 p.m. on ABC, Wake Forest vs. Miami for the ACC at noon and UCLA vs. Indiana for the Big Ten at 8 p.m. on Fox.",
+      "src": "Yahoo Sports (NBC Sports)",
+      "u": "https://sports.yahoo.com/college-football/articles/2026-college-football-conference-championship-110000677.html",
+      "t": "2026-12-04",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Fed decision; quarter-point hike widely expected",
+      "s": "The Fed meets Dec. 8-9, with Chair Kevin Warsh's decision due Wednesday. Markets expect a quarter-point increase despite November's weak jobs report.",
+      "date": "2026-12-09",
+      "src": "Mortgage Professional America",
+      "u": "https://www.mpamag.com/us/mortgage-industry/industry-trends/fed-rate-hike-all-but-certain-but-warshs-tone-is-the-wild-card/599992"
+    },
+    {
+      "h": "November inflation (CPI) report",
+      "s": "The Bureau of Labor Statistics releases November consumer prices at 8:30 a.m. ET, the day after the Fed decision.",
+      "date": "2026-12-10",
+      "src": "BLS",
+      "u": "https://www.bls.gov/schedule/news_release/current_year.asp"
+    },
+    {
+      "h": "Nobel Prize ceremonies in Stockholm and Oslo",
+      "s": "This year's laureates receive their prizes on Dec. 10, the anniversary of Alfred Nobel's death.",
+      "date": "2026-12-10",
+      "src": "Nobel Prize",
+      "u": "https://www.nobelprize.org/ceremonies/nobel-prize-award-ceremony-2026/"
+    },
+    {
+      "h": "Government funding runs out at week's end",
+      "s": "Funding expires Dec. 11. Thune set up Senate votes next week on a stopgap, with talks pairing limits on the Iran war with added Pentagon money. A one-week backup bill is also under discussion.",
+      "date": "2026-12-11",
+      "src": "Bloomberg Government",
+      "u": "https://news.bgov.com/bloomberg-government-news/gop-warms-to-iran-war-restrictions-on-stopgap-shutdown-tracker"
+    }
+  ]
+}

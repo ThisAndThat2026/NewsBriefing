@@ -1,49 +1,45 @@
 {
   "stories": [
     {
-      "h": "Eisenkot vows minority 'emergency government' if broader talks fail",
-      "s": "With his mandate expiring Sunday, Eisenkot says he will bring a minority government to a Knesset vote if needed. UTJ's answer on a draft-exemption deal won't come before Saturday night; Netanyahu offered unity concessions, which Eisenkot dismissed.",
+      "h": "Eisenkot to tell Herzog he has formed a government",
+      "s": "With his mandate ending Sunday, Eisenkot is expected to declare success without an extension or a UTJ decision. His minority coalition would need Ra'am and the Joint List to back it or abstain; swearing-in would be due by Wednesday.",
       "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/eisenkot-im-trying-for-broad-coalition-will-set-up-emergency-government-if-needed/",
-      "t": "2026-12-04",
+      "u": "https://www.timesofisrael.com/eisenkot-set-to-declare-sunday-he-can-form-government-despite-missing-pieces/",
+      "t": "2026-12-06",
       "impact": 4,
       "act": false
     },
     {
-      "h": "IDF kills six gunmen near southern Syria buffer zone",
-      "s": "Troops, helicopters and drones engaged armed men approaching Israel's security zone in Syria; one helicopter took light fire and a drone was downed. The IDF says Iran or ISIS may be behind it and holds Damascus responsible.",
+      "h": "Israeli strike in Gaza City kills senior Hamas commander",
+      "s": "An overnight airstrike on a Gaza City apartment killed six people, including two children, Palestinian sources say. The IDF and Shin Bet say the target was senior Qassam commander Nafiz Sobaih, accusing Hamas of obstructing ceasefire disarmament terms.",
+      "src": "Xinhua",
+      "u": "https://english.news.cn/20261206/7fa865da290e4daebb4fbd1c6ba824b4/c.html",
+      "t": "2026-12-06",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "IDF steps up crackdown on settler violence in West Bank",
+      "s": "Central Command gained wider powers to bar suspects from the West Bank, seized equipment worth up to NIS 250,000 in a day, and cleared eight Shiloh Valley outposts. A new Border Police unit is taking over the mission.",
       "src": "Jerusalem Post",
-      "u": "https://www.jpost.com/israel-news/defense-news/article-917116",
-      "t": "2026-12-04",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Gaza stabilization force could arrive within a month or two",
-      "s": "Board of Peace chief Nickolay Mladenov says Israel has approved the international force, which could deploy in 30–60 days, and Hamas has agreed to a phased disarmament. Flooded tent camps and continued strikes persist.",
-      "src": "Arab News (AP)",
-      "u": "https://www.arabnews.com/middle-east/board-of-peace-head-international-force-could-enter-gaza-in-a-month-3015275",
-      "t": "2026-12-04",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Syria's Sharaa hopes for security pact with next Israeli government",
-      "s": "Speaking in Doha, Syria's president said Damascus would respond positively if Israel's incoming government changes course, criticizing outgoing policy across Gaza, the West Bank, Lebanon and southern Syria.",
-      "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/liveblog_entry/sharaa-voices-hope-for-deal-with-new-israeli-government-urges-it-to-correct-the-mistakes-of-outgoing-one",
+      "u": "https://www.jpost.com/israel-news/defense-news/article-917177",
       "t": "2026-12-05",
-      "impact": 2,
+      "impact": 3,
       "act": false
     }
   ],
   "coming": [
     {
-      "h": "Possible swearing-in of Eisenkot government",
-      "s": "Hebrew media report Eisenkot aims to swear in a government as early as Monday, after his initial mandate ends Sunday; he could instead seek a 14-day extension from Herzog.",
-      "date": "2026-12-07",
+      "h": "Deadline to swear in Eisenkot government",
+      "s": "Once Eisenkot tells Herzog he has a government, he has until Wednesday to win a Knesset confidence vote and swear it in.",
+      "date": "2026-12-09",
       "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/eisenkot-im-trying-for-broad-coalition-will-set-up-emergency-government-if-needed/"
+      "u": "https://www.timesofisrael.com/eisenkot-set-to-declare-sunday-he-can-form-government-despite-missing-pieces/"
+    },
+    {
+      "h": "Hanukkah ends",
+      "s": "The eighth and final day of Hanukkah; the last candle is lit the evening before.",
+      "date": "2026-12-12"
     }
   ]
 }

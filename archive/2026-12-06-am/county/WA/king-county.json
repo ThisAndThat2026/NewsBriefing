@@ -1,0 +1,58 @@
+{
+  "stories": [
+    {
+      "h": "Westbound SR 520, I-5 express lanes closed all weekend",
+      "s": "Westbound SR 520 between Montlake and I-5 and the I-5 express lanes are shut until 5 a.m. Monday; the SR 99 tunnel also closed overnight Friday into Saturday morning.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/chokepoints/closures-this-weekend/4308260",
+      "t": "2026-12-04",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Seattle pauses Cal Anderson Park encampment sweeps",
+      "s": "Mayor Katie Wilson halted removals at the Capitol Hill park indefinitely after LGBTQ+ advocates said crews were harassing unhoused transgender residents; the city denies misconduct and plans new shelter beds this month.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/seattle-mayor-halts-cal-anderson-encampment-sweeps",
+      "t": "2026-12-04",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Father, daughter arrested by ICE at Sea-Tac sue",
+      "s": "Two Mountlake Terrace residents seized on an Alaska Airlines jet bridge filed habeas petitions challenging their detention in Tacoma; Port of Seattle officials want an independent investigation.",
+      "src": "KUOW",
+      "u": "https://kuow.org/immigration/2026-12-03/father-and-daughter-arrested-at-sea-tac-airport-sue-government-for-unlawful-ice-detention",
+      "t": "2026-12-03",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Three finalists named for Seattle police chief",
+      "s": "Mayor Wilson's shortlist: SPD East Precinct Capt. James Britt, former assistant chief Eric Greening and Spokane Chief Kevin Hall. A pick is expected within a month, then City Council confirmation.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/seattle-katie-wilson-candidates-police-chief",
+      "t": "2026-12-03",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "King County widens immigrant aid and contractor rules",
+      "s": "County-funded providers must now limit civil immigration enforcement on nonpublic grounds and protect client data; the county also detailed $2 million in emergency aid and health-coverage help.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/king-county-expands-protections-for-immigrants-housing-health-care-ice-activity-refugees-trump-federal-funds-court-access-worker-employer-safety-language-emergency-legal-aid-food",
+      "t": "2026-12-03",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Stormy stretch returns midweek",
+      "s": "Forecasters expect systems Tuesday into Wednesday and again Thursday into Friday with heavy lowland rain, mountain snow and gusty winds; timing still uncertain.",
+      "date": "2026-12-08",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/weather/seattle-weather-dry-weekend-stormy-week"
+    }
+  ]
+}
