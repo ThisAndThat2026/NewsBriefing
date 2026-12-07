@@ -86,6 +86,15 @@
   ],
   "tech": [
     {
+      "h": "Tesla and SpaceX end merger talks; Tesla shares slide",
+      "s": "Special committees at Tesla and SpaceX could not agree on terms, including how to value a combined company, so the talks on what would have been the largest merger ever are over. Tesla stock fell sharply Monday.",
+      "src": "Yahoo Finance",
+      "u": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-call-off-merger-talks-121204937.html",
+      "t": "2026-12-07",
+      "impact": 4,
+      "act": false
+    },
+    {
       "h": "Cyberattack halts LG Energy Solution battery plants worldwide",
       "s": "LG's battery arm shut all 15 factories after detecting an intrusion Sunday; seven, including its US plants, restarted Monday. Korean officials are probing whether ransomware was involved, and the company calls a data leak unlikely.",
       "src": "The Korea Times",
@@ -128,15 +137,6 @@
       "u": "https://en.sedaily.com/world/2026/12/06/micron-exits-mobile-nand-bets-all-on-ai-servers",
       "t": "2026-12-06",
       "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Meta cut 1.5 million Australian teen accounts in ban's first year",
-      "s": "Meta removed about 1.54 million Instagram and Facebook accounts it believed belonged to under-16s since Australia's ban began. Regulators say many children still use restricted apps, and a court challenge is pending.",
-      "src": "The Next Web",
-      "u": "https://thenextweb.com/news/australia-social-media-ban-meta-1-5-million-accounts",
-      "t": "2026-12-07",
-      "impact": 2,
       "act": false
     }
   ],
