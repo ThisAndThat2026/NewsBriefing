@@ -1,0 +1,65 @@
+{
+  "stories": [
+    {
+      "h": "SR 509 drive-by shooting kills one; lanes reopened",
+      "s": "A woman died and two others were hurt when someone in a purple Dodge Challenger fired into their car on southbound SR 509 in south Seattle early Sunday. The highway has reopened; State Patrol is seeking witnesses.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/south-seattle-shooting-kills-1",
+      "t": "2026-12-06",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Class action targets ICE warrantless arrests, including Sea-Tac case",
+      "s": "ACLU of Washington and immigrant-rights lawyers sued DHS on behalf of a class including King and Yakima county residents, arguing arrests made without warrants are unconstitutional; a woman detained at Sea-Tac is a named plaintiff.",
+      "src": "KUOW",
+      "u": "https://www.kuow.org/immigration/2026-12-04/illegal-arrests-at-center-of-new-wa-class-action-lawsuit-against-mass-deportation",
+      "t": "2026-12-04",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Metro pulling off-board ORCA readers at RapidRide stops",
+      "s": "King County Metro is removing 157 sidewalk card readers, mostly at RapidRide stops and on Third Avenue, citing vandalism and low use; riders should tap onboard readers at any door. Removal runs into January.",
+      "src": "King County Metro",
+      "u": "https://kingcountymetro.blog/2026/12/03/king-county-metro-focuses-fare-payment-on-buses-phases-out-older-off-board-orca-readers/",
+      "t": "2026-12-03",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Road-rage shooting on SR 167 in Kent wounds truck driver",
+      "s": "After a Friday-night confrontation near South 212th, a driver in a grey 2005–2010 Kia Sportage allegedly shot a box-truck driver on northbound SR 167; injuries aren't life-threatening and WSP is seeking the Kia and dashcam video.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/local/road-rage-shooting-on-sr-167-puts-a-man-in-the-hospital/4308534",
+      "t": "2026-12-05",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Man seriously hurt in Pioneer Square shooting near nightclub",
+      "s": "Officers on patrol heard gunfire around 2 a.m. Saturday at Second Avenue South and South Main; a man shot in the chest and leg went to Harborview. No suspect information has been released.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/man-seriously-injured-shooting-near-seattle-nightclub/NH7YPUZH7FEALJ5E67Q5S72LDE/",
+      "t": "2026-12-05",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Atmospheric river may bring heavy rain, wind",
+      "s": "Showers return Tuesday, with heavy lowland rain, gusty winds, deep mountain snow and possible river flooding forecast later in the week.",
+      "date": "2026-12-08",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/weather/seattle-weather-mostly-cloudy-skies-friday-highs-upper-40s"
+    },
+    {
+      "h": "Seahawks host Cowboys on Monday Night Football",
+      "s": "Kickoff is 5:15 p.m. at Lumen Field, airing on ESPN; expect heavy SoDo traffic and crowded transit.",
+      "date": "2026-12-07",
+      "src": "Seattle Seahawks",
+      "u": "https://www.seahawks.com/news/how-to-watch-listen-and-follow-seahawks-vs-cowboys-in-week-13-on-monday-december-7"
+    }
+  ]
+}

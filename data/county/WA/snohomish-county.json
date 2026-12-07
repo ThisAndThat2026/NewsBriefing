@@ -1,41 +1,40 @@
 {
   "stories": [
     {
-      "h": "Port, Weyerhaeuser await ruling on waterfront cleanup costs",
-      "s": "Closing arguments ended Thursday in the Port of Everett's suit seeking Weyerhaeuser money for the Mill A wood-waste cleanup; the port wants 90% of future costs, Weyerhaeuser offered 20%. No ruling yet.",
-      "src": "The Everett Herald",
-      "u": "https://www.heraldnet.com/2026/12/05/the-trial-over-funding-for-everetts-waterfront-cleanup-closes-thursday/",
-      "t": "2026-12-05",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Local girls' athletes no longer need sex attestation form",
-      "s": "After a judge paused Initiative 638, WIAA dropped the form, so Snohomish County girls can compete under prior rules; the initiative's backers have asked the state Supreme Court to review.",
-      "src": "The Everett Herald",
-      "u": "https://www.heraldnet.com/2026/12/05/attestation-form-not-required-for-snoco-athletes-after-i-638-pause/",
-      "t": "2026-12-05",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Community Transit to add protective doors for drivers",
-      "s": "The board approved about $3.8 million for roughly 298 operator barrier doors, starting with Swift buses, to deter assaults; installation should wrap up by the end of 2027.",
-      "src": "The Everett Herald",
-      "u": "https://www.heraldnet.com/2026/12/04/community-transit-approves-contract-to-install-driver-doors/",
-      "t": "2026-12-04",
+      "h": "Everett fire trucks now warn drivers through navigation apps",
+      "s": "Transponders in 25 Everett Fire vehicles automatically push alerts to Waze, Apple Maps and some car dashboards when lights are on. A roughly $24,000 state traffic-safety grant paid for it; drivers need nothing installed.",
+      "src": "The Daily Herald",
+      "u": "https://www.heraldnet.com/2026/12/06/everett-fire-department-installs-new-alert-system-for-drivers/",
+      "t": "2026-12-06",
       "impact": 2,
       "act": false
     },
     {
-      "h": "Mountlake Terrace passes $203M budget after tax hike",
-      "s": "The council approved the 2027-28 budget 5-1, relying on a property tax increase of about $229 a year on a $500,000 home plus departmental cuts to close a structural gap.",
-      "src": "The Everett Herald",
-      "u": "https://www.heraldnet.com/2026/12/05/mountlake-terrace-approves-203-million-2027-28-budget/",
+      "h": "Cold-weather shelters open on nights at or below 34°F",
+      "s": "Volunteer-run overnight shelters in Everett, Lynnwood, Marysville, Monroe and Snohomish activate when forecasts drop to about 34 degrees this winter. Community Transit and Everett Transit give free rides to guests.",
+      "src": "Snohomish County Tribune",
+      "u": "https://www.snoho.com/news/2026/dec/05/cold-weather-shelters-in-snohomish-county-2026-27/",
       "t": "2026-12-05",
       "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Lake Stevens falls to Puyallup in 4A state final",
+      "s": "Lake Stevens' late rally came up short in a 37-28 loss to top-seeded, unbeaten Puyallup at Husky Stadium in the Class 4A football championship.",
+      "src": "The Daily Herald",
+      "u": "https://www.heraldnet.com/2026/12/06/lake-stevens-football-comeback-falls-short-in-4a-championship/",
+      "t": "2026-12-06",
+      "impact": 1,
       "act": false
     }
   ],
-  "coming": []
+  "coming": [
+    {
+      "h": "Rainy, windy stretch continues midweek",
+      "s": "Heavy rain is forecast Tuesday through Thursday with mountain snow in the passes; area rivers are expected to rise toward week's end.",
+      "date": "2026-12-09",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/pinpoint-alerts-issued-three-days-heavy-rain-mountain-snow/XML3M4IW6RDR7BKPPVPLEHBVSI/"
+    }
+  ]
 }

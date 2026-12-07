@@ -1,0 +1,56 @@
+{
+  "stories": [
+    {
+      "h": "Hand recount keeps Strickling ahead in 25th District",
+      "s": "After about 200 workers hand-counted roughly 58,000 ballots Friday, Democrat Jenn Marie Strickling leads Rep. Cyndy Jacobsen by 79 votes; certification Monday would flip the seat for the first time since 2012.",
+      "src": "KOMO",
+      "u": "https://komonews.com/newsletter-daily/recount-underway-in-tacoma-in-tight-race-for-state-house-of-representatives-seat",
+      "t": "2026-12-04",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Tacoma schools join lawsuit over state education funding",
+      "s": "Tacoma Public Schools, with Lake Washington and Yakima districts, sued in King County, arguing the state underfunds basic education and forces levy money to cover core costs.",
+      "src": "OPB (Washington State Standard)",
+      "u": "https://www.opb.org/article/2026/12/03/3-washington-school-districts-sue-state-failing-fund-public-education/",
+      "t": "2026-12-03",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Peninsula athletes can compete without sex-proof form",
+      "s": "With Initiative 638 blocked by a King County judge, Peninsula School District says girls who skipped the attestation form remain eligible under the old rules while the lawsuit continues.",
+      "src": "Gig Harbor Now",
+      "u": "https://www.gigharbornow.org/news/sports/initiative-638-transgender-sports-peninsula-school-district/",
+      "t": "2026-12-04",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Bomb threat empties Henderson Bay High in Gig Harbor",
+      "s": "A caller claimed three devices were on campus Friday; police, deputies and bomb technicians found nothing, nobody was hurt, and students returned to class. Gig Harbor police are investigating.",
+      "src": "Gig Harbor Now",
+      "u": "https://www.gigharbornow.org/news/education/henderson-bay-high-school-evacuated-following-bomb-threat/",
+      "t": "2026-12-04",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "25th District recount results to be certified",
+      "s": "Pierce County's canvassing board certifies the hand recount Monday morning, then sends results to the Secretary of State and governor.",
+      "date": "2026-12-07",
+      "src": "KOMO",
+      "u": "https://komonews.com/newsletter-daily/recount-underway-in-tacoma-in-tight-race-for-state-house-of-representatives-seat"
+    },
+    {
+      "h": "Tacoma council votes on ballot-measure fiscal notes",
+      "s": "Council takes up an ordinance having the city manager prepare fiscal impact statements for initiatives, amid the city's lawsuit to pause the voter-approved tenant measure; opponents plan a rally.",
+      "date": "2026-12-08",
+      "src": "KNKX",
+      "u": "https://www.knkx.org/law/2026-12-04/city-of-tacoma-asks-judge-pause-tenant-rights-initiative-safe-homes-for-all"
+    }
+  ]
+}

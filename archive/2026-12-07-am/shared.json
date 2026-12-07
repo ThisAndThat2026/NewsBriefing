@@ -1,0 +1,202 @@
+{
+  "us": [
+    {
+      "h": "Tornado threat shifts to Alabama, Tennessee Sunday",
+      "s": "Tornado warnings hit central Mississippi early Sunday. An enhanced (level 3 of 5) risk covers north Alabama and Tennessee, with strong tornadoes, 60-70 mph winds and flash flooding possible into the evening. All of Tennessee is under a flood watch.",
+      "src": "WBRC",
+      "u": "https://www.wbrc.com/2026/12/06/first-alert-weather-day-multiple-rounds-strong-severe-storms-sunday/",
+      "t": "2026-12-06",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Schumer won't seek another Senate term in 2028",
+      "s": "The 76-year-old Senate Democratic leader's office confirmed he will retire when his term ends. He plans to lead his caucus until then, which opens a rare New York seat and a race to succeed him as leader.",
+      "src": "ABC7 New York",
+      "u": "https://abc7ny.com/post/sen-chuck-schumer-stand-reelection-2028-office-says/20124356/",
+      "t": "2026-12-06",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Iran war limits become key to averting shutdown",
+      "s": "Senate Democrats want a stopgap to bar offensive operations against Iran without congressional approval. Some Republicans are open to the idea. Thune hoped for a weekend deal, and Trump must sign off.",
+      "src": "KPRC Click2Houston (AP)",
+      "u": "https://www.click2houston.com/business/2026/12/05/democrats-see-new-leverage-to-restrict-trumps-war-in-iran-as-a-possible-government-shutdown-looms/",
+      "t": "2026-12-05",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Army executes Fort Hood shooter by firing squad",
+      "s": "Nidal Hasan, who killed 13 people in 2009, died Saturday at Fort Hood after the Supreme Court rejected a final appeal minutes earlier. It was the first U.S. military execution since 1961, and about 55 people watched.",
+      "src": "PBS NewsHour (AP)",
+      "u": "https://www.pbs.org/newshour/nation/army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood",
+      "t": "2026-12-05",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Judge voids policy that let refugees be detained",
+      "s": "A federal judge in Boston struck down a DHS rule that would have sent refugees seeking green cards back into custody after one year. He found it unlawful under the 1980 Refugee Act, protecting potentially tens of thousands of people.",
+      "src": "PBS NewsHour (AP)",
+      "u": "https://www.pbs.org/newshour/politics/judge-strikes-down-trump-administration-policy-that-allows-detention-of-refugees-in-country-legally",
+      "t": "2026-12-05",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "ICE officer shoots Honduran man in San Antonio",
+      "s": "A 48-year-old man is critical but stable after an ICE officer shot him during a traffic stop. ICE says he fled and fought an officer, while a witness says he was shot in the back while running. ICE and police are investigating separately.",
+      "src": "PBS NewsHour (AP)",
+      "u": "https://www.pbs.org/newshour/nation/man-shot-by-ice-in-san-antonio-in-critical-but-stable-condition-hispanic-civil-rights-group-says",
+      "t": "2026-12-05",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "world": [
+    {
+      "h": "Iran's Guards claim five more tankers ablaze in Hormuz",
+      "s": "The IRGC says five crude tankers using routes Tehran bans exploded and burned in the eastern strait; the claim is unverified. Separately, UKMTO reported a ship hit by a projectile in the Gulf of Oman, crew safe.",
+      "src": "Gulf News (AFP)",
+      "u": "https://gulfnews.com/world/mena/irans-guards-say-five-tankers-catch-fire-in-hormuz-strait-1.500772686",
+      "t": "2026-12-06",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Saudi coalition vows 'decisive' response as Houthis threaten Riyadh",
+      "s": "After Houthi missile and drone attacks on Saudi targets, the coalition told civilians to leave a Sanaa fuel depot; the Houthis threatened Aramco's headquarters and warned airlines off Saudi airspace. Iran says it is trying to mediate.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
+      "t": "2026-12-05",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Russian strikes kill 13, injure 62 across Ukraine",
+      "s": "Ukrainian officials reported deaths in Zaporizhzhia, Donetsk, Kharkiv, Rivne and Khmelnytskyi regions over a day, including a drone strike near a Christmas tree crowd; Russia also sent 127 drones overnight, most downed.",
+      "src": "Kyiv Independent",
+      "u": "https://kyivindependent.com/russian-attacks-kill-13-and-injure-62-over-past-day-as-drones-target-crowd-near-christmas-tree/",
+      "t": "2026-12-06",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Lebanon's president appeals for calm amid Hezbollah street protests",
+      "s": "Hezbollah supporters have blocked Beirut roads over a court referral of an explosives-smuggling case; the prime minister says over 80 soldiers and security personnel have been hurt, and clashes escalated Saturday night.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests",
+      "t": "2026-12-06",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Nepal raises August Himalayan flood death toll to 5,366",
+      "s": "Nepal declared thousands still missing from August's glacier-collapse floods dead, pushing the official toll past 5,000; searches and identification continue amid wrecked roads, bridges and villages.",
+      "src": "The Columbian (NYT)",
+      "u": "https://www.columbian.com/news/2026/dec/05/nepals-official-death-toll-from-floods-grows-to-5366/",
+      "t": "2026-12-05",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "tech": [
+    {
+      "h": "Nvidia reviewing Taiwan chip shipments for US export compliance",
+      "s": "A filing says Nvidia is re-examining some controlled-product shipments in Taiwan after reports its Blackwell chips reached a Shanghai data center; Taiwan is weighing tighter export controls. Taiwan-based customers supply over a quarter of revenue.",
+      "src": "Taipei Times (Bloomberg)",
+      "u": "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868960",
+      "t": "2026-12-06",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "OpenAI, Anthropic: AI-found crypto weaknesses not an immediate threat",
+      "s": "In a joint statement, the labs said their researchers found long-existing mathematical weaknesses in some internet cryptography but restricted the findings; major tech firms backed a faster government shift to post-quantum encryption.",
+      "src": "TechCrunch",
+      "u": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+      "t": "2026-12-05",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "AI-assisted hack of Canada's military-export portal exposes contractors",
+      "s": "Global Affairs says an AI-driven intrusion into its NEXCOL export-permit system stole data on about 4,600 people or firms and accessed 125,000 documents; the attacker hasn't been publicly named.",
+      "src": "CP24 (CTV News)",
+      "u": "https://www.cp24.com/news/canada/2026/12/05/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+      "t": "2026-12-05",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "MI6 chief urges West-China AI crisis hotlines",
+      "s": "Speaking in Doha, Blaise Metreweli warned of catastrophic AI risks including weapons development and attacks on cryptography, predicted broad cyber disruption, and called self-improving AI imminent.",
+      "src": "Business Standard (Bloomberg)",
+      "u": "https://www.business-standard.com/world-news/uk-mi6-chief-urges-crisis-hotlines-to-address-unprecedented-ai-danger-126120500428_1.html",
+      "t": "2026-12-05",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "talking": [
+    {
+      "h": "Mangione tells judge he is 'not a hero'",
+      "s": "In a letter filed before his federal sentencing this month, Luigi Mangione apologized for killing UnitedHealthcare's CEO. Prosecutors want life in prison, while his lawyers ask for 25 years.",
+      "src": "PBS NewsHour (AP)",
+      "u": "https://www.pbs.org/newshour/nation/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo",
+      "t": "2026-12-05",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Georgia beats Texas, locks top playoff seed",
+      "s": "No. 1 Georgia beat No. 3 Texas 34-17 for its third straight SEC title. Texas may lose its first-round bye. Indiana and Wake Forest also won their conference titles ahead of Sunday's bracket reveal.",
+      "src": "Yahoo Sports",
+      "u": "https://sports.yahoo.com/college-football/live/no-1-georgia-wins-third-consecutive-sec-title-to-lock-up-top-seed-in-college-football-playoff-with-34-17-win-over-no-3-texas-004746075.html",
+      "t": "2026-12-05",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Trump renames national forest for John Wayne",
+      "s": "Days after Orange County voted to drop the actor's name from its airport over past racist remarks, Trump ordered that San Bernardino National Forest be renamed for Wayne. He also sought a John Wayne Peak.",
+      "src": "PBS NewsHour (AP)",
+      "u": "https://www.pbs.org/newshour/nation/trump-renames-california-national-forest-after-john-wayne-days-after-airport-removal",
+      "t": "2026-12-05",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Fed rate decision; hike widely expected",
+      "s": "The Fed meets Dec. 8-9. Chair Kevin Warsh announces the decision and holds a press conference Wednesday. Markets expect a hike and are debating a quarter or half point.",
+      "date": "2026-12-09",
+      "src": "J.P. Morgan Chase",
+      "u": "https://www.chase.com/personal/investments/learning-and-insights/article/will-the-federal-reserve-hike-rates-at-december-2026-fomc-meeting"
+    },
+    {
+      "h": "November inflation (CPI) report",
+      "s": "The Bureau of Labor Statistics releases November consumer prices and real earnings at 8:30 a.m. ET Thursday, the day after the Fed decision.",
+      "date": "2026-12-10",
+      "src": "BLS",
+      "u": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "h": "Federal funding expires; shutdown possible",
+      "s": "The current stopgap runs through Dec. 11, and a lapse could begin Dec. 12. None of the 12 annual spending bills has become law, and limits on the Iran war remain the main sticking point.",
+      "date": "2026-12-11",
+      "src": "IBTimes UK",
+      "u": "https://www.ibtimes.co.uk/congress-shutdown-deadline-iran-war-funding-dispute-1836057"
+    },
+    {
+      "h": "Hanukkah ends at nightfall Saturday",
+      "s": "The eight-night Festival of Lights, which began at sundown Dec. 4, concludes at nightfall on Dec. 12.",
+      "date": "2026-12-12",
+      "src": "FOX 5 New York",
+      "u": "https://www.fox5ny.com/news/hanukkah-2026-when-is-how-is-celebrated"
+    }
+  ]
+}

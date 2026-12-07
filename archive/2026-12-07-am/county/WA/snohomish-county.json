@@ -1,0 +1,41 @@
+{
+  "stories": [
+    {
+      "h": "Port, Weyerhaeuser await ruling on waterfront cleanup costs",
+      "s": "Closing arguments ended Thursday in the Port of Everett's suit seeking Weyerhaeuser money for the Mill A wood-waste cleanup; the port wants 90% of future costs, Weyerhaeuser offered 20%. No ruling yet.",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/05/the-trial-over-funding-for-everetts-waterfront-cleanup-closes-thursday/",
+      "t": "2026-12-05",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Local girls' athletes no longer need sex attestation form",
+      "s": "After a judge paused Initiative 638, WIAA dropped the form, so Snohomish County girls can compete under prior rules; the initiative's backers have asked the state Supreme Court to review.",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/05/attestation-form-not-required-for-snoco-athletes-after-i-638-pause/",
+      "t": "2026-12-05",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Community Transit to add protective doors for drivers",
+      "s": "The board approved about $3.8 million for roughly 298 operator barrier doors, starting with Swift buses, to deter assaults; installation should wrap up by the end of 2027.",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/04/community-transit-approves-contract-to-install-driver-doors/",
+      "t": "2026-12-04",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Mountlake Terrace passes $203M budget after tax hike",
+      "s": "The council approved the 2027-28 budget 5-1, relying on a property tax increase of about $229 a year on a $500,000 home plus departmental cuts to close a structural gap.",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/05/mountlake-terrace-approves-203-million-2027-28-budget/",
+      "t": "2026-12-05",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": []
+}

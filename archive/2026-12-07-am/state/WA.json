@@ -1,0 +1,99 @@
+{
+  "stories": [
+    {
+      "h": "Murray central to talks to avert Friday shutdown",
+      "s": "Sen. Patty Murray, top Senate appropriations Democrat, is negotiating a stopgap spending bill before Friday's deadline; a fight over a roughly $234 billion military increase tied to the Iran war complicates a deal.",
+      "src": "Spokesman-Review",
+      "u": "https://www.spokesman.com/stories/2026/dec/06/patty-murray-at-center-of-government-funding-talks/",
+      "t": "2026-12-06",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Ferguson previews tough budget amid $4B shortfall",
+      "s": "The governor will release his 2027-29 budget in about two weeks, calling year one difficult; he defended school funding levels days after three districts sued the state over basic education.",
+      "src": "KOMO",
+      "u": "https://komonews.com/newsletter-daily/gov-ferguson-washington-state-prepare-to-unveil-state-budget-proposal-calls-it-challenging",
+      "t": "2026-12-05",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Dense fog slows Spokane-area roads this morning",
+      "s": "NWS Spokane has a dense fog advisory until 10 a.m. Sunday for Spokane, Spokane Valley, Cheney, Airway Heights and Davenport, with visibility near a quarter mile and possible slick spots. Freezing fog also covers the Blue Mountains foothills.",
+      "src": "National Weather Service Spokane",
+      "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.10990cf39f5e5fb21a6c7598d405160f3ede3f13.001.1",
+      "t": "2026-12-05",
+      "impact": 2,
+      "act": true
+    },
+    {
+      "h": "Tides cancel evening Port Townsend–Coupeville sailings",
+      "s": "Low tides scrap Sunday's 5:15 and 6:45 p.m. departures from Port Townsend and 6 and 7:30 p.m. from Coupeville; more tidal cancellations are set this month. Edmonds-Kingston and Mukilteo-Clinton are alternatives.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/tidal-conditions-prompt-weekend-wa-ferry-cancellations",
+      "t": "2026-12-05",
+      "impact": 2,
+      "act": true
+    },
+    {
+      "h": "Sneaker wave risk on southern WA coast today",
+      "s": "NWS Portland's beach hazards statement for the South Washington Coast runs through Sunday evening; surprise waves can sweep beachgoers into frigid water. Keep off logs and watch the surf.",
+      "src": "National Weather Service Portland",
+      "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.432635747b99281c60c9029913339988174383cf.001.1",
+      "t": "2026-12-06",
+      "impact": 2,
+      "act": true
+    }
+  ],
+  "talking": [
+    {
+      "h": "Seahawks rule out four, including two O-linemen",
+      "s": "Right tackle Abraham Lucas and nose tackle Jarran Reed miss Monday's Cowboys game; guard Anthony Bradford and rookie running back Jadarian Price are done for the season.",
+      "src": "Seattle Sports (MyNorthwest)",
+      "u": "https://sports.mynorthwest.com/nfl/seattle-seahawks/injury-report-seattle-seahawks-rule-out-4-players-vs-cowboys",
+      "t": "2026-12-05",
+      "impact": 1,
+      "act": false
+    },
+    {
+      "h": "Starving brown pelicans turn up on Long Beach Peninsula",
+      "s": "A volunteer rehab group is nursing several weak, underweight pelicans and reports more such cases lately, blaming food shortages and stormy, cold weather along the WA and Oregon coasts.",
+      "src": "KOMO",
+      "u": "https://komonews.com/newsletter-daily/ocean-park-wildlife-center-washington-state-cares-for-starving-brown-pelicans-peninsular-el-nino-bird-migration",
+      "t": "2026-12-05",
+      "impact": 1,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Seahawks host Cowboys on Monday Night Football",
+      "s": "Seattle (6-5) plays Dallas at Lumen Field, 5:15 p.m. PT on ESPN/ABC, with Sam Darnold still the starter.",
+      "date": "2026-12-07",
+      "src": "Sports Illustrated (Seahawks On SI)",
+      "u": "https://www.si.com/nfl/seahawks/onsi/how-to-watch-seahawks-week-13-game-vs-cowboys"
+    },
+    {
+      "h": "Pierce County certifies 25th District House recount",
+      "s": "After a hand recount, Democrat Jenn Marie Strickling leads Rep. Cyndy Jacobsen by 79 votes; the canvassing board certifies Monday before results go to the Secretary of State.",
+      "date": "2026-12-07",
+      "src": "KOMO",
+      "u": "https://komonews.com/newsletter-daily/recount-underway-in-tacoma-in-tight-race-for-state-house-of-representatives-seat"
+    },
+    {
+      "h": "Atmospheric river soaks Olympics; Skokomish may flood",
+      "s": "NWS Seattle expects 2-4 inches of rain on the Olympics Tuesday through Thursday with snow levels near 5,000 feet; flooding on the Skokomish River is possible from Wednesday evening into Saturday.",
+      "date": "2026-12-08",
+      "src": "National Weather Service Seattle",
+      "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d7eb31783c602e6b0dbf2a0819c214e834c8bc45.001.1"
+    },
+    {
+      "h": "Federal government funding deadline",
+      "s": "Congress must pass a spending bill by Friday night to avoid a shutdown affecting federal workers and programs in Washington; Sen. Murray is leading Democrats' talks.",
+      "date": "2026-12-11",
+      "src": "Spokesman-Review",
+      "u": "https://www.spokesman.com/stories/2026/dec/06/patty-murray-at-center-of-government-funding-talks/"
+    }
+  ]
+}
