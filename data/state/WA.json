@@ -1,110 +1,92 @@
 {
-  "stories": [
-    {
-      "h": "Gusty south winds hit northwest WA starting this afternoon",
-      "s": "NWS Seattle wind advisory from 4 p.m. Monday: gusts to 50 mph in western Whatcom County and the north coast through Tuesday afternoon, and to 40 mph around Island County, Port Townsend and western Skagit overnight. Outages possible.",
-      "src": "National Weather Service Seattle",
-      "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fbab2209b5ff376db351880e9a133023f111c88b.001.1",
-      "t": "2026-12-06",
-      "impact": 3,
-      "act": true
-    },
-    {
-      "h": "Three stormy days ahead as rain returns tonight",
-      "s": "KIRO 7 flags Tuesday through Thursday as alert days: rain spreads in Monday night, gusts over 40 mph Tuesday, then an atmospheric-river-type soaking Wednesday night into Thursday. Skokomish River flooding is the main concern; pass snow possible late Thursday.",
-      "src": "KIRO 7",
-      "u": "https://www.kiro7.com/news/local/pinpoint-alert-high-winds-rain-expected-tuesday-through-thursday/N2AQXDE6A5AVXF5QIN3ALJZ7TQ/",
-      "t": "2026-12-06",
-      "impact": 3,
-      "act": true
-    },
-    {
-      "h": "Supreme Court hears challenge to WA runaway youth law",
-      "s": "Justices hear arguments Monday on whether parents and two groups may sue over Washington's 2023 law letting youth shelters notify the state, not parents, when minors seek gender-affirming or reproductive care. Lower courts ruled they lacked standing.",
-      "src": "WSLS (AP)",
-      "u": "https://www.wsls.com/news/politics/2026/12/07/supreme-court-weighs-whether-parents-can-challenge-washington-law-intended-to-help-transgender-youth/",
-      "t": "2026-12-07",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Up to a foot of snow for North Cascades",
-      "s": "NWS Seattle winter weather advisory for the Whatcom and Skagit Cascades from 10 p.m. Monday to 4 a.m. Wednesday: 6 to 12 inches, more at Mt. Baker, with gusts to 45 mph. Mountain travel could become very difficult.",
-      "src": "National Weather Service Seattle",
-      "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.831466ab9ddddda2ca3699bea6e9243f8eaa75d8.001.2",
-      "t": "2026-12-07",
-      "impact": 2,
-      "act": true
-    },
-    {
-      "h": "Manhunt continues for Stevens County fugitive",
-      "s": "Marshals say Ronald \"Woody\" Rutledge, wanted for attempting to kill an officer, held his girlfriend at gunpoint in Rathdrum, Idaho; she was later arrested at Loon Lake. Up to $5,500 reward; don't approach him, call 911.",
-      "src": "KOMO",
-      "u": "https://komonews.com/news/local/girlfriend-of-wanted-fugitive-arrested-in-stevens-county-ods-on-way-to-jail",
-      "t": "2026-12-06",
-      "impact": 2,
-      "act": false
-    },
-    {
-      "h": "Drive-by on SR 509 kills woman, injures two",
-      "s": "A purple Dodge Challenger fired into a car carrying four women in their 20s on southbound SR 509 near the First Avenue Bridge early Sunday. One died and two were hurt; State Patrol is seeking tips.",
-      "src": "KOMO",
-      "u": "https://komonews.com/news/local/1-woman-killed-2-others-injured-in-drive-by-shooting-on-sr-509-gun-violence-investigation-state-route-road-highway-witness-information",
-      "t": "2026-12-06",
-      "impact": 2,
-      "act": false
-    }
-  ],
-  "talking": [
-    {
-      "h": "Seahawks favored over Cowboys in Monday night must-win",
-      "s": "Seattle (6-5), coming off a 20-17 loss to San Francisco, hosts Dallas (5-7) at Lumen Field at 5:15 p.m. PT as roughly a touchdown favorite; running back Jadarian Price is out for the season.",
-      "src": "CBS Sports",
-      "u": "https://www.cbssports.com/betting/news/cowboys-seahawks-prediction-odds-time-2026-nfl-week-13-monday-night-football-picks/",
-      "t": "2026-12-06",
-      "impact": 1,
-      "act": false
-    },
-    {
-      "h": "WA measles count nears 60 this year",
-      "s": "Nearly all of Washington's roughly 60 measles cases this year were unvaccinated people. A pediatrician urges parents to check MMR records; two doses are about 97% effective, and infants can get an early dose before travel.",
-      "src": "MyNorthwest (KIRO Newsradio)",
-      "u": "https://mynorthwest.com/seattles-morning-news/wa-measles-cases/4308040",
-      "t": "2026-12-07",
-      "impact": 2,
-      "act": false
-    },
-    {
-      "h": "Five years on, still no answers for Oakley Carlson",
-      "s": "A virtual vigil marked five years since the Grays Harbor girl was reported missing, on what would have been her 10th birthday. Her parents remain persons of interest in a suspected homicide; no one has been charged.",
-      "src": "KOMO",
-      "u": "https://komonews.com/news/local/vigil-marks-5-years-since-oakley-carlson-vanished-as-loved-ones-renew-call-for-answers",
-      "t": "2026-12-06",
-      "impact": 1,
-      "act": false
-    }
-  ],
-  "coming": [
-    {
-      "h": "Snow returns to Stevens Pass Tuesday night",
-      "s": "NWS Spokane advisory: rain turns to snow on US 2 at Stevens Pass from 4 p.m. Tuesday to 10 a.m. Wednesday, with up to 6 inches. Travel could be difficult.",
-      "date": "2026-12-08",
-      "src": "National Weather Service Spokane",
-      "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.649611fa861d95a3099889e004e0362319c9657e.001.2"
-    },
-    {
-      "h": "Skokomish River could flood from Wednesday evening",
-      "s": "NWS Seattle now expects 3 to 6 inches of rain on the Olympics midweek, locally more with thunderstorms, with snow levels near 5,000 feet; Skokomish flooding is possible starting Wednesday evening.",
-      "date": "2026-12-09",
-      "src": "National Weather Service Seattle",
-      "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4dc03ba55b3832de68b5fc0686dc67e290141c49.001.1"
-    },
-    {
-      "h": "Federal government funding deadline",
-      "s": "Congress must pass a spending bill by Friday night to avoid a shutdown affecting federal workers and programs in Washington; Sen. Patty Murray is leading Democrats' talks.",
-      "date": "2026-12-11",
-      "src": "WJLA",
-      "u": "https://wjla.com/news/local/story/congress-government-shutdown-deadling-holidays-capitol-hill-extension-funding-gap-givernment-operations-defense-spending-iran-military-washington-dc-local-maryland"
-    }
-  ]
+ "stories": [
+  {
+   "h": "Wind advisory today; flood watch starts tonight in western WA",
+   "s": "NWS Seattle expects gusts of 45–50 mph around Puget Sound, the coast and islands Tuesday. A flood watch runs late Tuesday through Saturday for the Olympics, south Sound and Chehalis area; the Skokomish is likely to flood.",
+   "src": "National Weather Service Seattle",
+   "u": "https://forecast.weather.gov/product.php?site=NWS&issuedby=SEW&product=AFD&format=CI&version=1&glossary=1&highlight=off",
+   "t": "2026-12-07",
+   "impact": 4,
+   "act": true
+  },
+  {
+   "h": "Supreme Court hears parents' challenge to WA runaway youth law",
+   "s": "Justices weighed whether parents can challenge a 2023 law letting shelters skip notifying parents when a runaway minor seeks gender-affirming care. The state argues the plaintiffs lack standing; a ruling is due by summer.",
+   "src": "KUOW",
+   "u": "https://www.kuow.org/governing/2026-12-07/u-s-supreme-court-hears-parental-rights-challenge-to-washington-laws-on-transgender-runaways",
+   "t": "2026-12-07",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Lawmakers return to Olympia facing $4 billion budget gap",
+   "s": "Committee days run through Friday ahead of the Jan. 11 session. Gov. Ferguson warns of a $4 billion shortfall and says he won't propose new taxes; school funding and data centers are on the agenda.",
+   "src": "Spokane Public Radio (Washington State Standard)",
+   "u": "https://www.spokanepublicradio.org/regional-news/2026-12-07/wa-lawmakers-return-to-capitol-as-they-gear-up-for-2027-session",
+   "t": "2026-12-07",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Washington measles cases near 60 this year",
+   "s": "Nearly 60 measles cases have been confirmed statewide in 2026, almost all in unvaccinated people. Pediatricians urge families to check their MMR status as cases climb nationally.",
+   "src": "KIRO 7",
+   "u": "https://www.kiro7.com/news/local/wa-measles-cases-near-60-what-parents-need-know/UQWQ5PQXPVHCLON2OCG6XDHPUA/",
+   "t": "2026-12-07",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Woman killed, two hurt in SR 509 drive-by shooting",
+   "s": "Someone in a purple Dodge Challenger fired on a car carrying four women on southbound SR 509 near South Cloverdale Street early Sunday. One died and two were wounded; no arrests yet.",
+   "src": "Westside Seattle",
+   "u": "https://www.westsideseattle.com/robinson-papers/2026/12/07/one-woman-killed-two-wounded-early-morning-drive-shooting-sr-509-sunday",
+   "t": "2026-12-07",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "talking": [
+  {
+   "h": "Seahawks rout Cowboys 36-10 on Monday night",
+   "s": "Seattle piled up 208 rushing yards, with two Zach Charbonnet touchdowns, and forced three Dak Prescott turnovers. At 7-5, tiebreakers still leave the Seahawks just outside the NFC playoff picture.",
+   "src": "FOX 13 Seattle",
+   "u": "https://www.fox13seattle.com/sports/seahawks-dominate-cowboys-36-10-win",
+   "t": "2026-12-08",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "No. 22 Huskies headed to Independence Bowl vs. Arizona State",
+   "s": "UW finished 8-4 after winning five of its last six and will face former Pac-12 rival ASU in Shreveport on Dec. 22 at 5:30 p.m. PT.",
+   "src": "FOX 13 Seattle",
+   "u": "https://www.fox13seattle.com/sports/uw-arizona-state-independence-bowl",
+   "t": "2026-12-06",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Strongest rain and wind arrive Wednesday night",
+   "s": "The wettest, windiest stretch comes Wednesday night into Thursday, with rivers such as the Skagit and Skykomish possibly reaching minor flood stage.",
+   "date": "2026-12-09",
+   "src": "KIRO 7",
+   "u": "https://www.kiro7.com/news/local/pinpoint-alert-high-winds-rain-expected-tuesday-through-thursday/N2AQXDE6A5AVXF5QIN3ALJZ7TQ/"
+  },
+  {
+   "h": "Legislative committee days wrap up in Olympia",
+   "s": "Senate panels meet Tuesday, joint committees Wednesday and House committees Thursday and Friday, previewing the 2027 session.",
+   "date": "2026-12-11",
+   "src": "Spokane Public Radio (Washington State Standard)",
+   "u": "https://www.spokanepublicradio.org/regional-news/2026-12-07/wa-lawmakers-return-to-capitol-as-they-gear-up-for-2027-session"
+  },
+  {
+   "h": "Federal funding deadline; shutdown possible",
+   "s": "Federal funding runs out Dec. 11 with no deal yet; a lapse would hit federal workers and agencies across Washington.",
+   "date": "2026-12-11",
+   "src": "WJLA",
+   "u": "https://wjla.com/news/local/congress-government-shutdown-deadling-holidays-capitol-hill-extension-funding-gap-givernment-operations-defense-spending-iran-military-washington-dc-local-maryland"
+  }
+ ]
 }

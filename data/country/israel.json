@@ -1,54 +1,70 @@
 {
-  "stories": [
-    {
-      "h": "Knesset vote on Eisenkot government due within a week",
-      "s": "Speaker Matan Kahana formally notified the Knesset Monday, starting a one-week clock for a confidence vote. Eisenkot's 47-seat bloc needs only a simple majority; Ra'am is expected to back it while the Joint List likely abstains.",
-      "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/eisenkot-announced-he-formed-a-government-what-happens-now/",
-      "t": "2026-12-07",
-      "impact": 5,
-      "act": false
-    },
-    {
-      "h": "Yashar wavering MKs threaten Eisenkot's narrow majority",
-      "s": "Channel 12 reports MK Elyasaf Peretz is leaning toward voting against his own party's government, while Chili Tropper and Shira Shapiro may resign their seats instead. Eisenkot is racing to close a deal with UTJ to secure 61.",
-      "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/liveblog_entry/yashars-peretz-leaning-toward-voting-against-eisenkot-government-tropper-expected-to-decide-on-resignation-soon-report/",
-      "t": "2026-12-07",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "Netanyahu camp slams Arab-backed coalition; Herzog urges broadening",
-      "s": "Likud, Smotrich and Shas attacked Eisenkot for relying on Ra'am and the Joint List and urged doubters to vote no. Herzog congratulated him but pressed for a wider government; Liberman expects UTJ to join soon.",
-      "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/eisenkot-allies-welcome-his-announcement-as-netanyahu-allies-pan-partnership-with-terror-backers/",
-      "t": "2026-12-07",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Gaza City strike reportedly targets Hamas battalion deputy",
-      "s": "An Israeli strike on an apartment in Gaza City's Sheikh Radwan killed at least two people, hospital medics said. Media reports say the target was the deputy chief of Hamas's Jabalia Battalion, hours after Israel killed Hamas's military chief.",
-      "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/liveblog_entry/2-said-killed-in-israeli-strike-on-gaza-target-reportedly-is-hamas-battalion-deputy-commander/",
-      "t": "2026-12-07",
-      "impact": 2,
-      "act": false
-    }
-  ],
-  "coming": [
-    {
-      "h": "Confidence vote on Eisenkot government possible",
-      "s": "Hebrew media say the Knesset vote is unlikely before Thursday; it must be held within a week of Monday's notification. Swearing-in would end Netanyahu's interim premiership.",
-      "date": "2026-12-10",
-      "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/eisenkot-announced-he-formed-a-government-what-happens-now/"
-    },
-    {
-      "h": "Hanukkah ends",
-      "s": "The eighth and final day of Hanukkah; the last candle is lit the evening before.",
-      "date": "2026-12-12"
-    }
-  ]
+ "stories": [
+  {
+   "h": "Top rabbi clears UTJ to finalize deal with Eisenkot",
+   "s": "Rabbi Dov Lando let UTJ chairman Yakov Asher complete coalition talks with Eisenkot's Yashar on Tuesday, and another senior rabbi won't block it. No agreement is signed yet.",
+   "src": "Jerusalem Post",
+   "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917476",
+   "t": "2026-12-08",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Eisenkot government vote set for no later than Dec 14",
+   "s": "Speaker Matan Kahana started a seven-day clock, so the Knesset must vote by Monday, Dec. 14. Reports say it won't come before Thursday because of the UTJ talks.",
+   "src": "Times of Israel",
+   "u": "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-says-vote-on-eisenkot-government-to-take-place-within-week/",
+   "t": "2026-12-07",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Likud minister says Trump sought delay for Iran strike",
+   "s": "Minister Amichai Chikli claimed Trump asked Eisenkot to postpone the swearing-in to allow a joint Iran strike. Yashar called it a lie, and White House officials denied any imminent strike.",
+   "src": "Jerusalem Post",
+   "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917483",
+   "t": "2026-12-08",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Eisenkot reportedly plans to replace Mossad, Shin Bet chiefs",
+   "s": "Channel 13 says Eisenkot wants to replace Netanyahu appointees Roman Gofman at Mossad and David Zini at Shin Bet. His party says it won't discuss it before forming a government.",
+   "src": "Times of Israel",
+   "u": "https://www.timesofisrael.com/eisenkot-eager-to-replace-mossad-shin-bet-heads-appointed-by-netanyahu-report/",
+   "t": "2026-12-07",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Poll: plurality prefers Eisenkot government backed by Arab parties",
+   "s": "An Israel Democracy Institute survey found 21% favor that option, more than any alternative, while 61% are unhappy with the election outcome.",
+   "src": "Jewish Insider",
+   "u": "https://jewishinsider.com/2026/12/gadi-eisenkot-government-arab-parties-israel-democracy-institute-poll/",
+   "t": "2026-12-07",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Earliest possible swearing-in of Eisenkot government",
+   "s": "The confidence vote and swearing-in are expected no earlier than Thursday; the Speaker's office will set the date.",
+   "date": "2026-12-10",
+   "src": "Ynetnews",
+   "u": "https://www.ynetnews.com/article/hjmkmk4lqg"
+  },
+  {
+   "h": "Hanukkah ends",
+   "s": "The final day of Hanukkah ends at nightfall.",
+   "date": "2026-12-12"
+  },
+  {
+   "h": "Deadline for Knesset confidence vote",
+   "s": "The Knesset must vote on Eisenkot's government by Monday; if it fails, the president can task another MK or move toward elections.",
+   "date": "2026-12-14",
+   "src": "Times of Israel",
+   "u": "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-says-vote-on-eisenkot-government-to-take-place-within-week/"
+  }
+ ]
 }

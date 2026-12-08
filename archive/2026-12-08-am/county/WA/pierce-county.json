@@ -1,0 +1,40 @@
+{
+  "stories": [
+    {
+      "h": "Tacoma sues to halt voter-approved tenant protection measure",
+      "s": "The city asked Pierce County Superior Court to pause and void Measure 1, which passed with 61%, arguing it oversteps the initiative process and clashes with state and local law. Backers call it an attack on voters.",
+      "src": "KNKX",
+      "u": "https://www.knkx.org/law/2026-12-04/city-of-tacoma-asks-judge-pause-tenant-rights-initiative-safe-homes-for-all",
+      "t": "2026-12-04",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Puyallup beats Lake Stevens for 4A football title",
+      "s": "Top-seeded Puyallup finished an unbeaten season by holding off a late Lake Stevens rally, winning the Class 4A state championship 37-28 at Husky Stadium.",
+      "src": "The Daily Herald",
+      "u": "https://www.heraldnet.com/2026/12/06/lake-stevens-football-comeback-falls-short-in-4a-championship/",
+      "t": "2026-12-06",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Ex-Tacoma man admits 2022 substation attacks",
+      "s": "Zachary Rosenthal, 35, pleaded guilty in Portland federal court to conspiring to damage substations, including one in Puyallup, to cut power for burglaries. Each outage hit roughly 1,000–6,000 customers; sentencing is April 1.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/tacoma-man-guilty-substation-attacks",
+      "t": "2026-12-04",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Rainy, windy stretch continues midweek",
+      "s": "Heavy rain is forecast Tuesday through Thursday with mountain snow in the passes; area rivers are expected to rise toward week's end.",
+      "date": "2026-12-09",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/pinpoint-alerts-issued-three-days-heavy-rain-mountain-snow/XML3M4IW6RDR7BKPPVPLEHBVSI/"
+    }
+  ]
+}

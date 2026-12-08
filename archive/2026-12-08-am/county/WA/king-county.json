@@ -1,0 +1,32 @@
+{
+ "stories": [
+  {
+   "h": "I-5 express lanes close early tonight through Wednesday",
+   "s": "WSDOT will shut Seattle's I-5 express lanes at 9 p.m. Monday through Wednesday for Ship Canal Bridge maintenance, reopening southbound at 5 a.m. Drivers should use the main lanes or other routes.",
+   "src": "FOX 13 Seattle",
+   "u": "https://www.fox13seattle.com/news/i-5-express-lanes-close-early",
+   "t": "2026-12-07",
+   "impact": 3,
+   "act": true
+  },
+  {
+   "h": "Three days of heavy rain, gusty wind start Tuesday",
+   "s": "KIRO 7 forecasters flagged Tuesday through Thursday for soaking rain, possibly over an inch around Seattle by Friday, gusts above 30 mph Tuesday, and heavy snow in the passes. Rivers are expected to rise late week.",
+   "src": "KIRO 7",
+   "u": "https://www.kiro7.com/news/local/pinpoint-alerts-issued-three-days-heavy-rain-mountain-snow/XML3M4IW6RDR7BKPPVPLEHBVSI/",
+   "t": "2026-12-06",
+   "impact": 3,
+   "act": true
+  },
+  {
+   "h": "Port threatens to sue SeaTac over airport permit freeze",
+   "s": "SeaTac's six-month emergency moratorium on airport-related permits could stall 16 projects, the Port of Seattle says. Port leaders call it unlawful, cite a 2018 agreement, and say about $1.9 billion in work is at stake.",
+   "src": "MyNorthwest",
+   "u": "https://mynorthwest.com/local/port-of-seattle-sea-airport/4307819",
+   "t": "2026-12-05",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "coming": []
+}

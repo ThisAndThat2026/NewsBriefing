@@ -1,40 +1,47 @@
 {
-  "stories": [
-    {
-      "h": "Tacoma sues to halt voter-approved tenant protection measure",
-      "s": "The city asked Pierce County Superior Court to pause and void Measure 1, which passed with 61%, arguing it oversteps the initiative process and clashes with state and local law. Backers call it an attack on voters.",
-      "src": "KNKX",
-      "u": "https://www.knkx.org/law/2026-12-04/city-of-tacoma-asks-judge-pause-tenant-rights-initiative-safe-homes-for-all",
-      "t": "2026-12-04",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Puyallup beats Lake Stevens for 4A football title",
-      "s": "Top-seeded Puyallup finished an unbeaten season by holding off a late Lake Stevens rally, winning the Class 4A state championship 37-28 at Husky Stadium.",
-      "src": "The Daily Herald",
-      "u": "https://www.heraldnet.com/2026/12/06/lake-stevens-football-comeback-falls-short-in-4a-championship/",
-      "t": "2026-12-06",
-      "impact": 2,
-      "act": false
-    },
-    {
-      "h": "Ex-Tacoma man admits 2022 substation attacks",
-      "s": "Zachary Rosenthal, 35, pleaded guilty in Portland federal court to conspiring to damage substations, including one in Puyallup, to cut power for burglaries. Each outage hit roughly 1,000–6,000 customers; sentencing is April 1.",
-      "src": "FOX 13 Seattle",
-      "u": "https://www.fox13seattle.com/news/tacoma-man-guilty-substation-attacks",
-      "t": "2026-12-04",
-      "impact": 2,
-      "act": false
-    }
-  ],
-  "coming": [
-    {
-      "h": "Rainy, windy stretch continues midweek",
-      "s": "Heavy rain is forecast Tuesday through Thursday with mountain snow in the passes; area rivers are expected to rise toward week's end.",
-      "date": "2026-12-09",
-      "src": "KIRO 7",
-      "u": "https://www.kiro7.com/news/local/pinpoint-alerts-issued-three-days-heavy-rain-mountain-snow/XML3M4IW6RDR7BKPPVPLEHBVSI/"
-    }
-  ]
+ "stories": [
+  {
+   "h": "Wind advisory for Tacoma, Enumclaw until 4 p.m.",
+   "s": "Gusts up to 50 mph are expected across the Puget Sound lowlands through Tuesday afternoon, bringing falling branches and scattered power outages.",
+   "src": "National Weather Service",
+   "u": "https://forecast.weather.gov/showsigwx.php?warnzone=WAZ315&warncounty=WAC033&firewxzone=WAZ654&local_place1=Seattle+WA&product1=Wind+Advisory&lat=47.6218&lon=-122.3503",
+   "t": "2026-12-08",
+   "impact": 4,
+   "act": true
+  },
+  {
+   "h": "Helly Hansen closing Sumner distribution center, 61 jobs",
+   "s": "Parent Kontoor Brands filed a state layoff notice; cuts start March 1, 2027 and continue in waves through late August.",
+   "src": "Yahoo News",
+   "u": "https://www.yahoo.com/news/articles/layoffs-planned-pierce-county-distribution-214838764.html",
+   "t": "2026-12-07",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "Tacoma chamber says holiday spending is up",
+   "s": "The Tacoma-Pierce County Chamber reports holiday spending running ahead of last year, crediting cheaper gas, and says seasonal hiring has been easy.",
+   "src": "KOMO News",
+   "u": "https://komonews.com/news/local/tacoma-chamber-reports-2026-holiday-spending-boost-pierce-county-national-retail-rederation-chamber-of-commerce-holiday-christmas-shopping-retail-downtown-menorah-lighting",
+   "t": "2026-12-07",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Downtown Tacoma Holiday Market and 'The Nutcracker'",
+   "s": "Holiday market at Theatre on the Square, 3 to 7 p.m., then The Nutcracker at the Pantages.",
+   "date": "2026-12-11",
+   "src": "Downtown Tacoma Holidays",
+   "u": "https://www.downtowntacomaholidays.com/events"
+  },
+  {
+   "h": "Santa Runs Tacoma",
+   "s": "Holiday fun run from 815 Pacific Ave, 8 a.m. to noon; the Black Night Christmas Market follows at the Tacoma Armory.",
+   "date": "2026-12-12",
+   "src": "Downtown Tacoma Holidays",
+   "u": "https://www.downtowntacomaholidays.com/events"
+  }
+ ]
 }

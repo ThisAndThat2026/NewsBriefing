@@ -1,0 +1,54 @@
+{
+  "stories": [
+    {
+      "h": "Knesset vote on Eisenkot government due within a week",
+      "s": "Speaker Matan Kahana formally notified the Knesset Monday, starting a one-week clock for a confidence vote. Eisenkot's 47-seat bloc needs only a simple majority; Ra'am is expected to back it while the Joint List likely abstains.",
+      "src": "Times of Israel",
+      "u": "https://www.timesofisrael.com/eisenkot-announced-he-formed-a-government-what-happens-now/",
+      "t": "2026-12-07",
+      "impact": 5,
+      "act": false
+    },
+    {
+      "h": "Yashar wavering MKs threaten Eisenkot's narrow majority",
+      "s": "Channel 12 reports MK Elyasaf Peretz is leaning toward voting against his own party's government, while Chili Tropper and Shira Shapiro may resign their seats instead. Eisenkot is racing to close a deal with UTJ to secure 61.",
+      "src": "Times of Israel",
+      "u": "https://www.timesofisrael.com/liveblog_entry/yashars-peretz-leaning-toward-voting-against-eisenkot-government-tropper-expected-to-decide-on-resignation-soon-report/",
+      "t": "2026-12-07",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Netanyahu camp slams Arab-backed coalition; Herzog urges broadening",
+      "s": "Likud, Smotrich and Shas attacked Eisenkot for relying on Ra'am and the Joint List and urged doubters to vote no. Herzog congratulated him but pressed for a wider government; Liberman expects UTJ to join soon.",
+      "src": "Times of Israel",
+      "u": "https://www.timesofisrael.com/eisenkot-allies-welcome-his-announcement-as-netanyahu-allies-pan-partnership-with-terror-backers/",
+      "t": "2026-12-07",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Gaza City strike reportedly targets Hamas battalion deputy",
+      "s": "An Israeli strike on an apartment in Gaza City's Sheikh Radwan killed at least two people, hospital medics said. Media reports say the target was the deputy chief of Hamas's Jabalia Battalion, hours after Israel killed Hamas's military chief.",
+      "src": "Times of Israel",
+      "u": "https://www.timesofisrael.com/liveblog_entry/2-said-killed-in-israeli-strike-on-gaza-target-reportedly-is-hamas-battalion-deputy-commander/",
+      "t": "2026-12-07",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Confidence vote on Eisenkot government possible",
+      "s": "Hebrew media say the Knesset vote is unlikely before Thursday; it must be held within a week of Monday's notification. Swearing-in would end Netanyahu's interim premiership.",
+      "date": "2026-12-10",
+      "src": "Times of Israel",
+      "u": "https://www.timesofisrael.com/eisenkot-announced-he-formed-a-government-what-happens-now/"
+    },
+    {
+      "h": "Hanukkah ends",
+      "s": "The eighth and final day of Hanukkah; the last candle is lit the evening before.",
+      "date": "2026-12-12"
+    }
+  ]
+}

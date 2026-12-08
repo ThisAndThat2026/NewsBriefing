@@ -1,32 +1,63 @@
 {
  "stories": [
   {
-   "h": "I-5 express lanes close early tonight through Wednesday",
-   "s": "WSDOT will shut Seattle's I-5 express lanes at 9 p.m. Monday through Wednesday for Ship Canal Bridge maintenance, reopening southbound at 5 a.m. Drivers should use the main lanes or other routes.",
+   "h": "Wind advisory brings gusts near 50 mph today",
+   "s": "A wind advisory runs until 4 p.m. Tuesday as rain spreads inland. Expect downed branches and scattered outages; a stronger atmospheric river follows Wednesday into Thursday.",
    "src": "FOX 13 Seattle",
-   "u": "https://www.fox13seattle.com/news/i-5-express-lanes-close-early",
+   "u": "https://www.fox13seattle.com/weather/seattle-weather-wind-rain-ramping-beginning-tuesday",
+   "t": "2026-12-08",
+   "impact": 4,
+   "act": true
+  },
+  {
+   "h": "Kent-based Blue Origin raises $10B in first outside round",
+   "s": "Jeff Bezos' rocket company drew more than $10 billion from Amazon, Nvidia, OpenAI and others at a valuation above $140 billion, to fund more New Glenn launches and satellite projects.",
+   "src": "GeekWire",
+   "u": "https://www.geekwire.com/2026/blue-origin-raises-10b-in-its-first-outside-funding-round-with-amazon-among-the-investors/",
    "t": "2026-12-07",
    "impact": 3,
-   "act": true
+   "act": false
   },
   {
-   "h": "Three days of heavy rain, gusty wind start Tuesday",
-   "s": "KIRO 7 forecasters flagged Tuesday through Thursday for soaking rain, possibly over an inch around Seattle by Friday, gusts above 30 mph Tuesday, and heavy snow in the passes. Rivers are expected to rise late week.",
+   "h": "Bellevue gunfire suspect found dead in apartment",
+   "s": "Officers answering reports of shots near the Microsoft campus found the suspect dead in a Timberwood Apartments unit Monday afternoon. No one else was hurt; 148th Avenue NE was closed for hours.",
    "src": "KIRO 7",
-   "u": "https://www.kiro7.com/news/local/pinpoint-alerts-issued-three-days-heavy-rain-mountain-snow/XML3M4IW6RDR7BKPPVPLEHBVSI/",
-   "t": "2026-12-06",
+   "u": "https://www.kiro7.com/news/local/bellevue-pd-suspect-dead-after-reports-shots-fired-near-microsoft/RMCOIGGTYZB6JPLZA4PSFEBQGU/",
+   "t": "2026-12-07",
    "impact": 3,
-   "act": true
+   "act": false
   },
   {
-   "h": "Port threatens to sue SeaTac over airport permit freeze",
-   "s": "SeaTac's six-month emergency moratorium on airport-related permits could stall 16 projects, the Port of Seattle says. Port leaders call it unlawful, cite a 2018 agreement, and say about $1.9 billion in work is at stake.",
-   "src": "MyNorthwest",
-   "u": "https://mynorthwest.com/local/port-of-seattle-sea-airport/4307819",
-   "t": "2026-12-05",
-   "impact": 3,
+   "h": "Coalition backs SeaTac's airport permit pause, rebukes Port",
+   "s": "Residents, unions and officials urged the Port of Seattle to drop its threatened suit over SeaTac's six-month permit moratorium and asked for a January town hall. A council hearing is set for Jan. 12.",
+   "src": "The SeaTac Blog",
+   "u": "https://seatacblog.com/2026/12/07/coalition-backs-seatac-airport-permit-pause-urges-port-to-withdraw-legal-threat/",
+   "t": "2026-12-07",
+   "impact": 2,
    "act": false
   }
  ],
- "coming": []
+ "coming": [
+  {
+   "h": "Atmospheric river brings heavy rain, rising rivers",
+   "s": "A wetter system arrives Wednesday and peaks Wednesday night into Thursday, with gusty winds and possible localized river flooding.",
+   "date": "2026-12-09",
+   "src": "FOX 13 Seattle",
+   "u": "https://www.fox13seattle.com/weather/seattle-weather-wind-rain-ramping-beginning-tuesday"
+  },
+  {
+   "h": "Pike Place Holiday Night Market",
+   "s": "Free evening holiday market with Santa at Pike Place Market, 5 to 9 p.m.",
+   "date": "2026-12-10",
+   "src": "Seattle's Child",
+   "u": "https://www.seattleschild.com/family-holiday-fun-events/"
+  },
+  {
+   "h": "Jingle Bell Run at Gas Works Park",
+   "s": "Holiday fun run at Gas Works Park in Seattle.",
+   "date": "2026-12-13",
+   "src": "Seattle's Child",
+   "u": "https://www.seattleschild.com/family-holiday-fun-events/"
+  }
+ ]
 }

@@ -1,40 +1,56 @@
 {
-  "stories": [
-    {
-      "h": "Everett fire trucks now warn drivers through navigation apps",
-      "s": "Transponders in 25 Everett Fire vehicles automatically push alerts to Waze, Apple Maps and some car dashboards when lights are on. A roughly $24,000 state traffic-safety grant paid for it; drivers need nothing installed.",
-      "src": "The Daily Herald",
-      "u": "https://www.heraldnet.com/2026/12/06/everett-fire-department-installs-new-alert-system-for-drivers/",
-      "t": "2026-12-06",
-      "impact": 2,
-      "act": false
-    },
-    {
-      "h": "Cold-weather shelters open on nights at or below 34°F",
-      "s": "Volunteer-run overnight shelters in Everett, Lynnwood, Marysville, Monroe and Snohomish activate when forecasts drop to about 34 degrees this winter. Community Transit and Everett Transit give free rides to guests.",
-      "src": "Snohomish County Tribune",
-      "u": "https://www.snoho.com/news/2026/dec/05/cold-weather-shelters-in-snohomish-county-2026-27/",
-      "t": "2026-12-05",
-      "impact": 2,
-      "act": false
-    },
-    {
-      "h": "Lake Stevens falls to Puyallup in 4A state final",
-      "s": "Lake Stevens' late rally came up short in a 37-28 loss to top-seeded, unbeaten Puyallup at Husky Stadium in the Class 4A football championship.",
-      "src": "The Daily Herald",
-      "u": "https://www.heraldnet.com/2026/12/06/lake-stevens-football-comeback-falls-short-in-4a-championship/",
-      "t": "2026-12-06",
-      "impact": 1,
-      "act": false
-    }
-  ],
-  "coming": [
-    {
-      "h": "Rainy, windy stretch continues midweek",
-      "s": "Heavy rain is forecast Tuesday through Thursday with mountain snow in the passes; area rivers are expected to rise toward week's end.",
-      "date": "2026-12-09",
-      "src": "KIRO 7",
-      "u": "https://www.kiro7.com/news/local/pinpoint-alerts-issued-three-days-heavy-rain-mountain-snow/XML3M4IW6RDR7BKPPVPLEHBVSI/"
-    }
-  ]
+ "stories": [
+  {
+   "h": "Wind advisory for Everett, Lynnwood until 4 p.m.",
+   "s": "The weather service expects southwest winds of 20–30 mph with gusts to 50 mph through Tuesday afternoon. Downed limbs and some power outages are possible.",
+   "src": "National Weather Service",
+   "u": "https://forecast.weather.gov/showsigwx.php?warnzone=WAZ315&warncounty=WAC033&firewxzone=WAZ654&local_place1=Seattle+WA&product1=Wind+Advisory&lat=47.6218&lon=-122.3503",
+   "t": "2026-12-08",
+   "impact": 4,
+   "act": true
+  },
+  {
+   "h": "Western Washington Medical Group ending cardiology Jan. 1",
+   "s": "The Everett-based group is suspending heart care; 10 of its 11 cardiology clinicians move to Providence Swedish, which expands Jan. 4. Patients can call 425-316-5490 to keep their care.",
+   "src": "The Daily Herald",
+   "u": "https://www.heraldnet.com/2026/12/08/medical-group-to-suspend-cardiology-services-clinicians-moving-to-providence/",
+   "t": "2026-12-08",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Everett family shelter wins $1.25M Bezos grant",
+   "s": "Interfaith Family Shelter will get $1.25 million over five years from the Bezos Day 1 Families Fund for its four county shelters serving homeless families with children.",
+   "src": "The Daily Herald",
+   "u": "https://www.heraldnet.com/2026/12/08/everett-family-shelter-service-receives-1-25m-grant/",
+   "t": "2026-12-08",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "Everett's Scott Bader launches reelection bid",
+   "s": "The two-time council president is running again on an outdoor event center, neighborhood safety and city costs, backed by police and fire unions and Mayor Franklin.",
+   "src": "My Everett News",
+   "u": "https://myeverettnews.com/2026/12/07/bader-announces-re-election-campaign-for-city-council/",
+   "t": "2026-12-07",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Wet, windy midweek; Skykomish could reach minor flood",
+   "s": "Heaviest rain and wind come Wednesday night into Thursday; the Skagit and Skykomish could hit minor flood stage if rain persists.",
+   "date": "2026-12-09",
+   "src": "KIRO 7",
+   "u": "https://www.kiro7.com/news/local/pinpoint-alert-high-winds-rain-expected-tuesday-through-thursday/N2AQXDE6A5AVXF5QIN3ALJZ7TQ/"
+  },
+  {
+   "h": "Downtown Everett Cookie Crawl",
+   "s": "Self-guided walk to 12 downtown bakeries, noon to 5 p.m.; tickets required.",
+   "date": "2026-12-12",
+   "src": "Downtown Everett Association",
+   "u": "https://downtowneverettwa.org/holidays/"
+  }
+ ]
 }
