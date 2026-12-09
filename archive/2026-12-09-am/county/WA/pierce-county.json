@@ -1,0 +1,47 @@
+{
+ "stories": [
+  {
+   "h": "Wind advisory for Tacoma, Enumclaw until 4 p.m.",
+   "s": "Gusts up to 50 mph are expected across the Puget Sound lowlands through Tuesday afternoon, bringing falling branches and scattered power outages.",
+   "src": "National Weather Service",
+   "u": "https://forecast.weather.gov/showsigwx.php?warnzone=WAZ315&warncounty=WAC033&firewxzone=WAZ654&local_place1=Seattle+WA&product1=Wind+Advisory&lat=47.6218&lon=-122.3503",
+   "t": "2026-12-08",
+   "impact": 4,
+   "act": true
+  },
+  {
+   "h": "Helly Hansen closing Sumner distribution center, 61 jobs",
+   "s": "Parent Kontoor Brands filed a state layoff notice; cuts start March 1, 2027 and continue in waves through late August.",
+   "src": "Yahoo News",
+   "u": "https://www.yahoo.com/news/articles/layoffs-planned-pierce-county-distribution-214838764.html",
+   "t": "2026-12-07",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "Tacoma chamber says holiday spending is up",
+   "s": "The Tacoma-Pierce County Chamber reports holiday spending running ahead of last year, crediting cheaper gas, and says seasonal hiring has been easy.",
+   "src": "KOMO News",
+   "u": "https://komonews.com/news/local/tacoma-chamber-reports-2026-holiday-spending-boost-pierce-county-national-retail-rederation-chamber-of-commerce-holiday-christmas-shopping-retail-downtown-menorah-lighting",
+   "t": "2026-12-07",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Downtown Tacoma Holiday Market and 'The Nutcracker'",
+   "s": "Holiday market at Theatre on the Square, 3 to 7 p.m., then The Nutcracker at the Pantages.",
+   "date": "2026-12-11",
+   "src": "Downtown Tacoma Holidays",
+   "u": "https://www.downtowntacomaholidays.com/events"
+  },
+  {
+   "h": "Santa Runs Tacoma",
+   "s": "Holiday fun run from 815 Pacific Ave, 8 a.m. to noon; the Black Night Christmas Market follows at the Tacoma Armory.",
+   "date": "2026-12-12",
+   "src": "Downtown Tacoma Holidays",
+   "u": "https://www.downtowntacomaholidays.com/events"
+  }
+ ]
+}

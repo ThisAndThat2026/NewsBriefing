@@ -1,93 +1,102 @@
 {
  "us": [
   {
-   "h": "Shutdown looms Friday as Pentagon readies Ukraine aid halt",
-   "s": "Federal funding lapses Friday night. Hegseth has drafted an order to cut off Ukraine support and begin pulling troops from Europe if the government shuts down, and Trump has threatened wider troop moves.",
-   "src": "The Daily Beast",
-   "u": "https://www.thedailybeast.com/pentagon-pete-makes-bonkers-move-ahead-of-friday-deadline",
+   "h": "House votes today on stopgap to avert Friday shutdown",
+   "s": "Speaker Johnson set a Wednesday vote on a bill funding most of the government through March 19. Senate talks remain stalled over Democratic demands to limit Iran war funding.",
+   "src": "Hawaii Tribune-Herald (Reuters)",
+   "u": "https://www.hawaiitribune-herald.com/2026/12/09/nation-world-news/house-tees-up-wednesday-vote-to-extend-government-funding-and-avert-shutdown/",
+   "t": "2026-12-09",
+   "impact": 5,
+   "act": false
+  },
+  {
+   "h": "Fed expected to raise rates again this afternoon",
+   "s": "The Fed is widely expected to lift its key rate a quarter point to about 4.1%, its second hike this year. Chair Kevin Warsh holds a news conference at 2:30 p.m. ET.",
+   "src": "PBS News (AP)",
+   "u": "https://www.pbs.org/newshour/economy/watch-live-fed-chair-warsh-holds-news-conference-after-latest-interest-rate-decision-2",
+   "t": "2026-12-08",
+   "impact": 5,
+   "act": false
+  },
+  {
+   "h": "Justices appear open to Arizona proof-of-citizenship voting rule",
+   "s": "Several conservative justices seemed receptive to Arizona's requirement to show citizenship to register, but justices across the spectrum questioned purging voters within 90 days of an election. A ruling is due by June.",
+   "src": "Deseret News",
+   "u": "https://www.deseret.com/politics/2026/12/08/supreme-court-hears-arguments-in-case-over-providing-identification-to-reigster-to-vote/",
    "t": "2026-12-08",
    "impact": 4,
    "act": false
   },
   {
-   "h": "Fed expected to raise interest rates this week",
-   "s": "With inflation stuck above target, economists expect a quarter-point hike to about 4.1% and signals of one or two more. Chair Kevin Warsh speaks to reporters Wednesday.",
-   "src": "WPXI (AP)",
-   "u": "https://www.wpxi.com/news/business/fed-interest-rate/3INR3ZQRMU6X3PBIZGZ4NHMLQI/",
+   "h": "EEOC ends employer race and sex workforce reporting",
+   "s": "The commission voted 2-1 to scrap EEO-1 reports, which employers with 100 or more workers had filed since 1966. Civil rights groups say this will weaken discrimination enforcement.",
+   "src": "Yahoo News (Reuters)",
+   "u": "https://www.yahoo.com/news/politics/articles/us-civil-rights-agency-ends-192442741.html",
    "t": "2026-12-08",
-   "impact": 4,
+   "impact": 3,
    "act": false
   },
   {
-   "h": "Supreme Court hears Arizona voter citizenship-proof case today",
-   "s": "Justices weigh whether Arizona can require documentary proof of citizenship to register and purge suspected noncitizens within 90 days of an election. Lower courts blocked both rules.",
-   "src": "ABC News",
-   "u": "https://abcnews.com/Politics/supreme-court-weighs-arizona-proof-citizenship-rule-voter/story?id=138726839",
-   "t": "2026-12-08",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Teen indicted for murder in NYC subway killing of chef",
-   "s": "A 17-year-old was indicted Monday in the Nov. 25 beating death of chef Jacky Jie Cai Liang; two younger teens face charges too. Prosecutors aren't pursuing hate-crime charges for now.",
-   "src": "Yahoo News",
-   "u": "https://www.yahoo.com/news/us/article/12-year-old-suspect-in-killing-of-brooklyn-chef-jacky-jie-cai-liang-to-appear-in-court-today-152501810.html",
-   "t": "2026-12-07",
+   "h": "Final defense bill drops 'Department of War' rename",
+   "s": "The compromise $1.15 trillion defense authorization leaves out the rename that Trump and Hegseth wanted. It funds a new Navy battleship class and a drone-focused command, and final votes are still pending.",
+   "src": "Newser",
+   "u": "https://newser.com/story/401331/congress-drops-trump-plan-to-rename-doj-dept-of-war.html",
+   "t": "2026-12-09",
    "impact": 3,
    "act": false
   }
  ],
  "world": [
   {
-   "h": "Qatar condemns attack on its LNG tanker in Gulf",
-   "s": "Qatar told Iran to halt hostile acts after its gas carrier Umm Slal was damaged by an unidentified object; no crew were hurt. Iran says more tankers struck mines near Hormuz, which it vows to keep closed.",
-   "src": "Al Jazeera",
-   "u": "https://aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm",
-   "t": "2026-12-08",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Far-right AfD wins first German state premiership since WWII",
-   "s": "AfD's Ulrich Siegmund was elected premier of Saxony-Anhalt on a second secret ballot with help from at least five defectors, as protesters gathered in Magdeburg.",
+   "h": "Houthi strike hits Riyadh's Kingdom Tower, 13 hurt",
+   "s": "A projectile hit the lower part of Riyadh's 99-storey Kingdom Tower overnight after the Houthis told people to leave. Saudi civil defence said 13 people were wounded, six of them foreign nationals.",
    "src": "RTÉ",
-   "u": "https://www.rte.ie/news/world/2026/1208/1602118-germany-politics/",
-   "t": "2026-12-08",
+   "u": "https://www.rte.ie/news/2026/1209/1602246-yemen-saudi-arabia/",
+   "t": "2026-12-09",
    "impact": 4,
    "act": false
   },
   {
-   "h": "US says Iran's oil income will hit zero this month",
-   "s": "Treasury Secretary Bessent predicts the naval blockade will cut off all Iranian oil revenue by month's end, but officials can't say when that forces a deal; Qatar-led mediation has stalled.",
-   "src": "Kurdistan24",
-   "u": "https://www.kurdistan24.net/en/story/958589/us-says-irans-oil-income-will-hit-zero-but-war-strategy-faces-questions",
-   "t": "2026-12-08",
+   "h": "Afghanistan says it struck back at Pakistan in Balochistan",
+   "s": "Kabul says strikes on an intelligence-linked site in Nushki killed or wounded 24 Pakistani personnel, in retaliation for Pakistani airstrikes on Monday. Reuters could not verify the claim.",
+   "src": "Arab News (Reuters)",
+   "u": "https://www.arabnews.com/world/afghanistan-says-retaliatory-strikes-on-pakistan-intelligence-site-killed-or-wounded-24-3015724",
+   "t": "2026-12-09",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Russia pounds Kyiv and Zaporizhzhia regions overnight",
+   "s": "Russia hit industrial sites in the Kyiv and Zaporizhzhia regions with missiles and drones. Moscow says there is no timeline for resuming talks, while US mediators hope to finish a prisoner swap by Christmas.",
+   "src": "ABC News (AP)",
+   "u": "https://abcnews.com/International/wireStory/russia-hammers-2-ukrainian-regions-us-mediators-seek-138780210",
+   "t": "2026-12-09",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Zelensky says Trump administration doesn't want Ukraine to win",
+   "s": "In a Politico interview in Helsinki, Zelensky said Washington could stop Putin but lacks the will. He cited months of delayed Patriot interceptor deliveries.",
+   "src": "Kyiv Post",
+   "u": "https://www.kyivpost.com/post/92445",
+   "t": "2026-12-09",
    "impact": 3,
    "act": false
   },
   {
-   "h": "UN launches $37 billion aid appeal for 2027",
-   "s": "The UN and partners seek $37 billion to reach 148 million people in 41 countries next year, with the largest share, $4.6 billion, for the Palestinian territories, followed by Sudan, Syria and Ukraine.",
-   "src": "UN News",
-   "u": "https://news.un.org/en/story/2026/12/1168943",
-   "t": "2026-12-07",
+   "h": "North Korea fires suspected missile toward sea",
+   "s": "South Korea's military says the North fired an unidentified projectile off its east coast, and Japan called it a suspected missile. The launch came days after Kim Jong Un's state visit to China.",
+   "src": "ABC News (AP)",
+   "u": "https://abcnews.com/International/wireStory/south-korea-north-korea-launched-unidentified-projectile-sea-138778136",
+   "t": "2026-12-09",
    "impact": 3,
    "act": false
   },
   {
-   "h": "Pakistan airstrike hits Afghanistan's Nimroz province",
-   "s": "Pakistan says it killed over 30 militants linked to an attack on the Reko Diq mine; an Afghan official says a security post was hit, killing three officers.",
-   "src": "Local 10 (AP)",
-   "u": "https://www.local10.com/business/2026/12/08/pakistan-airstrike-on-afghanistan-security-post-kills-3-and-wounds-4-afghan-official-says/",
-   "t": "2026-12-08",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Zelensky in Finland seeking funds for civilian shelters",
-   "s": "Zelensky joined a Helsinki summit to raise money for Ukrainian bomb shelters and met President Stubb, as Russia sent 129 drones overnight at Dnipro, Poltava, Mykolaiv and elsewhere.",
-   "src": "Yle",
-   "u": "https://yle.fi/a/74-20261147",
+   "h": "Kenyan court voids $2.5bn 'America First' health deal",
+   "s": "Kenya's High Court nullified the US health funding pact for HIV, malaria and TB, the first of its kind. It ruled that public consultation fell short and that the data-sharing terms were unconstitutional.",
+   "src": "ABC News (AP)",
+   "u": "https://abcnews.com/International/wireStory/kenyan-court-nullifies-25bn-america-health-deal-138747785",
    "t": "2026-12-08",
    "impact": 3,
    "act": false
@@ -95,124 +104,106 @@
  ],
  "tech": [
   {
-   "h": "DoorDash breach exposed addresses of 273M+ users",
-   "s": "Have I Been Pwned obtained data from DoorDash's November breach: names, emails, phone numbers and delivery addresses for over 273 million accounts. DoorDash says attackers used AI tools; payment data wasn't taken.",
+   "h": "DOJ charges three in Nvidia chip smuggling scheme for Megaspeed",
+   "s": "Federal prosecutors charged three men, including a Super Micro cofounder, with diverting Nvidia-powered servers to China for Singapore-based Megaspeed. Nvidia itself is not accused.",
+   "src": "Fortune",
+   "u": "https://fortune.com/2026/12/08/doj-charges-chinese-tech-executives-in-nvidia-chip-smuggling-scheme-involving-megaspeed/",
+   "t": "2026-12-08",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Anthropic bars Claude from probing widely used encryption",
+   "s": "Anthropic added guardrails that stop all users from using its Claude models to research ways to break mainstream encryption. The move follows an NSA advisory urging a shift to post-quantum cryptography.",
    "src": "TechCrunch",
-   "u": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
-   "t": "2026-12-07",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Report: AI labs cracked weak elliptic-curve standard; NSA wants limits",
-   "s": "Per a New York Times report, Anthropic found a flaw in a weaker elliptic-curve standard in October, OpenAI reproduced it without quantum hardware, and the NSA asked both labs to confine such work to small supervised teams.",
-   "src": "crypto.news",
-   "u": "https://crypto.news/can-ai-break-bitcoins-cryptography-without-quantum-computers",
-   "t": "2026-12-08",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "New York Times sues Musk's SpaceXSI over Grok training",
-   "s": "The Times filed suit in San Francisco federal court, alleging Grok was trained on its articles without permission, and seeks billions in damages plus destruction of the affected models.",
-   "src": "TNW",
-   "u": "https://thenextweb.com/news/nyt-sues-spacexsi-grok-ai-training",
+   "u": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
    "t": "2026-12-08",
    "impact": 3,
    "act": false
   },
   {
-   "h": "Nvidia lawyer's transcript details Megaspeed block, China chip questions",
-   "s": "House committees released a 183-page interview with Nvidia's general counsel, who said the company cut off Megaspeed in October 2025 without telling Washington and denied knowing of chips diverted to China.",
-   "src": "Yahoo News (Al Jazeera/Reuters)",
-   "u": "https://www.yahoo.com/news/politics/articles/us-lawmakers-release-transcript-talk-014435251.html",
-   "t": "2026-12-07",
+   "h": "Microsoft's Brad Smith says AI is slipping beyond control",
+   "s": "Microsoft's president called for federal AI legislation, limits on the most dangerous capabilities, government testing of advanced models and know-your-customer rules for cloud providers.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns",
+   "t": "2026-12-09",
    "impact": 3,
    "act": false
   },
   {
-   "h": "Verizon buys Fidium fiber for $6.5B, plus spectrum",
-   "s": "Verizon will acquire fiber provider Fidium, adding about 2 million fiber locations in 13 states, and pay Array $1.5 billion for mid-band spectrum across 98 markets.",
-   "src": "Yahoo Finance (Reuters)",
-   "u": "https://ca.finance.yahoo.com/news/verizon-acquire-fiber-optic-broadband-140242605.html",
-   "t": "2026-12-07",
+   "h": "CIA reportedly sharing China AI intelligence with US labs",
+   "s": "The Washington Post reports the CIA is giving OpenAI, Anthropic, Google, Meta and xAI secret intelligence on China's AI efforts. Earlier executive orders barred spying to give companies a commercial edge.",
+   "src": "Gizmodo",
+   "u": "https://gizmodo.com/trumps-cia-is-sharing-chinese-tech-secrets-with-u-s-ai-companies-report-2000850545",
+   "t": "2026-12-09",
    "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Binance shifts $15B in bitcoin amid quantum fears",
-   "s": "The exchange moved roughly 340,000 BTC into new SegWit addresses to reduce exposure to future quantum or AI-driven attacks. It says customer balances are unaffected.",
-   "src": "Bitcoin Magazine",
-   "u": "https://bitcoinmagazine.com/news/binance-moves-15b-in-bitcoin-to-quantum",
-   "t": "2026-12-07",
-   "impact": 2,
    "act": false
   }
  ],
  "talking": [
   {
    "h": "Seahawks rout Cowboys 36-10 on Monday Night Football",
-   "s": "Zach Charbonnet ran for 111 yards and two scores as Seattle forced three turnovers, moving to 7-5 and dropping Dallas to 5-8.",
-   "src": "FOX Sports",
-   "u": "https://www.foxsports.com/nfl/week-13-dallas-cowboys-vs-seattle-seahawks-dec-07-2026-game-boxscore-11310",
-   "t": "2026-12-07",
+   "s": "Zach Charbonnet ran for 111 yards and two touchdowns as Seattle beat Dallas. Dak Prescott threw two interceptions.",
+   "src": "ESPN",
+   "u": "https://www.espn.com/nfl/game/_/gameId/401873108/cowboys-seahawks",
+   "t": "2026-12-08",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "MLB and players to resume talks Thursday amid lockout",
+   "s": "Owners and the union will meet Thursday for the first time since the lockout began after the contract expired Dec. 1. Owners want a salary cap, and players reject one.",
+   "src": "KIRO 7 (AP)",
+   "u": "https://www.kiro7.com/sports/major-league/HPPK6C5MJA7OTIGVH76C5RUAL4/",
+   "t": "2026-12-08",
    "impact": 3,
    "act": false
   },
   {
-   "h": "College Football Playoff field set; Georgia is top seed",
-   "s": "Georgia, Utah, Notre Dame and Wake Forest earned first-round byes, while USC and Alabama were the first teams left out. First-round games are Dec. 18–19.",
-   "src": "NBC Sports",
-   "u": "https://www.nbcsports.com/college-football/news/2026-27-college-football-playoff-full-bracket-and-scores-schedule-matchups-how-to-watch",
-   "t": "2026-12-07",
-   "impact": 2,
-   "act": false
-  },
-  {
-   "h": "NASA unveils first Roman Space Telescope images",
-   "s": "The new wide-field telescope's first pictures show the Carina and Orion nebulas and the Milky Way's core; the largest image tops 10 billion pixels.",
-   "src": "Yahoo News",
-   "u": "https://www.yahoo.com/news/science/article/nasa-reveals-spectacular-first-images-from-the-nancy-grace-roman-space-telescope-heres-why-theyre-so-cool-225647090.html",
-   "t": "2026-12-07",
-   "impact": 2,
-   "act": false
-  },
-  {
-   "h": "Kennedy Center Honors move to an arena",
-   "s": "With the Kennedy Center closed for renovation, the 49th Honors for Paul Anka, Andy Garcia, David Mamet, David Foster and Barbara Mandrell moved to Capital One Arena. CBS airs it Dec. 27.",
-   "src": "iHeartRadio",
-   "u": "https://965kisscountry.iheart.com/content/2026-12-07-kennedy-center-honors-move-to-capital-one-arena/",
-   "t": "2026-12-07",
-   "impact": 2,
+   "h": "ICE officer who shot San Antonio man reportedly meant Taser",
+   "s": "Reports say the officer told police he meant to use his Taser on a Honduran man, who remains hospitalized after the shooting at a shopping center. Police and federal investigators are both looking into it.",
+   "src": "Yahoo News (San Antonio Express-News)",
+   "u": "https://www.yahoo.com/news/us/articles/report-ice-agent-shot-immigrant-064525947.html",
+   "t": "2026-12-09",
+   "impact": 3,
    "act": false
   }
  ],
  "coming": [
   {
-   "h": "Fed interest-rate decision",
-   "s": "A quarter-point hike is widely expected, followed by Chair Warsh's news conference.",
-   "date": "2026-12-09",
-   "src": "WPXI (AP)",
-   "u": "https://www.wpxi.com/news/business/fed-interest-rate/3INR3ZQRMU6X3PBIZGZ4NHMLQI/"
-  },
-  {
-   "h": "November inflation (CPI) report",
-   "s": "The Labor Department releases November consumer prices at 8:30 a.m. ET.",
+   "h": "November inflation report released",
+   "s": "The November CPI comes out at 8:30 a.m. ET. Annual inflation is expected to hold around 3.7%.",
    "date": "2026-12-10",
-   "src": "Calendarial",
-   "u": "https://calendarial.com/november-2026-us-cpi-release-december-10/"
+   "src": "CBS News",
+   "u": "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/"
   },
   {
-   "h": "Federal funding deadline; shutdown possible",
-   "s": "Stopgap funding expires Friday night; without a deal, a shutdown begins Dec. 12.",
+   "h": "Government funding deadline",
+   "s": "Federal funding runs out at midnight Friday unless Congress passes a stopgap. The House and Senate are pursuing different plans.",
    "date": "2026-12-11",
-   "src": "WJLA",
-   "u": "https://wjla.com/news/local/congress-government-shutdown-deadling-holidays-capitol-hill-extension-funding-gap-givernment-operations-defense-spending-iran-military-washington-dc-local-maryland"
+   "src": "Government Executive",
+   "u": "https://www.govexec.com/management/2026/12/federal-workers-face-risk-government-shutdown-funding-plans-diverge/417635/"
   },
   {
-   "h": "Hanukkah ends",
-   "s": "The eighth and final day of Hanukkah ends at nightfall.",
-   "date": "2026-12-12"
+   "h": "MLB lockout bargaining resumes",
+   "s": "Owners and the players' union meet in New York, with a second session set for Dec. 17.",
+   "date": "2026-12-11",
+   "src": "KIRO 7 (AP)",
+   "u": "https://www.kiro7.com/sports/major-league/HPPK6C5MJA7OTIGVH76C5RUAL4/"
+  },
+  {
+   "h": "Heisman Trophy awarded",
+   "s": "Finalists are Ohio State's Jeremiah Smith, Miami's Darian Mensah, Utah's Devon Dampier and Wake Forest's Gio Lopez. The winner is named Saturday.",
+   "date": "2026-12-12",
+   "src": "CBS Sports",
+   "u": "https://www.cbssports.com/college-football/news/2026-heisman-trophy-finalists-jeremiah-smith-darian-mensah/"
+  },
+  {
+   "h": "Arraignment in Brooklyn subway chef killing",
+   "s": "A 17-year-old charged with murder in the beating death of chef Jacky Liang is due to be arraigned. Prosecutors want the case kept in adult court.",
+   "date": "2026-12-14",
+   "src": "NBC New York",
+   "u": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
   }
  ]
 }

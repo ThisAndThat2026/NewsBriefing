@@ -1,0 +1,70 @@
+{
+ "stories": [
+  {
+   "h": "Top rabbi clears UTJ to finalize deal with Eisenkot",
+   "s": "Rabbi Dov Lando let UTJ chairman Yakov Asher complete coalition talks with Eisenkot's Yashar on Tuesday, and another senior rabbi won't block it. No agreement is signed yet.",
+   "src": "Jerusalem Post",
+   "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917476",
+   "t": "2026-12-08",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Eisenkot government vote reportedly set for Thursday",
+   "s": "Yashar lawmakers were told the Knesset confidence vote will be held Thursday afternoon, with Hebrew media reporting a 1:30 p.m. swearing-in. No official confirmation yet.",
+   "src": "Times of Israel",
+   "u": "https://www.timesofisrael.com/liveblog_entry/eisenkot-said-to-inform-bloc-new-government-will-be-sworn-in-thursday-afternoon/",
+   "t": "2026-12-08",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Likud minister says Trump sought delay for Iran strike",
+   "s": "Minister Amichai Chikli claimed Trump asked Eisenkot to postpone the swearing-in to allow a joint Iran strike. Yashar called it a lie, and White House officials denied any imminent strike.",
+   "src": "Jerusalem Post",
+   "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917483",
+   "t": "2026-12-08",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Eisenkot reportedly plans to replace Mossad, Shin Bet chiefs",
+   "s": "Channel 13 says Eisenkot wants to replace Netanyahu appointees Roman Gofman at Mossad and David Zini at Shin Bet. His party says it won't discuss it before forming a government.",
+   "src": "Times of Israel",
+   "u": "https://www.timesofisrael.com/eisenkot-eager-to-replace-mossad-shin-bet-heads-appointed-by-netanyahu-report/",
+   "t": "2026-12-07",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Netanyahu calls supporters to protest outside Knesset",
+   "s": "In a Tuesday video, the caretaker prime minister urged backers to rally Wednesday against Eisenkot's coalition, pressed lawmakers to reject it, and promised a tough opposition in parliament.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster",
+   "t": "2026-12-08",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Expected confidence vote and swearing-in",
+   "s": "Reports say the Knesset will vote on Eisenkot's government Thursday afternoon, around 1:30 p.m.",
+   "date": "2026-12-10",
+   "src": "Times of Israel",
+   "u": "https://www.timesofisrael.com/liveblog_entry/eisenkot-said-to-inform-bloc-new-government-will-be-sworn-in-thursday-afternoon/"
+  },
+  {
+   "h": "Hanukkah ends",
+   "s": "The final day of Hanukkah ends at nightfall.",
+   "date": "2026-12-12"
+  },
+  {
+   "h": "Deadline for Knesset confidence vote",
+   "s": "The Knesset must vote on Eisenkot's government by Monday; if it fails, the president can task another MK or move toward elections.",
+   "date": "2026-12-14",
+   "src": "Times of Israel",
+   "u": "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-says-vote-on-eisenkot-government-to-take-place-within-week/"
+  }
+ ]
+}
