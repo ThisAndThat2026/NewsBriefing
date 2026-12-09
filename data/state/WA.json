@@ -1,94 +1,94 @@
 {
- "stories": [
-  {
-   "h": "Atmospheric river brings heavy rain, wind Wednesday night",
-   "s": "A stronger storm reaches Western Washington Wednesday night, bringing heavy rain and 30–50 mph winds into Thursday's morning commute. A flood watch runs through Saturday, with the Skokomish River the main concern.",
-   "src": "KOMO News",
-   "u": "https://komonews.com/news/local/western-washington-weather-forecast-gusty-wind-mountain-snow-rain-wind-advisory-puget-sound-strait-of-juan-de-fuca-ocean-beaches-winter-weather-advisory",
-   "t": "2026-12-08",
-   "impact": 4,
-   "act": true
-  },
-  {
-   "h": "Winter Storm Watch: snow to snarl Cascade passes",
-   "s": "Snow levels drop toward 2,000 feet late Thursday, turning rain to snow at the passes. Expect snow-covered roads and poor visibility into Friday morning, so check pass conditions before crossing.",
-   "src": "KIRO 7",
-   "u": "https://www.kiro7.com/news/local/snow-likely-cause-pass-travel-issues-by-weeks-end/B34WUXACRBE7JOWGX3DMM66HAQ/",
-   "t": "2026-12-09",
-   "impact": 4,
-   "act": true
-  },
-  {
-   "h": "DOJ sues Washington over mask ban, sanctuary law",
-   "s": "The Justice Department sued in federal court to block the state's ban on masked officers, the Keep Washington Working Act, and limits on license plate readers. Gov. Ferguson says the state will fight it.",
-   "src": "KUOW (Washington State Standard)",
-   "u": "https://www.kuow.org/governing/2026-12-08/trump-administration-challenges-washington-mask-ban-license-plate-reader-rules",
-   "t": "2026-12-08",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Wind and rain knock out power to thousands",
-   "s": "Tuesday's storm cut power to more than 17,000 Puget Sound Energy customers and about 6,500 on the Kitsap Peninsula. Fallen trees closed US 2 near milepost 48.",
-   "src": "KOMO News",
-   "u": "https://komonews.com/news/local/power-outages-reported-across-western-washington-as-wind-rain-move-through-region-areas-without-power-peninsulas-snohomish-pse",
-   "t": "2026-12-08",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Spokane wind gusts up to 55 mph through Friday",
-   "s": "Wind advisories cover the Inland Northwest as two cold fronts pass. Gusts should peak overnight Thursday, and residents are urged to secure outdoor holiday decorations.",
-   "src": "The Spokesman-Review",
-   "u": "https://www.spokesman.com/stories/2026/dec/08/winds-will-remain-strong-in-spokane-area-through-t/",
-   "t": "2026-12-08",
-   "impact": 3,
-   "act": true
-  }
- ],
- "talking": [
-  {
-   "h": "Seahawks rout Cowboys 36-10 on Monday night",
-   "s": "Zach Charbonnet ran for 111 yards and two touchdowns, and the defense intercepted Dak Prescott twice. Seattle improved to 7-5 but still sits just outside the NFC playoff spots.",
-   "src": "FOX 13 Seattle",
-   "u": "https://www.fox13seattle.com/sports/seahawks-dominate-cowboys-36-10-win",
-   "t": "2026-12-08",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "DOJ mocks Ferguson's plea to airlines over ICE",
-   "s": "The Justice Department mocked the governor online after he asked 11 airlines to push for an end to ICE arrests at airports. His letter followed the November arrest of a father and daughter at a Sea-Tac jet bridge.",
-   "src": "WTVC NewsChannel 9 (KOMO News)",
-   "u": "https://newschannel9.com/news/nation-world/doj-mocks-wa-governors-request-for-airlines-to-push-to-end-ice-enforcement-at-airports-trump-sea-tac-airport-seattle-tacoma-immigration-arrest-bob-ferguson-law-legal-x-social-media-viral-video",
-   "t": "2026-12-08",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Kraken blow 3-0 lead, lose to Sharks in OT",
-   "s": "Seattle led San Jose 3-0 early Tuesday but gave up three straight third-period goals. Will Smith won it 5-4 for the Sharks late in overtime.",
-   "src": "ESPN",
-   "u": "https://www.espn.com/nhl/recap?gameId=401892890",
-   "t": "2026-12-08",
-   "impact": 2,
-   "act": false
-  }
- ],
- "coming": [
-  {
-   "h": "Cascade pass snow arrives Thursday evening",
-   "s": "Rain turns to accumulating snow at pass level late Thursday and may continue into Friday morning, under a Winter Storm Watch.",
-   "date": "2026-12-10",
-   "src": "KIRO 7",
-   "u": "https://www.kiro7.com/news/local/snow-likely-cause-pass-travel-issues-by-weeks-end/B34WUXACRBE7JOWGX3DMM66HAQ/"
-  },
-  {
-   "h": "Seahawks host Giants at Lumen Field",
-   "s": "The Week 14 game kicks off Sunday at 1:25 p.m. PT on FOX.",
-   "date": "2026-12-13",
-   "src": "Seattle Seahawks",
-   "u": "https://www.seahawks.com/news/how-to-watch-listen-and-follow-seahawks-vs-giants-in-week-14-on-sunday-december-13"
-  }
- ]
+  "stories": [
+    {
+      "h": "Atmospheric river brings heavy rain, wind Wednesday night",
+      "s": "A stronger storm reaches Western Washington Wednesday night, bringing heavy rain and 30–50 mph winds into Thursday's morning commute. A flood watch runs through Saturday, with the Skokomish River the main concern.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/western-washington-weather-forecast-gusty-wind-mountain-snow-rain-wind-advisory-puget-sound-strait-of-juan-de-fuca-ocean-beaches-winter-weather-advisory",
+      "t": "2026-12-08",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Winter Storm Warning: up to 2 feet of Cascade snow",
+      "s": "The watch is now a warning from 1 PM Thursday to 10 PM Friday for the Cascades of Whatcom through Lewis counties. Expect 10–24 inches, snow down to 1,500–2,000 feet and near-impossible travel; check 511 first.",
+      "src": "DefconLevel (NWS alert)",
+      "u": "https://www.defconlevel.com/alert/2026-12-09-nws-noaa-weather-winter-storm-warning-cascades-of-pierce-and-lewis-counties-and-cascades-of-whatcom-and-skagit-counties-cascades-of-snohomish-and-northern-king-counties",
+      "t": "2026-12-09",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "DOJ sues Washington over mask ban, sanctuary law",
+      "s": "The Justice Department sued in federal court to block the state's ban on masked officers, the Keep Washington Working Act, and limits on license plate readers. Gov. Ferguson says the state will fight it.",
+      "src": "KUOW (Washington State Standard)",
+      "u": "https://www.kuow.org/governing/2026-12-08/trump-administration-challenges-washington-mask-ban-license-plate-reader-rules",
+      "t": "2026-12-08",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Wind and rain knock out power to thousands",
+      "s": "Tuesday's storm cut power to more than 17,000 Puget Sound Energy customers and about 6,500 on the Kitsap Peninsula. Fallen trees closed US 2 near milepost 48.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/power-outages-reported-across-western-washington-as-wind-rain-move-through-region-areas-without-power-peninsulas-snohomish-pse",
+      "t": "2026-12-08",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Spokane wind gusts up to 55 mph through Friday",
+      "s": "Wind advisories cover the Inland Northwest as two cold fronts pass. Gusts should peak overnight Thursday, and residents are urged to secure outdoor holiday decorations.",
+      "src": "The Spokesman-Review",
+      "u": "https://www.spokesman.com/stories/2026/dec/08/winds-will-remain-strong-in-spokane-area-through-t/",
+      "t": "2026-12-08",
+      "impact": 3,
+      "act": true
+    }
+  ],
+  "talking": [
+    {
+      "h": "Seahawks rout Cowboys 36-10 on Monday night",
+      "s": "Zach Charbonnet ran for 111 yards and two touchdowns, and the defense intercepted Dak Prescott twice. Seattle improved to 7-5 but still sits just outside the NFC playoff spots.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/sports/seahawks-dominate-cowboys-36-10-win",
+      "t": "2026-12-08",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "DOJ mocks Ferguson's plea to airlines over ICE",
+      "s": "The Justice Department mocked the governor online after he asked 11 airlines to push for an end to ICE arrests at airports. His letter followed the November arrest of a father and daughter at a Sea-Tac jet bridge.",
+      "src": "WTVC NewsChannel 9 (KOMO News)",
+      "u": "https://newschannel9.com/news/nation-world/doj-mocks-wa-governors-request-for-airlines-to-push-to-end-ice-enforcement-at-airports-trump-sea-tac-airport-seattle-tacoma-immigration-arrest-bob-ferguson-law-legal-x-social-media-viral-video",
+      "t": "2026-12-08",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Kraken blow 3-0 lead, lose to Sharks in OT",
+      "s": "Seattle led San Jose 3-0 early Tuesday but gave up three straight third-period goals. Will Smith won it 5-4 for the Sharks late in overtime.",
+      "src": "ESPN",
+      "u": "https://www.espn.com/nhl/recap?gameId=401892890",
+      "t": "2026-12-08",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Cascade Winter Storm Warning begins",
+      "s": "Warning runs 1 PM Thursday to 10 PM Friday, with heavy pass-level snow and very difficult travel.",
+      "date": "2026-12-10",
+      "src": "DefconLevel (NWS alert)",
+      "u": "https://www.defconlevel.com/alert/2026-12-09-nws-noaa-weather-winter-storm-warning-cascades-of-pierce-and-lewis-counties-and-cascades-of-whatcom-and-skagit-counties-cascades-of-snohomish-and-northern-king-counties"
+    },
+    {
+      "h": "Seahawks host Giants at Lumen Field",
+      "s": "The Week 14 game kicks off Sunday at 1:25 p.m. PT on FOX.",
+      "date": "2026-12-13",
+      "src": "Seattle Seahawks",
+      "u": "https://www.seahawks.com/news/how-to-watch-listen-and-follow-seahawks-vs-giants-in-week-14-on-sunday-december-13"
+    }
+  ]
 }
