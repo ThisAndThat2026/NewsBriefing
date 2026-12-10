@@ -1,0 +1,209 @@
+{
+  "us": [
+    {
+      "h": "House passes stopgap; Senate path unclear before Friday",
+      "s": "The House voted 344-74 to fund most of the government into March. Senate Republicans are pursuing a larger package, and it's unclear whether either version clears Congress before Friday's midnight shutdown deadline.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms",
+      "t": "2026-12-09",
+      "impact": 5,
+      "act": false
+    },
+    {
+      "h": "Fed raises rates a quarter point to 4%-4.25%",
+      "s": "The Federal Reserve lifted its benchmark rate for the second time this year, citing strong economic growth as inflation runs hot, despite Trump urging cuts. The new range is the highest since October 2025.",
+      "src": "CBS News",
+      "u": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+      "t": "2026-12-09",
+      "impact": 5,
+      "act": false
+    },
+    {
+      "h": "Justices appear open to Arizona proof-of-citizenship voting rule",
+      "s": "Several conservative justices seemed receptive to Arizona's requirement to show citizenship to register, but justices across the spectrum questioned purging voters within 90 days of an election. A ruling is due by June.",
+      "src": "Deseret News",
+      "u": "https://www.deseret.com/politics/2026/12/08/supreme-court-hears-arguments-in-case-over-providing-identification-to-reigster-to-vote/",
+      "t": "2026-12-08",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "EEOC ends employer race and sex workforce reporting",
+      "s": "The commission voted 2-1 to scrap EEO-1 reports, which employers with 100 or more workers had filed since 1966. Civil rights groups say this will weaken discrimination enforcement.",
+      "src": "Yahoo News (Reuters)",
+      "u": "https://www.yahoo.com/news/politics/articles/us-civil-rights-agency-ends-192442741.html",
+      "t": "2026-12-08",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Final defense bill drops 'Department of War' rename",
+      "s": "The compromise $1.15 trillion defense authorization leaves out the rename that Trump and Hegseth wanted. It funds a new Navy battleship class and a drone-focused command, and final votes are still pending.",
+      "src": "Newser",
+      "u": "https://newser.com/story/401331/congress-drops-trump-plan-to-rename-doj-dept-of-war.html",
+      "t": "2026-12-09",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "world": [
+    {
+      "h": "Houthi strike hits Riyadh's Kingdom Tower, 13 hurt",
+      "s": "A projectile hit the lower part of Riyadh's 99-storey Kingdom Tower overnight after the Houthis told people to leave. Saudi civil defence said 13 people were wounded, six of them foreign nationals.",
+      "src": "RTÉ",
+      "u": "https://www.rte.ie/news/2026/1209/1602246-yemen-saudi-arabia/",
+      "t": "2026-12-09",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Afghanistan says it struck back at Pakistan in Balochistan",
+      "s": "Kabul says strikes on an intelligence-linked site in Nushki killed or wounded 24 Pakistani personnel, in retaliation for Pakistani airstrikes on Monday. Reuters could not verify the claim.",
+      "src": "Arab News (Reuters)",
+      "u": "https://www.arabnews.com/world/afghanistan-says-retaliatory-strikes-on-pakistan-intelligence-site-killed-or-wounded-24-3015724",
+      "t": "2026-12-09",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Russia pounds Kyiv and Zaporizhzhia regions overnight",
+      "s": "Russia hit industrial sites in the Kyiv and Zaporizhzhia regions with missiles and drones. Moscow says there is no timeline for resuming talks, while US mediators hope to finish a prisoner swap by Christmas.",
+      "src": "ABC News (AP)",
+      "u": "https://abcnews.com/International/wireStory/russia-hammers-2-ukrainian-regions-us-mediators-seek-138780210",
+      "t": "2026-12-09",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Zelensky says Trump administration doesn't want Ukraine to win",
+      "s": "In a Politico interview in Helsinki, Zelensky said Washington could stop Putin but lacks the will. He cited months of delayed Patriot interceptor deliveries.",
+      "src": "Kyiv Post",
+      "u": "https://www.kyivpost.com/post/92445",
+      "t": "2026-12-09",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "North Korea fires suspected missile toward sea",
+      "s": "South Korea's military says the North fired an unidentified projectile off its east coast, and Japan called it a suspected missile. The launch came days after Kim Jong Un's state visit to China.",
+      "src": "ABC News (AP)",
+      "u": "https://abcnews.com/International/wireStory/south-korea-north-korea-launched-unidentified-projectile-sea-138778136",
+      "t": "2026-12-09",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Kenyan court voids $2.5bn 'America First' health deal",
+      "s": "Kenya's High Court nullified the US health funding pact for HIV, malaria and TB, the first of its kind. It ruled that public consultation fell short and that the data-sharing terms were unconstitutional.",
+      "src": "ABC News (AP)",
+      "u": "https://abcnews.com/International/wireStory/kenyan-court-nullifies-25bn-america-health-deal-138747785",
+      "t": "2026-12-08",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "tech": [
+    {
+      "h": "DOJ charges three in Nvidia chip smuggling scheme for Megaspeed",
+      "s": "Federal prosecutors charged three men, including a Super Micro cofounder, with diverting Nvidia-powered servers to China for Singapore-based Megaspeed. Nvidia itself is not accused.",
+      "src": "Fortune",
+      "u": "https://fortune.com/2026/12/08/doj-charges-chinese-tech-executives-in-nvidia-chip-smuggling-scheme-involving-megaspeed/",
+      "t": "2026-12-08",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Anthropic bars Claude from probing widely used encryption",
+      "s": "Anthropic added guardrails that stop all users from using its Claude models to research ways to break mainstream encryption. The move follows an NSA advisory urging a shift to post-quantum cryptography.",
+      "src": "TechCrunch",
+      "u": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "t": "2026-12-08",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Microsoft's Brad Smith says AI is slipping beyond control",
+      "s": "Microsoft's president called for federal AI legislation, limits on the most dangerous capabilities, government testing of advanced models and know-your-customer rules for cloud providers.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns",
+      "t": "2026-12-09",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "CIA reportedly sharing China AI intelligence with US labs",
+      "s": "The Washington Post reports the CIA is giving OpenAI, Anthropic, Google, Meta and xAI secret intelligence on China's AI efforts. Earlier executive orders barred spying to give companies a commercial edge.",
+      "src": "Gizmodo",
+      "u": "https://gizmodo.com/trumps-cia-is-sharing-chinese-tech-secrets-with-u-s-ai-companies-report-2000850545",
+      "t": "2026-12-09",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "talking": [
+    {
+      "h": "Seahawks rout Cowboys 36-10 on Monday Night Football",
+      "s": "Zach Charbonnet ran for 111 yards and two touchdowns as Seattle beat Dallas. Dak Prescott threw two interceptions.",
+      "src": "ESPN",
+      "u": "https://www.espn.com/nfl/game/_/gameId/401873108/cowboys-seahawks",
+      "t": "2026-12-08",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "MLB and players to resume talks Thursday amid lockout",
+      "s": "Owners and the union will meet Thursday for the first time since the lockout began after the contract expired Dec. 1. Owners want a salary cap, and players reject one.",
+      "src": "KIRO 7 (AP)",
+      "u": "https://www.kiro7.com/sports/major-league/HPPK6C5MJA7OTIGVH76C5RUAL4/",
+      "t": "2026-12-08",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "ICE officer who shot San Antonio man reportedly meant Taser",
+      "s": "Reports say the officer told police he meant to use his Taser on a Honduran man, who remains hospitalized after the shooting at a shopping center. Police and federal investigators are both looking into it.",
+      "src": "Yahoo News (San Antonio Express-News)",
+      "u": "https://www.yahoo.com/news/us/articles/report-ice-agent-shot-immigrant-064525947.html",
+      "t": "2026-12-09",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "November inflation report released",
+      "s": "The November CPI comes out at 8:30 a.m. ET. Annual inflation is expected to hold around 3.7%.",
+      "date": "2026-12-10",
+      "src": "CBS News",
+      "u": "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/"
+    },
+    {
+      "h": "Government funding deadline",
+      "s": "Federal funding runs out at midnight Friday unless Congress passes a stopgap. The House and Senate are pursuing different plans.",
+      "date": "2026-12-11",
+      "src": "Government Executive",
+      "u": "https://www.govexec.com/management/2026/12/federal-workers-face-risk-government-shutdown-funding-plans-diverge/417635/"
+    },
+    {
+      "h": "MLB lockout bargaining resumes",
+      "s": "Owners and the players' union meet in New York, with a second session set for Dec. 17.",
+      "date": "2026-12-11",
+      "src": "KIRO 7 (AP)",
+      "u": "https://www.kiro7.com/sports/major-league/HPPK6C5MJA7OTIGVH76C5RUAL4/"
+    },
+    {
+      "h": "Heisman Trophy awarded",
+      "s": "Finalists are Ohio State's Jeremiah Smith, Miami's Darian Mensah, Utah's Devon Dampier and Wake Forest's Gio Lopez. The winner is named Saturday.",
+      "date": "2026-12-12",
+      "src": "CBS Sports",
+      "u": "https://www.cbssports.com/college-football/news/2026-heisman-trophy-finalists-jeremiah-smith-darian-mensah/"
+    },
+    {
+      "h": "Arraignment in Brooklyn subway chef killing",
+      "s": "A 17-year-old charged with murder in the beating death of chef Jacky Liang is due to be arraigned. Prosecutors want the case kept in adult court.",
+      "date": "2026-12-14",
+      "src": "NBC New York",
+      "u": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
+    }
+  ]
+}

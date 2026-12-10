@@ -1,0 +1,40 @@
+{
+ "stories": [
+  {
+   "h": "Wind storm knocks out power to thousands of Snohomish PUD customers",
+   "s": "Strong winds Tuesday cut power across western Washington. Snohomish County PUD reported about 8,400 customers out by early afternoon, while Puget Sound Energy had more than 22,000.",
+   "src": "FOX 13 Seattle",
+   "u": "https://fox13seattle.com/news/tracking-power-outages-western-wa",
+   "t": "2026-12-08",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Deputy secretary of state Bolerjack runs for Everett council",
+   "s": "Randy Bolerjack, Washington's deputy secretary of state, is running in 2027 for Everett City Council Position 7. The seat opens because Councilmember Judy Tuohy is retiring, and Mayor Cassie Franklin has endorsed him.",
+   "src": "Lynnwood Times",
+   "u": "https://lynnwoodtimes.com/2026/12/08/bolerjack/",
+   "t": "2026-12-08",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "Swedish Edmonds opens free Narcan kiosk",
+   "s": "A self-service kiosk inside the main entrance of Swedish Edmonds now offers free naloxone to anyone. It is the first at a Snohomish County hospital and is paid for with CDC grant and opioid settlement money.",
+   "src": "Lynnwood Times",
+   "u": "https://lynnwoodtimes.com/2026/12/08/narcan-kiosk/",
+   "t": "2026-12-08",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Everett holds webinar on possible annexation",
+   "s": "City staff will review the unincorporated urban growth areas Everett may annex, explain next steps, and take questions from residents and businesses.",
+   "date": "2026-12-14",
+   "src": "Snohomish County Tribune",
+   "u": "https://www.snoho.com/news/2026/dec/09/another-opportunity-for-public-to-learn-about-south-everett-annexation-possibility/"
+  }
+ ]
+}

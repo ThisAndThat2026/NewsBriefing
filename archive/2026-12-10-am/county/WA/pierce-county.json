@@ -1,0 +1,23 @@
+{
+ "stories": [
+  {
+   "h": "Recount confirms Democrat's 25th District House win",
+   "s": "A hand recount of about 58,000 ballots changed one vote and confirmed Jenn Marie Strickling unseated Republican Rep. Cyndy Jacobsen in the East Pierce County seat, now by 79 votes.",
+   "src": "KOMO News",
+   "u": "https://komonews.com/news/local/hand-recount-of-pierce-county-ballots-confirms-25th-district-democratic-challengers-win",
+   "t": "2026-12-07",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Wind outages hit Peninsula Light and Tacoma customers",
+   "s": "Tuesday's wind and rain left about 6,500 Peninsula Light customers without power on the Gig Harbor and Key peninsulas. Tacoma Public Utilities reported smaller outages.",
+   "src": "KOMO News",
+   "u": "https://komonews.com/news/local/power-outages-reported-across-western-washington-as-wind-rain-move-through-region-areas-without-power-peninsulas-snohomish-pse",
+   "t": "2026-12-08",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "coming": []
+}

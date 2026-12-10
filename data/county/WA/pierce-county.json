@@ -1,23 +1,41 @@
 {
- "stories": [
-  {
-   "h": "Recount confirms Democrat's 25th District House win",
-   "s": "A hand recount of about 58,000 ballots changed one vote and confirmed Jenn Marie Strickling unseated Republican Rep. Cyndy Jacobsen in the East Pierce County seat, now by 79 votes.",
-   "src": "KOMO News",
-   "u": "https://komonews.com/news/local/hand-recount-of-pierce-county-ballots-confirms-25th-district-democratic-challengers-win",
-   "t": "2026-12-07",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Wind outages hit Peninsula Light and Tacoma customers",
-   "s": "Tuesday's wind and rain left about 6,500 Peninsula Light customers without power on the Gig Harbor and Key peninsulas. Tacoma Public Utilities reported smaller outages.",
-   "src": "KOMO News",
-   "u": "https://komonews.com/news/local/power-outages-reported-across-western-washington-as-wind-rain-move-through-region-areas-without-power-peninsulas-snohomish-pse",
-   "t": "2026-12-08",
-   "impact": 3,
-   "act": false
-  }
- ],
- "coming": []
+  "stories": [
+    {
+      "h": "Tacoma residents urge city to drop housing-measure lawsuit",
+      "s": "Speakers at Tuesday's council meeting pressed Tacoma to respect voters and drop its suit against the Safe Homes for All tenant measure, which passed with 61%. No hearing is set.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/local/tacoma-lawsuit-resident-drop/4309925",
+      "t": "2026-12-09",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Pedestrian killed on westbound SR 512 in Tacoma",
+      "s": "A pedestrian was struck and killed around 5 a.m. Wednesday near Ainsworth Avenue East. The driver stayed, and the State Patrol is investigating.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/pedestrian-hit-killed-vehicle-westbound-sr512-tacoma-ainsworth-avenue-east-washington-state-patrol-investigation-highway",
+      "t": "2026-12-09",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Helly Hansen closing Sumner warehouse, cutting 61 jobs",
+      "s": "A state layoff filing shows Helly Hansen will permanently close its Sumner distribution center, with job cuts in waves from March through August 2027.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/lifestyle/helly-hansen-sumner-layoff/4309624",
+      "t": "2026-12-08",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Vandalism and copper theft strain Tacoma parks",
+      "s": "Parks Tacoma counts hundreds of vandalism incidents costing over $111,800. Copper theft has kept the Smith Park splash pad closed two years.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/parks-tacoma-crews-struggle-to-keep-up-with-vandalism-copper-wire-theft-and-damage-graffiti-stealing-stolen-cars-fields-dumping-smashed-windows-equipment-playground-public-funding-cost-crime-fire-police-safety-security",
+      "t": "2026-12-08",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": []
 }
