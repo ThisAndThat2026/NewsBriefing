@@ -10,6 +10,15 @@
       "act": false
     },
     {
+      "h": "Cyberattacks disrupt unemployment systems in 17+ states",
+      "s": "At least 17 states' jobless-benefit systems have been targeted over six days in attacks an official links to AI tools; at least seven took portals offline, and some ask claimants to file by phone.",
+      "src": "SecurityWeek (AP)",
+      "u": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
+      "t": "2026-12-10",
+      "impact": 4,
+      "act": false
+    },
+    {
       "h": "Flu surging across U.S., hospitalizations climbing fast",
       "s": "CDC estimates 6.4 million illnesses and 85,000 hospitalizations so far, with about 30 jurisdictions reporting high activity. Admissions are forecast to keep rising; CDC urges vaccination for everyone 6 months and older.",
       "src": "Yahoo News (Newsweek)",
