@@ -1,11 +1,11 @@
 {
   "us": [
     {
-      "h": "Senate votes today on House stopgap as shutdown deadline hits",
-      "s": "Thune expects final votes Friday, hours before midnight, on the House bill funding most agencies through March 19. Extras like the farm bill, FISA renewal and added Pentagon money were dropped from the package.",
-      "src": "The Philadelphia Inquirer (AP)",
-      "u": "https://www.inquirer.com/politics/nation/senate-shutdown-bill-deadline-20261210.html",
-      "t": "2026-12-10",
+      "h": "Senate clears key 85-14 hurdle on stopgap; final vote due",
+      "s": "Hours before the midnight shutdown deadline, senators voted 85-14 to move ahead on the House bill funding the government through March 19. Final passage is expected later Friday; the farm bill and NDAA wait until next week.",
+      "src": "CBS News",
+      "u": "https://www.cbsnews.com/news/government-shutdown-senate-house/",
+      "t": "2026-12-11",
       "impact": 5,
       "act": false
     },
