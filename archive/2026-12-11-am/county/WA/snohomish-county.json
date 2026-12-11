@@ -1,0 +1,32 @@
+{
+  "stories": [
+    {
+      "h": "DOJ lawsuit cites Snohomish County Jail releases",
+      "s": "The federal suit against Washington names three men the jail released despite ICE detainers. Sheriff Susanna Johnson says the county will keep following state law.",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/10/ice-detainers/",
+      "t": "2026-12-10",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "First Everett-built 737 flies as layoff notices go out",
+      "s": "The first 737 MAX 10 from Boeing's new Everett line made its first flight Wednesday, the same day Boeing began issuing layoff notices tied to slower 737 output.",
+      "src": "Everett Post",
+      "u": "https://www.everettpost.com/local-news/first-everett-built-737-takes-maiden-flight-same-day-as-layoff-notices-go-out/",
+      "t": "2026-12-09",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Strom Peterson seeks County Council reelection",
+      "s": "Peterson will run for a second full term in District 3, covering Edmonds, Lynnwood and Woodway, with endorsements from Executive Dave Somers and Sheriff Johnson.",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/09/strom-peterson-announces-campaign-for-county-council-reelection/",
+      "t": "2026-12-09",
+      "impact": 1,
+      "act": false
+    }
+  ],
+  "coming": []
+}

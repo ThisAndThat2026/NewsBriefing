@@ -1,0 +1,78 @@
+{
+  "stories": [
+    {
+      "h": "Winter Storm Warning: up to 20 inches in north Cascades",
+      "s": "NWS Seattle warns of 10 to 20 inches of snow and 35 mph gusts from 1 p.m. Thursday to 10 p.m. Friday, including Stevens Pass. Travel could be very difficult to impossible.",
+      "src": "National Weather Service",
+      "u": "https://forecast.weather.gov/showsigwx.php?warnzone=WAZ302&warncounty=WAC061&firewxzone=WAZ658&local_place1=10+Miles+N+Gold+Bar+WA&product1=Winter+Storm+Warning&lat=47.9985&lon=-121.6554",
+      "t": "2026-12-10",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Boeing layoff notices hit Washington engineers hardest",
+      "s": "Boeing sent 60-day notices to 332 SPEEA-represented workers, 326 in Washington, part of roughly 2,500 cuts tied to slower 737 output. Some leave as soon as Dec. 18.",
+      "src": "Everett Post",
+      "u": "https://everettpost.com/local-news/nearly-all-boeing-layoffs-today-are-wa-workers-union-says",
+      "t": "2026-12-09",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Second atmospheric river brings heavy rain, gusty winds today",
+      "s": "Another round of heavy rain lasts much of Thursday with gusty winds into the afternoon. Snow levels drop to the passes by evening; Friday and Saturday turn drier and cooler.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/weather/seattle-weather-more-wind-rain-thursday",
+      "t": "2026-12-09",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Ferguson launches reelection bid alongside Newsom",
+      "s": "Gov. Bob Ferguson announced a reelection run at a Seattle fundraiser with California Gov. Gavin Newsom. Protesters outside urged him to fully cut ICE access to state licensing data.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/politics/protesters-rally-over-dol-data-access-outside-ferguson-luncheon-featuring-gavin-newson-fundraiser-seattle-convention-center-cpb-data-access-dol-ice",
+      "t": "2026-12-09",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Rep. Rick Larsen to chair House Transportation Committee",
+      "s": "House Democrats picked the Everett congressman to lead the Transportation and Infrastructure Committee, giving him sway over federal road, transit and aviation funding.",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/10/larsen/",
+      "t": "2026-12-10",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "talking": [
+    {
+      "h": "Sonics return pushed to 2029-30 if NBA expands",
+      "s": "The NBA appears set to delay expansion a year, so Seattle and Las Vegas teams would debut in 2029-30. Owners review the bids at a meeting next week.",
+      "src": "The Spokesman-Review (Seattle Times)",
+      "u": "https://www.spokesman.com/stories/2026/dec/08/sonics-would-return-for-2029-30-season-if-nba-expa/",
+      "t": "2026-12-08",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Seahawks get Jarran Reed back as Giants week begins",
+      "s": "Defensive tackle Jarran Reed practiced fully after missing two games, while Abraham Lucas, Emanuel Wilson and Michael Dickson sat out.",
+      "src": "Seahawks.com",
+      "u": "https://www.seahawks.com/news/week-14-injury-report-giants-at-seahawks",
+      "t": "2026-12-09",
+      "impact": 1,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Seahawks host Giants at Lumen Field",
+      "s": "Kickoff is 1:25 p.m. PT Sunday on FOX.",
+      "date": "2026-12-13",
+      "src": "Seahawks.com",
+      "u": "https://www.seahawks.com/game-day/2026/reg-week14/seahawks-vs-giants/how-to-watch"
+    }
+  ]
+}

@@ -1,78 +1,88 @@
 {
   "stories": [
     {
-      "h": "Winter Storm Warning: up to 20 inches in north Cascades",
-      "s": "NWS Seattle warns of 10 to 20 inches of snow and 35 mph gusts from 1 p.m. Thursday to 10 p.m. Friday, including Stevens Pass. Travel could be very difficult to impossible.",
-      "src": "National Weather Service",
-      "u": "https://forecast.weather.gov/showsigwx.php?warnzone=WAZ302&warncounty=WAC061&firewxzone=WAZ658&local_place1=10+Miles+N+Gold+Bar+WA&product1=Winter+Storm+Warning&lat=47.9985&lon=-121.6554",
+      "h": "Snow piling up on Snoqualmie, Stevens passes through Friday",
+      "s": "Snow levels fell to roughly 2,000–3,000 feet overnight, so heavy mountain snow and hard driving are expected at the passes through Friday. The Skokomish River is at moderate flood stage, and another storm arrives Saturday night.",
+      "src": "KIRO 7 News",
+      "u": "https://kiro7.com/news/local/pinpoint-alert-atmospheric-river-bring-rain-western-washington-ahead-strong-winds-thursday/SVQC6X5MJFA4LF7WUGWKBWNG7Q",
       "t": "2026-12-10",
       "impact": 4,
       "act": true
     },
     {
-      "h": "Boeing layoff notices hit Washington engineers hardest",
-      "s": "Boeing sent 60-day notices to 332 SPEEA-represented workers, 326 in Washington, part of roughly 2,500 cuts tied to slower 737 output. Some leave as soon as Dec. 18.",
-      "src": "Everett Post",
-      "u": "https://everettpost.com/local-news/nearly-all-boeing-layoffs-today-are-wa-workers-union-says",
-      "t": "2026-12-09",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "Second atmospheric river brings heavy rain, gusty winds today",
-      "s": "Another round of heavy rain lasts much of Thursday with gusty winds into the afternoon. Snow levels drop to the passes by evening; Friday and Saturday turn drier and cooler.",
-      "src": "FOX 13 Seattle",
-      "u": "https://www.fox13seattle.com/weather/seattle-weather-more-wind-rain-thursday",
+      "h": "State auditor says King County homelessness authority should close",
+      "s": "Auditor Pat McCarthy says KCRHA has \"run its course,\" citing years of accounting problems and a nearly $17 million shortfall that taxpayers must cover. Her recommendation is non-binding, and the agency's board decides what happens next.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/mynorthwest-politics/auditor-kcrha/4310181",
       "t": "2026-12-09",
       "impact": 3,
-      "act": true
-    },
-    {
-      "h": "Ferguson launches reelection bid alongside Newsom",
-      "s": "Gov. Bob Ferguson announced a reelection run at a Seattle fundraiser with California Gov. Gavin Newsom. Protesters outside urged him to fully cut ICE access to state licensing data.",
-      "src": "KOMO News",
-      "u": "https://komonews.com/news/politics/protesters-rally-over-dol-data-access-outside-ferguson-luncheon-featuring-gavin-newson-fundraiser-seattle-convention-center-cpb-data-access-dol-ice",
-      "t": "2026-12-09",
-      "impact": 2,
       "act": false
     },
     {
-      "h": "Rep. Rick Larsen to chair House Transportation Committee",
-      "s": "House Democrats picked the Everett congressman to lead the Transportation and Infrastructure Committee, giving him sway over federal road, transit and aviation funding.",
-      "src": "Lynnwood Times",
-      "u": "https://lynnwoodtimes.com/2026/12/10/larsen/",
+      "h": "$50K state study can't say how much water data centers use",
+      "s": "Ecology officials told lawmakers that no statewide figure exists for data center water use. Gov. Ferguson wants to end the last data center tax break, which his office says would raise over $25 million a year, and to require disclosure of water and energy use.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/mynorthwest-politics/water-data-center/4310676",
       "t": "2026-12-10",
-      "impact": 2,
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "FEMA wildfire aid starts flowing to Spokane residents",
+      "s": "FEMA has started paying people hit by August's Spokane Complex fires. Households can get up to $92,800, and rent help lasts up to 18 months. The deadline to apply is Jan. 30, and a recovery center is open at Northtown Mall.",
+      "src": "The Spokesman-Review",
+      "u": "https://www.spokesman.com/stories/2026/dec/10/fema-money-is-already-in-spokane-heres-how-to-clai/",
+      "t": "2026-12-10",
+      "impact": 3,
       "act": false
     }
   ],
   "talking": [
     {
-      "h": "Sonics return pushed to 2029-30 if NBA expands",
-      "s": "The NBA appears set to delay expansion a year, so Seattle and Las Vegas teams would debut in 2029-30. Owners review the bids at a meeting next week.",
-      "src": "The Spokesman-Review (Seattle Times)",
-      "u": "https://www.spokesman.com/stories/2026/dec/08/sonics-would-return-for-2029-30-season-if-nba-expa/",
-      "t": "2026-12-08",
-      "impact": 2,
-      "act": false
+      "h": "Jaxon Smith-Njigba is Seahawks' Walter Payton Man of the Year pick",
+      "s": "The NFL's receiving-yards leader is Seattle's nominee for its top community-service award, recognized for his foundation and work with Mary's Place and Seattle Children's. Fan voting runs until Jan. 11.",
+      "src": "KIRO 7 News",
+      "u": "https://www.kiro7.com/news/local/seahawks-jaxon-smith-njigba-named-teams-walter-payton-man-year/S6NAGW7MYNHFFII4BM756Z7OQM/",
+      "t": "2026-12-10",
+      "impact": 2
     },
     {
-      "h": "Seahawks get Jarran Reed back as Giants week begins",
-      "s": "Defensive tackle Jarran Reed practiced fully after missing two games, while Abraham Lucas, Emanuel Wilson and Michael Dickson sat out.",
-      "src": "Seahawks.com",
-      "u": "https://www.seahawks.com/news/week-14-injury-report-giants-at-seahawks",
-      "t": "2026-12-09",
-      "impact": 1,
-      "act": false
+      "h": "Downtown Seattle losing its last hardware store",
+      "s": "Hero Ace Hardware on 4th Avenue closes Dec. 23 after 13 years because it could not renew its lease. The owner also cited high costs and worker safety incidents. A closeout sale offers up to 90% off.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/lifestyle/seattle-hardware-store-close/4310476",
+      "t": "2026-12-10",
+      "impact": 2
     }
   ],
   "coming": [
     {
-      "h": "Seahawks host Giants at Lumen Field",
-      "s": "Kickoff is 1:25 p.m. PT Sunday on FOX.",
-      "date": "2026-12-13",
-      "src": "Seahawks.com",
-      "u": "https://www.seahawks.com/game-day/2026/reg-week14/seahawks-vs-giants/how-to-watch"
+      "h": "Pathway of Lights at Green Lake",
+      "s": "A free event with luminaries around Green Lake, live music and, if the weather allows, lit hot-air balloons. It starts at 4:30 p.m., and donations go to FamilyWorks.",
+      "date": "2026-12-12",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/lifestyle/seattle-weekend-guide-3/4310616"
+    },
+    {
+      "h": "Winter Bonsai Solstice at Pacific Bonsai Museum",
+      "s": "For one night a year the museum opens after dark. Entry is free, with hot chocolate and a holiday market.",
+      "date": "2026-12-12",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/lifestyle/seattle-weekend-guide-3/4310616"
+    },
+    {
+      "h": "Kraken vs. Nashville Predators",
+      "s": "Seattle plays Nashville Saturday, with puck drop at 7 p.m.",
+      "date": "2026-12-12",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/lifestyle/seattle-weekend-guide-3/4310616"
+    },
+    {
+      "h": "Billy Frank Jr. statue dedicated in U.S. Capitol",
+      "s": "A 9-foot bronze of the Nisqually treaty-rights leader will be dedicated in National Statuary Hall, replacing Washington's Marcus Whitman statue. It is the collection's first statue of a contemporary Native American.",
+      "date": "2026-12-15",
+      "src": "Washington State Standard",
+      "u": "https://washingtonstatestandard.com/2026/12/08/dedication-of-billy-frank-jr-statue-set-for-next-week-in-the-u-s-capitol"
     }
   ]
 }

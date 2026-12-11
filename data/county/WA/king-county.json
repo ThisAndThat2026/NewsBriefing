@@ -1,30 +1,30 @@
 {
   "stories": [
     {
-      "h": "Snoqualmie River hits Phase 2; flood center opens",
-      "s": "King County opened its Flood Warning Center as Snoqualmie River flows passed 12,000 cfs. Low roads including Reinig, Meadowbrook, Mill Pond and Neal Road SE could flood.",
+      "h": "Showers, pass snow follow storm; another system due Sunday",
+      "s": "After Thursday's Pineapple Express, expect showers and highs in the 40s, with snow levels near 1,500 feet. A wetter system Sunday brings more Cascade pass snow; the Snoqualmie River hit Phase 2 Wednesday.",
       "src": "KOMO News",
-      "u": "https://komonews.com/news/local/king-county-opens-flood-warning-center-as-snoqualmie-river-reaches-phase-2-meadowbrook-road-mill-pond-snoqualmie-river-2026-2027",
-      "t": "2026-12-09",
+      "u": "https://komonews.com/news/local/weather-western-washington-forecast-winter-storm-warning-heavy-rain-wind-advisory-mountain-snow-power-outages-tree-damage",
+      "t": "2026-12-10",
       "impact": 3,
       "act": true
     },
     {
-      "h": "Lake Washington district weighs closing nine schools",
-      "s": "Draft plans would close or merge up to nine schools starting fall 2028 as enrollment falls. Open houses run this week, and families can comment through Dec. 18.",
-      "src": "KOMO News",
-      "u": "https://komonews.com/news/local/lake-washington-school-district-presents-school-closure-proposals-lwsd-juanita-high-school-four-open-houses-proposals-budget-problems-closures",
-      "t": "2026-12-08",
+      "h": "Looming federal shutdown clouds Sea-Tac holiday travel",
+      "s": "The Senate stalled a House stopgap bill. TSA officers would have to work unpaid, which could mean absences and longer checkpoint lines at Sea-Tac during the holiday rush.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/holiday-travel-seattle-airport-faces-uncertainty-amid-looming-government-shutdown",
+      "t": "2026-12-10",
       "impact": 3,
       "act": false
     },
     {
-      "h": "County still fixing fraud controls 15 months after audit",
-      "s": "A follow-up found 4 of 10 oversight fixes done at the $1 billion-a-year human services department. Councilmember Reagan Dunn wants its roughly 2,000 contracts audited.",
-      "src": "Everett Post (The Center Square)",
-      "u": "https://www.everettpost.com/state-news/king-county-oversight-fixes-remain-open-15-months-after-flagging-potential-fraud/",
-      "t": "2026-12-09",
-      "impact": 2,
+      "h": "Sammamish families uneasy as Lake Washington weighs closures",
+      "s": "Enrollment is falling, so Lake Washington School District is weighing closing and merging elementary schools. Community meetings at Redmond and Eastlake high schools covered the draft scenarios, and Sammamish homeowners raised property-value fears.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/potential-school-closures-sammamish",
+      "t": "2026-12-10",
+      "impact": 3,
       "act": false
     }
   ],

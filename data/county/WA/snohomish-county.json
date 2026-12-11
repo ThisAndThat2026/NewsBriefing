@@ -1,32 +1,93 @@
 {
   "stories": [
     {
-      "h": "DOJ lawsuit cites Snohomish County Jail releases",
-      "s": "The federal suit against Washington names three men the jail released despite ICE detainers. Sheriff Susanna Johnson says the county will keep following state law.",
-      "src": "Lynnwood Times",
-      "u": "https://lynnwoodtimes.com/2026/12/10/ice-detainers/",
-      "t": "2026-12-10",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "First Everett-built 737 flies as layoff notices go out",
-      "s": "The first 737 MAX 10 from Boeing's new Everett line made its first flight Wednesday, the same day Boeing began issuing layoff notices tied to slower 737 output.",
-      "src": "Everett Post",
-      "u": "https://www.everettpost.com/local-news/first-everett-built-737-takes-maiden-flight-same-day-as-layoff-notices-go-out/",
-      "t": "2026-12-09",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Strom Peterson seeks County Council reelection",
-      "s": "Peterson will run for a second full term in District 3, covering Edmonds, Lynnwood and Woodway, with endorsements from Executive Dave Somers and Sheriff Johnson.",
+      "h": "Everett eyes largest annexation, adding about 48,000 residents",
+      "s": "Everett's council votes Dec. 16 on starting a process to annex its whole urban growth area, Mariner and Eastmont included. That would make it the state's fifth-largest city, with final votes expected in spring 2027.",
       "src": "The Everett Herald",
-      "u": "https://www.heraldnet.com/2026/12/09/strom-peterson-announces-campaign-for-county-council-reelection/",
+      "u": "https://www.heraldnet.com/2026/12/10/everett-proposes-moving-forward-with-annexation-process/",
+      "t": "2026-12-10",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Boeing layoff notices reach 478 Washington workers",
+      "s": "Union notices went to 326 SPEEA and 152 IAM 751 members in Washington in Boeing's first layoff round. Groups leave this week and Dec. 18; Boeing says staff for the 737 MAX ramp are being kept.",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/10/boeing-layoff/",
+      "t": "2026-12-10",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Fifteen more ex-detainees sue county over Denney abuse",
+      "s": "A new suit filed Thursday alleges sexual abuse of children at Everett's Denney juvenile facilities between 1979 and 2016. That brings the plaintiffs to 36, the firm says; the county had not commented.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/15-more-former-juvenile-detainees-sue-over-alleged-sexual-abuse-by-snohomish-county-detention-staff/FYG5PVTJSBEDFPA5MFVXLAFUAM/",
+      "t": "2026-12-11",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "County may extend data center moratorium six months",
+      "s": "The County Council holds a hearing and likely vote Dec. 16 on extending the pause on data centers in unincorporated areas into June 2027. Councilman Nehring may also propose a permanent ban on large facilities.",
+      "src": "Snohomish County Tribune",
+      "u": "https://www.snoho.com/news/2026/dec/09/snohomish-countys-halt-on-data-center-facilities-may-extend-6-mos-permanent-ban-contemplated/",
       "t": "2026-12-09",
-      "impact": 1,
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Snohomish PUD holds electric rates flat for 2027",
+      "s": "PUD commissioners approved a 0% rate increase in the 2027 budget. The average home bill stays about $104 a month, and income-qualified customers can get 25% or 50% bill reductions.",
+      "src": "Snohomish County Tribune",
+      "u": "https://www.snoho.com/news/2026/dec/09/no-pud-electric-rate-increase-for-2027/",
+      "t": "2026-12-09",
+      "impact": 2,
       "act": false
     }
   ],
-  "coming": []
+  "coming": [
+    {
+      "h": "Frost Fest Holiday Market in Bothell",
+      "s": "Holiday market listed in the county's community events roundup, 10 a.m. to 7 p.m.",
+      "date": "2026-12-12",
+      "src": "Snohomish County (GovDelivery)",
+      "u": "https://content.govdelivery.com/accounts/WASNOHOMISHCO/bulletins/434e8fa"
+    },
+    {
+      "h": "WinterFest in Lake Stevens",
+      "s": "Community holiday event, 4 to 7 p.m., listed in the county's events roundup.",
+      "date": "2026-12-12",
+      "src": "Snohomish County (GovDelivery)",
+      "u": "https://content.govdelivery.com/accounts/WASNOHOMISHCO/bulletins/434e8fa"
+    },
+    {
+      "h": "Firefighters and Santa food drive cruise through Snohomish",
+      "s": "From 3 to 8 p.m., a fire truck with Santa tours Snohomish neighborhoods collecting canned food for the community food bank.",
+      "date": "2026-12-13",
+      "src": "Snohomish County Tribune",
+      "u": "https://www.snoho.com/news/2026/dec/09/snohomish-firefighters-and-santa-to-cruise-through-snohomish-sunday-dec-13-collecting-canned-goods/"
+    },
+    {
+      "h": "Everett annexation webinar",
+      "s": "At 7 p.m., city staff explain the possible annexation of Everett's urban growth areas and take questions. RSVP by email.",
+      "date": "2026-12-14",
+      "src": "Snohomish County Tribune",
+      "u": "https://www.snoho.com/news/2026/dec/09/another-opportunity-for-public-to-learn-about-south-everett-annexation-possibility/"
+    },
+    {
+      "h": "County Council hearing on data center moratorium",
+      "s": "Public hearing and likely vote at 10:30 a.m. on extending the moratorium, in the Drewel Building, Everett, and on Zoom.",
+      "date": "2026-12-16",
+      "src": "Snohomish County Tribune",
+      "u": "https://www.snoho.com/news/2026/dec/09/snohomish-countys-halt-on-data-center-facilities-may-extend-6-mos-permanent-ban-contemplated/"
+    },
+    {
+      "h": "Everett council votes on starting annexation",
+      "s": "The council considers a resolution to formally begin annexing the city's urban growth area.",
+      "date": "2026-12-16",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/10/everett-proposes-moving-forward-with-annexation-process/"
+    }
+  ]
 }

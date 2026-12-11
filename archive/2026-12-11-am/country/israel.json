@@ -1,0 +1,49 @@
+{
+  "stories": [
+    {
+      "h": "Eisenkot wins confidence vote, ending Netanyahu's 19-year run",
+      "s": "The Knesset backed Eisenkot's government 58–50 with 12 abstentions, and he and his cabinet were sworn in right away. Netanyahu moves to the opposition; Eisenkot pledged a state inquiry into the 2023 Hamas attacks.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+      "t": "2026-12-10",
+      "impact": 5,
+      "act": false
+    },
+    {
+      "h": "Eisenkot names cabinet with record ten women ministers",
+      "s": "The proposed lineup puts Liberman at defense, Lapid at foreign affairs and Oded Forer at justice. Liran Avisar Ben-Horin would be Israel's first female finance minister.",
+      "src": "Ynetnews",
+      "u": "https://www.ynetnews.com/article/bjb2wpde7l",
+      "t": "2026-12-09",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "New coalition drops Iran regime-change goal, targets settler violence",
+      "s": "Eisenkot's guidelines aim to block Iran's nuclear capability rather than seek regime change, back Trump's Gaza plan, and would dismantle Smotrich's Settlements Administration.",
+      "src": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/eisenkot-coalition-deal-vows-to-thwart-nuclear-iran-repair-international-ties/",
+      "t": "2026-12-10",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Gaza storm floods 120,000 tents; drone strike kills child",
+      "s": "Emergency services say more than 120,000 tents were flooded or damaged in a week-long storm. An Israeli drone strike in Jabalia killed a man and a six-year-old girl.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps",
+      "t": "2026-12-09",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Hanukkah ends",
+      "s": "The eight-day festival ends at nightfall Saturday.",
+      "date": "2026-12-12",
+      "src": "FOX 5 New York",
+      "u": "https://www.fox5ny.com/news/hanukkah-2026-when-is-how-is-celebrated"
+    }
+  ]
+}

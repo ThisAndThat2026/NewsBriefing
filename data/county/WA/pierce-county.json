@@ -1,41 +1,56 @@
 {
   "stories": [
     {
-      "h": "Tacoma residents urge city to drop housing-measure lawsuit",
-      "s": "Speakers at Tuesday's council meeting pressed Tacoma to respect voters and drop its suit against the Safe Homes for All tenant measure, which passed with 61%. No hearing is set.",
-      "src": "MyNorthwest",
-      "u": "https://mynorthwest.com/local/tacoma-lawsuit-resident-drop/4309925",
+      "h": "Storm cuts power to over 10,000; SR 161 closed",
+      "s": "Thursday's atmospheric river knocked out power across Graham, Elk Plain, Puyallup and Bonney Lake. A downed tree closed SR 161 in Graham near East 234th Street, and Pierce College Puyallup closed.",
+      "src": "Yahoo News (The News Tribune)",
+      "u": "https://www.yahoo.com/news/weather-news/articles/over-10-000-without-power-193307213.html",
+      "t": "2026-12-10",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "SR 162 bridge near Buckley closes for a week",
+      "s": "The Spiketon Creek Bridge closes to all traffic from 9 a.m. Dec. 14 to 9 a.m. Dec. 21 for repairs, weather permitting. Detours use SR 165, SR 410 and Mundy Loss Road.",
+      "src": "Tacoma Weekly",
+      "u": "https://tacomaweekly.com/pierce-county-news-briefs-p12945-103.htm",
+      "t": "2026-12-09",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Tacoma weighs ending citywide parking minimums",
+      "s": "Planning commissioners recommend scrapping minimum off-street parking requirements. The ordinance is tentatively set for a first reading Dec. 15 and a final vote Jan. 12; accessibility concerns were raised.",
+      "src": "Tacoma Weekly",
+      "u": "https://tacomaweekly.com/tacoma-council-navigates-issues-of-public-trust-fiscal-transparency-and-parking-reform-p12943-117.htm",
+      "t": "2026-12-09",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Pierce County makes behavioral health tax permanent",
+      "s": "The County Council removed the 2027 expiration date from the Behavioral Health and Therapeutic Courts tax, which has served over 24,000 people since 2024. A spending review is due in 2027.",
+      "src": "Tacoma Weekly",
+      "u": "https://tacomaweekly.com/pierce-county-news-briefs-p12945-103.htm",
       "t": "2026-12-09",
       "impact": 3,
       "act": false
-    },
-    {
-      "h": "Pedestrian killed on westbound SR 512 in Tacoma",
-      "s": "A pedestrian was struck and killed around 5 a.m. Wednesday near Ainsworth Avenue East. The driver stayed, and the State Patrol is investigating.",
-      "src": "KOMO News",
-      "u": "https://komonews.com/news/local/pedestrian-hit-killed-vehicle-westbound-sr512-tacoma-ainsworth-avenue-east-washington-state-patrol-investigation-highway",
-      "t": "2026-12-09",
-      "impact": 2,
-      "act": false
-    },
-    {
-      "h": "Helly Hansen closing Sumner warehouse, cutting 61 jobs",
-      "s": "A state layoff filing shows Helly Hansen will permanently close its Sumner distribution center, with job cuts in waves from March through August 2027.",
-      "src": "MyNorthwest",
-      "u": "https://mynorthwest.com/lifestyle/helly-hansen-sumner-layoff/4309624",
-      "t": "2026-12-08",
-      "impact": 2,
-      "act": false
-    },
-    {
-      "h": "Vandalism and copper theft strain Tacoma parks",
-      "s": "Parks Tacoma counts hundreds of vandalism incidents costing over $111,800. Copper theft has kept the Smith Park splash pad closed two years.",
-      "src": "KOMO News",
-      "u": "https://komonews.com/news/local/parks-tacoma-crews-struggle-to-keep-up-with-vandalism-copper-wire-theft-and-damage-graffiti-stealing-stolen-cars-fields-dumping-smashed-windows-equipment-playground-public-funding-cost-crime-fire-police-safety-security",
-      "t": "2026-12-08",
-      "impact": 2,
-      "act": false
     }
   ],
-  "coming": []
+  "coming": [
+    {
+      "h": "SR 162 Spiketon Creek Bridge closure begins",
+      "s": "Full closure near Buckley from 9 a.m. Dec. 14 to 9 a.m. Dec. 21. Detour via SR 165, SR 410 and Mundy Loss Road.",
+      "date": "2026-12-14",
+      "src": "Tacoma Weekly",
+      "u": "https://tacomaweekly.com/pierce-county-news-briefs-p12945-103.htm"
+    },
+    {
+      "h": "Tacoma parking-reform ordinance first reading",
+      "s": "Tentative first reading of the ordinance to eliminate citywide minimum parking requirements.",
+      "date": "2026-12-15",
+      "src": "Tacoma Weekly",
+      "u": "https://tacomaweekly.com/tacoma-council-navigates-issues-of-public-trust-fiscal-transparency-and-parking-reform-p12943-117.htm"
+    }
+  ]
 }

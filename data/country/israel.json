@@ -1,38 +1,47 @@
 {
   "stories": [
     {
-      "h": "Eisenkot wins confidence vote, ending Netanyahu's 19-year run",
-      "s": "The Knesset backed Eisenkot's government 58–50 with 12 abstentions, and he and his cabinet were sworn in right away. Netanyahu moves to the opposition; Eisenkot pledged a state inquiry into the 2023 Hamas attacks.",
-      "src": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
-      "t": "2026-12-10",
-      "impact": 5,
-      "act": false
-    },
-    {
-      "h": "Eisenkot names cabinet with record ten women ministers",
-      "s": "The proposed lineup puts Liberman at defense, Lapid at foreign affairs and Oded Forer at justice. Liran Avisar Ben-Horin would be Israel's first female finance minister.",
+      "h": "Netanyahu hands over to Eisenkot, vows 'determined opposition'",
+      "s": "The two met Friday at the Prime Minister's Office for a working handover, with no formal ceremony. Netanyahu called the government a product of 'political deception' and promised to fight it at every turn.",
       "src": "Ynetnews",
-      "u": "https://www.ynetnews.com/article/bjb2wpde7l",
-      "t": "2026-12-09",
+      "u": "https://www.ynetnews.com/article/sjcopdteqg",
+      "t": "2026-12-11",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Liberman restores detention without trial for violent settlers",
+      "s": "New Defense Minister Avigdor Liberman is reinstating administrative detention for Israelis attacking Palestinians in the West Bank, reversing Israel Katz's suspension. He is expected to meet settler leaders as soon as next week.",
+      "src": "Arab News",
+      "u": "https://www.arabnews.com/middle-east/incoming-israeli-defense-chief-lieberman-reinstates-administrative-detention-against-violent-settlers-3016112",
+      "t": "2026-12-11",
       "impact": 4,
       "act": false
     },
     {
-      "h": "New coalition drops Iran regime-change goal, targets settler violence",
-      "s": "Eisenkot's guidelines aim to block Iran's nuclear capability rather than seek regime change, back Trump's Gaza plan, and would dismantle Smotrich's Settlements Administration.",
+      "h": "Eisenkot's first day: cabinet meeting, Western Wall, son's memorial",
+      "s": "His first cabinet meeting approved an eight-member security cabinet. He then went to the Western Wall and a memorial for his son Gal, killed in Gaza in 2023. Defense Ministry director-general Amir Baram resigned.",
       "src": "The Times of Israel",
-      "u": "https://www.timesofisrael.com/eisenkot-coalition-deal-vows-to-thwart-nuclear-iran-repair-international-ties/",
-      "t": "2026-12-10",
-      "impact": 4,
+      "u": "https://www.timesofisrael.com/eisenkots-first-day-as-pm-takes-him-from-western-wall-to-a-memorial-for-his-fallen-son/",
+      "t": "2026-12-11",
+      "impact": 3,
       "act": false
     },
     {
-      "h": "Gaza storm floods 120,000 tents; drone strike kills child",
-      "s": "Emergency services say more than 120,000 tents were flooded or damaged in a week-long storm. An Israeli drone strike in Jabalia killed a man and a six-year-old girl.",
-      "src": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps",
-      "t": "2026-12-09",
+      "h": "Trump invites Eisenkot to White House after congratulatory call",
+      "s": "Trump said he invited the new prime minister to Washington and expects to meet him 'very soon'; no date is set. Both sides pledged closer US-Israel cooperation.",
+      "src": "The Jerusalem Post",
+      "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917838",
+      "t": "2026-12-11",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Strikes kill three in Gaza, West Bank as government changes",
+      "s": "In the new government's first hours, Israeli fire killed a couple in a tent near Gaza City and a 22-year-old near Ramallah. Others were wounded in Khan Younis, and settlers attacked Palestinians near Hebron.",
+      "src": "Yahoo News (Al Jazeera)",
+      "u": "https://www.yahoo.com/news/world/articles/israel-launches-deadly-attacks-gaza-132453601.html",
+      "t": "2026-12-11",
       "impact": 3,
       "act": false
     }
@@ -44,6 +53,20 @@
       "date": "2026-12-12",
       "src": "FOX 5 New York",
       "u": "https://www.fox5ny.com/news/hanukkah-2026-when-is-how-is-celebrated"
+    },
+    {
+      "h": "Rival Tel Aviv rallies over new government",
+      "s": "Netanyahu has called supporters to Kaplan Junction at 8:30 p.m. A separate pro-change rally with bereaved families is planned at nearby Hostages Square.",
+      "date": "2026-12-12",
+      "src": "World Israel News",
+      "u": "https://worldisraelnews.com/netanyahu-calls-for-anti-government-protest-at-former-stronghold-of-opposition-rallies/"
+    },
+    {
+      "h": "Liberman convenes first meeting on new conscription law",
+      "s": "The defense minister chairs a working session with the IDF chief and ex-Air Force chief Eliezer Shkedi, who heads the committee drafting the bill.",
+      "date": "2026-12-13",
+      "src": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/liveblog-december-11-2026/amp/"
     }
   ]
 }

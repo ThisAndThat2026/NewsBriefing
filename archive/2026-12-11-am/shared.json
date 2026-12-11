@@ -1,0 +1,216 @@
+{
+  "us": [
+    {
+      "h": "Thune says shutdown all but averted with House stopgap",
+      "s": "The Senate leader dropped his megabill and will move the clean House stopgap, which passed 344-74, to Trump's desk, likely Friday. Trump expects a shutdown to be avoided; defense and farm bills will be handled separately.",
+      "src": "ABC News",
+      "u": "https://abcnews.com/Politics/senate-majority-leader-john-thune-signals-government-shutdown/story?id=138817147",
+      "t": "2026-12-10",
+      "impact": 5,
+      "act": false
+    },
+    {
+      "h": "Cyberattacks disrupt unemployment systems in 17+ states",
+      "s": "At least 17 states' jobless-benefit systems have been targeted over six days in attacks an official links to AI tools; at least seven took portals offline, and some ask claimants to file by phone.",
+      "src": "SecurityWeek (AP)",
+      "u": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
+      "t": "2026-12-10",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Flu surging across U.S., hospitalizations climbing fast",
+      "s": "CDC estimates 6.4 million illnesses and 85,000 hospitalizations so far, with about 30 jurisdictions reporting high activity. Admissions are forecast to keep rising; CDC urges vaccination for everyone 6 months and older.",
+      "src": "Yahoo News (Newsweek)",
+      "u": "https://www.yahoo.com/news/us/articles/map-shows-where-us-flu-161804785.html",
+      "t": "2026-12-09",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Justices divided over rapid third-country deportations",
+      "s": "Several justices voiced concern about the policy, which has sent an estimated 30,000 people to countries they have no ties to. The court split on whether judges can review it at all. A ruling is due by June.",
+      "src": "ABC News",
+      "u": "https://abcnews.com/Politics/justices-divided-trump-policy-rapid-deportations-3rd-countries/story?id=138793697",
+      "t": "2026-12-09",
+      "impact": 4,
+      "act": false
+    }
+  ],
+  "world": [
+    {
+      "h": "Putin calls full capture of Donetsk 'inevitable'",
+      "s": "At his year-end news conference, Putin said Russia holds the battlefield initiative and its offensive is speeding up. He also pledged a stronger military presence in Kaliningrad and a land route to Crimea.",
+      "src": "The Star (Reuters)",
+      "u": "https://www.thestar.com.my/news/world/2026/12/10/putin-takes-questions-on-ukraine-war-at-annual-press-conference-and-phone-in",
+      "t": "2026-12-10",
+      "impact": 5,
+      "act": false
+    },
+    {
+      "h": "Trump refuses Iran troop pullout; Tehran says it's ready",
+      "s": "Trump said the U.S. is winning the war with Iran and will keep troops in place to stop a nuclear weapon. Iran's army says Washington is still adding forces and that Iran is prepared for war.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue",
+      "t": "2026-12-10",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "South Korea impeaches chief justice for first time",
+      "s": "Lawmakers voted 169-4 to impeach Chief Justice Jo Hee-de amid a feud over martial-law cases, with the opposition boycotting. He is suspended while the Constitutional Court has up to 180 days to rule.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice",
+      "t": "2026-12-10",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Drone aimed at Colombian president's helicopter kills woman",
+      "s": "President Abelardo de la Espriella says an explosive drone targeted his helicopter at a helipad in Pasto. It missed him but killed one woman and critically hurt another. He blamed drug traffickers and vowed a response.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him",
+      "t": "2026-12-09",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Rubio calls Zelenskyy 'ungrateful,' sees no quick peace",
+      "s": "Rubio hit back after Zelenskyy said the U.S. doesn't want Ukraine to win, and told officials to assume the war is not close to ending, a bleaker view than White House envoys have offered.",
+      "src": "CP24 (AP)",
+      "u": "https://www.cp24.com/news/world/2026/12/09/rubio-calls-zelenskyy-ungrateful-and-offers-a-grim-view-of-talks-on-the-russia-ukraine-war/",
+      "t": "2026-12-09",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Navi Pillay receives Nobel Peace Prize; Israel stays away",
+      "s": "The 85-year-old South African judge was honored in Oslo for her work in international law. Israel declined to attend because she chaired the UN inquiry that accused it of genocide in Gaza.",
+      "src": "Malay Mail (AFP)",
+      "u": "https://www.malaymail.com/news/life/2026/12/10/you-get-justice-someday-nobel-winner-pillay-takes-her-prize-and-her-message-to-oslo/246645",
+      "t": "2026-12-10",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "tech": [
+    {
+      "h": "Nvidia filing warns its financial controls can't be relied on",
+      "s": "Nvidia's delayed quarterly filing lists 11 risk factors, up from 3, including possible export-compliance fines and a $0.4 billion charge on China-bound H200 chips. It says a restatement remains possible.",
+      "src": "TechCrunch",
+      "u": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "t": "2026-12-09",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Australia seeks global response to wave of AI-fueled hacks",
+      "s": "Albanese will raise AI-assisted breaches at next week's G20 after attacks on Woolworths, Bunnings and Australia Post. Regulators have met hundreds of financial firms.",
+      "src": "Asharq Al-Awsat",
+      "u": "https://english.aawsat.com/world/5351202-australia-calls-global-response-wave-ai-fueled-hacks",
+      "t": "2026-12-10",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "ChatGPT will warn users, end chats over violence fixation",
+      "s": "OpenAI added warnings, ended conversations and 24-hour account pauses for users showing persistent interest in violence. Parents of linked teen accounts may be notified.",
+      "src": "OpenAI",
+      "u": "https://openai.com/index/violence-interventions-in-chatgpt/",
+      "t": "2026-12-09",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Google launches Gemini 'Minis' agents for Workspace",
+      "s": "Google is previewing Minis, task-focused AI agents. Personal ones act with the user's permissions; team ones get their own Workspace account and need approval for key actions.",
+      "src": "Business Today",
+      "u": "https://www.businesstoday.in/technology/news/story/google-gemini-minis-are-here-ai-assistants-that-can-take-over-your-everyday-work-like-dots-and-muse-572314-2026-12-10",
+      "t": "2026-12-10",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Exa raises $500M at $7B valuation for AI-agent search",
+      "s": "Menlo Ventures led the Series D for Exa, which builds a search engine for AI agents. Its valuation more than tripled from a $2.2 billion round seven months ago.",
+      "src": "Fortune",
+      "u": "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/",
+      "t": "2026-12-09",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "talking": [
+    {
+      "h": "Celtics and Spurs set for NBA Cup final",
+      "s": "Boston beat Atlanta 111-97 and San Antonio topped Memphis 109-91 in the semifinals, setting up Friday's title game in Indianapolis.",
+      "src": "Yahoo Sports",
+      "u": "https://sports.yahoo.com/nba/articles/nba-cup-final-spurs-celtics-151033504.html",
+      "t": "2026-12-09",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Outrage grows over Brooklyn chef's subway killing",
+      "s": "Three minors, ages 13 to 17, face charges in the fatal beating of chef Liang Jie Cai on a subway platform. A state law limiting penalties for the youngest has prompted calls for change.",
+      "src": "Yahoo News",
+      "u": "https://www.yahoo.com/news/us/article/rep-nancy-mace-calls-for-death-penalty-for-17-year-old-accused-in-fatal-nyc-subway-attack-of-jacky-liang-jai-cie-101213299.html",
+      "t": "2026-12-09",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "McConnell gives Senate farewell from wheelchair",
+      "s": "The 84-year-old spoke on the Senate floor for the first time since a June fall and hospitalization as colleagues paid tribute. The longest-serving Senate party leader's term ends this month.",
+      "src": "Yahoo News",
+      "u": "https://www.yahoo.com/news/politics/article/mitch-mcconnell-speaks-on-the-senate-floor-for-1st-time-since-june-hospitalization-173336873.html",
+      "t": "2026-12-09",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "November inflation report",
+      "s": "CPI comes out today at 8:30 a.m. ET. Economists expect a 0.1% monthly dip, with core inflation near 2.9% year over year.",
+      "date": "2026-12-10",
+      "src": "AOL (Yahoo Finance)",
+      "u": "https://www.aol.com/articles/november-cpi-report-expected-show-212145000.html"
+    },
+    {
+      "h": "MLB lockout talks resume",
+      "s": "Owners and the players' union meet today for the first time since the lockout began, still split over a salary cap.",
+      "date": "2026-12-10",
+      "src": "WSLS (AP)",
+      "u": "https://www.wsls.com/sports/2026/12/08/major-league-baseball-and-union-to-resume-labor-talks-on-thursday-for-first-time-since-lockout/"
+    },
+    {
+      "h": "Government shutdown deadline",
+      "s": "Federal funding lapses at midnight Friday unless the Senate passes a stopgap; a vote could come Friday.",
+      "date": "2026-12-11",
+      "src": "Punchbowl News",
+      "u": "https://punchbowl.news/article/washington/the-house-gets-its-way/"
+    },
+    {
+      "h": "NBA Cup championship: Celtics vs. Spurs",
+      "s": "Friday at 8 p.m. ET in Indianapolis, streaming on Prime Video.",
+      "date": "2026-12-11",
+      "src": "Yahoo Sports",
+      "u": "https://sports.yahoo.com/nba/articles/nba-cup-final-spurs-celtics-151033504.html"
+    },
+    {
+      "h": "Heisman Trophy ceremony",
+      "s": "Jeremiah Smith, Devon Dampier, Gio Lopez and Darian Mensah are finalists. Saturday at 7 p.m. ET on ABC.",
+      "date": "2026-12-12",
+      "src": "Sports Illustrated",
+      "u": "https://www.si.com/fannation/college/cfb-hq/news/college-football-s-2026-heisman-trophy-finalists-revealed-when-is-the-2026-ceremony"
+    },
+    {
+      "h": "Arraignment in Brooklyn subway chef killing",
+      "s": "A 17-year-old charged with murder in the beating death of chef Jacky Liang is due to be arraigned.",
+      "date": "2026-12-14",
+      "src": "NBC New York",
+      "u": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
+    }
+  ]
+}

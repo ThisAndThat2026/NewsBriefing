@@ -1,0 +1,32 @@
+{
+  "stories": [
+    {
+      "h": "Snoqualmie River hits Phase 2; flood center opens",
+      "s": "King County opened its Flood Warning Center as Snoqualmie River flows passed 12,000 cfs. Low roads including Reinig, Meadowbrook, Mill Pond and Neal Road SE could flood.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/king-county-opens-flood-warning-center-as-snoqualmie-river-reaches-phase-2-meadowbrook-road-mill-pond-snoqualmie-river-2026-2027",
+      "t": "2026-12-09",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Lake Washington district weighs closing nine schools",
+      "s": "Draft plans would close or merge up to nine schools starting fall 2028 as enrollment falls. Open houses run this week, and families can comment through Dec. 18.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/lake-washington-school-district-presents-school-closure-proposals-lwsd-juanita-high-school-four-open-houses-proposals-budget-problems-closures",
+      "t": "2026-12-08",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "County still fixing fraud controls 15 months after audit",
+      "s": "A follow-up found 4 of 10 oversight fixes done at the $1 billion-a-year human services department. Councilmember Reagan Dunn wants its roughly 2,000 contracts audited.",
+      "src": "Everett Post (The Center Square)",
+      "u": "https://www.everettpost.com/state-news/king-county-oversight-fixes-remain-open-15-months-after-flagging-potential-fraud/",
+      "t": "2026-12-09",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": []
+}
