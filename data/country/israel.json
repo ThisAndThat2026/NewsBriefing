@@ -1,72 +1,50 @@
 {
   "stories": [
     {
-      "h": "Netanyahu hands over to Eisenkot, vows 'determined opposition'",
-      "s": "The two met Friday at the Prime Minister's Office for a working handover, with no formal ceremony. Netanyahu called the government a product of 'political deception' and promised to fight it at every turn.",
-      "src": "Ynetnews",
-      "u": "https://www.ynetnews.com/article/sjcopdteqg",
-      "t": "2026-12-11",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Liberman restores detention without trial for violent settlers",
-      "s": "New Defense Minister Avigdor Liberman is reinstating administrative detention for Israelis attacking Palestinians in the West Bank, reversing Israel Katz's suspension. He is expected to meet settler leaders as soon as next week.",
-      "src": "Arab News",
-      "u": "https://www.arabnews.com/middle-east/incoming-israeli-defense-chief-lieberman-reinstates-administrative-detention-against-violent-settlers-3016112",
+      "h": "Eisenkot rebuffs Netanyahu's push for immediate Iran strike",
+      "s": "On his first full day, the new prime minister held a 90-minute handover with Netanyahu, who reportedly urged an immediate attack on Iran. Eisenkot did not accept, and he warned enemies not to mistake the transition for weakness.",
+      "src": "Times of Israel",
+      "u": "https://www.timesofisrael.com/after-sons-memorial-eisenkot-promises-to-write-a-new-chapter-for-israel/",
       "t": "2026-12-11",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Eisenkot's first day: cabinet meeting, Western Wall, son's memorial",
-      "s": "His first cabinet meeting approved an eight-member security cabinet. He then went to the Western Wall and a memorial for his son Gal, killed in Gaza in 2023. Defense Ministry director-general Amir Baram resigned.",
-      "src": "The Times of Israel",
-      "u": "https://www.timesofisrael.com/eisenkots-first-day-as-pm-takes-him-from-western-wall-to-a-memorial-for-his-fallen-son/",
+      "h": "Coalition deals reveal Eisenkot's agenda and haredi draft concession",
+      "s": "The coalition agreements back the US-led Gaza plan and Hamas disarmament, promise a crackdown on settler violence and drop regime change in Iran. They also commit to broad ultra-Orthodox draft exemptions, despite Eisenkot's campaign pledges.",
+      "src": "Jerusalem Post",
+      "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917889",
+      "t": "2026-12-11",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Rival Netanyahu and pro-government rallies set for Tel Aviv",
+      "s": "Netanyahu called supporters to Kaplan Street on Saturday night, while bereaved Oct. 7 families plan a counter-rally nearby. Police released a woman to house arrest after she confessed to online threats against the new government.",
+      "src": "Jerusalem Post",
+      "u": "https://jpost.com/israel-news/crime-in-israel/article-917896",
+      "t": "2026-12-12",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Israeli strikes reportedly kill eight across Gaza",
+      "s": "Palestinian media reported at least eight people killed by Israeli strikes across Gaza on Friday, including a girl and a woman. The IDF said it targeted terror operatives, testing the truce in the new government's first days.",
+      "src": "Times of Israel",
+      "u": "https://www.timesofisrael.com/liveblog_entry/8-gazans-reportedly-killed-in-idf-strikes-including-girl-and-woman-army-says-it-targeted-terror-operatives/",
       "t": "2026-12-11",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Trump invites Eisenkot to White House after congratulatory call",
-      "s": "Trump said he invited the new prime minister to Washington and expects to meet him 'very soon'; no date is set. Both sides pledged closer US-Israel cooperation.",
-      "src": "The Jerusalem Post",
-      "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917838",
+      "h": "Lapid holds rare call with Egypt's foreign minister",
+      "s": "New Foreign Minister Yair Lapid spoke with Egypt's Badr Abdelatty and said they agreed to meet soon. It was possibly the highest-level contact between the two countries in years, after ties fell during the Gaza war.",
+      "src": "Times of Israel",
+      "u": "https://www.timesofisrael.com/liveblog_entry/lapid-holds-rare-call-with-egyptian-foreign-minister-says-they-agreed-to-meet-soon",
       "t": "2026-12-11",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Strikes kill three in Gaza, West Bank as government changes",
-      "s": "In the new government's first hours, Israeli fire killed a couple in a tent near Gaza City and a 22-year-old near Ramallah. Others were wounded in Khan Younis, and settlers attacked Palestinians near Hebron.",
-      "src": "Yahoo News (Al Jazeera)",
-      "u": "https://www.yahoo.com/news/world/articles/israel-launches-deadly-attacks-gaza-132453601.html",
-      "t": "2026-12-11",
-      "impact": 3,
+      "impact": 2,
       "act": false
     }
   ],
-  "coming": [
-    {
-      "h": "Hanukkah ends",
-      "s": "The eight-day festival ends at nightfall Saturday.",
-      "date": "2026-12-12",
-      "src": "FOX 5 New York",
-      "u": "https://www.fox5ny.com/news/hanukkah-2026-when-is-how-is-celebrated"
-    },
-    {
-      "h": "Rival Tel Aviv rallies over new government",
-      "s": "Netanyahu has called supporters to Kaplan Junction at 8:30 p.m. A separate pro-change rally with bereaved families is planned at nearby Hostages Square.",
-      "date": "2026-12-12",
-      "src": "World Israel News",
-      "u": "https://worldisraelnews.com/netanyahu-calls-for-anti-government-protest-at-former-stronghold-of-opposition-rallies/"
-    },
-    {
-      "h": "Liberman convenes first meeting on new conscription law",
-      "s": "The defense minister chairs a working session with the IDF chief and ex-Air Force chief Eliezer Shkedi, who heads the committee drafting the bill.",
-      "date": "2026-12-13",
-      "src": "The Times of Israel",
-      "u": "https://www.timesofisrael.com/liveblog-december-11-2026/amp/"
-    }
-  ]
+  "coming": []
 }

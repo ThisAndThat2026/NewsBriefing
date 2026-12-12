@@ -1,26 +1,35 @@
 {
   "stories": [
     {
-      "h": "I-5 express lanes, SR 520 bridge close tonight",
-      "s": "WSDOT is shutting all I-5 express lanes from 11 p.m. Friday until 10 a.m. Sunday, and the SR 520 bridge from 11 p.m. Friday to 7 a.m. Saturday. Two express lanes close earlier, at 7 p.m.",
-      "src": "FOX 13 Seattle",
-      "u": "https://www.fox13seattle.com/news/wa-traffic-i-5-sr-520",
+      "h": "I-5 express lanes closed until Sunday morning",
+      "s": "WSDOT closed all I-5 express lanes across the Ship Canal Bridge Friday night for work; they are scheduled to reopen Sunday at 10 a.m. The overnight SR 520 bridge closure was set to end Saturday morning.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/weekend-road-work-i-5-express-lanes-sr-520-floating-bridge-closures-impact-seattle-area-drivers/PIYFD2OM5JAM7KASSYFSDGTR7E/",
       "t": "2026-12-11",
       "impact": 3,
       "act": true
     },
     {
-      "h": "Showers, pass snow follow storm; another system due Sunday",
-      "s": "After Thursday's Pineapple Express, expect showers and highs in the 40s, with snow levels near 1,500 feet. A wetter system Sunday brings more Cascade pass snow; the Snoqualmie River hit Phase 2 Wednesday.",
+      "h": "More snow expected at Snoqualmie Pass this weekend",
+      "s": "About 5 inches fell at Snoqualmie Pass overnight Thursday, and WSDOT warns more snow is coming this weekend. Drivers crossing I-90 should carry traction tires and expect changing conditions.",
       "src": "KOMO News",
-      "u": "https://komonews.com/news/local/weather-western-washington-forecast-winter-storm-warning-heavy-rain-wind-advisory-mountain-snow-power-outages-tree-damage",
-      "t": "2026-12-10",
+      "u": "https://komonews.com/news/local/wsdot-warns-of-snowy-weekend-weather-near-snoqualmie-pass-cascade-mountains-fresh-powder-washington-state-department-of-transportation-i-90-conditions",
+      "t": "2026-12-11",
       "impact": 3,
       "act": true
     },
     {
-      "h": "Looming federal shutdown clouds Sea-Tac holiday travel",
-      "s": "The Senate stalled a House stopgap bill. TSA officers would have to work unpaid, which could mean absences and longer checkpoint lines at Sea-Tac during the holiday rush.",
+      "h": "State auditor urges ending regional homelessness authority",
+      "s": "Washington State Auditor Pat McCarthy is calling on King County and Seattle leaders to dismantle the King County Regional Homelessness Authority, joining other officials pushing to shut it down.",
+      "src": "KNKX",
+      "u": "https://www.knkx.org/2026-12-11/washington-state-auditor-says-king-county-homelessness-authority-should-end",
+      "t": "2026-12-11",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Shutdown threat clouds holiday travel at Sea-Tac",
+      "s": "A stalled federal stopgap bill raises the risk of unpaid TSA screeners and longer checkpoint waits at Sea-Tac during the holiday rush. Airport officials haven't released holiday passenger projections.",
       "src": "FOX 13 Seattle",
       "u": "https://www.fox13seattle.com/news/holiday-travel-seattle-airport-faces-uncertainty-amid-looming-government-shutdown",
       "t": "2026-12-10",
@@ -28,12 +37,21 @@
       "act": false
     },
     {
-      "h": "Sammamish families uneasy as Lake Washington weighs closures",
-      "s": "Enrollment is falling, so Lake Washington School District is weighing closing and merging elementary schools. Community meetings at Redmond and Eastlake high schools covered the draft scenarios, and Sammamish homeowners raised property-value fears.",
-      "src": "FOX 13 Seattle",
-      "u": "https://www.fox13seattle.com/news/potential-school-closures-sammamish",
-      "t": "2026-12-10",
-      "impact": 3,
+      "h": "Extra DUI patrols across King County this weekend",
+      "s": "Police agencies countywide began extra patrols Friday night targeting impaired, speeding and distracted drivers. Enforcement continues through December.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/king-county-to-increase-dui-patrols-during-holiday-enforcement-push-night-of-1000-starts-dui-patrols-speeding-distracted-drivers",
+      "t": "2026-12-11",
+      "impact": 2,
+      "act": true
+    },
+    {
+      "h": "Denny Way bus lane speeds buses and cars",
+      "s": "SDOT data show the new eastbound Denny Way bus-only lane cut Route 8 travel times 28% and raised ridership, while afternoon car traffic also moves faster.",
+      "src": "KUOW",
+      "u": "https://www.kuow.org/governing/2026-12-11/new-seattle-bus-lane-speeds-up-traffic-for-riders-and-car-drivers-early-data-shows",
+      "t": "2026-12-11",
+      "impact": 2,
       "act": false
     }
   ],

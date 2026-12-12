@@ -1,88 +1,110 @@
 {
   "stories": [
     {
-      "h": "Snow piling up on Snoqualmie, Stevens passes through Friday",
-      "s": "Snow levels fell to roughly 2,000–3,000 feet overnight, so heavy mountain snow and hard driving are expected at the passes through Friday. The Skokomish River is at moderate flood stage, and another storm arrives Saturday night.",
-      "src": "KIRO 7 News",
-      "u": "https://kiro7.com/news/local/pinpoint-alert-atmospheric-river-bring-rain-western-washington-ahead-strong-winds-thursday/SVQC6X5MJFA4LF7WUGWKBWNG7Q",
-      "t": "2026-12-10",
+      "h": "Fresh Snoqualmie snow; WSDOT warns of wintry pass weekend",
+      "s": "About 5 inches fell at Snoqualmie Pass overnight into Friday. Traction tires are required on I-90 and more snow is forecast through the weekend, so pass conditions could change quickly.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/wsdot-warns-of-snowy-weekend-weather-near-snoqualmie-pass-cascade-mountains-fresh-powder-washington-state-department-of-transportation-i-90-conditions",
+      "t": "2026-12-11",
       "impact": 4,
       "act": true
     },
     {
-      "h": "State auditor says King County homelessness authority should close",
-      "s": "Auditor Pat McCarthy says KCRHA has \"run its course,\" citing years of accounting problems and a nearly $17 million shortfall that taxpayers must cover. Her recommendation is non-binding, and the agency's board decides what happens next.",
-      "src": "MyNorthwest",
-      "u": "https://mynorthwest.com/mynorthwest-politics/auditor-kcrha/4310181",
-      "t": "2026-12-09",
+      "h": "Storm outages mostly restored; another wet system arrives Sunday",
+      "s": "Thursday's Pineapple Express left nearly 38,000 PSE customers without power, but only a few hundred were still out by Friday morning. Another cool, wet system arrives Sunday and could bring snow to Cascade highways.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/weather-western-washington-forecast-winter-storm-warning-heavy-rain-wind-advisory-mountain-snow-power-outages-tree-damage",
+      "t": "2026-12-11",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "I-5 express lanes, SR 520 bridge close this weekend",
+      "s": "The I-5 express lanes across the Ship Canal Bridge are closed until about 10 a.m. Sunday for drainage and roadway work. The SR 520 floating bridge closed overnight Friday into Saturday morning for maintenance.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/weekend-road-work-i-5-express-lanes-sr-520-floating-bridge-closures-impact-seattle-area-drivers/PIYFD2OM5JAM7KASSYFSDGTR7E/",
+      "t": "2026-12-11",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Ferguson's statewide school phone ban bill pre-filed",
+      "s": "Senate Bill 5076 would require districts to keep student phones off and stowed from bell to bell starting in the 2027-28 school year. It has bipartisan sponsors ahead of the January session.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/ferguson-statewide-school-cellphone-ban",
+      "t": "2026-12-11",
       "impact": 3,
       "act": false
     },
     {
-      "h": "$50K state study can't say how much water data centers use",
-      "s": "Ecology officials told lawmakers that no statewide figure exists for data center water use. Gov. Ferguson wants to end the last data center tax break, which his office says would raise over $25 million a year, and to require disclosure of water and energy use.",
-      "src": "MyNorthwest",
-      "u": "https://mynorthwest.com/mynorthwest-politics/water-data-center/4310676",
-      "t": "2026-12-10",
+      "h": "Boeing layoff notices reach nearly 500 Washington union workers",
+      "s": "SPEEA and the Machinists say about 480 members got notices, nearly all in Washington, effective Feb. 12. Boeing blames the slower 737 MAX production ramp and plans to cut about 2,500 commercial jobs overall.",
+      "src": "The Chronicle (Seattle Times)",
+      "u": "https://www.chronline.com/stories/boeing-layoffs-hit-hundreds-of-washington-state-workers,413249",
+      "t": "2026-12-11",
       "impact": 3,
       "act": false
     },
     {
-      "h": "FEMA wildfire aid starts flowing to Spokane residents",
-      "s": "FEMA has started paying people hit by August's Spokane Complex fires. Households can get up to $92,800, and rent help lasts up to 18 months. The deadline to apply is Jan. 30, and a recovery center is open at Northtown Mall.",
-      "src": "The Spokesman-Review",
-      "u": "https://www.spokesman.com/stories/2026/dec/10/fema-money-is-already-in-spokane-heres-how-to-clai/",
-      "t": "2026-12-10",
+      "h": "Public agencies signed secrecy deals with data center developers",
+      "s": "Records show the Port of Walla Walla signed a 2023 NDA with Amazon years before its $4.8 billion data center plan became public. A lawmaker plans a bill to ban such agreements.",
+      "src": "Washington State Standard",
+      "u": "https://washingtonstatestandard.com/2026/12/11/washington-service-providers-are-signing-ndas-with-data-centers-leaving-communities-in-the-dark/",
+      "t": "2026-12-11",
       "impact": 3,
       "act": false
     }
   ],
   "talking": [
     {
-      "h": "Jaxon Smith-Njigba is Seahawks' Walter Payton Man of the Year pick",
-      "s": "The NFL's receiving-yards leader is Seattle's nominee for its top community-service award, recognized for his foundation and work with Mary's Place and Seattle Children's. Fan voting runs until Jan. 11.",
-      "src": "KIRO 7 News",
-      "u": "https://www.kiro7.com/news/local/seahawks-jaxon-smith-njigba-named-teams-walter-payton-man-year/S6NAGW7MYNHFFII4BM756Z7OQM/",
-      "t": "2026-12-10",
-      "impact": 2
+      "h": "Seahawks start rare run of three short-week games",
+      "s": "The 7-5 Seahawks host the Giants Sunday, play at Philadelphia on Saturday, Dec. 19, and host the Rams on Christmas Day. They are chasing an NFC wild-card spot.",
+      "src": "CBS Sports",
+      "u": "https://www.cbssports.com/nfl/news/seahawks-nfl-schedule-quirk-2026-playoff/",
+      "t": "2026-12-11",
+      "impact": 2,
+      "act": false
     },
     {
-      "h": "Downtown Seattle losing its last hardware store",
-      "s": "Hero Ace Hardware on 4th Avenue closes Dec. 23 after 13 years because it could not renew its lease. The owner also cited high costs and worker safety incidents. A closeout sale offers up to 90% off.",
-      "src": "MyNorthwest",
-      "u": "https://mynorthwest.com/lifestyle/seattle-hardware-store-close/4310476",
-      "t": "2026-12-10",
-      "impact": 2
+      "h": "Bill would keep Washington on standard time year-round",
+      "s": "Senate Bill 5031 would drop daylight saving time and keep the state on Pacific Standard Time permanently starting November 2027. Current state law allows year-round daylight time only if Congress approves it.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/new-bill-exempts-washington-from-daylight-saving-time-keeps-state-on-standard-year-round-standard-pacific-spring-forward-fall-back-law-clock-change-traffic-crime-health-consistency-congress-travel-time-zone",
+      "t": "2026-12-11",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "49 Degrees North opens Saturday; Mt. Spokane still waiting",
+      "s": "49 Degrees North and Lookout Pass open for skiing Saturday and Silver Mountain opened beginner hills Friday. Mt. Spokane needs about two feet of snow and is hoping for more starting Sunday.",
+      "src": "The Spokesman-Review",
+      "u": "https://www.spokesman.com/stories/2026/dec/11/more-inland-northwest-ski-hills-to-open-this-weeke/",
+      "t": "2026-12-11",
+      "impact": 2,
+      "act": false
     }
   ],
   "coming": [
     {
-      "h": "Pathway of Lights at Green Lake",
-      "s": "A free event with luminaries around Green Lake, live music and, if the weather allows, lit hot-air balloons. It starts at 4:30 p.m., and donations go to FamilyWorks.",
-      "date": "2026-12-12",
-      "src": "MyNorthwest",
-      "u": "https://mynorthwest.com/lifestyle/seattle-weekend-guide-3/4310616"
-    },
-    {
-      "h": "Winter Bonsai Solstice at Pacific Bonsai Museum",
-      "s": "For one night a year the museum opens after dark. Entry is free, with hot chocolate and a holiday market.",
-      "date": "2026-12-12",
-      "src": "MyNorthwest",
-      "u": "https://mynorthwest.com/lifestyle/seattle-weekend-guide-3/4310616"
-    },
-    {
-      "h": "Kraken vs. Nashville Predators",
-      "s": "Seattle plays Nashville Saturday, with puck drop at 7 p.m.",
-      "date": "2026-12-12",
-      "src": "MyNorthwest",
-      "u": "https://mynorthwest.com/lifestyle/seattle-weekend-guide-3/4310616"
+      "h": "Seahawks host Giants at Lumen Field",
+      "s": "Kickoff is 4:25 p.m. PT on Fox. Seattle (7-5) is favored over New York (7-4-1).",
+      "date": "2026-12-13",
+      "src": "ESPN",
+      "u": "https://www.espn.com/nfl/game/_/gameId/401873121/giants-seahawks"
     },
     {
       "h": "Billy Frank Jr. statue dedicated in U.S. Capitol",
-      "s": "A 9-foot bronze of the Nisqually treaty-rights leader will be dedicated in National Statuary Hall, replacing Washington's Marcus Whitman statue. It is the collection's first statue of a contemporary Native American.",
+      "s": "The ceremony starts at noon PT and will be livestreamed. The public can watch from 11 a.m. to 1 p.m. at the Washington State History Museum in Tacoma.",
       "date": "2026-12-15",
-      "src": "Washington State Standard",
-      "u": "https://washingtonstatestandard.com/2026/12/08/dedication-of-billy-frank-jr-statue-set-for-next-week-in-the-u-s-capitol"
+      "src": "The Chronicle",
+      "u": "https://www.chronline.com/stories/billy-frank-jr-statue-to-join-washington-dcs-statuary-hall-on-dec-15,413022"
+    },
+    {
+      "h": "Seahawks visit Eagles on short week",
+      "s": "Seattle plays at Philadelphia on Saturday, Dec. 19, the second of three straight short-week games.",
+      "date": "2026-12-19",
+      "src": "CBS Sports",
+      "u": "https://www.cbssports.com/nfl/news/seahawks-nfl-schedule-quirk-2026-playoff/"
     }
   ]
 }

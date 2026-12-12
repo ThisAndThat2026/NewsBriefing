@@ -1,56 +1,23 @@
 {
   "stories": [
     {
-      "h": "Storm cuts power to over 10,000; SR 161 closed",
-      "s": "Thursday's atmospheric river knocked out power across Graham, Elk Plain, Puyallup and Bonney Lake. A downed tree closed SR 161 in Graham near East 234th Street, and Pierce College Puyallup closed.",
-      "src": "Yahoo News (The News Tribune)",
-      "u": "https://www.yahoo.com/news/weather-news/articles/over-10-000-without-power-193307213.html",
-      "t": "2026-12-10",
-      "impact": 3,
-      "act": true
-    },
-    {
-      "h": "SR 162 bridge near Buckley closes for a week",
-      "s": "The Spiketon Creek Bridge closes to all traffic from 9 a.m. Dec. 14 to 9 a.m. Dec. 21 for repairs, weather permitting. Detours use SR 165, SR 410 and Mundy Loss Road.",
-      "src": "Tacoma Weekly",
-      "u": "https://tacomaweekly.com/pierce-county-news-briefs-p12945-103.htm",
-      "t": "2026-12-09",
+      "h": "Life sentence in 2002 Tacoma cold-case murder",
+      "s": "Miguel Angel Urbano-Vasquez, 50, got life without parole for the 2002 rape and murder of Sharon Van Gilder, solved through DNA. He was found in Mexico in 2019 and extradited in 2025.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/man-sentenced-to-life-in-prison-for-2002-rapes-murder-of-women-in-pierce-county-fugative-in-mexico-cold-case-suspect-search",
+      "t": "2026-12-11",
       "impact": 2,
       "act": false
     },
     {
-      "h": "Tacoma weighs ending citywide parking minimums",
-      "s": "Planning commissioners recommend scrapping minimum off-street parking requirements. The ordinance is tentatively set for a first reading Dec. 15 and a final vote Jan. 12; accessibility concerns were raised.",
-      "src": "Tacoma Weekly",
-      "u": "https://tacomaweekly.com/tacoma-council-navigates-issues-of-public-trust-fiscal-transparency-and-parking-reform-p12943-117.htm",
-      "t": "2026-12-09",
+      "h": "Parkland man charged in bat attack on trapped driver",
+      "s": "Pierce County deputies say a 41-year-old man smashed every window of a car with a bat while the driver was trapped inside on Pacific Avenue South. He faces felony harassment charges.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/newsletter-daily/man-arrested-after-allegedly-trapping-victim-in-car-smashing-windows-with-bat-in-parkland",
+      "t": "2026-12-11",
       "impact": 2,
-      "act": false
-    },
-    {
-      "h": "Pierce County makes behavioral health tax permanent",
-      "s": "The County Council removed the 2027 expiration date from the Behavioral Health and Therapeutic Courts tax, which has served over 24,000 people since 2024. A spending review is due in 2027.",
-      "src": "Tacoma Weekly",
-      "u": "https://tacomaweekly.com/pierce-county-news-briefs-p12945-103.htm",
-      "t": "2026-12-09",
-      "impact": 3,
       "act": false
     }
   ],
-  "coming": [
-    {
-      "h": "SR 162 Spiketon Creek Bridge closure begins",
-      "s": "Full closure near Buckley from 9 a.m. Dec. 14 to 9 a.m. Dec. 21. Detour via SR 165, SR 410 and Mundy Loss Road.",
-      "date": "2026-12-14",
-      "src": "Tacoma Weekly",
-      "u": "https://tacomaweekly.com/pierce-county-news-briefs-p12945-103.htm"
-    },
-    {
-      "h": "Tacoma parking-reform ordinance first reading",
-      "s": "Tentative first reading of the ordinance to eliminate citywide minimum parking requirements.",
-      "date": "2026-12-15",
-      "src": "Tacoma Weekly",
-      "u": "https://tacomaweekly.com/tacoma-council-navigates-issues-of-public-trust-fiscal-transparency-and-parking-reform-p12943-117.htm"
-    }
-  ]
+  "coming": []
 }

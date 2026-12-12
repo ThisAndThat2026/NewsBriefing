@@ -1,159 +1,195 @@
 {
   "us": [
     {
-      "h": "Senate clears key 85-14 hurdle on stopgap; final vote due",
-      "s": "Hours before the midnight shutdown deadline, senators voted 85-14 to move ahead on the House bill funding the government through March 19. Final passage is expected later Friday; the farm bill and NDAA wait until next week.",
-      "src": "CBS News",
-      "u": "https://www.cbsnews.com/news/government-shutdown-senate-house/",
+      "h": "Senate passes stopgap, averting government shutdown",
+      "s": "Hours before Friday's midnight deadline, senators voted 82-14 to fund most of the government at current levels through March 19. The bill also fully funds veterans programs, military construction and Congress for the year. It now goes to Trump.",
+      "src": "WUNC (NPR)",
+      "u": "https://www.wunc.org/news/2026-12-11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown",
       "t": "2026-12-11",
       "impact": 5,
       "act": false
     },
     {
-      "h": "House passes fourth Iran war powers resolution, 213-208",
-      "s": "Four Republicans joined all Democrats to direct the president to withdraw U.S. forces from hostilities with Iran absent congressional authorization. Senate action this year is uncertain; it rejected the previous House measure in November.",
-      "src": "CBS News",
-      "u": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/",
-      "t": "2026-12-10",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Trump order pushes states toward tougher violent-crime laws",
-      "s": "The order offers states preferential grants for joining a federal crime compact and directs model legislation with 30-year mandatory minimums, adult prosecution of some minors and life without parole for third serious felonies.",
-      "src": "Spectrum News",
-      "u": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/10/national-compact-to-defeat-violent-crime-trump-executive-order",
-      "t": "2026-12-10",
-      "impact": 3,
-      "act": false
-    }
-  ],
-  "world": [
-    {
-      "h": "Eisenkot ousts Netanyahu, becomes Israel's prime minister",
-      "s": "Retired general Gadi Eisenkot won a 58-50 Knesset vote, leading a minority government that relies on Arab and ultra-Orthodox lawmakers. He pledged an Oct. 7 inquiry and support for Trump's Gaza plan; Netanyahu vowed a comeback.",
-      "src": "WWSB (AP)",
-      "u": "https://www.mysuncoast.com/2026/12/10/benjamin-netanyahu-loses-reelection-israeli-prime-minister-heres-who-will-lead-country-next/",
-      "t": "2026-12-10",
+      "h": "Gunman kills one in attack on Milwaukee mosque",
+      "s": "Police say a 19-year-old opened fire during Friday prayers at a Milwaukee Islamic center, killing one person and wounding another, in what they called a targeted attack on Muslims. An armed bystander shot the gunman.",
+      "src": "NBC Chicago",
+      "u": "https://nbcchicago.com/news/local/videos-appear-to-show-milwaukee-mosque-shooting-looked-like-a-very-disturbing-game/4028497",
+      "t": "2026-12-11",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Hezbollah protests block Lebanon cabinet meeting",
-      "s": "Crowds surrounded the government headquarters in Beirut on the 10th day of protests, forcing PM Nawaf Salam to postpone a cabinet session. Salam said the government will not back down under pressure.",
-      "src": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon",
-      "t": "2026-12-10",
-      "impact": 3,
+      "h": "Oil plunges 6% to four-month low, gas falling",
+      "s": "Crude fell to its lowest level since August as traders bet the U.S.-Iran war will de-escalate. AAA puts the national gas average at $3.45, about 49 cents lower than a month ago.",
+      "src": "Yahoo Finance",
+      "u": "https://finance.yahoo.com/markets/article/oil-prices-tank-5-to-lowest-level-since-august-153606999.html",
+      "t": "2026-12-11",
+      "impact": 4,
       "act": false
     },
     {
-      "h": "Japan deploys long-range missiles near Russian-held Kurils",
-      "s": "Japan activated hypersonic glide missiles at a Hokkaido base about 250 km from the disputed Kuril Islands. Russia had warned of countermeasures, and China voiced concern.",
-      "src": "Al Arabiya (AFP)",
-      "u": "https://english.alarabiya.net/News/world/2026/12/11/japan-deploys-longrange-missiles-near-russia",
+      "h": "Supreme Court to rule on Trump's unconfirmed U.S. attorneys",
+      "s": "The justices agreed to decide whether the administration can put people in charge of federal prosecutors' offices without Senate confirmation, taking up cases from Nevada and New York.",
+      "src": "Yahoo News (Los Angeles Times)",
+      "u": "https://www.yahoo.com/news/politics/articles/supreme-court-hear-case-challenging-211627592.html",
       "t": "2026-12-11",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Canada to launch its first foreign spy service",
-      "s": "PM Mark Carney said Canada, the only G7 nation without a foreign human-intelligence service, will create one, initially under CSIS. Legislation goes to Parliament in early 2027.",
-      "src": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service",
-      "t": "2026-12-10",
+      "h": "Louisiana runoffs today set final House margin",
+      "s": "Voters in Louisiana's 5th and 6th districts pick representatives Saturday. Republicans are favored in both races, which won't change Democrats' House control but will fix the size of their majority.",
+      "src": "SRN News (Reuters)",
+      "u": "https://srnnews.com/louisiana-runoffs-to-settle-final-balance-in-us-house/",
+      "t": "2026-12-12",
+      "impact": 3,
+      "act": true
+    }
+  ],
+  "world": [
+    {
+      "h": "Trump says Putin agreed to two holiday ceasefires",
+      "s": "Trump said Russia agreed to pause fighting in Ukraine Dec 31–Jan 2 and Jan 6–8, and that talks in Abu Dhabi finalized a 3,404-prisoner swap. Neither Kyiv nor Moscow had confirmed the terms when the story ran.",
+      "src": "CBS News",
+      "u": "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/",
+      "t": "2026-12-11",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Kyiv car bomb kills general; Russian strike hits bus",
+      "s": "A car bomb in central Kyiv killed four, including Brig. Gen. Serhii Sirchenko, and Ukraine blamed Russia. Separately, a Russian missile hit a bus in Zaporizhzhia, killing 20.",
+      "src": "News4JAX (AP)",
+      "u": "https://www.news4jax.com/news/world/2026/12/11/a-deadly-russian-strike-hits-ukraines-kyiv-region-after-a-16-missile-barrage-officials-say/",
+      "t": "2026-12-11",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "EU envoys agree 22nd Russia sanctions package",
+      "s": "EU ambassadors approved new sanctions on Russian banks, crypto platforms and shadow-fleet tankers, and agreed to extend all economic sanctions for 36 months. Foreign ministers are expected to sign off Monday.",
+      "src": "Xinhua",
+      "u": "https://english.news.cn/20261212/b5d45545220144efb519909439c35470/c.html",
+      "t": "2026-12-12",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Xi confirmed for Trump-hosted G20 summit in Miami",
+      "s": "Beijing confirmed Xi Jinping will attend the G20 summit in Miami Dec 13–16 and give a speech on growth. Trump expects the U.S.-China trade truce to be extended.",
+      "src": "SCMP",
+      "u": "https://www.scmp.com/news/china/diplomacy/article/3377716/china-confirms-xi-jinping-will-travel-miami-g20-summit-latest-donald-trump-meeting",
+      "t": "2026-12-11",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Iran shuts down again over gas shortage, flu",
+      "s": "Iran closed public offices and schools Saturday, its second shutdown this week, to cut energy use 20% and slow influenza. Officials blame war damage to gas processing plants.",
+      "src": "Korea Times (Reuters)",
+      "u": "https://www.koreatimes.co.kr/world/20261212/iran-announces-second-shutdown-on-saturday-to-face-gas-shortages-flu-spread",
+      "t": "2026-12-11",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Cyprus leaders agree two new crossing points",
+      "s": "At talks in New York with outgoing UN chief Guterres, the two Cypriot leaders agreed to open crossings at Mia Milia and near Athienou. They rejected each other's bigger proposals, and no date is set for formal talks.",
+      "src": "Euronews",
+      "u": "https://www.euronews.com/2026/12/11/guterres-secures-deal-on-two-new-cyprus-crossing-points-before-leaving-the-un",
+      "t": "2026-12-11",
       "impact": 2,
       "act": false
     }
   ],
   "tech": [
     {
-      "h": "Hackers reportedly breached U.S. Cyber Command networks",
-      "s": "Attackers got into two internal Cyber Command networks, according to sources cited by NBC News. Separately, the Pentagon paused software development work after an attack on its software supply chain.",
-      "src": "BleepingComputer",
-      "u": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+      "h": "Maryland declares emergency over AI cyberattacks",
+      "s": "Gov. Wes Moore called in the National Guard after AI-driven attacks took down Maryland's unemployment system. It's the first state emergency in the multistate wave, and claims will be backdated.",
+      "src": "StateScoop",
+      "u": "https://statescoop.com/maryland-gov-wes-moore-declares-state-of-emergency-following-cyberattack-on-states-unemployment-system/",
       "t": "2026-12-11",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Hidden wave of AI-assisted hacks far exceeds disclosures",
-      "s": "Security firms report thousands of AI-assisted attacks in recent months. CrowdStrike says such intrusions rose almost 100-fold since July, and the FBI issued its second warning about autonomous hacking tools.",
-      "src": "Axios",
-      "u": "https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks",
-      "t": "2026-12-10",
+      "h": "OpenAI releases GPT-6.3 Astra flagship model",
+      "s": "OpenAI's new model understands video and sound, codes better, and adds a persistent mode that can work on one task for hours. It's rolling out to paid ChatGPT and Codex users now, with API prices unchanged.",
+      "src": "9to5Mac",
+      "u": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+      "t": "2026-12-11",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Nvidia's Huang apologizes to House panel over China security",
-      "s": "Huang admitted chips were diverted to China and called his personal security lapses mistakes. He said Nvidia will keep ownership of some Vera Rubin systems; lawmakers from both parties remained skeptical.",
-      "src": "Manufacturing.net (AP)",
-      "u": "https://www.manufacturing.net/artificial-intelligence/news/22979904/nvidia-ceo-admits-poor-judgment-on-china-security",
-      "t": "2026-12-10",
+      "h": "Microsoft rushes second emergency fix for exploited IIS flaw",
+      "s": "Microsoft issued an out-of-band patch for a second actively exploited IIS bug, days after NemesIIS. CISA gave federal agencies until Dec 13 to fix it; admins should also rotate stolen machine keys.",
+      "src": "Help Net Security",
+      "u": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/",
+      "t": "2026-12-11",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Nscale pauses giant West Virginia AI campus over financing",
-      "s": "Nscale halted work on its 8-gigawatt Monarch campus, partly planned for Anthropic, while it seeks financing it hopes to close in early 2027. TechCrunch connects the pause to Nvidia pulling back on financial support for data centers.",
-      "src": "TechCrunch",
-      "u": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "t": "2026-12-10",
+      "h": "OpenAI opens its first mainland China subsidiary",
+      "s": "Registration records show OpenAI set up a small Shanghai unit focused on supply chains and hardware. OpenAI still doesn't officially offer its services in mainland China.",
+      "src": "SCMP",
+      "u": "https://www.scmp.com/tech/tech-trends/article/3377772/openai-sets-first-mainland-china-subsidiary-focused-hardware-and-supply-chains",
+      "t": "2026-12-11",
       "impact": 2,
       "act": false
     }
   ],
   "talking": [
     {
-      "h": "Fury vs. Joshua finally happens tonight on Netflix",
-      "s": "The long-awaited heavyweight fight is Friday in Cardiff, and Fury weighed in 18 pounds heavier at 270. The main card starts at 6 p.m. ET on Netflix.",
-      "src": "Yahoo Sports",
-      "u": "https://sports.yahoo.com/boxing/article/tyson-fury-vs-anthony-joshua-weigh-in-results-fury-outweighs-joshua-by-18-pounds-190743644.html",
-      "t": "2026-12-10",
-      "impact": 2,
-      "act": false
-    },
-    {
-      "h": "Vikings survive three Cousins turnovers, edge Patriots 10-9",
-      "s": "Minnesota improved to 10-3 when a rookie intercepted Tommy DeVito in the final minute on Thursday Night Football. New England fell to 7-6.",
+      "h": "Joshua beats Fury, but fans call it a dud",
+      "s": "Anthony Joshua won the WBA heavyweight title by majority decision over Tyson Fury before nearly 80,000 in Cardiff, ending their long rivalry, though many viewers found the Netflix bout underwhelming.",
       "src": "ESPN",
-      "u": "https://www.espn.com/nfl/recap?gameId=401873109",
-      "t": "2026-12-10",
+      "u": "https://www.espn.com/boxing/story/_/id/50756246/tyson-fury-anthony-joshua-cardiff-fight-boxing",
+      "t": "2026-12-11",
       "impact": 2,
       "act": false
     },
     {
-      "h": "New lawsuits accuse Cesar Chavez of abusing children",
-      "s": "Two women sued the United Farm Workers and two foundations, alleging Chavez abused them as young girls and that the groups covered it up. A third woman made similar claims to The New York Times.",
-      "src": "Yahoo News (USA Today)",
-      "u": "https://www.yahoo.com/news/us/articles/cesar-chavez-faces-allegations-sexual-123403218.html",
-      "t": "2026-12-10",
+      "h": "'Zero A.D.' nativity film tops box office amid criticism",
+      "s": "Angel Studios' 'Zero A.D.: The Birth of Christ' was projected to open No. 1 ahead of 'Hunger Games' this weekend, even as reviewers at the Forward called its depictions of Jews antisemitic.",
+      "src": "Yahoo Entertainment (Deadline)",
+      "u": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/sunrise-reaping-zero-d-birth-180146104.html",
+      "t": "2026-12-11",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Heisman Trophy awarded tonight; Army-Navy kicks off first",
+      "s": "Utah's Devon Dampier, Wake Forest's Gio Lopez, Miami's Darian Mensah and Ohio State's Jeremiah Smith are Heisman finalists; the ceremony airs at 7 p.m. ET on ABC after the afternoon Army-Navy game.",
+      "src": "NBC Miami",
+      "u": "https://www.nbcmiami.com/news/sports/ncaaf/heisman-trophy-ceremony-2026-finalists-time-channel-stream/3899750/",
+      "t": "2026-12-11",
       "impact": 2,
       "act": false
     }
   ],
   "coming": [
     {
-      "h": "Louisiana holds two congressional runoffs",
-      "s": "Voters pick new House members in the redrawn 5th District (Firment vs. Moore) and 6th District (Miguez vs. Banks).",
-      "date": "2026-12-12",
-      "src": "Louisiana Illuminator",
-      "u": "https://lailluminator.com/2026/12/11/looking-at-the-track-records-of-louisianas-4-congressional-runoff-candidates/"
-    },
-    {
-      "h": "White House panel holds hearing on removing Fed's Lisa Cook",
-      "s": "The administration is going ahead with Monday's hearing even though Cook's lawyer says she hasn't received any of the evidence.",
+      "h": "White House panel holds Lisa Cook removal hearing",
+      "s": "The panel weighing Trump's bid to fire Fed governor Lisa Cook meets Monday. Cook, who denies mortgage-fraud claims, says she won't attend what her lawyers call an 'ambush.'",
       "date": "2026-12-14",
-      "src": "Quartz",
-      "u": "https://qz.com/white-house-fed-lisa-cook-hearing-evidence-dispute-121126"
+      "src": "Boston Globe (AP)",
+      "u": "https://www.bostonglobe.com/2026/12/11/nation/lisa-cook-federal-reserve-trump/"
     },
     {
-      "h": "College Football Playoff first round kicks off",
-      "s": "Indiana visits BYU Friday at 8 p.m. ET on ESPN, and three more first-round games follow Saturday.",
+      "h": "G20 leaders meet at Trump's Doral resort in Miami",
+      "s": "China confirmed Xi Jinping will attend the summit, with a Trump-Xi meeting expected; Putin is staying away. Expect heavy security and traffic around Doral.",
+      "date": "2026-12-14",
+      "src": "Yahoo News (Reuters)",
+      "u": "https://www.yahoo.com/news/articles/chinas-xi-attend-g20-summit-070939524.html"
+    },
+    {
+      "h": "College Football Playoff first round begins",
+      "s": "Indiana at BYU opens the playoff Friday night, followed Saturday by Iowa at Tennessee, Boise State at Texas and Texas Tech at Miami.",
       "date": "2026-12-18",
       "src": "CBS Sports",
-      "u": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-scores-2026-27/"
+      "u": "https://www.cbssports.com/college-football/news/college-football-playoff-schedule-scores-2026-27/"
     }
   ]
 }

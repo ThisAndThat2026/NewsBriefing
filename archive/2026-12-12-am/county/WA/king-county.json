@@ -1,0 +1,41 @@
+{
+  "stories": [
+    {
+      "h": "I-5 express lanes, SR 520 bridge close tonight",
+      "s": "WSDOT is shutting all I-5 express lanes from 11 p.m. Friday until 10 a.m. Sunday, and the SR 520 bridge from 11 p.m. Friday to 7 a.m. Saturday. Two express lanes close earlier, at 7 p.m.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/wa-traffic-i-5-sr-520",
+      "t": "2026-12-11",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Showers, pass snow follow storm; another system due Sunday",
+      "s": "After Thursday's Pineapple Express, expect showers and highs in the 40s, with snow levels near 1,500 feet. A wetter system Sunday brings more Cascade pass snow; the Snoqualmie River hit Phase 2 Wednesday.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/weather-western-washington-forecast-winter-storm-warning-heavy-rain-wind-advisory-mountain-snow-power-outages-tree-damage",
+      "t": "2026-12-10",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Looming federal shutdown clouds Sea-Tac holiday travel",
+      "s": "The Senate stalled a House stopgap bill. TSA officers would have to work unpaid, which could mean absences and longer checkpoint lines at Sea-Tac during the holiday rush.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/holiday-travel-seattle-airport-faces-uncertainty-amid-looming-government-shutdown",
+      "t": "2026-12-10",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Sammamish families uneasy as Lake Washington weighs closures",
+      "s": "Enrollment is falling, so Lake Washington School District is weighing closing and merging elementary schools. Community meetings at Redmond and Eastlake high schools covered the draft scenarios, and Sammamish homeowners raised property-value fears.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/potential-school-closures-sammamish",
+      "t": "2026-12-10",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "coming": []
+}

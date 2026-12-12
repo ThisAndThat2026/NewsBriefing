@@ -1,0 +1,159 @@
+{
+  "us": [
+    {
+      "h": "Senate clears key 85-14 hurdle on stopgap; final vote due",
+      "s": "Hours before the midnight shutdown deadline, senators voted 85-14 to move ahead on the House bill funding the government through March 19. Final passage is expected later Friday; the farm bill and NDAA wait until next week.",
+      "src": "CBS News",
+      "u": "https://www.cbsnews.com/news/government-shutdown-senate-house/",
+      "t": "2026-12-11",
+      "impact": 5,
+      "act": false
+    },
+    {
+      "h": "House passes fourth Iran war powers resolution, 213-208",
+      "s": "Four Republicans joined all Democrats to direct the president to withdraw U.S. forces from hostilities with Iran absent congressional authorization. Senate action this year is uncertain; it rejected the previous House measure in November.",
+      "src": "CBS News",
+      "u": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/",
+      "t": "2026-12-10",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Trump order pushes states toward tougher violent-crime laws",
+      "s": "The order offers states preferential grants for joining a federal crime compact and directs model legislation with 30-year mandatory minimums, adult prosecution of some minors and life without parole for third serious felonies.",
+      "src": "Spectrum News",
+      "u": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/10/national-compact-to-defeat-violent-crime-trump-executive-order",
+      "t": "2026-12-10",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "world": [
+    {
+      "h": "Eisenkot ousts Netanyahu, becomes Israel's prime minister",
+      "s": "Retired general Gadi Eisenkot won a 58-50 Knesset vote, leading a minority government that relies on Arab and ultra-Orthodox lawmakers. He pledged an Oct. 7 inquiry and support for Trump's Gaza plan; Netanyahu vowed a comeback.",
+      "src": "WWSB (AP)",
+      "u": "https://www.mysuncoast.com/2026/12/10/benjamin-netanyahu-loses-reelection-israeli-prime-minister-heres-who-will-lead-country-next/",
+      "t": "2026-12-10",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Hezbollah protests block Lebanon cabinet meeting",
+      "s": "Crowds surrounded the government headquarters in Beirut on the 10th day of protests, forcing PM Nawaf Salam to postpone a cabinet session. Salam said the government will not back down under pressure.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon",
+      "t": "2026-12-10",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Japan deploys long-range missiles near Russian-held Kurils",
+      "s": "Japan activated hypersonic glide missiles at a Hokkaido base about 250 km from the disputed Kuril Islands. Russia had warned of countermeasures, and China voiced concern.",
+      "src": "Al Arabiya (AFP)",
+      "u": "https://english.alarabiya.net/News/world/2026/12/11/japan-deploys-longrange-missiles-near-russia",
+      "t": "2026-12-11",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Canada to launch its first foreign spy service",
+      "s": "PM Mark Carney said Canada, the only G7 nation without a foreign human-intelligence service, will create one, initially under CSIS. Legislation goes to Parliament in early 2027.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service",
+      "t": "2026-12-10",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "tech": [
+    {
+      "h": "Hackers reportedly breached U.S. Cyber Command networks",
+      "s": "Attackers got into two internal Cyber Command networks, according to sources cited by NBC News. Separately, the Pentagon paused software development work after an attack on its software supply chain.",
+      "src": "BleepingComputer",
+      "u": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+      "t": "2026-12-11",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Hidden wave of AI-assisted hacks far exceeds disclosures",
+      "s": "Security firms report thousands of AI-assisted attacks in recent months. CrowdStrike says such intrusions rose almost 100-fold since July, and the FBI issued its second warning about autonomous hacking tools.",
+      "src": "Axios",
+      "u": "https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks",
+      "t": "2026-12-10",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Nvidia's Huang apologizes to House panel over China security",
+      "s": "Huang admitted chips were diverted to China and called his personal security lapses mistakes. He said Nvidia will keep ownership of some Vera Rubin systems; lawmakers from both parties remained skeptical.",
+      "src": "Manufacturing.net (AP)",
+      "u": "https://www.manufacturing.net/artificial-intelligence/news/22979904/nvidia-ceo-admits-poor-judgment-on-china-security",
+      "t": "2026-12-10",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Nscale pauses giant West Virginia AI campus over financing",
+      "s": "Nscale halted work on its 8-gigawatt Monarch campus, partly planned for Anthropic, while it seeks financing it hopes to close in early 2027. TechCrunch connects the pause to Nvidia pulling back on financial support for data centers.",
+      "src": "TechCrunch",
+      "u": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "t": "2026-12-10",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "talking": [
+    {
+      "h": "Fury vs. Joshua finally happens tonight on Netflix",
+      "s": "The long-awaited heavyweight fight is Friday in Cardiff, and Fury weighed in 18 pounds heavier at 270. The main card starts at 6 p.m. ET on Netflix.",
+      "src": "Yahoo Sports",
+      "u": "https://sports.yahoo.com/boxing/article/tyson-fury-vs-anthony-joshua-weigh-in-results-fury-outweighs-joshua-by-18-pounds-190743644.html",
+      "t": "2026-12-10",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Vikings survive three Cousins turnovers, edge Patriots 10-9",
+      "s": "Minnesota improved to 10-3 when a rookie intercepted Tommy DeVito in the final minute on Thursday Night Football. New England fell to 7-6.",
+      "src": "ESPN",
+      "u": "https://www.espn.com/nfl/recap?gameId=401873109",
+      "t": "2026-12-10",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "New lawsuits accuse Cesar Chavez of abusing children",
+      "s": "Two women sued the United Farm Workers and two foundations, alleging Chavez abused them as young girls and that the groups covered it up. A third woman made similar claims to The New York Times.",
+      "src": "Yahoo News (USA Today)",
+      "u": "https://www.yahoo.com/news/us/articles/cesar-chavez-faces-allegations-sexual-123403218.html",
+      "t": "2026-12-10",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Louisiana holds two congressional runoffs",
+      "s": "Voters pick new House members in the redrawn 5th District (Firment vs. Moore) and 6th District (Miguez vs. Banks).",
+      "date": "2026-12-12",
+      "src": "Louisiana Illuminator",
+      "u": "https://lailluminator.com/2026/12/11/looking-at-the-track-records-of-louisianas-4-congressional-runoff-candidates/"
+    },
+    {
+      "h": "White House panel holds hearing on removing Fed's Lisa Cook",
+      "s": "The administration is going ahead with Monday's hearing even though Cook's lawyer says she hasn't received any of the evidence.",
+      "date": "2026-12-14",
+      "src": "Quartz",
+      "u": "https://qz.com/white-house-fed-lisa-cook-hearing-evidence-dispute-121126"
+    },
+    {
+      "h": "College Football Playoff first round kicks off",
+      "s": "Indiana visits BYU Friday at 8 p.m. ET on ESPN, and three more first-round games follow Saturday.",
+      "date": "2026-12-18",
+      "src": "CBS Sports",
+      "u": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-scores-2026-27/"
+    }
+  ]
+}
