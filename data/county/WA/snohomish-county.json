@@ -1,6 +1,15 @@
 {
   "stories": [
     {
+      "h": "Heavy snow possible in Snohomish County Cascades",
+      "s": "A National Weather Service winter storm watch runs from Saturday evening through Sunday evening for the Snohomish County Cascades. Totals of 8 to 16 inches are possible, and mountain travel could become very difficult.",
+      "src": "GovOneStop (NWS Seattle)",
+      "u": "https://govonestop.com/nws/washington-severe-winter-storm-watch-effective-12122026-0525",
+      "t": "2026-12-12",
+      "impact": 4,
+      "act": true
+    },
+    {
       "h": "Business next to Everett stadium site seeks moving costs",
       "s": "An IT firm beside the planned $144 million downtown Everett stadium is threatening to sue for about $250,000 in relocation costs. The city says it doesn't qualify as displaced; McDougall Avenue closes through January.",
       "src": "The Everett Herald",

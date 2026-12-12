@@ -1,6 +1,15 @@
 {
   "stories": [
     {
+      "h": "Winter storm watch: up to 16 inches in North Cascades",
+      "s": "NWS Seattle issued a winter storm watch for the Cascades of Whatcom, Skagit, Snohomish and northern King counties from Saturday evening through Sunday evening. Eight to 16 inches of snow could make mountain travel very difficult.",
+      "src": "GovOneStop (NWS Seattle)",
+      "u": "https://govonestop.com/nws/washington-severe-winter-storm-watch-effective-12122026-0525",
+      "t": "2026-12-12",
+      "impact": 4,
+      "act": true
+    },
+    {
       "h": "Fresh Snoqualmie snow; WSDOT warns of wintry pass weekend",
       "s": "About 5 inches fell at Snoqualmie Pass overnight into Friday. Traction tires are required on I-90 and more snow is forecast through the weekend, so pass conditions could change quickly.",
       "src": "KOMO",
@@ -41,15 +50,6 @@
       "s": "SPEEA and the Machinists say about 480 members got notices, nearly all in Washington, effective Feb. 12. Boeing blames the slower 737 MAX production ramp and plans to cut about 2,500 commercial jobs overall.",
       "src": "The Chronicle (Seattle Times)",
       "u": "https://www.chronline.com/stories/boeing-layoffs-hit-hundreds-of-washington-state-workers,413249",
-      "t": "2026-12-11",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Public agencies signed secrecy deals with data center developers",
-      "s": "Records show the Port of Walla Walla signed a 2023 NDA with Amazon years before its $4.8 billion data center plan became public. A lawmaker plans a bill to ban such agreements.",
-      "src": "Washington State Standard",
-      "u": "https://washingtonstatestandard.com/2026/12/11/washington-service-providers-are-signing-ndas-with-data-centers-leaving-communities-in-the-dark/",
       "t": "2026-12-11",
       "impact": 3,
       "act": false
