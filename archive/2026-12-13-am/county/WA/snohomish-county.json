@@ -1,0 +1,58 @@
+{
+  "stories": [
+    {
+      "h": "Heavy snow possible in Snohomish County Cascades",
+      "s": "A National Weather Service winter storm watch runs from Saturday evening through Sunday evening for the Snohomish County Cascades. Totals of 8 to 16 inches are possible, and mountain travel could become very difficult.",
+      "src": "GovOneStop (NWS Seattle)",
+      "u": "https://govonestop.com/nws/washington-severe-winter-storm-watch-effective-12122026-0525",
+      "t": "2026-12-12",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Business next to Everett stadium site seeks moving costs",
+      "s": "An IT firm beside the planned $144 million downtown Everett stadium is threatening to sue for about $250,000 in relocation costs. The city says it doesn't qualify as displaced; McDougall Avenue closes through January.",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/12/everett-business-adjacent-to-stadium-site-seeks-reimbursement-for-move/",
+      "t": "2026-12-12",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Life sentence for 2022 Everett apartment killing",
+      "s": "Jeremiah Stringfellow, 31, received life without parole for the aggravated murder of 22-year-old Naej Belledent, his ex-girlfriend's new boyfriend. He maintains his innocence and has appealed.",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/11/man-gets-life-sentence-for-killing-exs-new-boyfriend-in-everett/",
+      "t": "2026-12-11",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Everett weighs annexing Mariner and Eastmont areas",
+      "s": "Everett is proposing to annex its full urban growth area, adding about 48,000 residents and making it the state's fifth-largest city. The council votes Dec. 16 on starting the process.",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/10/everett-proposes-moving-forward-with-annexation-process/",
+      "t": "2026-12-10",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Community Transit buying land for Smokey Point expansion",
+      "s": "Community Transit will spend up to $5.7 million on land to expand the Smokey Point Transit Center in Arlington, future end of the Swift Gold Line. Opening is planned for 2029.",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/10/community-transit-to-purchase-land-for-transit-center-expansion/",
+      "t": "2026-12-10",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Everett council votes on starting annexation",
+      "s": "Council considers a resolution to formally begin annexing Mariner, Eastmont and the rest of its urban growth area.",
+      "date": "2026-12-16",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/10/everett-proposes-moving-forward-with-annexation-process/"
+    }
+  ]
+}

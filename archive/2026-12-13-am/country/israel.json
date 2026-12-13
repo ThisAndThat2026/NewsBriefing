@@ -1,0 +1,50 @@
+{
+  "stories": [
+    {
+      "h": "Eisenkot rebuffs Netanyahu's push for immediate Iran strike",
+      "s": "On his first full day, the new prime minister held a 90-minute handover with Netanyahu, who reportedly urged an immediate attack on Iran. Eisenkot did not accept, and he warned enemies not to mistake the transition for weakness.",
+      "src": "Times of Israel",
+      "u": "https://www.timesofisrael.com/after-sons-memorial-eisenkot-promises-to-write-a-new-chapter-for-israel/",
+      "t": "2026-12-11",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Coalition deals reveal Eisenkot's agenda and haredi draft concession",
+      "s": "The coalition agreements back the US-led Gaza plan and Hamas disarmament, promise a crackdown on settler violence and drop regime change in Iran. They also commit to broad ultra-Orthodox draft exemptions, despite Eisenkot's campaign pledges.",
+      "src": "Jerusalem Post",
+      "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917889",
+      "t": "2026-12-11",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Rival Netanyahu and pro-government rallies set for Tel Aviv",
+      "s": "Netanyahu called supporters to Kaplan Street on Saturday night, while bereaved Oct. 7 families plan a counter-rally nearby. Police released a woman to house arrest after she confessed to online threats against the new government.",
+      "src": "Jerusalem Post",
+      "u": "https://jpost.com/israel-news/crime-in-israel/article-917896",
+      "t": "2026-12-12",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Gaza strikes toll rises to at least 10",
+      "s": "Local medical sources say Israeli strikes on tents killed at least 10 Palestinians, including a pregnant woman whose baby survived. Israel says one victim was an Islamic Jihad commander; Hamas calls it an escalation.",
+      "src": "The National",
+      "u": "https://www.thenationalnews.com/news/mena/2026/12/12/israeli-strikes-kill-at-least-10-in-gaza-on-eisenkots-first-full-day-as-pm/",
+      "t": "2026-12-12",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Lapid holds rare call with Egypt's foreign minister",
+      "s": "New Foreign Minister Yair Lapid spoke with Egypt's Badr Abdelatty and said they agreed to meet soon. It was possibly the highest-level contact between the two countries in years, after ties fell during the Gaza war.",
+      "src": "Times of Israel",
+      "u": "https://www.timesofisrael.com/liveblog_entry/lapid-holds-rare-call-with-egyptian-foreign-minister-says-they-agreed-to-meet-soon",
+      "t": "2026-12-11",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": []
+}

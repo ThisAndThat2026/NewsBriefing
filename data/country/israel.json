@@ -1,50 +1,49 @@
 {
-  "stories": [
-    {
-      "h": "Eisenkot rebuffs Netanyahu's push for immediate Iran strike",
-      "s": "On his first full day, the new prime minister held a 90-minute handover with Netanyahu, who reportedly urged an immediate attack on Iran. Eisenkot did not accept, and he warned enemies not to mistake the transition for weakness.",
-      "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/after-sons-memorial-eisenkot-promises-to-write-a-new-chapter-for-israel/",
-      "t": "2026-12-11",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "Coalition deals reveal Eisenkot's agenda and haredi draft concession",
-      "s": "The coalition agreements back the US-led Gaza plan and Hamas disarmament, promise a crackdown on settler violence and drop regime change in Iran. They also commit to broad ultra-Orthodox draft exemptions, despite Eisenkot's campaign pledges.",
-      "src": "Jerusalem Post",
-      "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917889",
-      "t": "2026-12-11",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "Rival Netanyahu and pro-government rallies set for Tel Aviv",
-      "s": "Netanyahu called supporters to Kaplan Street on Saturday night, while bereaved Oct. 7 families plan a counter-rally nearby. Police released a woman to house arrest after she confessed to online threats against the new government.",
-      "src": "Jerusalem Post",
-      "u": "https://jpost.com/israel-news/crime-in-israel/article-917896",
-      "t": "2026-12-12",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Gaza strikes toll rises to at least 10",
-      "s": "Local medical sources say Israeli strikes on tents killed at least 10 Palestinians, including a pregnant woman whose baby survived. Israel says one victim was an Islamic Jihad commander; Hamas calls it an escalation.",
-      "src": "The National",
-      "u": "https://www.thenationalnews.com/news/mena/2026/12/12/israeli-strikes-kill-at-least-10-in-gaza-on-eisenkots-first-full-day-as-pm/",
-      "t": "2026-12-12",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Lapid holds rare call with Egypt's foreign minister",
-      "s": "New Foreign Minister Yair Lapid spoke with Egypt's Badr Abdelatty and said they agreed to meet soon. It was possibly the highest-level contact between the two countries in years, after ties fell during the Gaza war.",
-      "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/liveblog_entry/lapid-holds-rare-call-with-egyptian-foreign-minister-says-they-agreed-to-meet-soon",
-      "t": "2026-12-11",
-      "impact": 2,
-      "act": false
-    }
-  ],
-  "coming": []
+ "stories": [
+  {
+   "h": "Eisenkot moves to launch Oct. 7 state inquiry Monday",
+   "s": "PM Eisenkot told Supreme Court President Amit his cabinet will approve a state commission Monday, covering the decade before Oct. 7 and the war. Amit reportedly wants Esther Hayut as chair. Netanyahu had blocked this.",
+   "src": "Times of Israel",
+   "u": "https://www.timesofisrael.com/eisenkot-says-cabinet-will-approve-october-7-state-commission-of-inquiry-monday/",
+   "t": "2026-12-13",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Rival Tel Aviv rallies end in clashes and arrests",
+   "s": "Thousands rallied Saturday for and against the new government. Pro-Netanyahu protesters blocked a highway and police used a water cannon. Police reported 16 arrests and four injured officers, and a reporter heard anti-Arab chants.",
+   "src": "The Daily Star (AFP)",
+   "u": "https://www.thedailystar.net/news/world/news/thousands-join-tel-aviv-rallies-and-against-new-israeli-govt-4359446",
+   "t": "2026-12-13",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Lapid pledges to repair UK ties in Miliband call",
+   "s": "In a call with UK Foreign Secretary Ed Miliband, the new foreign minister called British ties strategic. They discussed Gaza suffering, settler violence and two states after November UK sanctions angered the previous government.",
+   "src": "Jerusalem Post",
+   "u": "https://www.jpost.com/israel-news/article-917957",
+   "t": "2026-12-13",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "Liberman expects Shas to join coalition within months",
+   "s": "Defense Minister Liberman told Maariv he expects Arye Deri's Shas to join Eisenkot's government in one to two months. He said his haredi draft plan falls short of universal conscription and he is still courting Likud defectors.",
+   "src": "Jerusalem Post",
+   "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917929",
+   "t": "2026-12-12",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Cabinet votes on Oct. 7 state commission",
+   "s": "Eisenkot's cabinet meets in Jerusalem, a change from the planned venue of Kibbutz Nir Oz, to approve the state commission of inquiry. It is the government's first major act.",
+   "date": "2026-12-14",
+   "src": "Times of Israel",
+   "u": "https://www.timesofisrael.com/eisenkot-says-cabinet-will-approve-october-7-state-commission-of-inquiry-monday/"
+  }
+ ]
 }

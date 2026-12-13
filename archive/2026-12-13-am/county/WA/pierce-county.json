@@ -1,0 +1,23 @@
+{
+  "stories": [
+    {
+      "h": "Life sentence in 2002 Tacoma cold-case murder",
+      "s": "Miguel Angel Urbano-Vasquez, 50, got life without parole for the 2002 rape and murder of Sharon Van Gilder, solved through DNA. He was found in Mexico in 2019 and extradited in 2025.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/man-sentenced-to-life-in-prison-for-2002-rapes-murder-of-women-in-pierce-county-fugative-in-mexico-cold-case-suspect-search",
+      "t": "2026-12-11",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Parkland man charged in bat attack on trapped driver",
+      "s": "Pierce County deputies say a 41-year-old man smashed every window of a car with a bat while the driver was trapped inside on Pacific Avenue South. He faces felony harassment charges.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/newsletter-daily/man-arrested-after-allegedly-trapping-victim-in-car-smashing-windows-with-bat-in-parkland",
+      "t": "2026-12-11",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": []
+}

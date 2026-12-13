@@ -1,0 +1,59 @@
+{
+  "stories": [
+    {
+      "h": "I-5 express lanes closed until Sunday morning",
+      "s": "WSDOT closed all I-5 express lanes across the Ship Canal Bridge Friday night for work; they are scheduled to reopen Sunday at 10 a.m. The overnight SR 520 bridge closure was set to end Saturday morning.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/weekend-road-work-i-5-express-lanes-sr-520-floating-bridge-closures-impact-seattle-area-drivers/PIYFD2OM5JAM7KASSYFSDGTR7E/",
+      "t": "2026-12-11",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "More snow expected at Snoqualmie Pass this weekend",
+      "s": "About 5 inches fell at Snoqualmie Pass overnight Thursday, and WSDOT warns more snow is coming this weekend. Drivers crossing I-90 should carry traction tires and expect changing conditions.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/wsdot-warns-of-snowy-weekend-weather-near-snoqualmie-pass-cascade-mountains-fresh-powder-washington-state-department-of-transportation-i-90-conditions",
+      "t": "2026-12-11",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "State auditor urges ending regional homelessness authority",
+      "s": "Washington State Auditor Pat McCarthy is calling on King County and Seattle leaders to dismantle the King County Regional Homelessness Authority, joining other officials pushing to shut it down.",
+      "src": "KNKX",
+      "u": "https://www.knkx.org/2026-12-11/washington-state-auditor-says-king-county-homelessness-authority-should-end",
+      "t": "2026-12-11",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Shutdown threat clouds holiday travel at Sea-Tac",
+      "s": "A stalled federal stopgap bill raises the risk of unpaid TSA screeners and longer checkpoint waits at Sea-Tac during the holiday rush. Airport officials haven't released holiday passenger projections.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/holiday-travel-seattle-airport-faces-uncertainty-amid-looming-government-shutdown",
+      "t": "2026-12-10",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Extra DUI patrols across King County this weekend",
+      "s": "Police agencies countywide began extra patrols Friday night targeting impaired, speeding and distracted drivers. Enforcement continues through December.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/king-county-to-increase-dui-patrols-during-holiday-enforcement-push-night-of-1000-starts-dui-patrols-speeding-distracted-drivers",
+      "t": "2026-12-11",
+      "impact": 2,
+      "act": true
+    },
+    {
+      "h": "Denny Way bus lane speeds buses and cars",
+      "s": "SDOT data show the new eastbound Denny Way bus-only lane cut Route 8 travel times 28% and raised ridership, while afternoon car traffic also moves faster.",
+      "src": "KUOW",
+      "u": "https://www.kuow.org/governing/2026-12-11/new-seattle-bus-lane-speeds-up-traffic-for-riders-and-car-drivers-early-data-shows",
+      "t": "2026-12-11",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": []
+}

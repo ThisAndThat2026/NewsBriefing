@@ -1,59 +1,65 @@
 {
-  "stories": [
-    {
-      "h": "I-5 express lanes closed until Sunday morning",
-      "s": "WSDOT closed all I-5 express lanes across the Ship Canal Bridge Friday night for work; they are scheduled to reopen Sunday at 10 a.m. The overnight SR 520 bridge closure was set to end Saturday morning.",
-      "src": "KIRO 7",
-      "u": "https://www.kiro7.com/news/local/weekend-road-work-i-5-express-lanes-sr-520-floating-bridge-closures-impact-seattle-area-drivers/PIYFD2OM5JAM7KASSYFSDGTR7E/",
-      "t": "2026-12-11",
-      "impact": 3,
-      "act": true
-    },
-    {
-      "h": "More snow expected at Snoqualmie Pass this weekend",
-      "s": "About 5 inches fell at Snoqualmie Pass overnight Thursday, and WSDOT warns more snow is coming this weekend. Drivers crossing I-90 should carry traction tires and expect changing conditions.",
-      "src": "KOMO News",
-      "u": "https://komonews.com/news/local/wsdot-warns-of-snowy-weekend-weather-near-snoqualmie-pass-cascade-mountains-fresh-powder-washington-state-department-of-transportation-i-90-conditions",
-      "t": "2026-12-11",
-      "impact": 3,
-      "act": true
-    },
-    {
-      "h": "State auditor urges ending regional homelessness authority",
-      "s": "Washington State Auditor Pat McCarthy is calling on King County and Seattle leaders to dismantle the King County Regional Homelessness Authority, joining other officials pushing to shut it down.",
-      "src": "KNKX",
-      "u": "https://www.knkx.org/2026-12-11/washington-state-auditor-says-king-county-homelessness-authority-should-end",
-      "t": "2026-12-11",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Shutdown threat clouds holiday travel at Sea-Tac",
-      "s": "A stalled federal stopgap bill raises the risk of unpaid TSA screeners and longer checkpoint waits at Sea-Tac during the holiday rush. Airport officials haven't released holiday passenger projections.",
-      "src": "FOX 13 Seattle",
-      "u": "https://www.fox13seattle.com/news/holiday-travel-seattle-airport-faces-uncertainty-amid-looming-government-shutdown",
-      "t": "2026-12-10",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Extra DUI patrols across King County this weekend",
-      "s": "Police agencies countywide began extra patrols Friday night targeting impaired, speeding and distracted drivers. Enforcement continues through December.",
-      "src": "KOMO News",
-      "u": "https://komonews.com/news/local/king-county-to-increase-dui-patrols-during-holiday-enforcement-push-night-of-1000-starts-dui-patrols-speeding-distracted-drivers",
-      "t": "2026-12-11",
-      "impact": 2,
-      "act": true
-    },
-    {
-      "h": "Denny Way bus lane speeds buses and cars",
-      "s": "SDOT data show the new eastbound Denny Way bus-only lane cut Route 8 travel times 28% and raised ridership, while afternoon car traffic also moves faster.",
-      "src": "KUOW",
-      "u": "https://www.kuow.org/governing/2026-12-11/new-seattle-bus-lane-speeds-up-traffic-for-riders-and-car-drivers-early-data-shows",
-      "t": "2026-12-11",
-      "impact": 2,
-      "act": false
-    }
-  ],
-  "coming": []
+ "stories": [
+  {
+   "h": "Ballard light rail environmental review opens for comment",
+   "s": "Sound Transit released the draft environmental study for the 7.7-mile SODO-to-Ballard line, which includes a new 3.3-mile tunnel. Comments are open through Feb. 9. Only the stretch to Seattle Center is funded, with a target opening of 2042.",
+   "src": "Sound Transit",
+   "u": "https://www.soundtransit.org/get-to-know-us/news-events/news-releases/comment-period-begins-deis-ballard",
+   "t": "2026-12-11",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Thousands rally in Bellevue, Seattle for slain chef Jacky Liang",
+   "s": "Nearly 10,000 people gathered at Bellevue Downtown Park and hundreds more at Hing Hay Park to honor Liang. The 42-year-old chef died after being beaten on a New York subway platform. Local officials called for justice and safer transit.",
+   "src": "KOMO News",
+   "u": "https://komonews.com/news/local/thousands-gather-across-seattle-and-bellevue-to-honor-jacky-liangs-life-demand-justice-new-york-city-attack-asian-community-justice-crime",
+   "t": "2026-12-12",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Renton homicide: man, 54, killed near Renton Village",
+   "s": "A 54-year-old man was shot Friday afternoon in a South Grady Way parking lot and later died at Harborview. Police think the shooting was not random. They are still looking for a suspect and have made no arrest.",
+   "src": "MyNorthwest",
+   "u": "https://mynorthwest.com/local/renton-homicide-investigation-54-year-old-man-dies-after-south-grady-way-shooting/4311305",
+   "t": "2026-12-12",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "Feds indict three in Bellevue 'OnlyFans house' trafficking case",
+   "s": "A federal grand jury charged three men, including a 22-year-old from Kirkland, with sex trafficking and money laundering. Prosecutors say they used a fake talent agency to coerce women into streaming sexual content. Investigators think there may be more victims.",
+   "src": "MyNorthwest",
+   "u": "https://mynorthwest.com/crime-blotter/fake-onlyfans-talent-agency/4310944",
+   "t": "2026-12-11",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "Kent police investigate suspicious death of 2-year-old",
+   "s": "A toddler died early Friday at a home on SE 275th Street even though responders tried CPR. Police say evidence suggests the death may not have been purely medical. The King County Medical Examiner will rule on the cause.",
+   "src": "Kent Reporter",
+   "u": "https://www.kentreporter.com/2026/12/11/kent-police-investigating-death-of-2-year-old-child-at-home/",
+   "t": "2026-12-11",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Sound Transit board votes on West Seattle, Everett Link items",
+   "s": "The full board is expected to act on large design contracts for West Seattle Link and on an Everett Link budget amendment. The meeting is at Union Station, 1:30 p.m., and can also be joined on Zoom.",
+   "date": "2026-12-17",
+   "src": "Sound Transit",
+   "u": "https://www.soundtransit.org/get-to-know-us/news-events/calendar/board-directors-meeting-2026-12-17"
+  },
+  {
+   "h": "Deadline for feedback on Lake Washington school closure plans",
+   "s": "Families have until Dec. 18 to comment on draft scenarios that would close or consolidate up to nine Lake Washington School District schools starting in fall 2028.",
+   "date": "2026-12-18",
+   "src": "KOMO News",
+   "u": "https://komonews.com/news/local/lake-washington-school-district-presents-school-closure-proposals-lwsd-juanita-high-school-four-open-houses-proposals-budget-problems-closures"
+  }
+ ]
 }

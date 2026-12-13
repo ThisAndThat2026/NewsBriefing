@@ -1,23 +1,23 @@
 {
-  "stories": [
-    {
-      "h": "Life sentence in 2002 Tacoma cold-case murder",
-      "s": "Miguel Angel Urbano-Vasquez, 50, got life without parole for the 2002 rape and murder of Sharon Van Gilder, solved through DNA. He was found in Mexico in 2019 and extradited in 2025.",
-      "src": "KOMO News",
-      "u": "https://komonews.com/news/local/man-sentenced-to-life-in-prison-for-2002-rapes-murder-of-women-in-pierce-county-fugative-in-mexico-cold-case-suspect-search",
-      "t": "2026-12-11",
-      "impact": 2,
-      "act": false
-    },
-    {
-      "h": "Parkland man charged in bat attack on trapped driver",
-      "s": "Pierce County deputies say a 41-year-old man smashed every window of a car with a bat while the driver was trapped inside on Pacific Avenue South. He faces felony harassment charges.",
-      "src": "KOMO News",
-      "u": "https://komonews.com/newsletter-daily/man-arrested-after-allegedly-trapping-victim-in-car-smashing-windows-with-bat-in-parkland",
-      "t": "2026-12-11",
-      "impact": 2,
-      "act": false
-    }
-  ],
-  "coming": []
+ "stories": [
+  {
+   "h": "Snow advisory for Pierce County Cascades through Sunday",
+   "s": "NWS Seattle forecasts 6 to 12 inches above 4,000 feet, with gusts to 40 mph, until 7 p.m. Sunday. Mountain travel could be very difficult to impossible.",
+   "src": "National Weather Service",
+   "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cbc689fd1a24ceb883cbc1a5b975272aec6db83f.002.1",
+   "t": "2026-12-12",
+   "impact": 3,
+   "act": true
+  },
+  {
+   "h": "Man arrested after Gig Harbor stabbing",
+   "s": "Deputies arrested a 55-year-old man after a 49-year-old woman escaped a home on 14th Ave. NW with multiple stab wounds. She is expected to recover, and the sheriff's office called it alcohol-related domestic violence.",
+   "src": "KIRO 7",
+   "u": "https://www.kiro7.com/news/local/woman-expected-recover-after-gig-harbor-stabbing-suspect-arrested/ZS6YMKC7UZEOLFPN3DRGRFCQLU/",
+   "t": "2026-12-12",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": []
 }
