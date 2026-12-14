@@ -1,0 +1,23 @@
+{
+ "stories": [
+  {
+   "h": "Snow advisory for Pierce County Cascades through Sunday",
+   "s": "NWS Seattle forecasts 6 to 12 inches above 4,000 feet, with gusts to 40 mph, until 7 p.m. Sunday. Mountain travel could be very difficult to impossible.",
+   "src": "National Weather Service",
+   "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cbc689fd1a24ceb883cbc1a5b975272aec6db83f.002.1",
+   "t": "2026-12-12",
+   "impact": 3,
+   "act": true
+  },
+  {
+   "h": "Man arrested after Gig Harbor stabbing",
+   "s": "Deputies arrested a 55-year-old man after a 49-year-old woman escaped a home on 14th Ave. NW with multiple stab wounds. She is expected to recover, and the sheriff's office called it alcohol-related domestic violence.",
+   "src": "KIRO 7",
+   "u": "https://www.kiro7.com/news/local/woman-expected-recover-after-gig-harbor-stabbing-suspect-arrested/ZS6YMKC7UZEOLFPN3DRGRFCQLU/",
+   "t": "2026-12-12",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": []
+}

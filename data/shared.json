@@ -1,195 +1,202 @@
 {
  "us": [
   {
-   "h": "Trump signs stopgap; government funded through March 19",
-   "s": "Trump signed the stopgap Saturday, a day after the Senate passed it 82-14, ending the shutdown threat. The farm bill, defense policy bill and a surveillance renewal are still unfinished.",
-   "src": "Spokesman-Review (CQ-Roll Call)",
-   "u": "https://www.spokesman.com/stories/2026/dec/12/trump-signs-funding-extension-averts-government-sh/",
-   "t": "2026-12-12",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Big storm brings flooding, tornado risk from Gulf to Northeast",
-   "s": "A strengthening storm sweeps from Texas to New England Sunday through Tuesday. It brings several inches of rain near the Gulf, a severe-storm risk in Florida and Houston, gusts near 50 mph in the Northeast Monday, and wet snow on its northern edge.",
-   "src": "The Weather Channel",
-   "u": "https://weather.com/2026/12/12/forecast/regional/south-east-weekend-soaker-severe-weather-forecast",
-   "t": "2026-12-12",
-   "impact": 4,
+   "h": "Storm brings Florida tornado threat, East Coast wind, Midwest snow",
+   "s": "The storm peaks Monday. Florida faces possible tornadoes and flash flooding, and wind-driven rain could slow I-95 commutes with gusts near 60 mph. Snow will fall from the mid-Mississippi Valley into Michigan through Tuesday.",
+   "src": "Fox Weather",
+   "u": "https://www.foxweather.com/weather-news/powerful-storm-sweep-across-25-states-severe-weather-flooding-snow",
+   "t": "2026-12-13",
+   "impact": 5,
    "act": true
   },
   {
-   "h": "GOP sweeps Louisiana runoffs, settling the next House",
-   "s": "Republicans Gabe Firment and Blake Miguez won the 5th and 6th District runoffs, the last House races of 2026. Democrats will hold the chamber 260-175 next year.",
-   "src": "Yahoo News (Reuters)",
-   "u": "https://www.yahoo.com/news/politics/articles/louisiana-runoffs-settle-final-balance-110339909.html",
-   "t": "2026-12-12",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Nevada declares emergency after fire damages I-80 tunnel",
-   "s": "A 14-vehicle crash and fire partly collapsed the westbound Carlin Tunnel near Elko. Eastbound lanes have reopened, but westbound drivers face a detour of unknown length. Nine people had minor injuries.",
-   "src": "KTVN 2News",
-   "u": "https://www.2news.com/news/local/both-directions-of-i-80-reopen-near-carlin-governor-lombardo-declares-state-of-emergency/article_1699c5fa-df15-427d-ac59-b6c267f8473b.html",
-   "t": "2026-12-12",
+   "h": "White House holds Lisa Cook firing hearing without her",
+   "s": "A White House panel meets Monday on firing Fed Governor Lisa Cook over mortgage paperwork. Kevin Hassett told her lawyers DOJ has no active criminal probe. Cook denies wrongdoing and is skipping a session she calls an ambush.",
+   "src": "Quartz",
+   "u": "https://qz.com/trump-panel-no-doj-criminal-case-lisa-cook-121426",
+   "t": "2026-12-14",
    "impact": 3,
-   "act": true
+   "act": false
   },
   {
-   "h": "Judge orders Trump to keep D.C.'s East Potomac golf course open",
-   "s": "A federal judge issued a preliminary injunction blocking the administration from closing the public course for a planned championship-style rebuild while the lawsuit continues. The seawall area is exempt for repairs.",
-   "src": "Kelowna Daily Courier (AP)",
-   "u": "https://kelownadailycourier.ca/news/world_news/article_04c2fea0-feff-533d-bf38-5d19e509e381.html",
-   "t": "2026-12-12",
-   "impact": 2,
+   "h": "Congress's final week: defense bill and FISA in limbo",
+   "s": "After hardline Republicans sank a procedural vote, House leaders are retrying the defense bill and a FISA surveillance extension. The Senate may pass the farm bill midweek. Congress risks its first year without a defense bill in 65 years.",
+   "src": "Punchbowl News",
+   "u": "https://punchbowl.news/article/washington/what-now-congress-last-week/",
+   "t": "2026-12-14",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Unvaccinated Ohio teen dies of measles",
+   "s": "A 17-year-old from Wayne County died of measles, Ohio's first such death in decades, state health officials said. Ohio has logged 495 cases this year, its most since 1990.",
+   "src": "WOSU",
+   "u": "https://www.wosu.org/2026-12-13/17-year-old-is-ohios-first-measles-related-death-in-decades",
+   "t": "2026-12-13",
+   "impact": 3,
    "act": false
   }
  ],
  "world": [
   {
-   "h": "Ukraine, Russia set 1,702-for-1,702 prisoner swap for Dec. 15-16",
-   "s": "Kremlin aide Ushakov says the exchange will happen early this week. Moscow says Putin proposed the holiday truces, disputing Trump's version. Zelenskyy says Christmas, Dec. 24-26, is also under discussion and has re-invited Trump to Kyiv.",
-   "src": "KSAT (AP)",
-   "u": "https://www.ksat.com/news/world/2026/12/12/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set/",
-   "t": "2026-12-12",
+   "h": "G20 opens at Doral; Putin to join by video",
+   "s": "Leaders including Xi, Modi and Merz arrived for two days of talks starting Monday at Trump's Doral resort. Putin will dial in by video; Britain's Andy Burnham says he'll stay and confront him. Ukraine and South Africa weren't invited.",
+   "src": "Kyiv Post (AFP)",
+   "u": "https://www.kyivpost.com/post/92891",
+   "t": "2026-12-14",
    "impact": 4,
    "act": false
   },
   {
-   "h": "Serbia explosives factory blast death toll rises to 13",
-   "s": "Explosions at the state-run Prva Iskra plant near Belgrade forced thousands to evacuate. Serbia began three days of mourning, and officials have not ruled out sabotage. Organized-crime prosecutors are investigating.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13",
+   "h": "Earthquake in northwest China kills at least 62",
+   "s": "A shallow magnitude 5.8 quake (USGS: 5.4) struck Gansu province's Huining County early Monday, killing at least 62 and injuring 121. About 41 people may be trapped as rescuers work in freezing temperatures.",
+   "src": "KPBS (AP)",
+   "u": "https://www.kpbs.org/news/international/2026/12/13/earthquake-in-china-kills-at-least-62-as-rescuers-search-in-freezing-temperatures",
+   "t": "2026-12-14",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Houthis claim strikes on Saudi pipeline, Jeddah port, Riyadh",
+   "s": "Yemen's Houthis said they hit an East-West oil pipeline station, Jeddah port and Riyadh's financial district after a Saudi strike they say killed 55 at a Saada detention site. Claims are unverified; several Gulf airlines cancelled Saudi flights.",
+   "src": "The Defense Post",
+   "u": "https://thedefensepost.com/2026/12/13/houthis-claim-five-attacks-on-saudi-pipeline-jeddah-port-riyadh/",
+   "t": "2026-12-13",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Iran claims strike on U.S. drone hub in Kuwait",
+   "s": "The Revolutionary Guards said missiles and drones destroyed a U.S. drone control center at Ali Al Salem Air Base. Kuwait reported intercepting hostile drones; damage is unconfirmed. Separately, a tanker leaving Hormuz caught fire after a projectile hit.",
+   "src": "Khaama Press",
+   "u": "https://www.khaama.com/irans-irgc-claims-attack-on-us-drone-command-centre-at-kuwait-air-base/",
+   "t": "2026-12-14",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Russian strikes black out Zhytomyr, hit six Ukrainian regions",
+   "s": "Overnight Russian attacks damaged critical infrastructure in six Ukrainian regions, leaving Zhytomyr fully without power. Zelensky said Russia fired about 1,740 drones and 80-plus missiles in a week, urging allies not to ignore the escalation ahead of the G20.",
+   "src": "ARN News Centre (Reuters)",
+   "u": "https://www.arnnewscentre.ae/en/news/international/ukraines-zelenskyy-urges-allies-not-to-ignore-intensifying-russian-attacks/",
    "t": "2026-12-13",
    "impact": 3,
-   "act": false
-  },
-  {
-   "h": "India and Canada finalize broad free-trade agreement",
-   "s": "During Modi's visit to Ottawa, the two countries agreed a pact that cuts or removes barriers on over 95% of their trade. They aim for $50B in annual trade by 2030, and signing is expected next year.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain",
-   "t": "2026-12-13",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Haiti evacuates thousands from Carrefour amid gang offensive",
-   "s": "Haitian forces, Salvadoran troops and contractors from Erik Prince's firm are fighting gangs in Carrefour, a city of about 500,000 near Port-au-Prince. Authorities moved residents by boat to shelters in Leogane.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs",
-   "t": "2026-12-13",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Vance tells G20 business summit 'era of globalism is over'",
-   "s": "At a CEO gathering in Doral, Florida, ahead of the G20 summit, the vice president urged executives to share gains with workers. Tim Cook, Jamie Dimon and Dario Amodei attended.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over",
-   "t": "2026-12-13",
-   "impact": 2,
-   "act": false
-  },
-  {
-   "h": "Nigeria's Atiku says he survived assassination attempt",
-   "s": "The opposition ADC says its presidential candidate was attacked Saturday on his way to a Port Harcourt campaign stop. Rivers State police say they found no evidence to support the claim.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says",
-   "t": "2026-12-13",
-   "impact": 2,
    "act": false
   }
  ],
  "tech": [
   {
-   "h": "OpenAI reportedly missed most November revenue targets",
-   "s": "Citing the WSJ, TechCrunch reports enterprise sales came in 42% under target and corporate growth was about 1% month over month. Spending by GitHub and other key customers dropped. OpenAI is counting on GPT-6.3 Astra to recover.",
-   "src": "TechCrunch",
-   "u": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "h": "Global Meta outage hits Instagram, WhatsApp, Facebook",
+   "s": "Instagram, Facebook, WhatsApp and Messenger went down for users worldwide late Sunday Eastern time, with over 32,000 U.S. Instagram reports on Downdetector. Meta blamed a technical issue and said Monday service was restored.",
+   "src": "Quartz",
+   "u": "https://qz.com/meta-facebook-instagram-whatsapp-outage-recovery-121426",
+   "t": "2026-12-14",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Azure Storage failure disrupts cloud services for 11+ hours",
+   "s": "A failing host agent on Azure Storage servers knocked VMs, SQL Database, Cosmos DB and backups offline in several regions for over 11 hours starting Sunday. Microsoft found no sign of an attack; India's IndiGo cancelled 200-plus flights.",
+   "src": "ITPro",
+   "u": "https://www.itpro.com/workplace-technology/microsoft/microsoft-outage-what-we-know-so-far-as-agent-memory-corruption-sparks-lengthy-azure-storage-disruption",
+   "t": "2026-12-14",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Amodei tells 60 Minutes no Anthropic model too dangerous",
+   "s": "On CBS's 60 Minutes Sunday, Anthropic's CEO said none of its current models is too dangerous to release, days after the company warned its unreleased Model 7 might evade internal monitoring. He reiterated opposition to selling advanced chips to China.",
+   "src": "Fox Business",
+   "u": "https://www.foxbusiness.com/fox-news-tech/anthropic-details-safety-risks-unreleased-model-7-ceo-says-no-current-models-too-risky-release",
+   "t": "2026-12-14",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "India requires SIM binding for new WhatsApp accounts",
+   "s": "India ordered messaging apps such as WhatsApp to tie new accounts to an active SIM card from Jan. 1, giving platforms about 20 days. Existing users who repeatedly fail to comply will eventually be logged out; no cutoff is set.",
+   "src": "Khaleej Times (Reuters)",
+   "u": "https://www.khaleejtimes.com/world/asia/india-sim-binding-new-users-whatsapp-messaging-apps",
    "t": "2026-12-12",
    "impact": 3,
    "act": false
   },
   {
-   "h": "Deloitte discloses breach of US employee payroll data",
-   "s": "The Big Four firm says an outsider got into personal data tied to US staff payroll records, apparently back in September. It says client data was not affected and has not said how many employees were hit.",
-   "src": "The Daily Guardian (Reuters)",
-   "u": "https://thedailyguardian.com/business/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident-782975/",
-   "t": "2026-12-11",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Newsom order sets AI kill-switch and self-improvement caps",
-   "s": "A California executive order calls for emergency shutoff procedures for rogue AI and metrics developers must disclose on recursive self-improvement. It also calls for AI- and quantum-resistant encryption on state systems.",
-   "src": "KCRA",
-   "u": "https://www.kcra.com/article/california-gavin-newsom-ai-executive-order/74678226",
-   "t": "2026-12-11",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Google reportedly pauses work with AI data firm Mercor",
-   "s": "Forbes reports Google stopped work with Mercor after claims it helped Chinese firms distill US models. Mercor denies the claims but is winding down its China business.",
-   "src": "TechCrunch",
-   "u": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-   "t": "2026-12-12",
+   "h": "Leveraged SK Hynix fund crashes, Asian regulators clamp down",
+   "s": "A Hong Kong fund offering double SK Hynix's daily returns, once worth nearly $17 billion, has dropped over 80% from its peak, burning retail investors. South Korea paused new single-stock leveraged listings and tightened rules.",
+   "src": "The Star (Bloomberg)",
+   "u": "https://www.thestar.com.my/business/business-news/2026/12/14/ai-booms-biggest-etf-bet-ends-in-costly-crash",
+   "t": "2026-12-14",
    "impact": 2,
    "act": false
   }
  ],
  "talking": [
   {
-   "h": "Ohio State's Jeremiah Smith wins the Heisman Trophy",
-   "s": "The wide receiver won by a wide margin over Utah QB Devon Dampier. It is Ohio State's eighth Heisman, tying USC for the most, and its first since Troy Smith in 2006.",
-   "src": "NCAA.com",
-   "u": "https://www.ncaa.com/news/football/article/2026-12-12/ohio-states-jeremiah-smith-wins-2026-heisman-trophy",
-   "t": "2026-12-12",
+   "h": "49ers clinch NFC West with four games left",
+   "s": "San Francisco beat the Rams 27-12 to become the first NFL team to clinch a playoff berth this season. At 12-1, it is off to its best start since 1990.",
+   "src": "KSAT (AP)",
+   "u": "https://www.ksat.com/sports/2026/12/14/the-49ers-clinch-the-nfc-west-with-a-27-12-victory-over-the-rams/",
+   "t": "2026-12-13",
    "impact": 2,
    "act": false
   },
   {
-   "h": "Army edges Navy 27-24 in high-scoring rivalry game",
-   "s": "A late sack and fumble set up Army's go-ahead field goal with about seven minutes left. It was the highest-scoring Army-Navy game in 21 years, and Trump tossed the opening coin.",
-   "src": "Military Times",
-   "u": "https://www.militarytimes.com/news/your-military/2026/12/12/army-beats-navy-27-24-in-127th-clash/",
-   "t": "2026-12-12",
+   "h": "Josh Allen's late sneak stuns Packers, 40-37",
+   "s": "Buffalo came back from 10 points down in the fourth quarter. Allen threw four touchdowns and scored on a quarterback sneak with 21 seconds left, lifting the Bills to 11-2.",
+   "src": "Buffalo Bills",
+   "u": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights",
+   "t": "2026-12-14",
    "impact": 2,
    "act": false
   },
   {
-   "h": "Brian Kelly returns to coaching at Western Michigan",
-   "s": "Kelly, a former Notre Dame and LSU coach, agreed to a five-year deal with the MAC school. LSU fired him in 2025, and he spent this season as a TV analyst.",
+   "h": "Bengals beat Mahomes and the Chiefs 30-20",
+   "s": "Cincinnati picked off Patrick Mahomes twice, once in the end zone, and Dexter Lawrence scored on a strip-sack. The Bengals took a half-game lead in the AFC North.",
    "src": "ESPN",
-   "u": "https://espn.com/college-football/story/_/id/50762876/brian-kelly-agrees-deal-coach-western-michigan",
-   "t": "2026-12-12",
+   "u": "https://www.espn.com/nfl/recap/_/gameId/401873119",
+   "t": "2026-12-13",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "De Niro hosts SNL, Mick Jagger drops in",
+   "s": "Robert De Niro hosted 'Saturday Night Live' for the first time since 2010 and parodied his 'Taxi Driver' role. Mick Jagger joined him in a Nativity sketch as the Virgin Mary's parents.",
+   "src": "Boston.com",
+   "u": "https://www.boston.com/culture/entertainment/2026/12/13/snl-recap-robert-de-niro-2026/",
+   "t": "2026-12-13",
    "impact": 1,
    "act": false
   }
  ],
  "coming": [
   {
-   "h": "House Rules takes up defense bill, college sports act",
-   "s": "The committee sets floor terms for the FY2027 NDAA, a foreign intelligence bill and the Senate-passed Protect College Sports Act. An earlier rule for the sports bill failed 205-220.",
-   "date": "2026-12-14",
-   "src": "House Rules Committee Democrats",
-   "u": "https://democrats-rules.house.gov/news/announcement/meeting-announcement-december-14-2026"
-  },
-  {
-   "h": "Trump hosts Xi for dinner as G20 ends in Miami",
-   "s": "The small dinner at Trump's Doral resort will cover extending the U.S.-China trade truce, which expires Jan. 10. Officials expect no announcements.",
+   "h": "Trump hosts Xi for dinner at Doral",
+   "s": "Trump and Xi Jinping hold a bilateral dinner Tuesday evening as the G20 summit ends. Officials don't expect announcements. The U.S.-China trade truce expires January 10.",
    "date": "2026-12-15",
-   "src": "Yahoo News (Reuters)",
-   "u": "https://www.yahoo.com/news/politics/articles/trump-host-xi-dinner-end-150406936.html"
+   "src": "ABC News",
+   "u": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178"
   },
   {
-   "h": "'Avengers: Doomsday' and 'Dune: Part Three' open same day",
-   "s": "The two blockbusters open head to head. Tracking points to a possible record $375M-plus opening for Avengers and about $100M for Dune.",
+   "h": "Sherrod Brown sworn in to the Senate",
+   "s": "Ohio Democrat Sherrod Brown takes JD Vance's former seat Tuesday after beating appointed Sen. Jon Husted in November's special election.",
+   "date": "2026-12-15",
+   "src": "Washington Times",
+   "u": "https://www.washingtontimes.com/news/2026/dec/11/ohio-gop-sen-moreno-meet-2024-opponent-new-sen-elect-sherrod-brown/"
+  },
+  {
+   "h": "Lutnick faces Senate Banking Committee",
+   "s": "Commerce Secretary Howard Lutnick appears before the Senate Banking Committee on Thursday, during Congress's last scheduled week of the year.",
+   "date": "2026-12-17",
+   "src": "Punchbowl News",
+   "u": "https://punchbowl.news/article/washington/what-now-congress-last-week/"
+  },
+  {
+   "h": "Avengers: Doomsday and Dune: Part Three open",
+   "s": "Both films open Friday. Forecasts put Avengers at $370 million to $400 million, which would be a record domestic debut, and Dune at $85 million to $100 million.",
    "date": "2026-12-18",
-   "src": "Box Office Watch",
-   "u": "https://boxofficewatch.com/analysis/december-2026-preview"
+   "src": "Boxoffice Pro",
+   "u": "https://www.boxofficepro.com/long-range-forecast-avengers-doomsday-locks-in-on-highest-all-time-domestic-debut/"
   }
  ]
 }

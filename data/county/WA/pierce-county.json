@@ -1,21 +1,30 @@
 {
  "stories": [
   {
-   "h": "Snow advisory for Pierce County Cascades through Sunday",
-   "s": "NWS Seattle forecasts 6 to 12 inches above 4,000 feet, with gusts to 40 mph, until 7 p.m. Sunday. Mountain travel could be very difficult to impossible.",
+   "h": "Snow advisory for Pierce County Cascades tonight",
+   "s": "NWS expects 5 to 10 inches of snow above 4,000 feet and gusts to 45 mph in the Pierce County Cascades from 10 p.m. Monday to 1 p.m. Tuesday; mountain travel could be difficult.",
    "src": "National Weather Service",
-   "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cbc689fd1a24ceb883cbc1a5b975272aec6db83f.002.1",
-   "t": "2026-12-12",
-   "impact": 3,
+   "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cab0e2b8098fe8f6c51b6a54735afe4b6cf04afa.002.1",
+   "t": "2026-12-14",
+   "impact": 2,
    "act": true
   },
   {
-   "h": "Man arrested after Gig Harbor stabbing",
-   "s": "Deputies arrested a 55-year-old man after a 49-year-old woman escaped a home on 14th Ave. NW with multiple stab wounds. She is expected to recover, and the sheriff's office called it alcohol-related domestic violence.",
-   "src": "KIRO 7",
-   "u": "https://www.kiro7.com/news/local/woman-expected-recover-after-gig-harbor-stabbing-suspect-arrested/ZS6YMKC7UZEOLFPN3DRGRFCQLU/",
+   "h": "Pierce cities halt Ezee Fiber work over utility damage",
+   "s": "University Place, Fircrest and Steilacoom have paused or restricted the internet provider's installation after subcontractors hit water, sewer and gas lines, flooding streets and leaving some residents with costly repairs.",
+   "src": "Yahoo News (The News Tribune)",
+   "u": "https://www.yahoo.com/news/articles/ezee-fiber-faces-stop-orders-133000150.html",
    "t": "2026-12-12",
    "impact": 2,
+   "act": false
+  },
+  {
+   "h": "Firefighters rescue owner from vintage toy store blaze",
+   "s": "Central Pierce Fire & Rescue pulled the owner and his dog from a smoke-filled toy shop south of Tacoma Friday afternoon. The fire stayed contained to the store; the cause is under investigation.",
+   "src": "MyNorthwest (KIRO Newsradio)",
+   "u": "https://mynorthwest.com/local/best-friends-safe-after-narrow-escape-from-smoky-toy-store-fire/4311251",
+   "t": "2026-12-12",
+   "impact": 1,
    "act": false
   }
  ],

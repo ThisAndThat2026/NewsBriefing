@@ -1,0 +1,94 @@
+{
+ "stories": [
+  {
+   "h": "Cascades storm watch eased to advisory; rain hits passes",
+   "s": "NWS Seattle downgraded Saturday's winter storm watch to a winter weather advisory through Sunday evening: roughly 5–15 inches at Stevens and Snoqualmie, then snow levels climb above pass level with another front Monday night.",
+   "src": "NWS Seattle (via UW Atmospheric Sciences)",
+   "u": "https://a.atmos.washington.edu/data/zone_report.KSEW.html",
+   "t": "2026-12-12",
+   "impact": 4,
+   "act": true
+  },
+  {
+   "h": "Feds move to decertify Washington's organ donation group",
+   "s": "CMS placed LifeCenter Northwest, which handles organ donation for Washington, Alaska, Montana and north Idaho, among 10 low-ranked groups targeted for shutdown. It can appeal, and regulators promise a phased transition without coverage gaps.",
+   "src": "Washington State Standard (Stateline)",
+   "u": "https://washingtonstatestandard.com/2026/12/12/repub/feds-move-to-shutter-10-organ-donation-groups/",
+   "t": "2026-12-12",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Kennewick's April Connors to lead House Republicans",
+   "s": "House Republicans picked Rep. April Connors as their leader, replacing Auburn's Drew Stokesbary after the caucus lost 10 seats in November and now faces a Democratic supermajority.",
+   "src": "Washington State Standard",
+   "u": "https://washingtonstatestandard.com/2026/12/12/rep-april-connors-chosen-to-lead-gop-caucus-in-washington-state-house/",
+   "t": "2026-12-12",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Tacoma, MultiCare recover from apparent cyberattacks",
+   "s": "Tacoma's city website came back Friday after an apparent cyber incident disrupted city systems. MultiCare has also restored MyChart and online billing after finding suspicious activity on Microsoft servers. Both say there's no sign data was stolen.",
+   "src": "MyNorthwest",
+   "u": "https://mynorthwest.com/local/tacoma-website-back-online/4311105",
+   "t": "2026-12-11",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Data center NDAs keep Washington communities uninformed",
+   "s": "The Port of Walla Walla and utility Avista signed nondisclosure agreements with data center developers, including Amazon. A state lawmaker plans a bill next session to ban NDAs on public data center information.",
+   "src": "Washington State Standard",
+   "u": "https://washingtonstatestandard.com/2026/12/11/washington-service-providers-are-signing-ndas-with-data-centers-leaving-communities-in-the-dark/",
+   "t": "2026-12-11",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "talking": [
+  {
+   "h": "Seahawks host Giants at Lumen Field today",
+   "s": "The 7-5 Seahawks face the 7-4-1 Giants at 1:25 p.m. on FOX. Right tackle Abraham Lucas and CB Nehemiah Pritchett are out, Jarran Reed is doubtful, and Quenton Nelson is expected to play.",
+   "src": "Seahawks.com",
+   "u": "https://www.seahawks.com/news/quenton-nelson-expected-to-play-jarran-reed-doubtful-other-seahawks-injury-updates",
+   "t": "2026-12-11",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "Stevens Pass opens its 90th season today",
+   "s": "Stevens Pass opens at 9 a.m. Sunday on the Brooks and Daisy lifts after more than 2 feet of new snow. Free parking reservations are required. Chains are required on vehicles without four-wheel or all-wheel drive.",
+   "src": "Everett Post",
+   "u": "https://www.everettpost.com/local-news/stevens-pass-opens-sunday-for-skiing-and-snowboarding/",
+   "t": "2026-12-11",
+   "impact": 2,
+   "act": true
+  },
+  {
+   "h": "Silver 'hopeful' on Sonics, but Vegas leads",
+   "s": "NBA Commissioner Adam Silver said he hopes to add both Seattle and Las Vegas, but Vegas is further along. A final decision now looks likely in early 2027, and a Seattle team would return as the SuperSonics.",
+   "src": "MyNorthwest",
+   "u": "https://mynorthwest.com/kiro-opinion/sonics-fans-are-done/4311170",
+   "t": "2026-12-11",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "NBA owners hear Seattle, Vegas expansion bids",
+   "s": "The NBA Board of Governors meets Wednesday to hear presentations on both expansion bids. Silver says no formal vote is expected.",
+   "date": "2026-12-16",
+   "src": "MyNorthwest",
+   "u": "https://mynorthwest.com/kiro-opinion/sonics-fans-are-done/4311170"
+  },
+  {
+   "h": "Ferguson's budget plan due amid $4B shortfall",
+   "s": "Gov. Ferguson is set to release his supplemental budget and 2027-29 operating budget proposals by Dec. 20. He has asked agencies for cuts of up to 15%.",
+   "date": "2026-12-20",
+   "src": "The Columbian",
+   "u": "https://www.columbian.com/news/2026/nov/17/wa-governor-looks-to-sharply-pare-spending-in-face-of-4b-budget-shortfall/"
+  }
+ ]
+}

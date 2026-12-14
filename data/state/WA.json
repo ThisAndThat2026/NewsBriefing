@@ -1,91 +1,80 @@
 {
  "stories": [
   {
-   "h": "Cascades storm watch eased to advisory; rain hits passes",
-   "s": "NWS Seattle downgraded Saturday's winter storm watch to a winter weather advisory through Sunday evening: roughly 5–15 inches at Stevens and Snoqualmie, then snow levels climb above pass level with another front Monday night.",
-   "src": "NWS Seattle (via UW Atmospheric Sciences)",
+   "h": "Wind advisories Monday as strong front hits Western Washington",
+   "s": "NWS Seattle has wind advisories Monday afternoon and evening for the coast, San Juans, Island County and northern lowlands, with gusts to 45-50 mph. Windy rain reaches Seattle and Everett Monday night; Everett could see up to an inch.",
+   "src": "UW Atmospheric Sciences (NWS Seattle zone forecast)",
    "u": "https://a.atmos.washington.edu/data/zone_report.KSEW.html",
-   "t": "2026-12-12",
+   "t": "2026-12-13",
    "impact": 4,
    "act": true
   },
   {
-   "h": "Feds move to decertify Washington's organ donation group",
-   "s": "CMS placed LifeCenter Northwest, which handles organ donation for Washington, Alaska, Montana and north Idaho, among 10 low-ranked groups targeted for shutdown. It can appeal, and regulators promise a phased transition without coverage gaps.",
+   "h": "State study: AI could touch a quarter of WA jobs",
+   "s": "An Employment Security Department analysis estimates about 874,000 Washington jobs, roughly 25% of the workforce, are heavily exposed to AI tools, led by software developers, office clerks and customer service workers. Most occupations show little exposure.",
+   "src": "Washington State Standard",
+   "u": "https://washingtonstatestandard.com/2026/12/13/study-finds-ai-may-affect-1-in-4-jobs-in-washington/",
+   "t": "2026-12-13",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Ferguson's all-day school phone ban formally introduced",
+   "s": "Senate Bill 5076, the governor's Phone-Free Schools Act, would require students to keep phones off and stored throughout the school day, with medical and educational exceptions. Districts would adopt policies starting in the 2027-28 school year.",
+   "src": "KIRO 7",
+   "u": "https://www.kiro7.com/news/local/washington-governors-proposed-cellphone-ban-schools-officially-introduced/M3ZWZC5WFJD2BJNH3NKP4RRBHI/",
+   "t": "2026-12-13",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Lawmakers eye repealing data center tax breaks",
+   "s": "Facing a projected $4 billion shortfall, Gov. Ferguson wants to end Washington's remaining sales-tax exemptions for data center servers and installation labor; a Senate repeal bill is already pre-filed, part of a national backlash against the incentives.",
    "src": "Washington State Standard (Stateline)",
-   "u": "https://washingtonstatestandard.com/2026/12/12/repub/feds-move-to-shutter-10-organ-donation-groups/",
+   "u": "https://washingtonstatestandard.com/2026/12/13/repub/data-center-tax-breaks-face-repeal-as-lawmakers-cite-voter-anger/",
+   "t": "2026-12-13",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Up to $129 million in FEMA aid for Spokane-area fires",
+   "s": "The Dec. 2 federal disaster declaration for August's Eastern Washington wildfires could bring roughly $11 million to individual victims and $117 million for cleanup in Spokane, Stevens and Okanogan counties; state and federal officials credit a bipartisan push.",
+   "src": "The Spokesman-Review",
+   "u": "https://www.spokesman.com/stories/2026/dec/11/ferguson-baumgartner-and-cantwell-detail-bipartisa/",
    "t": "2026-12-12",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Kennewick's April Connors to lead House Republicans",
-   "s": "House Republicans picked Rep. April Connors as their leader, replacing Auburn's Drew Stokesbary after the caucus lost 10 seats in November and now faces a Democratic supermajority.",
-   "src": "Washington State Standard",
-   "u": "https://washingtonstatestandard.com/2026/12/12/rep-april-connors-chosen-to-lead-gop-caucus-in-washington-state-house/",
-   "t": "2026-12-12",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Tacoma, MultiCare recover from apparent cyberattacks",
-   "s": "Tacoma's city website came back Friday after an apparent cyber incident disrupted city systems. MultiCare has also restored MyChart and online billing after finding suspicious activity on Microsoft servers. Both say there's no sign data was stolen.",
-   "src": "MyNorthwest",
-   "u": "https://mynorthwest.com/local/tacoma-website-back-online/4311105",
-   "t": "2026-12-11",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Data center NDAs keep Washington communities uninformed",
-   "s": "The Port of Walla Walla and utility Avista signed nondisclosure agreements with data center developers, including Amazon. A state lawmaker plans a bill next session to ban NDAs on public data center information.",
-   "src": "Washington State Standard",
-   "u": "https://washingtonstatestandard.com/2026/12/11/washington-service-providers-are-signing-ndas-with-data-centers-leaving-communities-in-the-dark/",
-   "t": "2026-12-11",
    "impact": 3,
    "act": false
   }
  ],
  "talking": [
   {
-   "h": "Seahawks host Giants at Lumen Field today",
-   "s": "The 7-5 Seahawks face the 7-4-1 Giants at 1:25 p.m. on FOX. Right tackle Abraham Lucas and CB Nehemiah Pritchett are out, Jarran Reed is doubtful, and Quenton Nelson is expected to play.",
-   "src": "Seahawks.com",
-   "u": "https://www.seahawks.com/news/quenton-nelson-expected-to-play-jarran-reed-doubtful-other-seahawks-injury-updates",
-   "t": "2026-12-11",
-   "impact": 2,
-   "act": false
-  },
-  {
-   "h": "Stevens Pass opens its 90th season today",
-   "s": "Stevens Pass opens at 9 a.m. Sunday on the Brooks and Daisy lifts after more than 2 feet of new snow. Free parking reservations are required. Chains are required on vehicles without four-wheel or all-wheel drive.",
-   "src": "Everett Post",
-   "u": "https://www.everettpost.com/local-news/stevens-pass-opens-sunday-for-skiing-and-snowboarding/",
-   "t": "2026-12-11",
-   "impact": 2,
-   "act": true
-  },
-  {
-   "h": "Silver 'hopeful' on Sonics, but Vegas leads",
-   "s": "NBA Commissioner Adam Silver said he hopes to add both Seattle and Las Vegas, but Vegas is further along. A final decision now looks likely in early 2027, and a Seattle team would return as the SuperSonics.",
-   "src": "MyNorthwest",
-   "u": "https://mynorthwest.com/kiro-opinion/sonics-fans-are-done/4311170",
-   "t": "2026-12-11",
+   "h": "Seahawks rout Giants 38-10, improve to 8-5",
+   "s": "Sam Darnold threw five touchdown passes with a perfect passer rating, and Jaxon Smith-Njigba caught three to tie Doug Baldwin's team record of 14 TDs. Seattle's defense sacked J.J. McCarthy six times, keeping playoff hopes alive.",
+   "src": "KIRO 7",
+   "u": "https://www.kiro7.com/news/local/seahawks-dominate-giants-38-10-sam-darnold-throws-five-touchdowns-keep-playoff-hopes-alive/3QL5DX2MVFARPAX3WEINKOVIX4/",
+   "t": "2026-12-13",
    "impact": 2,
    "act": false
   }
  ],
  "coming": [
   {
-   "h": "NBA owners hear Seattle, Vegas expansion bids",
-   "s": "The NBA Board of Governors meets Wednesday to hear presentations on both expansion bids. Silver says no formal vote is expected.",
-   "date": "2026-12-16",
-   "src": "MyNorthwest",
-   "u": "https://mynorthwest.com/kiro-opinion/sonics-fans-are-done/4311170"
+   "h": "Billy Frank Jr. statue dedicated in U.S. Capitol",
+   "s": "The Nisqually treaty-rights leader's bronze statue, replacing Marcus Whitman's, is unveiled Tuesday afternoon in National Statuary Hall, the first of a contemporary Native American there.",
+   "date": "2026-12-15",
+   "src": "Washington State Standard",
+   "u": "https://washingtonstatestandard.com/2026/12/08/dedication-of-billy-frank-jr-statue-set-for-next-week-in-the-u-s-capitol/"
   },
   {
-   "h": "Ferguson's budget plan due amid $4B shortfall",
-   "s": "Gov. Ferguson is set to release his supplemental budget and 2027-29 operating budget proposals by Dec. 20. He has asked agencies for cuts of up to 15%.",
+   "h": "NBA owners hear Seattle, Las Vegas expansion bids",
+   "s": "The NBA Board of Governors meets virtually on expansion; the league is recommending a Las Vegas group while Seattle's One Roof bid, needing at least $7 billion, keeps negotiating.",
+   "date": "2026-12-16",
+   "src": "Seattle Sports (MyNorthwest)",
+   "u": "https://sports.mynorthwest.com/seattle-sports-pit/nba-picks-las-vegas-expansion-group-seattle-sonics-bid-intensifying"
+  },
+  {
+   "h": "Ferguson budget proposals due",
+   "s": "Gov. Ferguson is set to release his supplemental budget proposals by Dec. 20, with deep cuts expected to close a roughly $4 billion shortfall.",
    "date": "2026-12-20",
    "src": "The Columbian",
    "u": "https://www.columbian.com/news/2026/nov/17/wa-governor-looks-to-sharply-pare-spending-in-face-of-4b-budget-shortfall/"

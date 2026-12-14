@@ -1,49 +1,41 @@
 {
  "stories": [
   {
-   "h": "Eisenkot moves to launch Oct. 7 state inquiry Monday",
-   "s": "PM Eisenkot told Supreme Court President Amit his cabinet will approve a state commission Monday, covering the decade before Oct. 7 and the war. Amit reportedly wants Esther Hayut as chair. Netanyahu had blocked this.",
+   "h": "Cabinet unanimously approves Oct. 7 state commission of inquiry",
+   "s": "Eisenkot's cabinet voted unanimously Monday for a five-member state inquiry covering 2014 through the last hostage's return. Supreme Court President Amit picks members, reportedly favoring Esther Hayut as chair; interim findings due within a year.",
    "src": "Times of Israel",
-   "u": "https://www.timesofisrael.com/eisenkot-says-cabinet-will-approve-october-7-state-commission-of-inquiry-monday/",
+   "u": "https://www.timesofisrael.com/eisenkots-cabinet-unanimously-approves-state-inquiry-into-october-7-massacre",
+   "t": "2026-12-14",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Trump to host Eisenkot at Mar-a-Lago as Iran strikes weighed",
+   "s": "Trump plans to meet Eisenkot in Florida next week, his first trip as prime minister. Axios reports Trump is weighing renewed strikes on Iran's nuclear sites, with a decision expected after the new year.",
+   "src": "Axios",
+   "u": "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran",
    "t": "2026-12-13",
    "impact": 4,
    "act": false
   },
   {
-   "h": "Rival Tel Aviv rallies end in clashes and arrests",
-   "s": "Thousands rallied Saturday for and against the new government. Pro-Netanyahu protesters blocked a highway and police used a water cannon. Police reported 16 arrests and four injured officers, and a reporter heard anti-Arab chants.",
-   "src": "The Daily Star (AFP)",
-   "u": "https://www.thedailystar.net/news/world/news/thousands-join-tel-aviv-rallies-and-against-new-israeli-govt-4359446",
-   "t": "2026-12-13",
+   "h": "Eisenkot asks EU to drop sanctions; Kallas plans visit",
+   "s": "Eisenkot asked von der Leyen to shelve proposed EU trade and sanctions measures, and she signaled a reset. EU foreign policy chief Kallas, cut off by the previous government, says she will visit Israel very soon.",
+   "src": "The National",
+   "u": "https://www.thenationalnews.com/news/europe/2026/12/14/eu-foreign-affairs-chief-to-visit-israel-very-soon-in-attempt-to-mend-damaged-relations/",
+   "t": "2026-12-14",
    "impact": 3,
    "act": false
   },
   {
-   "h": "Lapid pledges to repair UK ties in Miliband call",
-   "s": "In a call with UK Foreign Secretary Ed Miliband, the new foreign minister called British ties strategic. They discussed Gaza suffering, settler violence and two states after November UK sanctions angered the previous government.",
+   "h": "First draft-evader arrest tests Eisenkot's Haredi coalition partners",
+   "s": "Military police detained a yeshiva student in the south Sunday, prompting protesters to block highways. UTJ minister Goldknopf called it a disgrace; Haredi parties are expected to press for faster draft-exemption legislation.",
    "src": "Jerusalem Post",
-   "u": "https://www.jpost.com/israel-news/article-917957",
-   "t": "2026-12-13",
-   "impact": 2,
-   "act": false
-  },
-  {
-   "h": "Liberman expects Shas to join coalition within months",
-   "s": "Defense Minister Liberman told Maariv he expects Arye Deri's Shas to join Eisenkot's government in one to two months. He said his haredi draft plan falls short of universal conscription and he is still courting Likud defectors.",
-   "src": "Jerusalem Post",
-   "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917929",
-   "t": "2026-12-12",
-   "impact": 2,
+   "u": "https://www.jpost.com/israel-news/article-918081",
+   "t": "2026-12-14",
+   "impact": 3,
    "act": false
   }
  ],
- "coming": [
-  {
-   "h": "Cabinet votes on Oct. 7 state commission",
-   "s": "Eisenkot's cabinet meets in Jerusalem, a change from the planned venue of Kibbutz Nir Oz, to approve the state commission of inquiry. It is the government's first major act.",
-   "date": "2026-12-14",
-   "src": "Times of Israel",
-   "u": "https://www.timesofisrael.com/eisenkot-says-cabinet-will-approve-october-7-state-commission-of-inquiry-monday/"
-  }
- ]
+ "coming": []
 }

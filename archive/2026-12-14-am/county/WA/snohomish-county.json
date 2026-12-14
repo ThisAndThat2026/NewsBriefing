@@ -1,0 +1,49 @@
+{
+ "stories": [
+  {
+   "h": "Up to a foot of snow in Snohomish County Cascades",
+   "s": "NWS Seattle has a winter weather advisory through 10 p.m. Sunday, with 8 to 12 inches expected and gusts near 30 mph. US 2 over Stevens Pass could be very difficult.",
+   "src": "National Weather Service",
+   "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cbc689fd1a24ceb883cbc1a5b975272aec6db83f.001.1",
+   "t": "2026-12-12",
+   "impact": 3,
+   "act": true
+  },
+  {
+   "h": "15 more plaintiffs allege abuse at Denney juvenile jail",
+   "s": "A new suit adds 15 former detainees, so three dozen people now accuse Snohomish County of negligence over staff sexual abuse at Denney from the late 1970s to 2016. The county faces more than $87 million in potential liability.",
+   "src": "The Everett Herald",
+   "u": "https://www.heraldnet.com/2026/12/11/claims-mount-over-alleged-child-sex-abuse-at-denney/",
+   "t": "2026-12-11",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "First Everett-built 737 MAX makes test flight",
+   "s": "A MAX 10 from Boeing's new North Line at Paine Field took its first test flight. It is the first 737 built outside Renton since 1970, and the line has now met FAA production requirements.",
+   "src": "The Everett Herald",
+   "u": "https://www.heraldnet.com/2026/12/11/first-everett-made-737-max-takes-off-wednesday/",
+   "t": "2026-12-11",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Council Chair Megan Dunn runs for county executive",
+   "s": "Dunn has represented Everett, Mukilteo and Tulalip on the County Council since 2020. Her campaign centers on housing, child care and health care costs for working families.",
+   "src": "Lynnwood Times",
+   "u": "https://lynnwoodtimes.com/2026/12/11/megan-dunn/",
+   "t": "2026-12-11",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Everett council votes on starting major annexation",
+   "s": "The resolution formally starts the process to annex the city's urban growth area, including Mariner and Eastmont, which would add about 48,000 residents. It does not finalize the annexation.",
+   "date": "2026-12-16",
+   "src": "The Everett Herald",
+   "u": "https://www.heraldnet.com/2026/12/10/everett-proposes-moving-forward-with-annexation-process/"
+  }
+ ]
+}

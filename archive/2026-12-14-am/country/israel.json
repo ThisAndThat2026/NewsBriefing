@@ -1,0 +1,49 @@
+{
+ "stories": [
+  {
+   "h": "Eisenkot moves to launch Oct. 7 state inquiry Monday",
+   "s": "PM Eisenkot told Supreme Court President Amit his cabinet will approve a state commission Monday, covering the decade before Oct. 7 and the war. Amit reportedly wants Esther Hayut as chair. Netanyahu had blocked this.",
+   "src": "Times of Israel",
+   "u": "https://www.timesofisrael.com/eisenkot-says-cabinet-will-approve-october-7-state-commission-of-inquiry-monday/",
+   "t": "2026-12-13",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Rival Tel Aviv rallies end in clashes and arrests",
+   "s": "Thousands rallied Saturday for and against the new government. Pro-Netanyahu protesters blocked a highway and police used a water cannon. Police reported 16 arrests and four injured officers, and a reporter heard anti-Arab chants.",
+   "src": "The Daily Star (AFP)",
+   "u": "https://www.thedailystar.net/news/world/news/thousands-join-tel-aviv-rallies-and-against-new-israeli-govt-4359446",
+   "t": "2026-12-13",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Lapid pledges to repair UK ties in Miliband call",
+   "s": "In a call with UK Foreign Secretary Ed Miliband, the new foreign minister called British ties strategic. They discussed Gaza suffering, settler violence and two states after November UK sanctions angered the previous government.",
+   "src": "Jerusalem Post",
+   "u": "https://www.jpost.com/israel-news/article-917957",
+   "t": "2026-12-13",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "Liberman expects Shas to join coalition within months",
+   "s": "Defense Minister Liberman told Maariv he expects Arye Deri's Shas to join Eisenkot's government in one to two months. He said his haredi draft plan falls short of universal conscription and he is still courting Likud defectors.",
+   "src": "Jerusalem Post",
+   "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917929",
+   "t": "2026-12-12",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Cabinet votes on Oct. 7 state commission",
+   "s": "Eisenkot's cabinet meets in Jerusalem, a change from the planned venue of Kibbutz Nir Oz, to approve the state commission of inquiry. It is the government's first major act.",
+   "date": "2026-12-14",
+   "src": "Times of Israel",
+   "u": "https://www.timesofisrael.com/eisenkot-says-cabinet-will-approve-october-7-state-commission-of-inquiry-monday/"
+  }
+ ]
+}
