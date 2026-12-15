@@ -1,6 +1,15 @@
 {
  "stories": [
   {
+   "h": "Fire at downtown Jerusalem high-rise injures 23, 53 rescued",
+   "s": "Firefighters controlled a blaze at the Migdal Ha'ir tower on Ben Yehuda Street early Tuesday. Two people are in serious condition. The cause is under investigation; the building reportedly has lacked fire-safety approval since 2016.",
+   "src": "Times of Israel",
+   "u": "https://www.timesofisrael.com/liveblog_entry/fire-service-says-blaze-at-jerusalem-high-rise-now-under-control-53-people-rescued/",
+   "t": "2026-12-14",
+   "impact": 4,
+   "act": false
+  },
+  {
    "h": "Cabinet unanimously approves Oct. 7 state commission of inquiry",
    "s": "Eisenkot's cabinet voted unanimously Monday for a five-member state inquiry covering 2014 through the last hostage's return. Supreme Court President Amit picks members, reportedly favoring Esther Hayut as chair; interim findings due within a year.",
    "src": "Times of Israel",
