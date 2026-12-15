@@ -10,15 +10,6 @@
    "act": false
   },
   {
-   "h": "Flood warning today on Skokomish River in Mason County",
-   "s": "The river was forecast to crest near 16.6 feet late Tuesday morning, just above flood stage, then drop in the afternoon. Water can cover West Bourgault and Skokomish Valley roads; don't drive around barricades.",
-   "src": "Defcon Level (NWS alert)",
-   "u": "https://www.defconlevel.com/alert/2026-12-15-nws-noaa-weather-flood-warning-skokomish-river-at-potlatch-mason",
-   "t": "2026-12-15",
-   "impact": 3,
-   "act": true
-  },
-  {
    "h": "Wind advisory Tuesday for Spokane and Eastern Washington",
    "s": "Gusts of 40 to 50 mph are forecast from 1 a.m. to 4 p.m. Tuesday around Spokane, Wenatchee, Moses Lake and the Palouse, with downed limbs and some outages possible. Western Washington's coastal and northern wind advisories expire late Monday.",
    "src": "National Weather Service",
@@ -34,6 +25,15 @@
    "u": "https://www.columbian.com/news/2026/dec/14/washington-lawmakers-tee-up-legislation-for-a-session-that-is-a-month-away/",
    "t": "2026-12-14",
    "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Skokomish River flood warning canceled in Mason County",
+   "s": "The National Weather Service ended the warning at 9:04 a.m. Tuesday, earlier than planned. Forecasters said earlier in the day that more flooding on the river is possible later this week.",
+   "src": "National Weather Service",
+   "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.767b68f2f1251366275d439c0f3f731465c4d693.001.1",
+   "t": "2026-12-15",
+   "impact": 2,
    "act": false
   }
  ],

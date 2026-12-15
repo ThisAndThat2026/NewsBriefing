@@ -1,11 +1,11 @@
 {
  "stories": [
   {
-   "h": "Snow advisory in Pierce County Cascades until 1 p.m.",
-   "s": "NWS forecast 5 to 10 inches of snow above 4,000 feet and gusts to 45 mph between 10 p.m. Monday and 1 p.m. Tuesday. Mountain travel could be difficult this morning.",
+   "h": "Snow advisory in Pierce County Cascades extended to 2 p.m.",
+   "s": "The National Weather Service now expects another 1 to 2 inches of snow in the mountains through 2 p.m. Tuesday, an hour later than first forecast. Plan on slippery roads.",
    "src": "National Weather Service",
-   "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cab0e2b8098fe8f6c51b6a54735afe4b6cf04afa.002.1",
-   "t": "2026-12-14",
+   "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.331e5dcd9fd9d9854034cc87c834da1ecf5329a0.001.1",
+   "t": "2026-12-15",
    "impact": 2,
    "act": true
   },

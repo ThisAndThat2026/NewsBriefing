@@ -57,6 +57,15 @@
    "act": false
   },
   {
+   "h": "Russia and Ukraine begin war's largest prisoner swap",
+   "s": "Each side freed 500 prisoners Tuesday in a first stage via Belarus, both governments said. Trump has put the full exchange at 3,404 people, split evenly; final numbers are due Wednesday. The U.S. and UAE mediated.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war",
+   "t": "2026-12-15",
+   "impact": 4,
+   "act": false
+  },
+  {
    "h": "Oil slides despite Iran's claim of Hormuz mine hits",
    "s": "Brent fell toward $84 a barrel, near a four-month low, as ample supply outweighed war risk. Iran says five tankers struck mines since Monday morning; a UK maritime monitor has reported only one incident.",
    "src": "Energy Connects (Bloomberg)",
@@ -88,15 +97,6 @@
    "s": "A shallow magnitude 5.8 quake (USGS: 5.4) struck Gansu province's Huining County early Monday, killing at least 62 and injuring 121. About 41 people may be trapped as rescuers work in freezing temperatures.",
    "src": "KPBS (AP)",
    "u": "https://www.kpbs.org/news/international/2026/12/13/earthquake-in-china-kills-at-least-62-as-rescuers-search-in-freezing-temperatures",
-   "t": "2026-12-14",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Iran claims strike on U.S. drone hub in Kuwait",
-   "s": "The Revolutionary Guards said missiles and drones destroyed a U.S. drone control center at Ali Al Salem Air Base. Kuwait reported intercepting hostile drones; damage is unconfirmed. Separately, a tanker leaving Hormuz caught fire after a projectile hit.",
-   "src": "Khaama Press",
-   "u": "https://www.khaama.com/irans-irgc-claims-attack-on-us-drone-command-centre-at-kuwait-air-base/",
    "t": "2026-12-14",
    "impact": 4,
    "act": false
