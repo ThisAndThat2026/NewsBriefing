@@ -1,6 +1,24 @@
 {
  "stories": [
   {
+   "h": "Boeing to lay off 835 workers across Washington",
+   "s": "A state layoff notice released Monday shows most cuts starting Feb. 12 at sites including Everett, Renton, Seattle, Auburn, Kent, Puyallup and Moses Lake. Boeing did not give numbers for each site.",
+   "src": "Renton Reporter",
+   "u": "https://www.rentonreporter.com/2026/12/14/boeing-announces-layoffs-of-835-employees-including-south-county/",
+   "t": "2026-12-14",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Flood warning today on Skokomish River in Mason County",
+   "s": "The river was forecast to crest near 16.6 feet late Tuesday morning, just above flood stage, then drop in the afternoon. Water can cover West Bourgault and Skokomish Valley roads; don't drive around barricades.",
+   "src": "Defcon Level (NWS alert)",
+   "u": "https://www.defconlevel.com/alert/2026-12-15-nws-noaa-weather-flood-warning-skokomish-river-at-potlatch-mason",
+   "t": "2026-12-15",
+   "impact": 3,
+   "act": true
+  },
+  {
    "h": "Wind advisory Tuesday for Spokane and Eastern Washington",
    "s": "Gusts of 40 to 50 mph are forecast from 1 a.m. to 4 p.m. Tuesday around Spokane, Wenatchee, Moses Lake and the Palouse, with downed limbs and some outages possible. Western Washington's coastal and northern wind advisories expire late Monday.",
    "src": "National Weather Service",
@@ -10,47 +28,11 @@
    "act": true
   },
   {
-   "h": "Flood watch for Mason County through late Wednesday",
-   "s": "NWS Seattle says heavy rain runoff could flood rivers, creeks and low-lying spots in Mason County, where the Skokomish River is running high. People in flood-prone areas should watch for upgraded warnings.",
-   "src": "UW Atmospheric Sciences (NWS Seattle alerts)",
-   "u": "https://a.atmos.washington.edu/data/warning_report.WWA.html",
+   "h": "Lawmakers pre-file 149 measures, including permanent standard time",
+   "s": "Proposals ahead of the Jan. 11 session include two Senate bills that would keep Washington on Pacific Standard Time all year. By Friday, 89 Senate and 60 House measures had been filed.",
+   "src": "The Columbian (Washington State Standard)",
+   "u": "https://www.columbian.com/news/2026/dec/14/washington-lawmakers-tee-up-legislation-for-a-session-that-is-a-month-away/",
    "t": "2026-12-14",
-   "impact": 3,
-   "act": true
-  },
-  {
-   "h": "State study: AI could touch a quarter of WA jobs",
-   "s": "An Employment Security Department analysis estimates about 874,000 Washington jobs, roughly 25% of the workforce, are heavily exposed to AI tools, led by software developers, office clerks and customer service workers. Most occupations show little exposure.",
-   "src": "Washington State Standard",
-   "u": "https://washingtonstatestandard.com/2026/12/13/study-finds-ai-may-affect-1-in-4-jobs-in-washington/",
-   "t": "2026-12-13",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Ferguson's all-day school phone ban formally introduced",
-   "s": "Senate Bill 5076, the governor's Phone-Free Schools Act, would require students to keep phones off and stored throughout the school day, with medical and educational exceptions. Districts would adopt policies starting in the 2027-28 school year.",
-   "src": "KIRO 7",
-   "u": "https://www.kiro7.com/news/local/washington-governors-proposed-cellphone-ban-schools-officially-introduced/M3ZWZC5WFJD2BJNH3NKP4RRBHI/",
-   "t": "2026-12-13",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Lawmakers eye repealing data center tax breaks",
-   "s": "Facing a projected $4 billion shortfall, Gov. Ferguson wants to end Washington's remaining sales-tax exemptions for data center servers and installation labor; a Senate repeal bill is already pre-filed, part of a national backlash against the incentives.",
-   "src": "Washington State Standard (Stateline)",
-   "u": "https://washingtonstatestandard.com/2026/12/13/repub/data-center-tax-breaks-face-repeal-as-lawmakers-cite-voter-anger/",
-   "t": "2026-12-13",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Up to $129 million in FEMA aid for Spokane-area fires",
-   "s": "The Dec. 2 federal disaster declaration for August's Eastern Washington wildfires could bring roughly $11 million to individual victims and $117 million for cleanup in Spokane, Stevens and Okanogan counties; state and federal officials credit a bipartisan push.",
-   "src": "The Spokesman-Review",
-   "u": "https://www.spokesman.com/stories/2026/dec/11/ferguson-baumgartner-and-cantwell-detail-bipartisa/",
-   "t": "2026-12-12",
    "impact": 3,
    "act": false
   }

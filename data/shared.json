@@ -1,19 +1,28 @@
 {
  "us": [
   {
-   "h": "Storm brings Florida tornado threat, East Coast wind, Midwest snow",
-   "s": "The storm peaks Monday. Florida faces possible tornadoes and flash flooding, and wind-driven rain could slow I-95 commutes with gusts near 60 mph. Snow will fall from the mid-Mississippi Valley into Michigan through Tuesday.",
-   "src": "Fox Weather",
-   "u": "https://www.foxweather.com/weather-news/powerful-storm-sweep-across-25-states-severe-weather-flooding-snow",
-   "t": "2026-12-13",
-   "impact": 5,
+   "h": "Florida storm: flooding, tornado risk, schools closed Tuesday",
+   "s": "More than 110,000 customers lacked power early Tuesday. Citrus, Columbia and Hernando county schools are closed, central Florida's flood watch runs until 7 p.m., and freeze warnings cover ten northern counties overnight.",
+   "src": "Yahoo News (Florida Today)",
+   "u": "https://www.yahoo.com/news/weather-news/articles/live-florida-updates-more-storms-094218316.html",
+   "t": "2026-12-15",
+   "impact": 4,
    "act": true
   },
   {
-   "h": "White House holds Lisa Cook firing hearing without her",
-   "s": "A White House panel meets Monday on firing Fed Governor Lisa Cook over mortgage paperwork. Kevin Hassett told her lawyers DOJ has no active criminal probe. Cook denies wrongdoing and is skipping a session she calls an ambush.",
-   "src": "Quartz",
-   "u": "https://qz.com/trump-panel-no-doj-criminal-case-lisa-cook-121426",
+   "h": "Judge throws out Comey classified-leak case as filed too late",
+   "s": "U.S. District Judge Trevor McFadden, a Trump appointee, found prosecutors missed the 10-year limit to indict the former FBI director over a 2016 disclosure. He left open a new grand jury case; the Justice Department signaled it will press on.",
+   "src": "KPBS (NPR/AP)",
+   "u": "https://www.kpbs.org/news/politics/2026/12/15/judge-dismisses-classified-leak-case-against-ex-fbi-director-james-comey",
+   "t": "2026-12-15",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Panel hears case for firing Fed's Cook; recommendation next",
+   "s": "Three Trump officials held a closed-door hearing Monday on removing Fed Governor Lisa Cook, who refused to attend. They will advise Trump in writing on whether there is cause. Cook denies the mortgage fraud allegations.",
+   "src": "Connect FM (ABC News)",
+   "u": "https://www.connectradio.fm/abc-politics/white-house-holds-hearing-on-fed-governor-lisa-cook-as-trump-seeks-to-fire-her/",
    "t": "2026-12-14",
    "impact": 3,
    "act": false
@@ -26,24 +35,24 @@
    "t": "2026-12-14",
    "impact": 3,
    "act": false
-  },
-  {
-   "h": "Unvaccinated Ohio teen dies of measles",
-   "s": "A 17-year-old from Wayne County died of measles, Ohio's first such death in decades, state health officials said. Ohio has logged 495 cases this year, its most since 1990.",
-   "src": "WOSU",
-   "u": "https://www.wosu.org/2026-12-13/17-year-old-is-ohios-first-measles-related-death-in-decades",
-   "t": "2026-12-13",
-   "impact": 3,
-   "act": false
   }
  ],
  "world": [
   {
-   "h": "G20 opens at Doral; Putin to join by video",
-   "s": "Leaders including Xi, Modi and Merz arrived for two days of talks starting Monday at Trump's Doral resort. Putin will dial in by video; Britain's Andy Burnham says he'll stay and confront him. Ukraine and South Africa weren't invited.",
-   "src": "Kyiv Post (AFP)",
-   "u": "https://www.kyivpost.com/post/92891",
-   "t": "2026-12-14",
+   "h": "Trump announces Christmas ceasefire in Ukraine at G20",
+   "s": "Trump said Russia and Ukraine will stop fighting Dec. 24-26, adding to truces planned for New Year's and Orthodox Christmas. Zelensky, who was not invited to the Florida summit, confirmed it Monday evening.",
+   "src": "ABC7 Los Angeles (ABC News)",
+   "u": "https://abc7.com/story/g20-summit-2026-president-trump-host-global-leaders-including-xi-jinping-florida-resort/20160715/",
+   "t": "2026-12-15",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Oil slides despite Iran's claim of Hormuz mine hits",
+   "s": "Brent fell toward $84 a barrel, near a four-month low, as ample supply outweighed war risk. Iran says five tankers struck mines since Monday morning; a UK maritime monitor has reported only one incident.",
+   "src": "Energy Connects (Bloomberg)",
+   "u": "https://www.energyconnects.com/news/oil/2026/december/oil-trades-near-four-month-low-as-glut-outweighs-hormuz-risks/",
+   "t": "2026-12-15",
    "impact": 4,
    "act": false
   },
@@ -57,15 +66,6 @@
    "act": false
   },
   {
-   "h": "Houthis claim strikes on Saudi pipeline, Jeddah port, Riyadh",
-   "s": "Yemen's Houthis said they hit an East-West oil pipeline station, Jeddah port and Riyadh's financial district after a Saudi strike they say killed 55 at a Saada detention site. Claims are unverified; several Gulf airlines cancelled Saudi flights.",
-   "src": "The Defense Post",
-   "u": "https://thedefensepost.com/2026/12/13/houthis-claim-five-attacks-on-saudi-pipeline-jeddah-port-riyadh/",
-   "t": "2026-12-13",
-   "impact": 4,
-   "act": false
-  },
-  {
    "h": "Iran claims strike on U.S. drone hub in Kuwait",
    "s": "The Revolutionary Guards said missiles and drones destroyed a U.S. drone control center at Ali Al Salem Air Base. Kuwait reported intercepting hostile drones; damage is unconfirmed. Separately, a tanker leaving Hormuz caught fire after a projectile hit.",
    "src": "Khaama Press",
@@ -75,11 +75,11 @@
    "act": false
   },
   {
-   "h": "Russian strikes black out Zhytomyr, hit six Ukrainian regions",
-   "s": "Overnight Russian attacks damaged critical infrastructure in six Ukrainian regions, leaving Zhytomyr fully without power. Zelensky said Russia fired about 1,740 drones and 80-plus missiles in a week, urging allies not to ignore the escalation ahead of the G20.",
-   "src": "ARN News Centre (Reuters)",
-   "u": "https://www.arnnewscentre.ae/en/news/international/ukraines-zelenskyy-urges-allies-not-to-ignore-intensifying-russian-attacks/",
-   "t": "2026-12-13",
+   "h": "Gunmen kill 13 at home in southwest Colombia",
+   "s": "Attackers in two trucks opened fire on a gathering in rural Padilla, Cauca, early Monday, also wounding seven. It followed weekend drone attacks on government sites; six soldiers were reported killed in Catatumbo.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks",
+   "t": "2026-12-14",
    "impact": 3,
    "act": false
   }
@@ -113,15 +113,6 @@
    "act": false
   },
   {
-   "h": "India requires SIM binding for new WhatsApp accounts",
-   "s": "India ordered messaging apps such as WhatsApp to tie new accounts to an active SIM card from Jan. 1, giving platforms about 20 days. Existing users who repeatedly fail to comply will eventually be logged out; no cutoff is set.",
-   "src": "Khaleej Times (Reuters)",
-   "u": "https://www.khaleejtimes.com/world/asia/india-sim-binding-new-users-whatsapp-messaging-apps",
-   "t": "2026-12-12",
-   "impact": 3,
-   "act": false
-  },
-  {
    "h": "Leveraged SK Hynix fund crashes, Asian regulators clamp down",
    "s": "A Hong Kong fund offering double SK Hynix's daily returns, once worth nearly $17 billion, has dropped over 80% from its peak, burning retail investors. South Korea paused new single-stock leveraged listings and tightened rules.",
    "src": "The Star (Bloomberg)",
@@ -132,6 +123,15 @@
   }
  ],
  "talking": [
+  {
+   "h": "Jaguars end Steelers' six-game winning streak, 27-9",
+   "s": "Jacksonville ran well and defended better in steady rain Monday night. Travis Hunter's fourth-quarter interception set up a Trevor Lawrence touchdown pass. At 9-4, the Jaguars can clinch the AFC South on Sunday.",
+   "src": "ESPN (AP)",
+   "u": "https://www.espn.com/nfl/recap/_/gameId/401873123",
+   "t": "2026-12-14",
+   "impact": 2,
+   "act": false
+  },
   {
    "h": "49ers clinch NFC West with four games left",
    "s": "San Francisco beat the Rams 27-12 to become the first NFL team to clinch a playoff berth this season. At 12-1, it is off to its best start since 1990.",
@@ -148,24 +148,6 @@
    "u": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights",
    "t": "2026-12-14",
    "impact": 2,
-   "act": false
-  },
-  {
-   "h": "Bengals beat Mahomes and the Chiefs 30-20",
-   "s": "Cincinnati picked off Patrick Mahomes twice, once in the end zone, and Dexter Lawrence scored on a strip-sack. The Bengals took a half-game lead in the AFC North.",
-   "src": "ESPN",
-   "u": "https://www.espn.com/nfl/recap/_/gameId/401873119",
-   "t": "2026-12-13",
-   "impact": 2,
-   "act": false
-  },
-  {
-   "h": "De Niro hosts SNL, Mick Jagger drops in",
-   "s": "Robert De Niro hosted 'Saturday Night Live' for the first time since 2010 and parodied his 'Taxi Driver' role. Mick Jagger joined him in a Nativity sketch as the Virgin Mary's parents.",
-   "src": "Boston.com",
-   "u": "https://www.boston.com/culture/entertainment/2026/12/13/snl-recap-robert-de-niro-2026/",
-   "t": "2026-12-13",
-   "impact": 1,
    "act": false
   }
  ],

@@ -1,22 +1,22 @@
 {
  "stories": [
   {
-   "h": "Tolls begin on SR 167 Expressway in Fife",
-   "s": "Tolling was scheduled to start at 5 a.m. Monday on the two-mile link between I-5 and SR 509. Good To Go! pass holders pay $1 per trip; others pay up to $2 more. Carpools and motorcycles aren't exempt.",
-   "src": "KOMO News",
-   "u": "https://komonews.com/news/local/no-exceptions-as-tolls-begin-monday-on-new-sr-167-expressway-in-fife-good-to-go-sticker-payment",
-   "t": "2026-12-12",
-   "impact": 2,
-   "act": true
-  },
-  {
-   "h": "Snow advisory for Pierce County Cascades tonight",
-   "s": "NWS expects 5 to 10 inches of snow above 4,000 feet and gusts to 45 mph in the Pierce County Cascades from 10 p.m. Monday to 1 p.m. Tuesday; mountain travel could be difficult.",
+   "h": "Snow advisory in Pierce County Cascades until 1 p.m.",
+   "s": "NWS forecast 5 to 10 inches of snow above 4,000 feet and gusts to 45 mph between 10 p.m. Monday and 1 p.m. Tuesday. Mountain travel could be difficult this morning.",
    "src": "National Weather Service",
    "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cab0e2b8098fe8f6c51b6a54735afe4b6cf04afa.002.1",
    "t": "2026-12-14",
    "impact": 2,
    "act": true
+  },
+  {
+   "h": "Tolls began Monday on SR 167 Expressway in Fife",
+   "s": "Tolling was scheduled to start at 5 a.m. Monday on the two-mile link between I-5 and SR 509. Good To Go! pass holders pay $1 per trip; others pay up to $2 more. Carpools and motorcycles aren't exempt.",
+   "src": "KOMO News",
+   "u": "https://komonews.com/news/local/no-exceptions-as-tolls-begin-monday-on-new-sr-167-expressway-in-fife-good-to-go-sticker-payment",
+   "t": "2026-12-12",
+   "impact": 2,
+   "act": false
   },
   {
    "h": "Pierce cities halt Ezee Fiber work over utility damage",
@@ -28,11 +28,11 @@
    "act": false
   },
   {
-   "h": "Firefighters rescue owner from vintage toy store blaze",
-   "s": "Central Pierce Fire & Rescue pulled the owner and his dog from a smoke-filled toy shop south of Tacoma Friday afternoon. The fire stayed contained to the store; the cause is under investigation.",
-   "src": "MyNorthwest (KIRO Newsradio)",
-   "u": "https://mynorthwest.com/local/best-friends-safe-after-narrow-escape-from-smoky-toy-store-fire/4311251",
-   "t": "2026-12-12",
+   "h": "Smoke alarms wake family in burning Summit-Puyallup home",
+   "s": "Three adults and a baby escaped unhurt from a Dec. 10 fire that engulfed both floors of their house. The county fire marshal is investigating the cause, and the Red Cross was asked to help.",
+   "src": "Yahoo News (KIRO 7)",
+   "u": "https://www.yahoo.com/news/weather-news/articles/pierce-county-family-escapes-heavily-152548523.html",
+   "t": "2026-12-14",
    "impact": 1,
    "act": false
   }

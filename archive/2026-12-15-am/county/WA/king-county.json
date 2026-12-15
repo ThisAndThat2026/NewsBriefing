@@ -1,0 +1,47 @@
+{
+ "stories": [
+  {
+   "h": "Storm returns tonight; Cascades snow advisory for King County",
+   "s": "A strong cold front brings heavy rain and gusty wind to the Seattle area Monday night into Tuesday. NWS warns of 5 to 11 inches of snow in the King County Cascades from 10 p.m. to 1 p.m. Tuesday.",
+   "src": "National Weather Service",
+   "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cab0e2b8098fe8f6c51b6a54735afe4b6cf04afa.001.2",
+   "t": "2026-12-14",
+   "impact": 3,
+   "act": true
+  },
+  {
+   "h": "Renton police name armed suspect in Grady Way killing",
+   "s": "Police are searching for Joshua Wayne Greening, 37, wanted for second-degree murder in Friday's fatal shooting of a 54-year-old man in a South Grady Way parking lot. He is considered armed and dangerous; call 911 if seen.",
+   "src": "KOMO News",
+   "u": "https://komonews.com/news/local/renton-police-identify-suspect-in-deadly-parking-lot-shooting-as-search-continues",
+   "t": "2026-12-13",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Metro removing off-board ORCA readers at RapidRide stops",
+   "s": "King County Metro is pulling about 157 ORCA readers from RapidRide stops and Third Avenue downtown through January. Riders should tap on board at middle or rear doors, which accept ORCA, bank cards and phone wallets.",
+   "src": "FOX 13 Seattle",
+   "u": "https://www.fox13seattle.com/news/king-county-metro-orca-readers",
+   "t": "2026-12-11",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Sound Transit board meets",
+   "s": "The Sound Transit board of directors holds its monthly meeting.",
+   "date": "2026-12-17",
+   "src": "Sound Transit",
+   "u": "https://www.soundtransit.org/get-to-know-us/news-events/calendar/board-directors-meeting-2026-12-17"
+  },
+  {
+   "h": "Lake Washington SD school closure feedback deadline",
+   "s": "Last day for families to comment on Lake Washington School District's school closure proposals.",
+   "date": "2026-12-18",
+   "src": "KOMO News",
+   "u": "https://komonews.com/news/local/lake-washington-school-district-presents-school-closure-proposals-lwsd-juanita-high-school-four-open-houses-proposals-budget-problems-closures"
+  }
+ ]
+}

@@ -1,13 +1,22 @@
 {
  "stories": [
   {
-   "h": "Storm returns tonight; Cascades snow advisory for King County",
-   "s": "A strong cold front brings heavy rain and gusty wind to the Seattle area Monday night into Tuesday. NWS warns of 5 to 11 inches of snow in the King County Cascades from 10 p.m. to 1 p.m. Tuesday.",
+   "h": "Snow advisory in King County Cascades until 1 p.m.",
+   "s": "The National Weather Service forecast 5 to 11 inches of snow in the King County Cascades between 10 p.m. Monday and 1 p.m. Tuesday. Expect winter driving conditions in the mountains this morning.",
    "src": "National Weather Service",
    "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cab0e2b8098fe8f6c51b6a54735afe4b6cf04afa.001.2",
    "t": "2026-12-14",
    "impact": 3,
    "act": true
+  },
+  {
+   "h": "Boeing layoffs reach Renton, Kent, Auburn, Tukwila and Seattle",
+   "s": "King County plants and offices, including six Renton addresses, are on the list for Boeing's 835 Washington layoffs. Most begin Feb. 12; the company hasn't said how many jobs go at each location.",
+   "src": "Renton Reporter",
+   "u": "https://www.rentonreporter.com/2026/12/14/boeing-announces-layoffs-of-835-employees-including-south-county/",
+   "t": "2026-12-14",
+   "impact": 4,
+   "act": false
   },
   {
    "h": "Renton police name armed suspect in Grady Way killing",
@@ -19,16 +28,23 @@
    "act": false
   },
   {
-   "h": "Metro removing off-board ORCA readers at RapidRide stops",
-   "s": "King County Metro is pulling about 157 ORCA readers from RapidRide stops and Third Avenue downtown through January. Riders should tap on board at middle or rear doors, which accept ORCA, bank cards and phone wallets.",
-   "src": "FOX 13 Seattle",
-   "u": "https://www.fox13seattle.com/news/king-county-metro-orca-readers",
-   "t": "2026-12-11",
+   "h": "Angela Brady named permanent SDOT director",
+   "s": "Seattle Mayor Katie Wilson picked Brady to lead the city's transportation department permanently. Separately, safety work at Fauntleroy Way SW and SW Wildwood Place is due to finish by month's end.",
+   "src": "Westside Seattle",
+   "u": "https://www.westsideseattle.com/robinson-papers/2026/12/14/westside-daily-briefing",
+   "t": "2026-12-14",
    "impact": 2,
    "act": false
   }
  ],
  "coming": [
+  {
+   "h": "Seattle School Board weighs budget fixes and school mergers",
+   "s": "The board's last regular meeting of 2026 starts at 4:30 p.m. The agenda covers the budget shortfall and preliminary merger options affecting up to 10 buildings.",
+   "date": "2026-12-16",
+   "src": "Westside Seattle",
+   "u": "https://www.westsideseattle.com/robinson-papers/2026/12/14/westside-daily-briefing"
+  },
   {
    "h": "Sound Transit board meets",
    "s": "The Sound Transit board of directors holds its monthly meeting.",

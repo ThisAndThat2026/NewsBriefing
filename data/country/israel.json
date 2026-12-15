@@ -1,11 +1,11 @@
 {
  "stories": [
   {
-   "h": "Fire at downtown Jerusalem high-rise injures 23, 53 rescued",
-   "s": "Firefighters controlled a blaze at the Migdal Ha'ir tower on Ben Yehuda Street early Tuesday. Two people are in serious condition. The cause is under investigation; the building reportedly has lacked fire-safety approval since 2016.",
+   "h": "Jerusalem tower fire: 53 rescued, two in serious condition",
+   "s": "The blaze began below ground at the 20-floor Migdal Ha'ir on Ben Yehuda Street late Monday, and 23 people went to hospitals. The building hadn't passed a fire inspection since 2016.",
    "src": "Times of Israel",
-   "u": "https://www.timesofisrael.com/liveblog_entry/fire-service-says-blaze-at-jerusalem-high-rise-now-under-control-53-people-rescued/",
-   "t": "2026-12-14",
+   "u": "https://www.timesofisrael.com/blaze-erupts-at-jerusalem-high-rise-trapping-dozens-inside-2-people-seriously-hurt/",
+   "t": "2026-12-15",
    "impact": 4,
    "act": false
   },
@@ -28,21 +28,21 @@
    "act": false
   },
   {
-   "h": "Trump to host Eisenkot at Mar-a-Lago as Iran strikes weighed",
-   "s": "Trump plans to meet Eisenkot in Florida next week, his first trip as prime minister. Axios reports Trump is weighing renewed strikes on Iran's nuclear sites, with a decision expected after the new year.",
-   "src": "Axios",
-   "u": "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran",
-   "t": "2026-12-13",
+   "h": "Gaza hospitals warn of fuel running out from Wednesday",
+   "s": "Gaza's Health Ministry says Nasser and Al-Aqsa hospitals have fuel only until Wednesday. It also counted 21 people killed in the three days after Eisenkot's government took office, up from seven in the prior three.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/15/palestine-weekly-eisenkot-takes-office-but-few-changes-on-the-ground",
+   "t": "2026-12-15",
    "impact": 4,
    "act": false
   },
   {
-   "h": "Eisenkot asks EU to drop sanctions; Kallas plans visit",
-   "s": "Eisenkot asked von der Leyen to shelve proposed EU trade and sanctions measures, and she signaled a reset. EU foreign policy chief Kallas, cut off by the previous government, says she will visit Israel very soon.",
-   "src": "The National",
-   "u": "https://www.thenationalnews.com/news/europe/2026/12/14/eu-foreign-affairs-chief-to-visit-israel-very-soon-in-attempt-to-mend-damaged-relations/",
-   "t": "2026-12-14",
-   "impact": 3,
+   "h": "El Al flight to Israel canceled after JFK collision",
+   "s": "Flight LY008 bumped a Delta aircraft while leaving its gate in New York early Tuesday, slightly injuring three people. El Al is moving passengers to other flights.",
+   "src": "The Jerusalem Post",
+   "u": "https://www.jpost.com/israel-news/article-918235",
+   "t": "2026-12-15",
+   "impact": 2,
    "act": false
   }
  ],

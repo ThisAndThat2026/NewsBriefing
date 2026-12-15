@@ -1,8 +1,8 @@
 {
  "stories": [
   {
-   "h": "Wind advisory tonight; heavy snow in Snohomish Cascades",
-   "s": "Gusts to 50 mph are expected in northwest Snohomish County lowlands from 4 to 11 p.m., with possible downed limbs and outages. The county's Cascades could get 5 to 11 inches of snow overnight into Tuesday.",
+   "h": "Snow advisory in Snohomish County Cascades until 1 p.m.",
+   "s": "NWS forecast 5 to 11 inches of snow in the county's Cascades overnight into Tuesday. Monday evening's lowland wind advisory has ended.",
    "src": "National Weather Service",
    "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.03090ea2c668bae6eea64c9cfb821b523c6e1f86.002.1",
    "t": "2026-12-14",
@@ -10,20 +10,20 @@
    "act": true
   },
   {
+   "h": "Flying roofing cuts power to 3,300 in Everett",
+   "s": "Loose roofing hit power lines Monday afternoon, knocking out parts of downtown, Riverside, Lowell and Port Gardner and pausing Superior Court services. The PUD restored power around 2:10 p.m.",
+   "src": "The Herald (Everett)",
+   "u": "https://www.heraldnet.com/2026/12/14/more-than-3000-without-power-throughout-everett/",
+   "t": "2026-12-14",
+   "impact": 2,
+   "act": false
+  },
+  {
    "h": "Business next to Everett stadium site demands relocation aid",
    "s": "An IT firm beside the planned $144 million downtown Everett stadium wants about $250,000 to move and may sue. The city says it isn't legally displaced; demolition is set for February, with completion targeted for May 2028.",
    "src": "The Herald (Everett)",
    "u": "https://www.heraldnet.com/2026/12/12/everett-business-adjacent-to-stadium-site-seeks-reimbursement-for-move/",
    "t": "2026-12-12",
-   "impact": 2,
-   "act": false
-  },
-  {
-   "h": "Everett mayor orders anti-displacement plan for Casino Road",
-   "s": "Mayor Cassie Franklin's directive asks staff to track businesses near future south Everett light rail stations, warn those at risk of displacement, preserve affordable homes and weigh a Latino cultural district.",
-   "src": "The Herald (Everett)",
-   "u": "https://www.heraldnet.com/2026/12/11/everett-mayor-aims-to-prevent-displacement-in-south-everett-with-directive/",
-   "t": "2026-12-11",
    "impact": 2,
    "act": false
   }

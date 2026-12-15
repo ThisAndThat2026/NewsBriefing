@@ -1,0 +1,202 @@
+{
+ "us": [
+  {
+   "h": "Storm brings Florida tornado threat, East Coast wind, Midwest snow",
+   "s": "The storm peaks Monday. Florida faces possible tornadoes and flash flooding, and wind-driven rain could slow I-95 commutes with gusts near 60 mph. Snow will fall from the mid-Mississippi Valley into Michigan through Tuesday.",
+   "src": "Fox Weather",
+   "u": "https://www.foxweather.com/weather-news/powerful-storm-sweep-across-25-states-severe-weather-flooding-snow",
+   "t": "2026-12-13",
+   "impact": 5,
+   "act": true
+  },
+  {
+   "h": "White House holds Lisa Cook firing hearing without her",
+   "s": "A White House panel meets Monday on firing Fed Governor Lisa Cook over mortgage paperwork. Kevin Hassett told her lawyers DOJ has no active criminal probe. Cook denies wrongdoing and is skipping a session she calls an ambush.",
+   "src": "Quartz",
+   "u": "https://qz.com/trump-panel-no-doj-criminal-case-lisa-cook-121426",
+   "t": "2026-12-14",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Congress's final week: defense bill and FISA in limbo",
+   "s": "After hardline Republicans sank a procedural vote, House leaders are retrying the defense bill and a FISA surveillance extension. The Senate may pass the farm bill midweek. Congress risks its first year without a defense bill in 65 years.",
+   "src": "Punchbowl News",
+   "u": "https://punchbowl.news/article/washington/what-now-congress-last-week/",
+   "t": "2026-12-14",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Unvaccinated Ohio teen dies of measles",
+   "s": "A 17-year-old from Wayne County died of measles, Ohio's first such death in decades, state health officials said. Ohio has logged 495 cases this year, its most since 1990.",
+   "src": "WOSU",
+   "u": "https://www.wosu.org/2026-12-13/17-year-old-is-ohios-first-measles-related-death-in-decades",
+   "t": "2026-12-13",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "world": [
+  {
+   "h": "G20 opens at Doral; Putin to join by video",
+   "s": "Leaders including Xi, Modi and Merz arrived for two days of talks starting Monday at Trump's Doral resort. Putin will dial in by video; Britain's Andy Burnham says he'll stay and confront him. Ukraine and South Africa weren't invited.",
+   "src": "Kyiv Post (AFP)",
+   "u": "https://www.kyivpost.com/post/92891",
+   "t": "2026-12-14",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Earthquake in northwest China kills at least 62",
+   "s": "A shallow magnitude 5.8 quake (USGS: 5.4) struck Gansu province's Huining County early Monday, killing at least 62 and injuring 121. About 41 people may be trapped as rescuers work in freezing temperatures.",
+   "src": "KPBS (AP)",
+   "u": "https://www.kpbs.org/news/international/2026/12/13/earthquake-in-china-kills-at-least-62-as-rescuers-search-in-freezing-temperatures",
+   "t": "2026-12-14",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Houthis claim strikes on Saudi pipeline, Jeddah port, Riyadh",
+   "s": "Yemen's Houthis said they hit an East-West oil pipeline station, Jeddah port and Riyadh's financial district after a Saudi strike they say killed 55 at a Saada detention site. Claims are unverified; several Gulf airlines cancelled Saudi flights.",
+   "src": "The Defense Post",
+   "u": "https://thedefensepost.com/2026/12/13/houthis-claim-five-attacks-on-saudi-pipeline-jeddah-port-riyadh/",
+   "t": "2026-12-13",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Iran claims strike on U.S. drone hub in Kuwait",
+   "s": "The Revolutionary Guards said missiles and drones destroyed a U.S. drone control center at Ali Al Salem Air Base. Kuwait reported intercepting hostile drones; damage is unconfirmed. Separately, a tanker leaving Hormuz caught fire after a projectile hit.",
+   "src": "Khaama Press",
+   "u": "https://www.khaama.com/irans-irgc-claims-attack-on-us-drone-command-centre-at-kuwait-air-base/",
+   "t": "2026-12-14",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Russian strikes black out Zhytomyr, hit six Ukrainian regions",
+   "s": "Overnight Russian attacks damaged critical infrastructure in six Ukrainian regions, leaving Zhytomyr fully without power. Zelensky said Russia fired about 1,740 drones and 80-plus missiles in a week, urging allies not to ignore the escalation ahead of the G20.",
+   "src": "ARN News Centre (Reuters)",
+   "u": "https://www.arnnewscentre.ae/en/news/international/ukraines-zelenskyy-urges-allies-not-to-ignore-intensifying-russian-attacks/",
+   "t": "2026-12-13",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "tech": [
+  {
+   "h": "Global Meta outage hits Instagram, WhatsApp, Facebook",
+   "s": "Instagram, Facebook, WhatsApp and Messenger went down for users worldwide late Sunday Eastern time, with over 32,000 U.S. Instagram reports on Downdetector. Meta blamed a technical issue and said Monday service was restored.",
+   "src": "Quartz",
+   "u": "https://qz.com/meta-facebook-instagram-whatsapp-outage-recovery-121426",
+   "t": "2026-12-14",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Azure Storage failure disrupts cloud services for 11+ hours",
+   "s": "A failing host agent on Azure Storage servers knocked VMs, SQL Database, Cosmos DB and backups offline in several regions for over 11 hours starting Sunday. Microsoft found no sign of an attack; India's IndiGo cancelled 200-plus flights.",
+   "src": "ITPro",
+   "u": "https://www.itpro.com/workplace-technology/microsoft/microsoft-outage-what-we-know-so-far-as-agent-memory-corruption-sparks-lengthy-azure-storage-disruption",
+   "t": "2026-12-14",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Amodei tells 60 Minutes no Anthropic model too dangerous",
+   "s": "On CBS's 60 Minutes Sunday, Anthropic's CEO said none of its current models is too dangerous to release, days after the company warned its unreleased Model 7 might evade internal monitoring. He reiterated opposition to selling advanced chips to China.",
+   "src": "Fox Business",
+   "u": "https://www.foxbusiness.com/fox-news-tech/anthropic-details-safety-risks-unreleased-model-7-ceo-says-no-current-models-too-risky-release",
+   "t": "2026-12-14",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "India requires SIM binding for new WhatsApp accounts",
+   "s": "India ordered messaging apps such as WhatsApp to tie new accounts to an active SIM card from Jan. 1, giving platforms about 20 days. Existing users who repeatedly fail to comply will eventually be logged out; no cutoff is set.",
+   "src": "Khaleej Times (Reuters)",
+   "u": "https://www.khaleejtimes.com/world/asia/india-sim-binding-new-users-whatsapp-messaging-apps",
+   "t": "2026-12-12",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Leveraged SK Hynix fund crashes, Asian regulators clamp down",
+   "s": "A Hong Kong fund offering double SK Hynix's daily returns, once worth nearly $17 billion, has dropped over 80% from its peak, burning retail investors. South Korea paused new single-stock leveraged listings and tightened rules.",
+   "src": "The Star (Bloomberg)",
+   "u": "https://www.thestar.com.my/business/business-news/2026/12/14/ai-booms-biggest-etf-bet-ends-in-costly-crash",
+   "t": "2026-12-14",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "talking": [
+  {
+   "h": "49ers clinch NFC West with four games left",
+   "s": "San Francisco beat the Rams 27-12 to become the first NFL team to clinch a playoff berth this season. At 12-1, it is off to its best start since 1990.",
+   "src": "KSAT (AP)",
+   "u": "https://www.ksat.com/sports/2026/12/14/the-49ers-clinch-the-nfc-west-with-a-27-12-victory-over-the-rams/",
+   "t": "2026-12-13",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "Josh Allen's late sneak stuns Packers, 40-37",
+   "s": "Buffalo came back from 10 points down in the fourth quarter. Allen threw four touchdowns and scored on a quarterback sneak with 21 seconds left, lifting the Bills to 11-2.",
+   "src": "Buffalo Bills",
+   "u": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights",
+   "t": "2026-12-14",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "Bengals beat Mahomes and the Chiefs 30-20",
+   "s": "Cincinnati picked off Patrick Mahomes twice, once in the end zone, and Dexter Lawrence scored on a strip-sack. The Bengals took a half-game lead in the AFC North.",
+   "src": "ESPN",
+   "u": "https://www.espn.com/nfl/recap/_/gameId/401873119",
+   "t": "2026-12-13",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "De Niro hosts SNL, Mick Jagger drops in",
+   "s": "Robert De Niro hosted 'Saturday Night Live' for the first time since 2010 and parodied his 'Taxi Driver' role. Mick Jagger joined him in a Nativity sketch as the Virgin Mary's parents.",
+   "src": "Boston.com",
+   "u": "https://www.boston.com/culture/entertainment/2026/12/13/snl-recap-robert-de-niro-2026/",
+   "t": "2026-12-13",
+   "impact": 1,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Trump hosts Xi for dinner at Doral",
+   "s": "Trump and Xi Jinping hold a bilateral dinner Tuesday evening as the G20 summit ends. Officials don't expect announcements. The U.S.-China trade truce expires January 10.",
+   "date": "2026-12-15",
+   "src": "ABC News",
+   "u": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178"
+  },
+  {
+   "h": "Sherrod Brown sworn in to the Senate",
+   "s": "Ohio Democrat Sherrod Brown takes JD Vance's former seat Tuesday after beating appointed Sen. Jon Husted in November's special election.",
+   "date": "2026-12-15",
+   "src": "Washington Times",
+   "u": "https://www.washingtontimes.com/news/2026/dec/11/ohio-gop-sen-moreno-meet-2024-opponent-new-sen-elect-sherrod-brown/"
+  },
+  {
+   "h": "Lutnick faces Senate Banking Committee",
+   "s": "Commerce Secretary Howard Lutnick appears before the Senate Banking Committee on Thursday, during Congress's last scheduled week of the year.",
+   "date": "2026-12-17",
+   "src": "Punchbowl News",
+   "u": "https://punchbowl.news/article/washington/what-now-congress-last-week/"
+  },
+  {
+   "h": "Avengers: Doomsday and Dune: Part Three open",
+   "s": "Both films open Friday. Forecasts put Avengers at $370 million to $400 million, which would be a record domestic debut, and Dune at $85 million to $100 million.",
+   "date": "2026-12-18",
+   "src": "Boxoffice Pro",
+   "u": "https://www.boxofficepro.com/long-range-forecast-avengers-doomsday-locks-in-on-highest-all-time-domestic-debut/"
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "stories": [
+  {
+   "h": "Wind advisory Tuesday for Spokane and Eastern Washington",
+   "s": "Gusts of 40 to 50 mph are forecast from 1 a.m. to 4 p.m. Tuesday around Spokane, Wenatchee, Moses Lake and the Palouse, with downed limbs and some outages possible. Western Washington's coastal and northern wind advisories expire late Monday.",
+   "src": "National Weather Service",
+   "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a4b1472a68e98cbdcfd05830179099daef251872.001.1",
+   "t": "2026-12-14",
+   "impact": 3,
+   "act": true
+  },
+  {
+   "h": "Flood watch for Mason County through late Wednesday",
+   "s": "NWS Seattle says heavy rain runoff could flood rivers, creeks and low-lying spots in Mason County, where the Skokomish River is running high. People in flood-prone areas should watch for upgraded warnings.",
+   "src": "UW Atmospheric Sciences (NWS Seattle alerts)",
+   "u": "https://a.atmos.washington.edu/data/warning_report.WWA.html",
+   "t": "2026-12-14",
+   "impact": 3,
+   "act": true
+  },
+  {
+   "h": "State study: AI could touch a quarter of WA jobs",
+   "s": "An Employment Security Department analysis estimates about 874,000 Washington jobs, roughly 25% of the workforce, are heavily exposed to AI tools, led by software developers, office clerks and customer service workers. Most occupations show little exposure.",
+   "src": "Washington State Standard",
+   "u": "https://washingtonstatestandard.com/2026/12/13/study-finds-ai-may-affect-1-in-4-jobs-in-washington/",
+   "t": "2026-12-13",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Ferguson's all-day school phone ban formally introduced",
+   "s": "Senate Bill 5076, the governor's Phone-Free Schools Act, would require students to keep phones off and stored throughout the school day, with medical and educational exceptions. Districts would adopt policies starting in the 2027-28 school year.",
+   "src": "KIRO 7",
+   "u": "https://www.kiro7.com/news/local/washington-governors-proposed-cellphone-ban-schools-officially-introduced/M3ZWZC5WFJD2BJNH3NKP4RRBHI/",
+   "t": "2026-12-13",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Lawmakers eye repealing data center tax breaks",
+   "s": "Facing a projected $4 billion shortfall, Gov. Ferguson wants to end Washington's remaining sales-tax exemptions for data center servers and installation labor; a Senate repeal bill is already pre-filed, part of a national backlash against the incentives.",
+   "src": "Washington State Standard (Stateline)",
+   "u": "https://washingtonstatestandard.com/2026/12/13/repub/data-center-tax-breaks-face-repeal-as-lawmakers-cite-voter-anger/",
+   "t": "2026-12-13",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Up to $129 million in FEMA aid for Spokane-area fires",
+   "s": "The Dec. 2 federal disaster declaration for August's Eastern Washington wildfires could bring roughly $11 million to individual victims and $117 million for cleanup in Spokane, Stevens and Okanogan counties; state and federal officials credit a bipartisan push.",
+   "src": "The Spokesman-Review",
+   "u": "https://www.spokesman.com/stories/2026/dec/11/ferguson-baumgartner-and-cantwell-detail-bipartisa/",
+   "t": "2026-12-12",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "talking": [
+  {
+   "h": "Seahawks rout Giants 38-10, improve to 8-5",
+   "s": "Sam Darnold threw five touchdown passes with a perfect passer rating, and Jaxon Smith-Njigba caught three to tie Doug Baldwin's team record of 14 TDs. Seattle's defense sacked J.J. McCarthy six times, keeping playoff hopes alive.",
+   "src": "KIRO 7",
+   "u": "https://www.kiro7.com/news/local/seahawks-dominate-giants-38-10-sam-darnold-throws-five-touchdowns-keep-playoff-hopes-alive/3QL5DX2MVFARPAX3WEINKOVIX4/",
+   "t": "2026-12-13",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Billy Frank Jr. statue dedicated in U.S. Capitol",
+   "s": "The Nisqually treaty-rights leader's bronze statue, replacing Marcus Whitman's, is unveiled Tuesday afternoon in National Statuary Hall, the first of a contemporary Native American there.",
+   "date": "2026-12-15",
+   "src": "Washington State Standard",
+   "u": "https://washingtonstatestandard.com/2026/12/08/dedication-of-billy-frank-jr-statue-set-for-next-week-in-the-u-s-capitol/"
+  },
+  {
+   "h": "NBA owners hear Seattle, Las Vegas expansion bids",
+   "s": "The NBA Board of Governors meets virtually on expansion; the league is recommending a Las Vegas group while Seattle's One Roof bid, needing at least $7 billion, keeps negotiating.",
+   "date": "2026-12-16",
+   "src": "Seattle Sports (MyNorthwest)",
+   "u": "https://sports.mynorthwest.com/seattle-sports-pit/nba-picks-las-vegas-expansion-group-seattle-sonics-bid-intensifying"
+  },
+  {
+   "h": "Ferguson budget proposals due",
+   "s": "Gov. Ferguson is set to release his supplemental budget proposals by Dec. 20, with deep cuts expected to close a roughly $4 billion shortfall.",
+   "date": "2026-12-20",
+   "src": "The Columbian",
+   "u": "https://www.columbian.com/news/2026/nov/17/wa-governor-looks-to-sharply-pare-spending-in-face-of-4b-budget-shortfall/"
+  }
+ ]
+}
