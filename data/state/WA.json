@@ -10,6 +10,15 @@
    "act": true
   },
   {
+   "h": "Flood watch for Mason County through late Wednesday",
+   "s": "NWS Seattle says heavy rain runoff could flood rivers, creeks and low-lying spots in Mason County, where the Skokomish River is running high. People in flood-prone areas should watch for upgraded warnings.",
+   "src": "UW Atmospheric Sciences (NWS Seattle alerts)",
+   "u": "https://a.atmos.washington.edu/data/warning_report.WWA.html",
+   "t": "2026-12-14",
+   "impact": 3,
+   "act": true
+  },
+  {
    "h": "State study: AI could touch a quarter of WA jobs",
    "s": "An Employment Security Department analysis estimates about 874,000 Washington jobs, roughly 25% of the workforce, are heavily exposed to AI tools, led by software developers, office clerks and customer service workers. Most occupations show little exposure.",
    "src": "Washington State Standard",
