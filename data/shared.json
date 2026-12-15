@@ -10,6 +10,15 @@
    "act": true
   },
   {
+   "h": "Federal layoffs curbed through April 2028 in union settlement",
+   "s": "The administration agreed to cancel pending layoffs of 10 or more federal employees and require 60-day public comment on future ones. Finalized cuts stand, but workers laid off in 2025-26 get rehiring preference. A court must still approve.",
+   "src": "Federal News Network",
+   "u": "https://federalnewsnetwork.com/workforce/2026/12/trump-administration-agrees-to-new-restrictions-on-federal-employee-layoffs/",
+   "t": "2026-12-14",
+   "impact": 4,
+   "act": false
+  },
+  {
    "h": "Judge throws out Comey classified-leak case as filed too late",
    "s": "U.S. District Judge Trevor McFadden, a Trump appointee, found prosecutors missed the 10-year limit to indict the former FBI director over a 2016 disclosure. He left open a new grand jury case; the Justice Department signaled it will press on.",
    "src": "KPBS (NPR/AP)",
@@ -57,6 +66,15 @@
    "act": false
   },
   {
+   "h": "Saudi Arabia says it downed Houthi missile aimed at Riyadh",
+   "s": "The Saudi-led coalition reported the interception early Tuesday and a thwarted drone attack on the capital. Yemen's Houthi-run Health Ministry blamed Saudi Arabia for an airstrike in Taiz that it said killed four, including three children.",
+   "src": "The Daily Gazette (AP)",
+   "u": "https://www.dailygazette.com/hv360/ap/national/saudi-arabia-intercepts-a-houthi-missile-headed-for-riyadh-and-other-mideast-news/article_a59117df-d8df-543f-8adc-74159ce0ae1a.html",
+   "t": "2026-12-15",
+   "impact": 4,
+   "act": false
+  },
+  {
    "h": "U.S. and India sign trade deal at G20 in Miami",
    "s": "India agreed to cut or remove tariffs on U.S. industrial and farm goods and buy $500 billion of American energy, aircraft, technology and coal over five years. Legal review is pending; no final U.S. tariff rate was announced.",
    "src": "Yahoo Finance (AFP)",
@@ -81,15 +99,6 @@
    "u": "https://www.khaama.com/irans-irgc-claims-attack-on-us-drone-command-centre-at-kuwait-air-base/",
    "t": "2026-12-14",
    "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Gunmen kill 13 at home in southwest Colombia",
-   "s": "Attackers in two trucks opened fire on a gathering in rural Padilla, Cauca, early Monday, also wounding seven. It followed weekend drone attacks on government sites; six soldiers were reported killed in Catatumbo.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks",
-   "t": "2026-12-14",
-   "impact": 3,
    "act": false
   }
  ],
