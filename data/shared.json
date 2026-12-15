@@ -104,6 +104,15 @@
    "act": false
   },
   {
+   "h": "Nvidia pauses shipments of several AI chips to China",
+   "s": "Two unnamed sources told Reuters the halt covers four products, including the L20 and RTX Pro 6000D, that U.S. export rules allow. No reason or end date was given, and Nvidia had not commented.",
+   "src": "Free Malaysia Today (Reuters)",
+   "u": "https://www.freemalaysiatoday.com/category/business/2026/12/15/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules",
+   "t": "2026-12-15",
+   "impact": 4,
+   "act": false
+  },
+  {
    "h": "Azure Storage failure disrupts cloud services for 11+ hours",
    "s": "A failing host agent on Azure Storage servers knocked VMs, SQL Database, Cosmos DB and backups offline in several regions for over 11 hours starting Sunday. Microsoft found no sign of an attack; India's IndiGo cancelled 200-plus flights.",
    "src": "ITPro",
