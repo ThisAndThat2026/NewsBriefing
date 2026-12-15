@@ -1,15 +1,6 @@
 {
  "stories": [
   {
-   "h": "Snow advisory in King County Cascades extended to 2 p.m.",
-   "s": "The National Weather Service now expects another 1 to 2 inches of snow in the mountains through 2 p.m. Tuesday, an hour later than first forecast. Plan on slippery roads.",
-   "src": "National Weather Service",
-   "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.331e5dcd9fd9d9854034cc87c834da1ecf5329a0.001.1",
-   "t": "2026-12-15",
-   "impact": 3,
-   "act": true
-  },
-  {
    "h": "Southbound I-405 closes overnight in Bellevue near Factoria",
    "s": "All southbound lanes between I-90 and Coal Creek Parkway shut from 11:30 p.m. Tuesday to 4 a.m. Wednesday for sign work, with a detour. I-5 south in Kent also loses up to three lanes from 10 p.m.",
    "src": "KIRO 7",

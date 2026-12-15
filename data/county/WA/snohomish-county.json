@@ -1,15 +1,6 @@
 {
  "stories": [
   {
-   "h": "Snow advisory in Snohomish County Cascades extended to 2 p.m.",
-   "s": "The National Weather Service now expects another 1 to 2 inches of snow in the mountains through 2 p.m. Tuesday, an hour later than first forecast. Plan on slippery roads.",
-   "src": "National Weather Service",
-   "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.331e5dcd9fd9d9854034cc87c834da1ecf5329a0.001.1",
-   "t": "2026-12-15",
-   "impact": 3,
-   "act": true
-  },
-  {
    "h": "Flying roofing cuts power to 3,300 in Everett",
    "s": "Loose roofing hit power lines Monday afternoon, knocking out parts of downtown, Riverside, Lowell and Port Gardner and pausing Superior Court services. The PUD restored power around 2:10 p.m.",
    "src": "The Herald (Everett)",
