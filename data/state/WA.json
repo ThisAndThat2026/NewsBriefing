@@ -1,12 +1,12 @@
 {
  "stories": [
   {
-   "h": "Wind advisories Monday as strong front hits Western Washington",
-   "s": "NWS Seattle has wind advisories Monday afternoon and evening for the coast, San Juans, Island County and northern lowlands, with gusts to 45-50 mph. Windy rain reaches Seattle and Everett Monday night; Everett could see up to an inch.",
-   "src": "UW Atmospheric Sciences (NWS Seattle zone forecast)",
-   "u": "https://a.atmos.washington.edu/data/zone_report.KSEW.html",
-   "t": "2026-12-13",
-   "impact": 4,
+   "h": "Wind advisory Tuesday for Spokane and Eastern Washington",
+   "s": "Gusts of 40 to 50 mph are forecast from 1 a.m. to 4 p.m. Tuesday around Spokane, Wenatchee, Moses Lake and the Palouse, with downed limbs and some outages possible. Western Washington's coastal and northern wind advisories expire late Monday.",
+   "src": "National Weather Service",
+   "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a4b1472a68e98cbdcfd05830179099daef251872.001.1",
+   "t": "2026-12-14",
+   "impact": 3,
    "act": true
   },
   {
