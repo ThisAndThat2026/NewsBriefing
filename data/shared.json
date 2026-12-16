@@ -57,10 +57,18 @@
       "act": false
     },
     {
+      "h": "Tankers attacked off Saudi Arabia and Iraq",
+      "s": "An unidentified projectile set an oil tanker ablaze about 96 nautical miles east of Ras al-Khafji, Saudi Arabia. Drones also targeted two foreign tankers near Basra, Iraq. The reports don't say who was responsible.",
+      "src": "The New Arab",
+      "u": "https://www.newarab.com/news/tankers-attacked-gulf-israeli-forces-kill-un-staff-syria",
+      "t": "2026-12-16",
+      "impact": 4
+    },
+    {
       "h": "Stray Israeli shell hits UN post in Syria, killing two",
-      "s": "A UN source says two peacekeepers died and at least 10 people were hurt Wednesday near Mount Hermon. The military expressed regret, is evacuating the wounded to Israel and promised an investigation.",
-      "src": "The Jerusalem Post",
-      "u": "https://www.jpost.com/middle-east/article-918425",
+      "s": "The two dead peacekeepers were from Nepal, and 12 other people were injured in Wednesday's strike in southern Syria. Israel called it a mistake and voiced regret. Prime Minister Eisenkot ordered an investigation; Syria condemned an escalation.",
+      "src": "KSAT (AP)",
+      "u": "https://www.ksat.com/news/2026/12/16/israeli-artillery-hits-a-un-facility-in-syria-killing-2-nepalese-peacekeepers/",
       "t": "2026-12-16",
       "impact": 4
     },
@@ -89,15 +97,6 @@
       "u": "https://www.ksat.com/news/world/2026/12/16/saudi-arabia-intercepts-cruise-missile-fired-by-houthis-and-other-mideast-news/",
       "t": "2026-12-16",
       "impact": 4,
-      "act": false
-    },
-    {
-      "h": "G20 ends with Trump-Xi dinner; Brazil rejects declaration",
-      "s": "The leaders met privately at Trump's Doral resort Tuesday, where Trump said they would discuss AI guardrails. Brazil refused to back the summit's closing document. Britain takes over the G20 presidency in 2027.",
-      "src": "KSTP (AP)",
-      "u": "https://kstp.com/ap-top-news/ap-top-news-international/the-latest-trump-meets-chinas-xi-over-private-dinner-in-his-final-scheduled-event-of-the-g20/",
-      "t": "2026-12-15",
-      "impact": 3,
       "act": false
     }
   ],
