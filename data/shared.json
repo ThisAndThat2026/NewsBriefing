@@ -37,16 +37,25 @@
    "act": false
   },
   {
-   "h": "Congress's final week: defense bill and FISA in limbo",
-   "s": "After hardline Republicans sank a procedural vote, House leaders are retrying the defense bill and a FISA surveillance extension. The Senate may pass the farm bill midweek. Congress risks its first year without a defense bill in 65 years.",
-   "src": "Punchbowl News",
-   "u": "https://punchbowl.news/article/washington/what-now-congress-last-week/",
-   "t": "2026-12-14",
+   "h": "House blocks defense bill again; FISA vote pulled",
+   "s": "Four Republicans joined Democrats Tuesday to defeat, 212-216, the procedural vote needed to debate the $1.15 trillion defense bill. Leaders also shelved a vote on FISA surveillance powers for lack of support. The next step is unclear.",
+   "src": "Yahoo News (The Hill)",
+   "u": "https://www.yahoo.com/news/politics/articles/house-fails-advance-1-15-215625038.html",
+   "t": "2026-12-15",
    "impact": 3,
    "act": false
   }
  ],
  "world": [
+  {
+   "h": "Russian missiles kill seven in Kyiv hours after prisoner swap",
+   "s": "Ballistic missiles hit the capital Tuesday evening, injuring at least 10 people, four of them children. A critical infrastructure site and a heating line were damaged, so the Obolon and Podil districts may lose heat.",
+   "src": "h.ua",
+   "u": "https://en.h.ua/2026/12/15/russian-missile-attack-kyiv-kills-seven",
+   "t": "2026-12-15",
+   "impact": 4,
+   "act": false
+  },
   {
    "h": "Trump announces Christmas ceasefire in Ukraine at G20",
    "s": "Trump said Russia and Ukraine will stop fighting Dec. 24-26, adding to truces planned for New Year's and Orthodox Christmas. Zelensky, who was not invited to the Florida summit, confirmed it Monday evening.",
@@ -89,15 +98,6 @@
    "src": "Yahoo Finance (AFP)",
    "u": "https://finance.yahoo.com/economy/policy/articles/us-india-sign-trade-deal-104408223.html",
    "t": "2026-12-15",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Earthquake in northwest China kills at least 62",
-   "s": "A shallow magnitude 5.8 quake (USGS: 5.4) struck Gansu province's Huining County early Monday, killing at least 62 and injuring 121. About 41 people may be trapped as rescuers work in freezing temperatures.",
-   "src": "KPBS (AP)",
-   "u": "https://www.kpbs.org/news/international/2026/12/13/earthquake-in-china-kills-at-least-62-as-rescuers-search-in-freezing-temperatures",
-   "t": "2026-12-14",
    "impact": 4,
    "act": false
   }
