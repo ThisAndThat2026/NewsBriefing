@@ -1,57 +1,57 @@
 {
-  "stories": [
-    {
-      "h": "Stray Israeli shell hits UN post in Syria, killing two",
-      "s": "The two dead peacekeepers were from Nepal, and 12 other people were injured in Wednesday's strike in southern Syria. Israel called it a mistake and voiced regret. Prime Minister Eisenkot ordered an investigation; Syria condemned an escalation.",
-      "src": "KSAT (AP)",
-      "u": "https://www.ksat.com/news/2026/12/16/israeli-artillery-hits-a-un-facility-in-syria-killing-2-nepalese-peacekeepers/",
-      "t": "2026-12-16",
-      "impact": 4
-    },
-    {
-      "h": "Eisenkot vows crackdown after protesters attack Jerusalem drivers",
-      "s": "Anti-government demonstrators blocked roads and assaulted motorists overnight, reportedly singling out Arabs. Police arrested four people and formed a task force to find more suspects. Likud plans a Tel Aviv rally Saturday.",
-      "src": "Al-Monitor (Reuters)",
-      "u": "https://www.al-monitor.com/originals/2026/12/israeli-pm-eisenkot-vows-crackdown-racist-anti-government-protests-turn-violent",
-      "t": "2026-12-16",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "Gaza says four hospitals may close within two days",
-      "s": "The Health Ministry blames fuel shortages. Separately, conjoined twins about four days old died in Gaza; TRT World reports Israeli restrictions had blocked their transfer abroad for surgery.",
-      "src": "TRT World",
-      "u": "https://www.trtworld.com/article/cc131f85d2c0",
-      "t": "2026-12-16",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "Top judge meets candidates to lead Oct. 7 inquiry",
-      "s": "Supreme Court President Isaac Amit met retired justices Esther Hayut and Uzi Vogelman, the court system said Wednesday. He will appoint all five members, with names announced once the panel is complete.",
-      "src": "The Jerusalem Post",
-      "u": "https://www.jpost.com/israel-news/article-918392",
-      "t": "2026-12-16",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "EU's Kallas sees fresh start with Israel",
-      "s": "On a visit to Jerusalem Tuesday, the EU foreign policy chief met Foreign Minister Yair Lapid, who pledged action against extremist settlers. She said the bloc is ready to get more aid into Gaza.",
-      "src": "i24NEWS",
-      "u": "https://www.i24news.tv/en/news/israel/diplomacy/artc-eu-foreign-policy-cief-kallas-meets-fm-lapid-in-first-senior-foreign-visit-since-eisenkot-took-office",
-      "t": "2026-12-15",
-      "impact": 3,
-      "act": false
-    }
-  ],
-  "coming": [
-    {
-      "h": "Likud rally in Tel Aviv",
-      "s": "Likud has called another rally against the new government for Saturday.",
-      "date": "2026-12-19",
-      "src": "Al-Monitor (Reuters)",
-      "u": "https://www.al-monitor.com/originals/2026/12/israeli-pm-eisenkot-vows-crackdown-racist-anti-government-protests-turn-violent"
-    }
-  ]
+ "stories": [
+  {
+   "h": "Stray Israeli shell kills three UN peacekeepers, Nepal sources say",
+   "s": "Nepal's Foreign Ministry sources put the toll at three Nepali soldiers, with 15 people hurt; the UN earlier reported two dead and 12 injured. Israel says the shell hit the southern Syria post by accident and is investigating.",
+   "src": "ThePrint (PTI)",
+   "u": "https://theprint.in/world/israeli-shelling-kills-3-nepali-un-peacekeepers-in-syria-indian-soldiers-safe/3128815/",
+   "t": "2026-12-16",
+   "impact": 4
+  },
+  {
+   "h": "Eisenkot vows crackdown after protesters attack Jerusalem drivers",
+   "s": "Anti-government demonstrators blocked roads and assaulted motorists overnight, reportedly singling out Arabs. Police arrested four people and formed a task force to find more suspects. Likud plans a Tel Aviv rally Saturday.",
+   "src": "Al-Monitor (Reuters)",
+   "u": "https://www.al-monitor.com/originals/2026/12/israeli-pm-eisenkot-vows-crackdown-racist-anti-government-protests-turn-violent",
+   "t": "2026-12-16",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Gaza says four hospitals may close within two days",
+   "s": "The Health Ministry blames fuel shortages. Separately, conjoined twins about four days old died in Gaza; TRT World reports Israeli restrictions had blocked their transfer abroad for surgery.",
+   "src": "TRT World",
+   "u": "https://www.trtworld.com/article/cc131f85d2c0",
+   "t": "2026-12-16",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Top judge meets candidates to lead Oct. 7 inquiry",
+   "s": "Supreme Court President Isaac Amit met retired justices Esther Hayut and Uzi Vogelman, the court system said Wednesday. He will appoint all five members, with names announced once the panel is complete.",
+   "src": "The Jerusalem Post",
+   "u": "https://www.jpost.com/israel-news/article-918392",
+   "t": "2026-12-16",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "EU's Kallas sees fresh start with Israel",
+   "s": "On a visit to Jerusalem Tuesday, the EU foreign policy chief met Foreign Minister Yair Lapid, who pledged action against extremist settlers. She said the bloc is ready to get more aid into Gaza.",
+   "src": "i24NEWS",
+   "u": "https://www.i24news.tv/en/news/israel/diplomacy/artc-eu-foreign-policy-cief-kallas-meets-fm-lapid-in-first-senior-foreign-visit-since-eisenkot-took-office",
+   "t": "2026-12-15",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Likud rally in Tel Aviv",
+   "s": "Likud has called another rally against the new government for Saturday.",
+   "date": "2026-12-19",
+   "src": "Al-Monitor (Reuters)",
+   "u": "https://www.al-monitor.com/originals/2026/12/israeli-pm-eisenkot-vows-crackdown-racist-anti-government-protests-turn-violent"
+  }
+ ]
 }

@@ -10,6 +10,15 @@
    "act": true
   },
   {
+   "h": "Winter storm watch now covers western Cascades too",
+   "s": "From Thursday afternoon through Sunday afternoon, 1 to 3 feet of snow and 45 mph gusts are possible in the Cascades from Whatcom County south through King, Pierce and Lewis. Heaviest snow: Friday night into Saturday, and Sunday.",
+   "src": "GovOneStop (National Weather Service)",
+   "u": "https://govonestop.com/nws/washington-severe-winter-storm-watch-effective-12162026-1229-0",
+   "t": "2026-12-16",
+   "impact": 4,
+   "act": true
+  },
+  {
    "h": "Wind advisory widens to Whatcom, Skagit and San Juan today",
    "s": "Southeast gusts up to 45 mph are expected until 4 p.m. in San Juan County and the western Whatcom, Skagit and northwest Snohomish lowlands, joining Island County and Port Townsend. Limbs may fall, with a few power outages.",
    "src": "National Weather Service",
@@ -43,15 +52,6 @@
    "u": "https://washingtonstatestandard.com/2026/12/14/washington-ag-aims-to-limit-unfair-and-unreasonable-energy-rate-hikes/",
    "t": "2026-12-14",
    "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Spokane community colleges still offline after security incident",
-   "s": "Most technology remains shut down over what the colleges call a serious network security issue, and a representative expects several more days of outage. Faculty were told to print grading documents.",
-   "src": "KXLY 920",
-   "u": "https://kxly920.com/2026/12/15/spokane-colleges-keep-computers-offline-as-security-investigation-continues/",
-   "t": "2026-12-15",
-   "impact": 2,
    "act": false
   }
  ],
