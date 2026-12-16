@@ -1,6 +1,15 @@
 {
  "stories": [
   {
+   "h": "Wind advisory for northwest Snohomish County until 4 p.m.",
+   "s": "Southeast winds of 15 to 25 mph could gust to 45 mph in the northwestern lowlands, strongest along the water. Secure loose objects; falling limbs and a few power outages are possible.",
+   "src": "National Weather Service",
+   "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6f767fa8c055f22f0a3f2fbd681854f99ff8d349.001.1",
+   "t": "2026-12-16",
+   "impact": 3,
+   "act": true
+  },
+  {
    "h": "Bills would fund U.S. 2 trestle with sales tax or tolls",
    "s": "Filed Tuesday, they let the county adopt a 0.3% sales tax; without approval by July 2028, trestle tolls would be authorized. The state's very early corridor estimate is $2 billion to $4 billion.",
    "src": "Lynnwood Times",
