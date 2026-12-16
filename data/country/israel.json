@@ -1,18 +1,19 @@
 {
  "stories": [
   {
-   "h": "Stray Israeli shell kills three UN peacekeepers, Nepal sources say",
-   "s": "Nepal's Foreign Ministry sources put the toll at three Nepali soldiers, with 15 people hurt; the UN earlier reported two dead and 12 injured. Israel says the shell hit the southern Syria post by accident and is investigating.",
-   "src": "ThePrint (PTI)",
-   "u": "https://theprint.in/world/israeli-shelling-kills-3-nepali-un-peacekeepers-in-syria-indian-soldiers-safe/3128815/",
+   "h": "Stray Israeli shell kills four Nepali UN peacekeepers",
+   "s": "The toll rose after one soldier died during evacuation and another in an Israeli hospital. Israel's military says it hit the southern Syria post by accident, voiced regret and promised an investigation. Counts of the wounded vary.",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/errant-israeli-shell-hits-un-site-in-syria-idf-says-killing-4-nepalese-peacekeepers/",
    "t": "2026-12-16",
-   "impact": 4
+   "impact": 4,
+   "act": false
   },
   {
-   "h": "Eisenkot vows crackdown after protesters attack Jerusalem drivers",
-   "s": "Anti-government demonstrators blocked roads and assaulted motorists overnight, reportedly singling out Arabs. Police arrested four people and formed a task force to find more suspects. Likud plans a Tel Aviv rally Saturday.",
-   "src": "Al-Monitor (Reuters)",
-   "u": "https://www.al-monitor.com/originals/2026/12/israeli-pm-eisenkot-vows-crackdown-racist-anti-government-protests-turn-violent",
+   "h": "Ten arrested as rioters target Arab drivers in north",
+   "s": "Anti-government protesters blocked roads in Nahariya and Kiryat Ata on Wednesday evening, a day after similar attacks in Jerusalem. Public Security Minister Yair Golan called it Jewish terror and promised zero tolerance.",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/liveblog_entry/10-arrested-as-rioters-block-roads-target-arab-drivers-in-north-golan-slams-jewish-terror/",
    "t": "2026-12-16",
    "impact": 4,
    "act": false
@@ -36,12 +37,12 @@
    "act": false
   },
   {
-   "h": "EU's Kallas sees fresh start with Israel",
-   "s": "On a visit to Jerusalem Tuesday, the EU foreign policy chief met Foreign Minister Yair Lapid, who pledged action against extremist settlers. She said the bloc is ready to get more aid into Gaza.",
-   "src": "i24NEWS",
-   "u": "https://www.i24news.tv/en/news/israel/diplomacy/artc-eu-foreign-policy-cief-kallas-meets-fm-lapid-in-first-senior-foreign-visit-since-eisenkot-took-office",
-   "t": "2026-12-15",
-   "impact": 3,
+   "h": "Israel approves first settlement homes under Eisenkot",
+   "s": "A Defense Ministry panel gave final approval to 938 West Bank housing units and advanced 2,090 more at an earlier stage. Defense Minister Avigdor Liberman backed the move; Peace Now called it irresponsible.",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/liveblog_entry/israel-green-lights-new-settlement-construction-for-first-time-under-eisenkot-government/",
+   "t": "2026-12-16",
+   "impact": 4,
    "act": false
   }
  ],

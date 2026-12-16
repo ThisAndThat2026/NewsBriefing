@@ -57,20 +57,22 @@
    "act": false
   },
   {
-   "h": "Tankers attacked off Saudi Arabia and Iraq",
-   "s": "An unidentified projectile set an oil tanker ablaze about 96 nautical miles east of Ras al-Khafji, Saudi Arabia. Drones also targeted two foreign tankers near Basra, Iraq. The reports don't say who was responsible.",
-   "src": "The New Arab",
-   "u": "https://www.newarab.com/news/tankers-attacked-gulf-israeli-forces-kill-un-staff-syria",
+   "h": "Tanker sunk off Djibouti, four crew missing",
+   "s": "A projectile sank the chemical and oil tanker Lilac 33 nautical miles off the coast, a UK maritime agency says. A sailing yacht rescued 19 of the 23 aboard. A security firm says the Houthis were likely responsible.",
+   "src": "The Times of Israel (AFP)",
+   "u": "https://www.timesofisrael.com/liveblog_entry/tanker-sank-off-djibouti-in-likely-houthi-attack/",
    "t": "2026-12-16",
-   "impact": 4
+   "impact": 4,
+   "act": false
   },
   {
-   "h": "Stray Israeli shell kills three UN peacekeepers, Nepal sources say",
-   "s": "Nepal's Foreign Ministry sources put the toll at three Nepali soldiers, with 15 people hurt; the UN earlier reported two dead and 12 injured. Israel says the shell hit the southern Syria post by accident and is investigating.",
-   "src": "ThePrint (PTI)",
-   "u": "https://theprint.in/world/israeli-shelling-kills-3-nepali-un-peacekeepers-in-syria-indian-soldiers-safe/3128815/",
+   "h": "Stray Israeli shell kills four Nepali UN peacekeepers",
+   "s": "The toll rose after one soldier died during evacuation and another in an Israeli hospital. Israel's military says it hit the southern Syria post by accident, voiced regret and promised an investigation. Counts of the wounded vary.",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/errant-israeli-shell-hits-un-site-in-syria-idf-says-killing-4-nepalese-peacekeepers/",
    "t": "2026-12-16",
-   "impact": 4
+   "impact": 4,
+   "act": false
   },
   {
    "h": "Russian missiles kill seven in Kyiv, injure 20",
@@ -91,10 +93,10 @@
    "act": false
   },
   {
-   "h": "Saudi Arabia shoots down Houthi cruise missile near Riyadh",
-   "s": "The interception, announced Wednesday, came a day after a missile and three drones aimed at the capital were destroyed. Last week a Houthi strike on a Riyadh skyscraper wounded 13 people.",
-   "src": "KSAT (AP)",
-   "u": "https://www.ksat.com/news/world/2026/12/16/saudi-arabia-intercepts-cruise-missile-fired-by-houthis-and-other-mideast-news/",
+   "h": "EU and India sign landmark free trade deal",
+   "s": "Prime Minister Modi signed the pact in Brussels, covering a market of about 2 billion people and cutting or ending most tariffs. The European Parliament is expected to vote in the first half of 2027; India must also ratify.",
+   "src": "Euronews",
+   "u": "https://www.euronews.com/2026/12/16/eu-summit-leaders-to-meet-modi-after-free-trade-deal-signature",
    "t": "2026-12-16",
    "impact": 4,
    "act": false
