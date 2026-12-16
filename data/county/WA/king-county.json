@@ -1,6 +1,15 @@
 {
  "stories": [
   {
+   "h": "Seattle schools chief revises closure list, spares Decatur",
+   "s": "The updated plan would close nine schools, including Queen Anne, Stevens, Sacajawea and Sand Point. It goes to the School Board at 4:30 p.m. today. Hearings start in January, with votes expected in February.",
+   "src": "Focal News",
+   "u": "https://focalnews.org/seattle-wa/local/seattle-superintendent-revises-school-merger-plan-spares-decatur-elementary",
+   "t": "2026-12-16",
+   "impact": 4,
+   "act": true
+  },
+  {
    "h": "I-5 express lanes in Seattle closing early through Thursday",
    "s": "All Ship Canal Bridge express lanes shut by 9 p.m. and reopen at 5 a.m. SR 161 in Federal Way also drops to one lane nightly through Dec. 19 for sewer work. Schedules depend on weather.",
    "src": "Yahoo News (KIRO 7)",
