@@ -1,6 +1,15 @@
 {
  "stories": [
   {
+   "h": "Gas smell across King, Snohomish counties traced to odorizer",
+   "s": "Puget Sound Energy says it found no hazardous leaks after widespread odor reports that began around midnight and prompted some Seattle evacuations. Pipeline operator Williams reported a fault that put too much odorant in the gas.",
+   "src": "KOMO News",
+   "u": "https://komonews.com/news/local/pse-investigates-for-leaks-after-reports-of-gas-smell-across-king-snohomish-counties-seattle-odor-scent-night-crews-hazard-odorizer-pipeline-safety",
+   "t": "2026-12-15",
+   "impact": 3,
+   "act": true
+  },
+  {
    "h": "Southbound I-405 closes overnight in Bellevue near Factoria",
    "s": "All southbound lanes between I-90 and Coal Creek Parkway shut from 11:30 p.m. Tuesday to 4 a.m. Wednesday for sign work, with a detour. I-5 south in Kent also loses up to three lanes from 10 p.m.",
    "src": "KIRO 7",

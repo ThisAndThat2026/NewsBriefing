@@ -1,6 +1,15 @@
 {
  "stories": [
   {
+   "h": "Gas smell across King, Snohomish counties traced to odorizer",
+   "s": "Puget Sound Energy says it found no hazardous leaks after widespread odor reports that began around midnight and prompted some Seattle evacuations. Pipeline operator Williams reported a fault that put too much odorant in the gas.",
+   "src": "KOMO News",
+   "u": "https://komonews.com/news/local/pse-investigates-for-leaks-after-reports-of-gas-smell-across-king-snohomish-counties-seattle-odor-scent-night-crews-hazard-odorizer-pipeline-safety",
+   "t": "2026-12-15",
+   "impact": 3,
+   "act": true
+  },
+  {
    "h": "Flying roofing cuts power to 3,300 in Everett",
    "s": "Loose roofing hit power lines Monday afternoon, knocking out parts of downtown, Riverside, Lowell and Port Gardner and pausing Superior Court services. The PUD restored power around 2:10 p.m.",
    "src": "The Herald (Everett)",
