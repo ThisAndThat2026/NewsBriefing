@@ -57,6 +57,14 @@
    "act": false
   },
   {
+   "h": "Iran says it ordered strikes on U.S. blockade ships",
+   "s": "Security chief Mohsen Rezaei said on state TV that Iran's military had issued a first order to break the U.S. naval blockade and would hit American vessels that come too close. The order couldn't be independently verified.",
+   "src": "The Defense Post",
+   "u": "https://thedefensepost.com/2026/12/15/iran-strike-us-warships/",
+   "t": "2026-12-15",
+   "impact": 4
+  },
+  {
    "h": "Trump announces Christmas ceasefire in Ukraine at G20",
    "s": "Trump said Russia and Ukraine will stop fighting Dec. 24-26, adding to truces planned for New Year's and Orthodox Christmas. Zelensky, who was not invited to the Florida summit, confirmed it Monday evening.",
    "src": "ABC7 Los Angeles (ABC News)",
@@ -79,15 +87,6 @@
    "s": "Brent fell toward $84 a barrel, near a four-month low, as ample supply outweighed war risk. Iran says five tankers struck mines since Monday morning; a UK maritime monitor has reported only one incident.",
    "src": "Energy Connects (Bloomberg)",
    "u": "https://www.energyconnects.com/news/oil/2026/december/oil-trades-near-four-month-low-as-glut-outweighs-hormuz-risks/",
-   "t": "2026-12-15",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Saudi Arabia says it downed Houthi missile aimed at Riyadh",
-   "s": "The Saudi-led coalition reported the interception early Tuesday and a thwarted drone attack on the capital. Yemen's Houthi-run Health Ministry blamed Saudi Arabia for an airstrike in Taiz that it said killed four, including three children.",
-   "src": "The Daily Gazette (AP)",
-   "u": "https://www.dailygazette.com/hv360/ap/national/saudi-arabia-intercepts-a-houthi-missile-headed-for-riyadh-and-other-mideast-news/article_a59117df-d8df-543f-8adc-74159ce0ae1a.html",
    "t": "2026-12-15",
    "impact": 4,
    "act": false
