@@ -1,6 +1,15 @@
 {
  "stories": [
   {
+   "h": "Winter storm watch: Stevens Pass area from Thursday afternoon",
+   "s": "One to 3 feet of mountain snow and 3 to 8 inches in valleys are possible through Sunday afternoon, including Leavenworth and Winthrop. Thursday evening and Friday morning commutes could be hit; travel may become impossible.",
+   "src": "National Weather Service",
+   "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0d7c427eaca4f817de3424e6e2ab944e3a47d951.001.1",
+   "t": "2026-12-16",
+   "impact": 4,
+   "act": true
+  },
+  {
    "h": "Wind advisory widens to Whatcom, Skagit and San Juan today",
    "s": "Southeast gusts up to 45 mph are expected until 4 p.m. in San Juan County and the western Whatcom, Skagit and northwest Snohomish lowlands, joining Island County and Port Townsend. Limbs may fall, with a few power outages.",
    "src": "National Weather Service",
