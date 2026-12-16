@@ -1,186 +1,194 @@
 {
- "us": [
-  {
-   "h": "Border Patrol agent charged with murder in Pretti shooting",
-   "s": "Minnesota prosecutors charged Jesus Ochoa, 44, with second-degree intentional murder and assault over the January killing of nurse Alex Pretti, 37, in Minneapolis during an immigration operation. Other agents involved were not charged.",
-   "src": "MPR News",
-   "u": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge",
-   "t": "2026-12-15",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Heavy snow, 45 mph gusts hit northern New England today",
-   "s": "Winter storm warnings cover three northern Vermont counties until 11 p.m. and northwest Maine from 4 p.m., with 4 to 8 inches likely. Northern New Hampshire is under an advisory, and Maine faces a flash freeze.",
-   "src": "Yahoo News (Boston 25 News)",
-   "u": "https://www.yahoo.com/news/weather-news/articles/snow-strong-winds-threaten-northern-123501759.html",
-   "t": "2026-12-16",
-   "impact": 3,
-   "act": true
-  },
-  {
-   "h": "Grand jury refused to indict Comey, prosecutor reveals",
-   "s": "Jurors declined last week to charge the former FBI director over an alleged classified leak, a court heard Tuesday. A magistrate judge criticized the Justice Department for not reporting it and wants an explanation Friday.",
-   "src": "PBS NewsHour (AP)",
-   "u": "https://www.pbs.org/newshour/politics/grand-jury-refused-to-indict-comey-in-classified-leak-case-prosecutor-says",
-   "t": "2026-12-15",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "House blocks defense bill again; FISA vote pulled",
-   "s": "Four Republicans joined Democrats Tuesday to defeat, 212-216, the procedural vote needed to debate the $1.15 trillion defense bill. Leaders also shelved a vote on FISA surveillance powers for lack of support. The next step is unclear.",
-   "src": "Yahoo News (The Hill)",
-   "u": "https://www.yahoo.com/news/politics/articles/house-fails-advance-1-15-215625038.html",
-   "t": "2026-12-15",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "El Al and Delta Connection jets bump tails at JFK",
-   "s": "An El Al 787 being pushed back early Tuesday hit an Endeavor Air regional jet, leaving three people with non-life-threatening injuries. El Al canceled its Tel Aviv flight with 260 aboard. The FAA is investigating.",
-   "src": "CBS News",
-   "u": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/",
-   "t": "2026-12-15",
-   "impact": 2,
-   "act": false
-  }
- ],
- "world": [
-  {
-   "h": "Iran says it has begun breaking the U.S. naval blockade",
-   "s": "Security chief Mohsen Rezaei says the armed forces have their orders and further steps will follow a set timeline. Analysts expect pressure on U.S. naval and supply vessels short of open war, though escalation is possible.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options",
-   "t": "2026-12-16",
-   "impact": 5,
-   "act": false
-  },
-  {
-   "h": "Russian missiles kill seven in Kyiv, injure 20",
-   "s": "Four children were among those hurt in Tuesday evening's strikes, which also damaged part of the city's heating network. Another person died in Dnipro. Zelensky accused Moscow of working to keep peace out of reach.",
-   "src": "Cyprus Mail (Reuters)",
-   "u": "https://cyprus-mail.com/2026/12/16/russian-missile-attack-kills-seven-in-kyiv-zelenskiy-says-moscow-hurting-peace-efforts",
-   "t": "2026-12-16",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Russia-Ukraine prisoner swap enters second day",
-   "s": "U.S. envoys Jared Kushner and Steve Witkoff flew to Belarus for the war's largest exchange. Kushner says 3,404 prisoners are going home; 1,000 were traded Tuesday. The two sides remain far apart on territory.",
-   "src": "The Moscow Times (Reuters)",
-   "u": "https://www.themoscowtimes.com/2026/12/16/russia-and-ukraine-begin-second-day-of-major-pow-exchange-a812538",
-   "t": "2026-12-16",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Saudi Arabia shoots down Houthi cruise missile near Riyadh",
-   "s": "The interception, announced Wednesday, came a day after a missile and three drones aimed at the capital were destroyed. Last week a Houthi strike on a Riyadh skyscraper wounded 13 people.",
-   "src": "KSAT (AP)",
-   "u": "https://www.ksat.com/news/world/2026/12/16/saudi-arabia-intercepts-cruise-missile-fired-by-houthis-and-other-mideast-news/",
-   "t": "2026-12-16",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "G20 ends with Trump-Xi dinner; Brazil rejects declaration",
-   "s": "The leaders met privately at Trump's Doral resort Tuesday, where Trump said they would discuss AI guardrails. Brazil refused to back the summit's closing document. Britain takes over the G20 presidency in 2027.",
-   "src": "KSTP (AP)",
-   "u": "https://kstp.com/ap-top-news/ap-top-news-international/the-latest-trump-meets-chinas-xi-over-private-dinner-in-his-final-scheduled-event-of-the-g20/",
-   "t": "2026-12-15",
-   "impact": 3,
-   "act": false
-  }
- ],
- "tech": [
-  {
-   "h": "Four states sue to halt training of new AI models",
-   "s": "Rhode Island, New Mexico, Kentucky and New Hampshire want a federal court to stop OpenAI, Anthropic, Google, Meta, SpaceX and others from training new models until they prove safe development, with court-appointed monitors.",
-   "src": "Axios",
-   "u": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
-   "t": "2026-12-16",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Allstate blames November outage on AI-driven cyberattacks",
-   "s": "In a new SEC filing, the insurer says suspicious activity began Nov. 18. It is still investigating the scope, is working with law enforcement, and doesn't expect a material impact.",
-   "src": "Yahoo Finance (TechCrunch)",
-   "u": "https://finance.yahoo.com/technology/ai/articles/allstate-finally-admits-massive-tech-234841886.html",
-   "t": "2026-12-15",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "New York Times licenses its content to Google for AI",
-   "s": "The multiyear deal reportedly lets Google show summaries and short excerpts in AI products and train its models on Times text. Terms weren't disclosed. The Times is still suing OpenAI and Microsoft.",
-   "src": "Yahoo Finance (TheWrap)",
-   "u": "https://finance.yahoo.com/technology/ai/articles/york-times-strikes-ai-content-135642525.html",
-   "t": "2026-12-15",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Stolen Nvidia chips worth $200 million recovered in California",
-   "s": "Police tracked the cargo after finding a stolen tractor-trailer in Ontario on Dec. 9. Two men pleaded not guilty Monday to grand theft. Police haven't said where the chips came from or were headed.",
-   "src": "Quartz",
-   "u": "https://qz.com/nvidia-chips-stolen-trucks-california-police-recovered-121626",
-   "t": "2026-12-16",
-   "impact": 2,
-   "act": false
-  },
-  {
-   "h": "OpenAI's Skydive lets ChatGPT run a Mac in real time",
-   "s": "The mode watches the screen and acts as users talk or type, pausing before sending messages or permanently deleting files. It's for Pro users outside the UK, EEA and Switzerland, plus Business Premium customers.",
-   "src": "MacRumors",
-   "u": "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/",
-   "t": "2026-12-14",
-   "impact": 2,
-   "act": false
-  }
- ],
- "talking": [
-  {
-   "h": "Cotton blocks permanent daylight saving time in Senate",
-   "s": "Sen. Tom Cotton objected Tuesday to Sen. Rick Scott's request for a vote, citing late winter sunrises. The House passed the bill in July, 308-117. Unless Congress acts, clocks next change March 14.",
-   "src": "Yahoo News (Newsweek)",
-   "u": "https://www.yahoo.com/news/politics/articles/republican-infighting-blocks-bill-pushing-010153369.html",
-   "t": "2026-12-16",
-   "impact": 2,
-   "act": false
-  },
-  {
-   "h": "G20 declaration renames AI \"Super Intelligence\"",
-   "s": "The summit's closing document uses the term in place of artificial intelligence, with a footnote saying the wording was chosen out of respect for the U.S. presidency.",
-   "src": "KSTP (AP)",
-   "u": "https://kstp.com/ap-top-news/ap-top-news-international/the-latest-trump-meets-chinas-xi-over-private-dinner-in-his-final-scheduled-event-of-the-g20/",
-   "t": "2026-12-15",
-   "impact": 2,
-   "act": false
-  }
- ],
- "coming": [
-  {
-   "h": "Lutnick faces Senate Banking Committee",
-   "s": "Commerce Secretary Howard Lutnick appears before the Senate Banking Committee on Thursday, during Congress's last scheduled week of the year.",
-   "date": "2026-12-17",
-   "src": "Punchbowl News",
-   "u": "https://punchbowl.news/article/washington/what-now-congress-last-week/"
-  },
-  {
-   "h": "Justice Department due in court over Comey grand jury",
-   "s": "A magistrate judge has ordered the department to explain Friday why it didn't report that jurors declined to indict James Comey.",
-   "date": "2026-12-18",
-   "src": "PBS NewsHour (AP)",
-   "u": "https://www.pbs.org/newshour/politics/grand-jury-refused-to-indict-comey-in-classified-leak-case-prosecutor-says"
-  },
-  {
-   "h": "Avengers: Doomsday and Dune: Part Three open",
-   "s": "Both films open Friday. Forecasts put Avengers at $370 million to $400 million, which would be a record domestic debut, and Dune at $85 million to $100 million.",
-   "date": "2026-12-18",
-   "src": "Boxoffice Pro",
-   "u": "https://www.boxofficepro.com/long-range-forecast-avengers-doomsday-locks-in-on-highest-all-time-domestic-debut/"
-  }
- ]
+  "us": [
+    {
+      "h": "Border Patrol agent charged with murder in Pretti shooting",
+      "s": "Minnesota prosecutors charged Jesus Ochoa, 44, with second-degree intentional murder and assault over the January killing of nurse Alex Pretti, 37, in Minneapolis during an immigration operation. Other agents involved were not charged.",
+      "src": "MPR News",
+      "u": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge",
+      "t": "2026-12-15",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Heavy snow, 45 mph gusts hit northern New England today",
+      "s": "Winter storm warnings cover three northern Vermont counties until 11 p.m. and northwest Maine from 4 p.m., with 4 to 8 inches likely. Northern New Hampshire is under an advisory, and Maine faces a flash freeze.",
+      "src": "Yahoo News (Boston 25 News)",
+      "u": "https://www.yahoo.com/news/weather-news/articles/snow-strong-winds-threaten-northern-123501759.html",
+      "t": "2026-12-16",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Grand jury refused to indict Comey, prosecutor reveals",
+      "s": "Jurors declined last week to charge the former FBI director over an alleged classified leak, a court heard Tuesday. A magistrate judge criticized the Justice Department for not reporting it and wants an explanation Friday.",
+      "src": "PBS NewsHour (AP)",
+      "u": "https://www.pbs.org/newshour/politics/grand-jury-refused-to-indict-comey-in-classified-leak-case-prosecutor-says",
+      "t": "2026-12-15",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "House blocks defense bill again; FISA vote pulled",
+      "s": "Four Republicans joined Democrats Tuesday to defeat, 212-216, the procedural vote needed to debate the $1.15 trillion defense bill. Leaders also shelved a vote on FISA surveillance powers for lack of support. The next step is unclear.",
+      "src": "Yahoo News (The Hill)",
+      "u": "https://www.yahoo.com/news/politics/articles/house-fails-advance-1-15-215625038.html",
+      "t": "2026-12-15",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "El Al and Delta Connection jets bump tails at JFK",
+      "s": "An El Al 787 being pushed back early Tuesday hit an Endeavor Air regional jet, leaving three people with non-life-threatening injuries. El Al canceled its Tel Aviv flight with 260 aboard. The FAA is investigating.",
+      "src": "CBS News",
+      "u": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/",
+      "t": "2026-12-15",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "world": [
+    {
+      "h": "Iran says it has begun breaking the U.S. naval blockade",
+      "s": "Security chief Mohsen Rezaei says the armed forces have their orders and further steps will follow a set timeline. Analysts expect pressure on U.S. naval and supply vessels short of open war, though escalation is possible.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options",
+      "t": "2026-12-16",
+      "impact": 5,
+      "act": false
+    },
+    {
+      "h": "Stray Israeli shell hits UN post in Syria, killing two",
+      "s": "A UN source says two peacekeepers died and at least 10 people were hurt Wednesday near Mount Hermon. The military expressed regret, is evacuating the wounded to Israel and promised an investigation.",
+      "src": "The Jerusalem Post",
+      "u": "https://www.jpost.com/middle-east/article-918425",
+      "t": "2026-12-16",
+      "impact": 4
+    },
+    {
+      "h": "Russian missiles kill seven in Kyiv, injure 20",
+      "s": "Four children were among those hurt in Tuesday evening's strikes, which also damaged part of the city's heating network. Another person died in Dnipro. Zelensky accused Moscow of working to keep peace out of reach.",
+      "src": "Cyprus Mail (Reuters)",
+      "u": "https://cyprus-mail.com/2026/12/16/russian-missile-attack-kills-seven-in-kyiv-zelenskiy-says-moscow-hurting-peace-efforts",
+      "t": "2026-12-16",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Russia-Ukraine prisoner swap enters second day",
+      "s": "U.S. envoys Jared Kushner and Steve Witkoff flew to Belarus for the war's largest exchange. Kushner says 3,404 prisoners are going home; 1,000 were traded Tuesday. The two sides remain far apart on territory.",
+      "src": "The Moscow Times (Reuters)",
+      "u": "https://www.themoscowtimes.com/2026/12/16/russia-and-ukraine-begin-second-day-of-major-pow-exchange-a812538",
+      "t": "2026-12-16",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Saudi Arabia shoots down Houthi cruise missile near Riyadh",
+      "s": "The interception, announced Wednesday, came a day after a missile and three drones aimed at the capital were destroyed. Last week a Houthi strike on a Riyadh skyscraper wounded 13 people.",
+      "src": "KSAT (AP)",
+      "u": "https://www.ksat.com/news/world/2026/12/16/saudi-arabia-intercepts-cruise-missile-fired-by-houthis-and-other-mideast-news/",
+      "t": "2026-12-16",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "G20 ends with Trump-Xi dinner; Brazil rejects declaration",
+      "s": "The leaders met privately at Trump's Doral resort Tuesday, where Trump said they would discuss AI guardrails. Brazil refused to back the summit's closing document. Britain takes over the G20 presidency in 2027.",
+      "src": "KSTP (AP)",
+      "u": "https://kstp.com/ap-top-news/ap-top-news-international/the-latest-trump-meets-chinas-xi-over-private-dinner-in-his-final-scheduled-event-of-the-g20/",
+      "t": "2026-12-15",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "tech": [
+    {
+      "h": "Four states sue to halt training of new AI models",
+      "s": "Rhode Island, New Mexico, Kentucky and New Hampshire want a federal court to stop OpenAI, Anthropic, Google, Meta, SpaceX and others from training new models until they prove safe development, with court-appointed monitors.",
+      "src": "Axios",
+      "u": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
+      "t": "2026-12-16",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Allstate blames November outage on AI-driven cyberattacks",
+      "s": "In a new SEC filing, the insurer says suspicious activity began Nov. 18. It is still investigating the scope, is working with law enforcement, and doesn't expect a material impact.",
+      "src": "Yahoo Finance (TechCrunch)",
+      "u": "https://finance.yahoo.com/technology/ai/articles/allstate-finally-admits-massive-tech-234841886.html",
+      "t": "2026-12-15",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "New York Times licenses its content to Google for AI",
+      "s": "The multiyear deal reportedly lets Google show summaries and short excerpts in AI products and train its models on Times text. Terms weren't disclosed. The Times is still suing OpenAI and Microsoft.",
+      "src": "Yahoo Finance (TheWrap)",
+      "u": "https://finance.yahoo.com/technology/ai/articles/york-times-strikes-ai-content-135642525.html",
+      "t": "2026-12-15",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Stolen Nvidia chips worth $200 million recovered in California",
+      "s": "Police tracked the cargo after finding a stolen tractor-trailer in Ontario on Dec. 9. Two men pleaded not guilty Monday to grand theft. Police haven't said where the chips came from or were headed.",
+      "src": "Quartz",
+      "u": "https://qz.com/nvidia-chips-stolen-trucks-california-police-recovered-121626",
+      "t": "2026-12-16",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "OpenAI's Skydive lets ChatGPT run a Mac in real time",
+      "s": "The mode watches the screen and acts as users talk or type, pausing before sending messages or permanently deleting files. It's for Pro users outside the UK, EEA and Switzerland, plus Business Premium customers.",
+      "src": "MacRumors",
+      "u": "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/",
+      "t": "2026-12-14",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "talking": [
+    {
+      "h": "Cotton blocks permanent daylight saving time in Senate",
+      "s": "Sen. Tom Cotton objected Tuesday to Sen. Rick Scott's request for a vote, citing late winter sunrises. The House passed the bill in July, 308-117. Unless Congress acts, clocks next change March 14.",
+      "src": "Yahoo News (Newsweek)",
+      "u": "https://www.yahoo.com/news/politics/articles/republican-infighting-blocks-bill-pushing-010153369.html",
+      "t": "2026-12-16",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "G20 declaration renames AI \"Super Intelligence\"",
+      "s": "The summit's closing document uses the term in place of artificial intelligence, with a footnote saying the wording was chosen out of respect for the U.S. presidency.",
+      "src": "KSTP (AP)",
+      "u": "https://kstp.com/ap-top-news/ap-top-news-international/the-latest-trump-meets-chinas-xi-over-private-dinner-in-his-final-scheduled-event-of-the-g20/",
+      "t": "2026-12-15",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Lutnick faces Senate Banking Committee",
+      "s": "Commerce Secretary Howard Lutnick appears before the Senate Banking Committee on Thursday, during Congress's last scheduled week of the year.",
+      "date": "2026-12-17",
+      "src": "Punchbowl News",
+      "u": "https://punchbowl.news/article/washington/what-now-congress-last-week/"
+    },
+    {
+      "h": "Justice Department due in court over Comey grand jury",
+      "s": "A magistrate judge has ordered the department to explain Friday why it didn't report that jurors declined to indict James Comey.",
+      "date": "2026-12-18",
+      "src": "PBS NewsHour (AP)",
+      "u": "https://www.pbs.org/newshour/politics/grand-jury-refused-to-indict-comey-in-classified-leak-case-prosecutor-says"
+    },
+    {
+      "h": "Avengers: Doomsday and Dune: Part Three open",
+      "s": "Both films open Friday. Forecasts put Avengers at $370 million to $400 million, which would be a record domestic debut, and Dune at $85 million to $100 million.",
+      "date": "2026-12-18",
+      "src": "Boxoffice Pro",
+      "u": "https://www.boxofficepro.com/long-range-forecast-avengers-doomsday-locks-in-on-highest-all-time-domestic-debut/"
+    }
+  ]
 }

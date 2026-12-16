@@ -1,58 +1,57 @@
 {
- "stories": [
-  {
-   "h": "Eisenkot vows crackdown after protesters attack Jerusalem drivers",
-   "s": "Anti-government demonstrators blocked roads and assaulted motorists overnight, reportedly singling out Arabs. Police arrested four people and formed a task force to find more suspects. Likud plans a Tel Aviv rally Saturday.",
-   "src": "Al-Monitor (Reuters)",
-   "u": "https://www.al-monitor.com/originals/2026/12/israeli-pm-eisenkot-vows-crackdown-racist-anti-government-protests-turn-violent",
-   "t": "2026-12-16",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Gaza says four hospitals may close within two days",
-   "s": "The Health Ministry blames fuel shortages. Separately, conjoined twins about four days old died in Gaza; TRT World reports Israeli restrictions had blocked their transfer abroad for surgery.",
-   "src": "TRT World",
-   "u": "https://www.trtworld.com/article/cc131f85d2c0",
-   "t": "2026-12-16",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Top judge meets candidates to lead Oct. 7 inquiry",
-   "s": "Supreme Court President Isaac Amit met retired justices Esther Hayut and Uzi Vogelman, the court system said Wednesday. He will appoint all five members, with names announced once the panel is complete.",
-   "src": "The Jerusalem Post",
-   "u": "https://www.jpost.com/israel-news/article-918392",
-   "t": "2026-12-16",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "EU's Kallas sees fresh start with Israel",
-   "s": "On a visit to Jerusalem Tuesday, the EU foreign policy chief met Foreign Minister Yair Lapid, who pledged action against extremist settlers. She said the bloc is ready to get more aid into Gaza.",
-   "src": "i24NEWS",
-   "u": "https://www.i24news.tv/en/news/israel/diplomacy/artc-eu-foreign-policy-cief-kallas-meets-fm-lapid-in-first-senior-foreign-visit-since-eisenkot-took-office",
-   "t": "2026-12-15",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Government reviews security for Benjamin and Sara Netanyahu",
-   "s": "Sources say the Eisenkot government is checking whether the former prime minister's and his wife's protection matches real security needs. It's unclear whether anything will change; a new advisory committee is planned.",
-   "src": "The Jerusalem Post",
-   "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918373",
-   "t": "2026-12-16",
-   "impact": 2,
-   "act": false
-  }
- ],
- "coming": [
-  {
-   "h": "Likud rally in Tel Aviv",
-   "s": "Likud has called another rally against the new government for Saturday.",
-   "date": "2026-12-19",
-   "src": "Al-Monitor (Reuters)",
-   "u": "https://www.al-monitor.com/originals/2026/12/israeli-pm-eisenkot-vows-crackdown-racist-anti-government-protests-turn-violent"
-  }
- ]
+  "stories": [
+    {
+      "h": "Stray Israeli shell hits UN post in Syria, killing two",
+      "s": "A UN source says two peacekeepers died and at least 10 people were hurt Wednesday near Mount Hermon. The military expressed regret, is evacuating the wounded to Israel and promised an investigation.",
+      "src": "The Jerusalem Post",
+      "u": "https://www.jpost.com/middle-east/article-918425",
+      "t": "2026-12-16",
+      "impact": 4
+    },
+    {
+      "h": "Eisenkot vows crackdown after protesters attack Jerusalem drivers",
+      "s": "Anti-government demonstrators blocked roads and assaulted motorists overnight, reportedly singling out Arabs. Police arrested four people and formed a task force to find more suspects. Likud plans a Tel Aviv rally Saturday.",
+      "src": "Al-Monitor (Reuters)",
+      "u": "https://www.al-monitor.com/originals/2026/12/israeli-pm-eisenkot-vows-crackdown-racist-anti-government-protests-turn-violent",
+      "t": "2026-12-16",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Gaza says four hospitals may close within two days",
+      "s": "The Health Ministry blames fuel shortages. Separately, conjoined twins about four days old died in Gaza; TRT World reports Israeli restrictions had blocked their transfer abroad for surgery.",
+      "src": "TRT World",
+      "u": "https://www.trtworld.com/article/cc131f85d2c0",
+      "t": "2026-12-16",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Top judge meets candidates to lead Oct. 7 inquiry",
+      "s": "Supreme Court President Isaac Amit met retired justices Esther Hayut and Uzi Vogelman, the court system said Wednesday. He will appoint all five members, with names announced once the panel is complete.",
+      "src": "The Jerusalem Post",
+      "u": "https://www.jpost.com/israel-news/article-918392",
+      "t": "2026-12-16",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "EU's Kallas sees fresh start with Israel",
+      "s": "On a visit to Jerusalem Tuesday, the EU foreign policy chief met Foreign Minister Yair Lapid, who pledged action against extremist settlers. She said the bloc is ready to get more aid into Gaza.",
+      "src": "i24NEWS",
+      "u": "https://www.i24news.tv/en/news/israel/diplomacy/artc-eu-foreign-policy-cief-kallas-meets-fm-lapid-in-first-senior-foreign-visit-since-eisenkot-took-office",
+      "t": "2026-12-15",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Likud rally in Tel Aviv",
+      "s": "Likud has called another rally against the new government for Saturday.",
+      "date": "2026-12-19",
+      "src": "Al-Monitor (Reuters)",
+      "u": "https://www.al-monitor.com/originals/2026/12/israeli-pm-eisenkot-vows-crackdown-racist-anti-government-protests-turn-violent"
+    }
+  ]
 }
