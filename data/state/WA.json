@@ -10,15 +10,6 @@
    "act": false
   },
   {
-   "h": "Wind advisory Tuesday for Spokane and Eastern Washington",
-   "s": "Gusts of 40 to 50 mph are forecast from 1 a.m. to 4 p.m. Tuesday around Spokane, Wenatchee, Moses Lake and the Palouse, with downed limbs and some outages possible. Western Washington's coastal and northern wind advisories expire late Monday.",
-   "src": "National Weather Service",
-   "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a4b1472a68e98cbdcfd05830179099daef251872.001.1",
-   "t": "2026-12-14",
-   "impact": 3,
-   "act": true
-  },
-  {
    "h": "Lawmakers pre-file 149 measures, including permanent standard time",
    "s": "Proposals ahead of the Jan. 11 session include two Senate bills that would keep Washington on Pacific Standard Time all year. By Friday, 89 Senate and 60 House measures had been filed.",
    "src": "The Columbian (Washington State Standard)",
