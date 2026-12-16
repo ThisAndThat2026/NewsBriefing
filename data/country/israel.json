@@ -1,49 +1,58 @@
 {
  "stories": [
   {
-   "h": "Jerusalem tower fire: arson suspected, 82 rescued",
-   "s": "Investigators found flammable material after Monday night's blaze at Migdal Ha'ir on Ben Yehuda Street. Two people were seriously hurt and eight moderately. The building had lacked fire safety approval since 2016.",
-   "src": "Ynet",
-   "u": "https://www.ynetnews.com/article/hk2dmyceml",
-   "t": "2026-12-15",
+   "h": "Eisenkot vows crackdown after protesters attack Jerusalem drivers",
+   "s": "Anti-government demonstrators blocked roads and assaulted motorists overnight, reportedly singling out Arabs. Police arrested four people and formed a task force to find more suspects. Likud plans a Tel Aviv rally Saturday.",
+   "src": "Al-Monitor (Reuters)",
+   "u": "https://www.al-monitor.com/originals/2026/12/israeli-pm-eisenkot-vows-crackdown-racist-anti-government-protests-turn-violent",
+   "t": "2026-12-16",
    "impact": 4,
    "act": false
   },
   {
-   "h": "Israel bombs Lebanon for first time under Eisenkot",
-   "s": "The military said Monday's strikes in the eastern Bekaa Valley hit underground Hezbollah sites, one formerly used to make missiles. Lebanese state media had no immediate reports of casualties.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government",
-   "t": "2026-12-15",
-   "impact": 4
-  },
-  {
-   "h": "Cabinet unanimously approves Oct. 7 state commission of inquiry",
-   "s": "Eisenkot's cabinet voted unanimously Monday for a five-member state inquiry covering 2014 through the last hostage's return. Supreme Court President Amit picks members, reportedly favoring Esther Hayut as chair; interim findings due within a year.",
-   "src": "Times of Israel",
-   "u": "https://www.timesofisrael.com/eisenkots-cabinet-unanimously-approves-state-inquiry-into-october-7-massacre",
-   "t": "2026-12-14",
+   "h": "Gaza says four hospitals may close within two days",
+   "s": "The Health Ministry blames fuel shortages. Separately, conjoined twins about four days old died in Gaza; TRT World reports Israeli restrictions had blocked their transfer abroad for surgery.",
+   "src": "TRT World",
+   "u": "https://www.trtworld.com/article/cc131f85d2c0",
+   "t": "2026-12-16",
    "impact": 4,
    "act": false
   },
   {
-   "h": "Knesset repeals law that would have weakened attorney general",
-   "s": "Lawmakers voted 59-40 early Tuesday to scrap a Netanyahu-era law due to take effect in January. It would have let ministers ignore the attorney general's legal opinions and given the coalition control over appointing and firing the post.",
-   "src": "Times of Israel",
-   "u": "https://www.timesofisrael.com/liveblog_entry/knesset-approves-law-repealing-legislation-weakening-ag/",
-   "t": "2026-12-14",
-   "impact": 4,
+   "h": "Top judge meets candidates to lead Oct. 7 inquiry",
+   "s": "Supreme Court President Isaac Amit met retired justices Esther Hayut and Uzi Vogelman, the court system said Wednesday. He will appoint all five members, with names announced once the panel is complete.",
+   "src": "The Jerusalem Post",
+   "u": "https://www.jpost.com/israel-news/article-918392",
+   "t": "2026-12-16",
+   "impact": 3,
    "act": false
   },
   {
-   "h": "Gaza hospitals warn of fuel running out from Wednesday",
-   "s": "Gaza's Health Ministry says Nasser and Al-Aqsa hospitals have fuel only until Wednesday. It also counted 21 people killed in the three days after Eisenkot's government took office, up from seven in the prior three.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/15/palestine-weekly-eisenkot-takes-office-but-few-changes-on-the-ground",
+   "h": "EU's Kallas sees fresh start with Israel",
+   "s": "On a visit to Jerusalem Tuesday, the EU foreign policy chief met Foreign Minister Yair Lapid, who pledged action against extremist settlers. She said the bloc is ready to get more aid into Gaza.",
+   "src": "i24NEWS",
+   "u": "https://www.i24news.tv/en/news/israel/diplomacy/artc-eu-foreign-policy-cief-kallas-meets-fm-lapid-in-first-senior-foreign-visit-since-eisenkot-took-office",
    "t": "2026-12-15",
-   "impact": 4,
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Government reviews security for Benjamin and Sara Netanyahu",
+   "s": "Sources say the Eisenkot government is checking whether the former prime minister's and his wife's protection matches real security needs. It's unclear whether anything will change; a new advisory committee is planned.",
+   "src": "The Jerusalem Post",
+   "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918373",
+   "t": "2026-12-16",
+   "impact": 2,
    "act": false
   }
  ],
- "coming": []
+ "coming": [
+  {
+   "h": "Likud rally in Tel Aviv",
+   "s": "Likud has called another rally against the new government for Saturday.",
+   "date": "2026-12-19",
+   "src": "Al-Monitor (Reuters)",
+   "u": "https://www.al-monitor.com/originals/2026/12/israeli-pm-eisenkot-vows-crackdown-racist-anti-government-protests-turn-violent"
+  }
+ ]
 }

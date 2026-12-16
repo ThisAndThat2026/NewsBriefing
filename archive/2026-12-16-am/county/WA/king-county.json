@@ -1,0 +1,72 @@
+{
+ "stories": [
+  {
+   "h": "Gas smell across King, Snohomish counties traced to odorizer",
+   "s": "Puget Sound Energy says it found no hazardous leaks after widespread odor reports that began around midnight and prompted some Seattle evacuations. Pipeline operator Williams reported a fault that put too much odorant in the gas.",
+   "src": "KOMO News",
+   "u": "https://komonews.com/news/local/pse-investigates-for-leaks-after-reports-of-gas-smell-across-king-snohomish-counties-seattle-odor-scent-night-crews-hazard-odorizer-pipeline-safety",
+   "t": "2026-12-15",
+   "impact": 3,
+   "act": true
+  },
+  {
+   "h": "Southbound I-405 closes overnight in Bellevue near Factoria",
+   "s": "All southbound lanes between I-90 and Coal Creek Parkway shut from 11:30 p.m. Tuesday to 4 a.m. Wednesday for sign work, with a detour. I-5 south in Kent also loses up to three lanes from 10 p.m.",
+   "src": "KIRO 7",
+   "u": "https://www.kiro7.com/news/local/overnight-closures-i-405-through-factoria-lead-this-weeks-wsdot-projects/M75RE6BQVRDOTOSY7KYWPJV7RI/",
+   "t": "2026-12-15",
+   "impact": 3,
+   "act": true
+  },
+  {
+   "h": "Boeing layoffs reach Renton, Kent, Auburn, Tukwila and Seattle",
+   "s": "King County plants and offices, including six Renton addresses, are on the list for Boeing's 835 Washington layoffs. Most begin Feb. 12; the company hasn't said how many jobs go at each location.",
+   "src": "Renton Reporter",
+   "u": "https://www.rentonreporter.com/2026/12/14/boeing-announces-layoffs-of-835-employees-including-south-county/",
+   "t": "2026-12-14",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Renton police name armed suspect in Grady Way killing",
+   "s": "Police are searching for Joshua Wayne Greening, 37, wanted for second-degree murder in Friday's fatal shooting of a 54-year-old man in a South Grady Way parking lot. He is considered armed and dangerous; call 911 if seen.",
+   "src": "KOMO News",
+   "u": "https://komonews.com/news/local/renton-police-identify-suspect-in-deadly-parking-lot-shooting-as-search-continues",
+   "t": "2026-12-13",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Angela Brady named permanent SDOT director",
+   "s": "Seattle Mayor Katie Wilson picked Brady to lead the city's transportation department permanently. Separately, safety work at Fauntleroy Way SW and SW Wildwood Place is due to finish by month's end.",
+   "src": "Westside Seattle",
+   "u": "https://www.westsideseattle.com/robinson-papers/2026/12/14/westside-daily-briefing",
+   "t": "2026-12-14",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Seattle School Board weighs budget fixes and school mergers",
+   "s": "The board's last regular meeting of 2026 starts at 4:30 p.m. The agenda covers the budget shortfall and preliminary merger options affecting up to 10 buildings.",
+   "date": "2026-12-16",
+   "src": "Westside Seattle",
+   "u": "https://www.westsideseattle.com/robinson-papers/2026/12/14/westside-daily-briefing"
+  },
+  {
+   "h": "Sound Transit board meets",
+   "s": "The Sound Transit board of directors holds its monthly meeting.",
+   "date": "2026-12-17",
+   "src": "Sound Transit",
+   "u": "https://www.soundtransit.org/get-to-know-us/news-events/calendar/board-directors-meeting-2026-12-17"
+  },
+  {
+   "h": "Lake Washington SD school closure feedback deadline",
+   "s": "Last day for families to comment on Lake Washington School District's school closure proposals.",
+   "date": "2026-12-18",
+   "src": "KOMO News",
+   "u": "https://komonews.com/news/local/lake-washington-school-district-presents-school-closure-proposals-lwsd-juanita-high-school-four-open-houses-proposals-budget-problems-closures"
+  }
+ ]
+}

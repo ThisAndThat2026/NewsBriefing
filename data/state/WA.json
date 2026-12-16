@@ -1,28 +1,46 @@
 {
  "stories": [
   {
-   "h": "Boeing to lay off 835 workers across Washington",
-   "s": "A state layoff notice released Monday shows most cuts starting Feb. 12 at sites including Everett, Renton, Seattle, Auburn, Kent, Puyallup and Moses Lake. Boeing did not give numbers for each site.",
-   "src": "Renton Reporter",
-   "u": "https://www.rentonreporter.com/2026/12/14/boeing-announces-layoffs-of-835-employees-including-south-county/",
-   "t": "2026-12-14",
-   "impact": 4,
+   "h": "Wind advisory today for Island County and Port Townsend",
+   "s": "Southeast gusts up to 50 mph are expected from 9 a.m. to 4 p.m. Wednesday, strongest along the water. Falling limbs and a few power outages are possible, and driving may be difficult for tall vehicles.",
+   "src": "National Weather Service",
+   "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8ceee556e2671a18710534005e498d157de86f05.001.1",
+   "t": "2026-12-16",
+   "impact": 3,
+   "act": true
+  },
+  {
+   "h": "Flu hospitalizations at four-year high for mid-December",
+   "s": "The state Department of Health counts 253 people hospitalized with flu, about 10 times the number a year ago, and 115 with COVID. RSV is also climbing.",
+   "src": "Yahoo News (KIRO 7)",
+   "u": "https://www.yahoo.com/news/science/articles/wa-dept-health-seeing-rise-063052815.html",
+   "t": "2026-12-15",
+   "impact": 3,
    "act": false
   },
   {
-   "h": "Lawmakers pre-file 149 measures, including permanent standard time",
-   "s": "Proposals ahead of the Jan. 11 session include two Senate bills that would keep Washington on Pacific Standard Time all year. By Friday, 89 Senate and 60 House measures had been filed.",
-   "src": "The Columbian (Washington State Standard)",
-   "u": "https://www.columbian.com/news/2026/dec/14/washington-lawmakers-tee-up-legislation-for-a-session-that-is-a-month-away/",
+   "h": "Paid family leave fund could run dry in 2029",
+   "s": "The state projects a $1.3 billion deficit by the end of 2030 as applications surge. The payroll tax is already at its 1.2% legal cap, so lawmakers are expected to take it up in January.",
+   "src": "Axios Seattle",
+   "u": "https://www.axios.com/local/seattle/2026/12/15/washington-paid-family-medical-leave-payroll-tax-shortfall-2029",
+   "t": "2026-12-15",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "AG's bill would cap utility profits as rate hikes loom",
+   "s": "Attorney General Nick Brown's proposal would tie allowed returns to Treasury yields, about 6.9% now. Puget Sound Energy wants 29.3% more for electricity over three years; regulators must rule by late January.",
+   "src": "Washington State Standard",
+   "u": "https://washingtonstatestandard.com/2026/12/14/washington-ag-aims-to-limit-unfair-and-unreasonable-energy-rate-hikes/",
    "t": "2026-12-14",
    "impact": 3,
    "act": false
   },
   {
-   "h": "Skokomish River flood warning canceled in Mason County",
-   "s": "The National Weather Service ended the warning at 9:04 a.m. Tuesday, earlier than planned. Forecasters said earlier in the day that more flooding on the river is possible later this week.",
-   "src": "National Weather Service",
-   "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.767b68f2f1251366275d439c0f3f731465c4d693.001.1",
+   "h": "Spokane community colleges still offline after security incident",
+   "s": "Most technology remains shut down over what the colleges call a serious network security issue, and a representative expects several more days of outage. Faculty were told to print grading documents.",
+   "src": "KXLY 920",
+   "u": "https://kxly920.com/2026/12/15/spokane-colleges-keep-computers-offline-as-security-investigation-continues/",
    "t": "2026-12-15",
    "impact": 2,
    "act": false
@@ -30,29 +48,36 @@
  ],
  "talking": [
   {
-   "h": "Seahawks rout Giants 38-10, improve to 8-5",
-   "s": "Sam Darnold threw five touchdown passes with a perfect passer rating, and Jaxon Smith-Njigba caught three to tie Doug Baldwin's team record of 14 TDs. Seattle's defense sacked J.J. McCarthy six times, keeping playoff hopes alive.",
-   "src": "KIRO 7",
-   "u": "https://www.kiro7.com/news/local/seahawks-dominate-giants-38-10-sam-darnold-throws-five-touchdowns-keep-playoff-hopes-alive/3QL5DX2MVFARPAX3WEINKOVIX4/",
-   "t": "2026-12-13",
+   "h": "Billy Frank Jr. statue unveiled in U.S. Capitol",
+   "s": "The bronze of the Nisqually fishing-rights leader, seated on driftwood, was dedicated Tuesday in Statuary Hall, replacing missionary Marcus Whitman. It carries the words \"tell your story\" in Lushootseed.",
+   "src": "ICT (Underscore Native News)",
+   "u": "https://ictnews.org/news/billy-frank-jr-statue-unveiled-in-u-s-capitols-statuary-hall/",
+   "t": "2026-12-15",
    "impact": 2,
    "act": false
   }
  ],
  "coming": [
   {
-   "h": "Billy Frank Jr. statue dedicated in U.S. Capitol",
-   "s": "The Nisqually treaty-rights leader's bronze statue, replacing Marcus Whitman's, is unveiled Tuesday afternoon in National Statuary Hall, the first of a contemporary Native American there.",
-   "date": "2026-12-15",
-   "src": "Washington State Standard",
-   "u": "https://washingtonstatestandard.com/2026/12/08/dedication-of-billy-frank-jr-statue-set-for-next-week-in-the-u-s-capitol/"
+   "h": "NBA owners hear Seattle and Las Vegas bids",
+   "s": "The Board of Governors gets presentations on both expansion bids and a committee update Wednesday. No vote is expected.",
+   "date": "2026-12-16",
+   "src": "Yahoo Sports (The Sporting Tribune)",
+   "u": "https://sports.yahoo.com/nba/articles/no-vote-expected-nba-expansion-004717779.html"
   },
   {
-   "h": "NBA owners hear Seattle, Las Vegas expansion bids",
-   "s": "The NBA Board of Governors meets virtually on expansion; the league is recommending a Las Vegas group while Seattle's One Roof bid, needing at least $7 billion, keeps negotiating.",
-   "date": "2026-12-16",
-   "src": "Seattle Sports (MyNorthwest)",
-   "u": "https://sports.mynorthwest.com/seattle-sports-pit/nba-picks-las-vegas-expansion-group-seattle-sonics-bid-intensifying"
+   "h": "Heavy snow forecast for Cascade passes",
+   "s": "Forecasters expect 18 to 30 inches at the passes from late Friday through Sunday, heaviest above 4,000 feet, with the worst Friday night into Saturday. Plan for winter driving.",
+   "date": "2026-12-18",
+   "src": "National Weather Service",
+   "u": "https://api.weather.gov/products/1ca56f78-d50f-4f5b-b6fa-8507e17ee6a8"
+  },
+  {
+   "h": "Skokomish River flooding possible in Mason County",
+   "s": "Two to 4 inches of precipitation over the Olympics could push the river to flood beginning Friday and through the weekend.",
+   "date": "2026-12-18",
+   "src": "National Weather Service",
+   "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.50f32f4bcb9c46797ce41f498325bc00b282ebfc.001.1"
   },
   {
    "h": "Ferguson budget proposals due",

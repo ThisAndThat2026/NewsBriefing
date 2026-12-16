@@ -1,0 +1,32 @@
+{
+ "stories": [
+  {
+   "h": "Tolls began Monday on SR 167 Expressway in Fife",
+   "s": "Tolling was scheduled to start at 5 a.m. Monday on the two-mile link between I-5 and SR 509. Good To Go! pass holders pay $1 per trip; others pay up to $2 more. Carpools and motorcycles aren't exempt.",
+   "src": "KOMO News",
+   "u": "https://komonews.com/news/local/no-exceptions-as-tolls-begin-monday-on-new-sr-167-expressway-in-fife-good-to-go-sticker-payment",
+   "t": "2026-12-12",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "Pierce cities halt Ezee Fiber work over utility damage",
+   "s": "University Place, Fircrest and Steilacoom have paused or restricted the internet provider's installation after subcontractors hit water, sewer and gas lines, flooding streets and leaving some residents with costly repairs.",
+   "src": "Yahoo News (The News Tribune)",
+   "u": "https://www.yahoo.com/news/articles/ezee-fiber-faces-stop-orders-133000150.html",
+   "t": "2026-12-12",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "Smoke alarms wake family in burning Summit-Puyallup home",
+   "s": "Three adults and a baby escaped unhurt from a Dec. 10 fire that engulfed both floors of their house. The county fire marshal is investigating the cause, and the Red Cross was asked to help.",
+   "src": "Yahoo News (KIRO 7)",
+   "u": "https://www.yahoo.com/news/weather-news/articles/pierce-county-family-escapes-heavily-152548523.html",
+   "t": "2026-12-14",
+   "impact": 1,
+   "act": false
+  }
+ ],
+ "coming": []
+}

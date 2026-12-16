@@ -1,0 +1,40 @@
+{
+ "stories": [
+  {
+   "h": "Gas smell across King, Snohomish counties traced to odorizer",
+   "s": "Puget Sound Energy says it found no hazardous leaks after widespread odor reports that began around midnight and prompted some Seattle evacuations. Pipeline operator Williams reported a fault that put too much odorant in the gas.",
+   "src": "KOMO News",
+   "u": "https://komonews.com/news/local/pse-investigates-for-leaks-after-reports-of-gas-smell-across-king-snohomish-counties-seattle-odor-scent-night-crews-hazard-odorizer-pipeline-safety",
+   "t": "2026-12-15",
+   "impact": 3,
+   "act": true
+  },
+  {
+   "h": "Flying roofing cuts power to 3,300 in Everett",
+   "s": "Loose roofing hit power lines Monday afternoon, knocking out parts of downtown, Riverside, Lowell and Port Gardner and pausing Superior Court services. The PUD restored power around 2:10 p.m.",
+   "src": "The Herald (Everett)",
+   "u": "https://www.heraldnet.com/2026/12/14/more-than-3000-without-power-throughout-everett/",
+   "t": "2026-12-14",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "Business next to Everett stadium site demands relocation aid",
+   "s": "An IT firm beside the planned $144 million downtown Everett stadium wants about $250,000 to move and may sue. The city says it isn't legally displaced; demolition is set for February, with completion targeted for May 2028.",
+   "src": "The Herald (Everett)",
+   "u": "https://www.heraldnet.com/2026/12/12/everett-business-adjacent-to-stadium-site-seeks-reimbursement-for-move/",
+   "t": "2026-12-12",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Everett council votes on annexation process",
+   "s": "Everett City Council is scheduled to vote on moving ahead with an annexation process.",
+   "date": "2026-12-16",
+   "src": "The Herald (Everett)",
+   "u": "https://www.heraldnet.com/2026/12/10/everett-proposes-moving-forward-with-annexation-process/"
+  }
+ ]
+}

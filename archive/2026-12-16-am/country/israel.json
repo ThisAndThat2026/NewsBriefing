@@ -1,0 +1,49 @@
+{
+ "stories": [
+  {
+   "h": "Jerusalem tower fire: arson suspected, 82 rescued",
+   "s": "Investigators found flammable material after Monday night's blaze at Migdal Ha'ir on Ben Yehuda Street. Two people were seriously hurt and eight moderately. The building had lacked fire safety approval since 2016.",
+   "src": "Ynet",
+   "u": "https://www.ynetnews.com/article/hk2dmyceml",
+   "t": "2026-12-15",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Israel bombs Lebanon for first time under Eisenkot",
+   "s": "The military said Monday's strikes in the eastern Bekaa Valley hit underground Hezbollah sites, one formerly used to make missiles. Lebanese state media had no immediate reports of casualties.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government",
+   "t": "2026-12-15",
+   "impact": 4
+  },
+  {
+   "h": "Cabinet unanimously approves Oct. 7 state commission of inquiry",
+   "s": "Eisenkot's cabinet voted unanimously Monday for a five-member state inquiry covering 2014 through the last hostage's return. Supreme Court President Amit picks members, reportedly favoring Esther Hayut as chair; interim findings due within a year.",
+   "src": "Times of Israel",
+   "u": "https://www.timesofisrael.com/eisenkots-cabinet-unanimously-approves-state-inquiry-into-october-7-massacre",
+   "t": "2026-12-14",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Knesset repeals law that would have weakened attorney general",
+   "s": "Lawmakers voted 59-40 early Tuesday to scrap a Netanyahu-era law due to take effect in January. It would have let ministers ignore the attorney general's legal opinions and given the coalition control over appointing and firing the post.",
+   "src": "Times of Israel",
+   "u": "https://www.timesofisrael.com/liveblog_entry/knesset-approves-law-repealing-legislation-weakening-ag/",
+   "t": "2026-12-14",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Gaza hospitals warn of fuel running out from Wednesday",
+   "s": "Gaza's Health Ministry says Nasser and Al-Aqsa hospitals have fuel only until Wednesday. It also counted 21 people killed in the three days after Eisenkot's government took office, up from seven in the prior three.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/15/palestine-weekly-eisenkot-takes-office-but-few-changes-on-the-ground",
+   "t": "2026-12-15",
+   "impact": 4,
+   "act": false
+  }
+ ],
+ "coming": []
+}

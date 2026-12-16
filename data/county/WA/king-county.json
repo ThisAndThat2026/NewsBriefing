@@ -1,58 +1,40 @@
 {
  "stories": [
   {
-   "h": "Gas smell across King, Snohomish counties traced to odorizer",
-   "s": "Puget Sound Energy says it found no hazardous leaks after widespread odor reports that began around midnight and prompted some Seattle evacuations. Pipeline operator Williams reported a fault that put too much odorant in the gas.",
-   "src": "KOMO News",
-   "u": "https://komonews.com/news/local/pse-investigates-for-leaks-after-reports-of-gas-smell-across-king-snohomish-counties-seattle-odor-scent-night-crews-hazard-odorizer-pipeline-safety",
+   "h": "I-5 express lanes in Seattle closing early through Thursday",
+   "s": "All Ship Canal Bridge express lanes shut by 9 p.m. and reopen at 5 a.m. SR 161 in Federal Way also drops to one lane nightly through Dec. 19 for sewer work. Schedules depend on weather.",
+   "src": "Yahoo News (KIRO 7)",
+   "u": "https://www.yahoo.com/news/us/articles/overnight-closures-405-factoria-lead-161607305.html",
    "t": "2026-12-15",
    "impact": 3,
    "act": true
   },
   {
-   "h": "Southbound I-405 closes overnight in Bellevue near Factoria",
-   "s": "All southbound lanes between I-90 and Coal Creek Parkway shut from 11:30 p.m. Tuesday to 4 a.m. Wednesday for sign work, with a detour. I-5 south in Kent also loses up to three lanes from 10 p.m.",
-   "src": "KIRO 7",
-   "u": "https://www.kiro7.com/news/local/overnight-closures-i-405-through-factoria-lead-this-weeks-wsdot-projects/M75RE6BQVRDOTOSY7KYWPJV7RI/",
+   "h": "Seattle police fatally shoot man on Capitol Hill",
+   "s": "Officers were trying to contact a man wanted on a burglary warrant at a Belmont Avenue apartment building Tuesday afternoon. The fire department said the man, in his 50s, died at the scene.",
+   "src": "CHS Capitol Hill Seattle",
+   "u": "https://www.capitolhillseattle.com/2026/12/suspect-shot-by-police-on-belmont-ave/",
    "t": "2026-12-15",
    "impact": 3,
-   "act": true
-  },
-  {
-   "h": "Boeing layoffs reach Renton, Kent, Auburn, Tukwila and Seattle",
-   "s": "King County plants and offices, including six Renton addresses, are on the list for Boeing's 835 Washington layoffs. Most begin Feb. 12; the company hasn't said how many jobs go at each location.",
-   "src": "Renton Reporter",
-   "u": "https://www.rentonreporter.com/2026/12/14/boeing-announces-layoffs-of-835-employees-including-south-county/",
-   "t": "2026-12-14",
-   "impact": 4,
    "act": false
   },
   {
-   "h": "Renton police name armed suspect in Grady Way killing",
-   "s": "Police are searching for Joshua Wayne Greening, 37, wanted for second-degree murder in Friday's fatal shooting of a 54-year-old man in a South Grady Way parking lot. He is considered armed and dangerous; call 911 if seen.",
+   "h": "Kent parents jailed after 2-year-old daughter's death",
+   "s": "The mother is held on investigation of second-degree murder and the father on first-degree manslaughter. Court filings describe suspected narcotics in the apartment. The medical examiner has yet to rule on the cause.",
    "src": "KOMO News",
-   "u": "https://komonews.com/news/local/renton-police-identify-suspect-in-deadly-parking-lot-shooting-as-search-continues",
-   "t": "2026-12-13",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Angela Brady named permanent SDOT director",
-   "s": "Seattle Mayor Katie Wilson picked Brady to lead the city's transportation department permanently. Separately, safety work at Fauntleroy Way SW and SW Wildwood Place is due to finish by month's end.",
-   "src": "Westside Seattle",
-   "u": "https://www.westsideseattle.com/robinson-papers/2026/12/14/westside-daily-briefing",
-   "t": "2026-12-14",
+   "u": "https://komonews.com/news/local/kent-toddler-death-parents-jailed-as-detectives-cite-probable-cause-police",
+   "t": "2026-12-15",
    "impact": 2,
    "act": false
   }
  ],
  "coming": [
   {
-   "h": "Seattle School Board weighs budget fixes and school mergers",
-   "s": "The board's last regular meeting of 2026 starts at 4:30 p.m. The agenda covers the budget shortfall and preliminary merger options affecting up to 10 buildings.",
+   "h": "Seattle superintendent presents possible school closures",
+   "s": "Superintendent Ben Shuldiner brings the School Board a preliminary analysis of potential closures at its 4:30 p.m. Wednesday meeting.",
    "date": "2026-12-16",
    "src": "Westside Seattle",
-   "u": "https://www.westsideseattle.com/robinson-papers/2026/12/14/westside-daily-briefing"
+   "u": "https://www.westsideseattle.com/robinson-papers/2026/12/15/westside-daily-briefing"
   },
   {
    "h": "Sound Transit board meets",
@@ -60,6 +42,13 @@
    "date": "2026-12-17",
    "src": "Sound Transit",
    "u": "https://www.soundtransit.org/get-to-know-us/news-events/calendar/board-directors-meeting-2026-12-17"
+  },
+  {
+   "h": "Glassyard Commons opens in West Seattle",
+   "s": "The site at 7200 2nd Ave. SW, with 72 RV spaces and 20 tiny homes for about 140 people, holds tours at 9:30 a.m. and a ribbon-cutting at 10.",
+   "date": "2026-12-17",
+   "src": "Westside Seattle",
+   "u": "https://www.westsideseattle.com/robinson-papers/2026/12/15/westside-daily-briefing"
   },
   {
    "h": "Lake Washington SD school closure feedback deadline",

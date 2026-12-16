@@ -1,0 +1,210 @@
+{
+ "us": [
+  {
+   "h": "Florida storm: flooding, tornado risk, schools closed Tuesday",
+   "s": "More than 110,000 customers lacked power early Tuesday. Citrus, Columbia and Hernando county schools are closed, central Florida's flood watch runs until 7 p.m., and freeze warnings cover ten northern counties overnight.",
+   "src": "Yahoo News (Florida Today)",
+   "u": "https://www.yahoo.com/news/weather-news/articles/live-florida-updates-more-storms-094218316.html",
+   "t": "2026-12-15",
+   "impact": 4,
+   "act": true
+  },
+  {
+   "h": "Federal layoffs curbed through April 2028 in union settlement",
+   "s": "The administration agreed to cancel pending layoffs of 10 or more federal employees and require 60-day public comment on future ones. Finalized cuts stand, but workers laid off in 2025-26 get rehiring preference. A court must still approve.",
+   "src": "Federal News Network",
+   "u": "https://federalnewsnetwork.com/workforce/2026/12/trump-administration-agrees-to-new-restrictions-on-federal-employee-layoffs/",
+   "t": "2026-12-14",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Judge throws out Comey classified-leak case as filed too late",
+   "s": "U.S. District Judge Trevor McFadden, a Trump appointee, found prosecutors missed the 10-year limit to indict the former FBI director over a 2016 disclosure. He left open a new grand jury case; the Justice Department signaled it will press on.",
+   "src": "KPBS (NPR/AP)",
+   "u": "https://www.kpbs.org/news/politics/2026/12/15/judge-dismisses-classified-leak-case-against-ex-fbi-director-james-comey",
+   "t": "2026-12-15",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Panel hears case for firing Fed's Cook; recommendation next",
+   "s": "Three Trump officials held a closed-door hearing Monday on removing Fed Governor Lisa Cook, who refused to attend. They will advise Trump in writing on whether there is cause. Cook denies the mortgage fraud allegations.",
+   "src": "Connect FM (ABC News)",
+   "u": "https://www.connectradio.fm/abc-politics/white-house-holds-hearing-on-fed-governor-lisa-cook-as-trump-seeks-to-fire-her/",
+   "t": "2026-12-14",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "House blocks defense bill again; FISA vote pulled",
+   "s": "Four Republicans joined Democrats Tuesday to defeat, 212-216, the procedural vote needed to debate the $1.15 trillion defense bill. Leaders also shelved a vote on FISA surveillance powers for lack of support. The next step is unclear.",
+   "src": "Yahoo News (The Hill)",
+   "u": "https://www.yahoo.com/news/politics/articles/house-fails-advance-1-15-215625038.html",
+   "t": "2026-12-15",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "world": [
+  {
+   "h": "Russian missiles kill seven in Kyiv on prisoner swap day",
+   "s": "Ballistic missiles hit the capital Tuesday evening, injuring at least 10 people, four of them children. A critical infrastructure site and a heating line were damaged, so the Obolon and Podil districts may lose heat.",
+   "src": "h.ua",
+   "u": "https://en.h.ua/2026/12/15/russian-missile-attack-kyiv-kills-seven",
+   "t": "2026-12-15",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Iran says it ordered strikes on U.S. blockade ships",
+   "s": "Security chief Mohsen Rezaei said on state TV that Iran's military had issued a first order to break the U.S. naval blockade and would hit American vessels that come too close. The order couldn't be independently verified.",
+   "src": "The Defense Post",
+   "u": "https://thedefensepost.com/2026/12/15/iran-strike-us-warships/",
+   "t": "2026-12-15",
+   "impact": 4
+  },
+  {
+   "h": "Trump announces Christmas ceasefire in Ukraine at G20",
+   "s": "Trump said Russia and Ukraine will stop fighting Dec. 24-26, adding to truces planned for New Year's and Orthodox Christmas. Zelensky, who was not invited to the Florida summit, confirmed it Monday evening.",
+   "src": "ABC7 Los Angeles (ABC News)",
+   "u": "https://abc7.com/story/g20-summit-2026-president-trump-host-global-leaders-including-xi-jinping-florida-resort/20160715/",
+   "t": "2026-12-15",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Russia and Ukraine begin war's largest prisoner swap",
+   "s": "Each side freed 500 prisoners Tuesday in a first stage via Belarus, both governments said. Trump has put the full exchange at 3,404 people, split evenly; final numbers are due Wednesday. The U.S. and UAE mediated.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war",
+   "t": "2026-12-15",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "U.S. and India sign trade deal at G20 in Miami",
+   "s": "India agreed to cut or remove tariffs on U.S. industrial and farm goods and buy $500 billion of American energy, aircraft, technology and coal over five years. Legal review is pending; no final U.S. tariff rate was announced.",
+   "src": "Yahoo Finance (AFP)",
+   "u": "https://finance.yahoo.com/economy/policy/articles/us-india-sign-trade-deal-104408223.html",
+   "t": "2026-12-15",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Sudan army drones kill 160 at paramilitary camp, officials say",
+   "s": "Unnamed officials on both sides say weekend strikes hit a Rapid Support Forces training camp near Nyala, Darfur, also wounding about 200. One said civilians were among the dead. The toll hasn't been independently confirmed.",
+   "src": "Arab News (AP)",
+   "u": "https://www.arabnews.com/middle-east/sudanese-military-drone-strikes-on-a-paramilitary-camp-in-darfur-kills-at-least-160-officials-say-3016584",
+   "t": "2026-12-15",
+   "impact": 4,
+   "act": false
+  }
+ ],
+ "tech": [
+  {
+   "h": "Global Meta outage hits Instagram, WhatsApp, Facebook",
+   "s": "Instagram, Facebook, WhatsApp and Messenger went down for users worldwide late Sunday Eastern time, with over 32,000 U.S. Instagram reports on Downdetector. Meta blamed a technical issue and said Monday service was restored.",
+   "src": "Quartz",
+   "u": "https://qz.com/meta-facebook-instagram-whatsapp-outage-recovery-121426",
+   "t": "2026-12-14",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Nvidia pauses shipments of several AI chips to China",
+   "s": "Two unnamed sources told Reuters the halt covers four products, including the L20 and RTX Pro 6000D, that U.S. export rules allow. No reason or end date was given, and Nvidia had not commented.",
+   "src": "Free Malaysia Today (Reuters)",
+   "u": "https://www.freemalaysiatoday.com/category/business/2026/12/15/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules",
+   "t": "2026-12-15",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Azure Storage failure disrupts cloud services for 11+ hours",
+   "s": "A failing host agent on Azure Storage servers knocked VMs, SQL Database, Cosmos DB and backups offline in several regions for over 11 hours starting Sunday. Microsoft found no sign of an attack; India's IndiGo cancelled 200-plus flights.",
+   "src": "ITPro",
+   "u": "https://www.itpro.com/workplace-technology/microsoft/microsoft-outage-what-we-know-so-far-as-agent-memory-corruption-sparks-lengthy-azure-storage-disruption",
+   "t": "2026-12-14",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Amodei tells 60 Minutes no Anthropic model too dangerous",
+   "s": "On CBS's 60 Minutes Sunday, Anthropic's CEO said none of its current models is too dangerous to release, days after the company warned its unreleased Model 7 might evade internal monitoring. He reiterated opposition to selling advanced chips to China.",
+   "src": "Fox Business",
+   "u": "https://www.foxbusiness.com/fox-news-tech/anthropic-details-safety-risks-unreleased-model-7-ceo-says-no-current-models-too-risky-release",
+   "t": "2026-12-14",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Leveraged SK Hynix fund crashes, Asian regulators clamp down",
+   "s": "A Hong Kong fund offering double SK Hynix's daily returns, once worth nearly $17 billion, has dropped over 80% from its peak, burning retail investors. South Korea paused new single-stock leveraged listings and tightened rules.",
+   "src": "The Star (Bloomberg)",
+   "u": "https://www.thestar.com.my/business/business-news/2026/12/14/ai-booms-biggest-etf-bet-ends-in-costly-crash",
+   "t": "2026-12-14",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "talking": [
+  {
+   "h": "Jaguars end Steelers' six-game winning streak, 27-9",
+   "s": "Jacksonville ran well and defended better in steady rain Monday night. Travis Hunter's fourth-quarter interception set up a Trevor Lawrence touchdown pass. At 9-4, the Jaguars can clinch the AFC South on Sunday.",
+   "src": "ESPN (AP)",
+   "u": "https://www.espn.com/nfl/recap/_/gameId/401873123",
+   "t": "2026-12-14",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "49ers clinch NFC West with four games left",
+   "s": "San Francisco beat the Rams 27-12 to become the first NFL team to clinch a playoff berth this season. At 12-1, it is off to its best start since 1990.",
+   "src": "KSAT (AP)",
+   "u": "https://www.ksat.com/sports/2026/12/14/the-49ers-clinch-the-nfc-west-with-a-27-12-victory-over-the-rams/",
+   "t": "2026-12-13",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "Josh Allen's late sneak stuns Packers, 40-37",
+   "s": "Buffalo came back from 10 points down in the fourth quarter. Allen threw four touchdowns and scored on a quarterback sneak with 21 seconds left, lifting the Bills to 11-2.",
+   "src": "Buffalo Bills",
+   "u": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights",
+   "t": "2026-12-14",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Trump hosts Xi for dinner at Doral",
+   "s": "Trump and Xi Jinping hold a bilateral dinner Tuesday evening as the G20 summit ends. Officials don't expect announcements. The U.S.-China trade truce expires January 10.",
+   "date": "2026-12-15",
+   "src": "ABC News",
+   "u": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178"
+  },
+  {
+   "h": "Sherrod Brown sworn in to the Senate",
+   "s": "Ohio Democrat Sherrod Brown takes JD Vance's former seat Tuesday after beating appointed Sen. Jon Husted in November's special election.",
+   "date": "2026-12-15",
+   "src": "Washington Times",
+   "u": "https://www.washingtontimes.com/news/2026/dec/11/ohio-gop-sen-moreno-meet-2024-opponent-new-sen-elect-sherrod-brown/"
+  },
+  {
+   "h": "Lutnick faces Senate Banking Committee",
+   "s": "Commerce Secretary Howard Lutnick appears before the Senate Banking Committee on Thursday, during Congress's last scheduled week of the year.",
+   "date": "2026-12-17",
+   "src": "Punchbowl News",
+   "u": "https://punchbowl.news/article/washington/what-now-congress-last-week/"
+  },
+  {
+   "h": "Avengers: Doomsday and Dune: Part Three open",
+   "s": "Both films open Friday. Forecasts put Avengers at $370 million to $400 million, which would be a record domestic debut, and Dune at $85 million to $100 million.",
+   "date": "2026-12-18",
+   "src": "Boxoffice Pro",
+   "u": "https://www.boxofficepro.com/long-range-forecast-avengers-doomsday-locks-in-on-highest-all-time-domestic-debut/"
+  }
+ ]
+}
