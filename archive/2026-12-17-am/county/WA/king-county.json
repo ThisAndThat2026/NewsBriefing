@@ -1,0 +1,63 @@
+{
+ "stories": [
+  {
+   "h": "Seattle superintendent formally proposes closing nine schools",
+   "s": "About 1,300 students would move to other schools. The list includes Queen Anne, Stevens, Sacajawea, Sand Point, Sanislo and Orca K-8. Public hearings are planned for January, with School Board votes in February.",
+   "src": "MyNorthwest",
+   "u": "https://mynorthwest.com/local/seattle-schools-closing/4312990",
+   "t": "2026-12-16",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "I-5 express lanes in Seattle closing early through Thursday",
+   "s": "All Ship Canal Bridge express lanes shut by 9 p.m. and reopen at 5 a.m. SR 161 in Federal Way also drops to one lane nightly through Dec. 19 for sewer work. Schedules depend on weather.",
+   "src": "Yahoo News (KIRO 7)",
+   "u": "https://www.yahoo.com/news/us/articles/overnight-closures-405-factoria-lead-161607305.html",
+   "t": "2026-12-15",
+   "impact": 3,
+   "act": true
+  },
+  {
+   "h": "Seattle police fatally shoot man on Capitol Hill",
+   "s": "Officers were trying to contact a man wanted on a burglary warrant at a Belmont Avenue apartment building Tuesday afternoon. The fire department said the man, in his 50s, died at the scene.",
+   "src": "CHS Capitol Hill Seattle",
+   "u": "https://www.capitolhillseattle.com/2026/12/suspect-shot-by-police-on-belmont-ave/",
+   "t": "2026-12-15",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Kent parents jailed after 2-year-old daughter's death",
+   "s": "The mother is held on investigation of second-degree murder and the father on first-degree manslaughter. Court filings describe suspected narcotics in the apartment. The medical examiner has yet to rule on the cause.",
+   "src": "KOMO News",
+   "u": "https://komonews.com/news/local/kent-toddler-death-parents-jailed-as-detectives-cite-probable-cause-police",
+   "t": "2026-12-15",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Sound Transit board meets",
+   "s": "The Sound Transit board of directors holds its monthly meeting.",
+   "date": "2026-12-17",
+   "src": "Sound Transit",
+   "u": "https://www.soundtransit.org/get-to-know-us/news-events/calendar/board-directors-meeting-2026-12-17"
+  },
+  {
+   "h": "Glassyard Commons opens in West Seattle",
+   "s": "The site at 7200 2nd Ave. SW, with 72 RV spaces and 20 tiny homes for about 140 people, holds tours at 9:30 a.m. and a ribbon-cutting at 10.",
+   "date": "2026-12-17",
+   "src": "Westside Seattle",
+   "u": "https://www.westsideseattle.com/robinson-papers/2026/12/15/westside-daily-briefing"
+  },
+  {
+   "h": "Lake Washington SD school closure feedback deadline",
+   "s": "Last day for families to comment on Lake Washington School District's school closure proposals.",
+   "date": "2026-12-18",
+   "src": "KOMO News",
+   "u": "https://komonews.com/news/local/lake-washington-school-district-presents-school-closure-proposals-lwsd-juanita-high-school-four-open-houses-proposals-budget-problems-closures"
+  }
+ ]
+}

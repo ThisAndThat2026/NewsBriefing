@@ -1,0 +1,49 @@
+{
+ "stories": [
+  {
+   "h": "Kratom sales banned now in unincorporated Snohomish County",
+   "s": "The County Council voted 5-0 Wednesday for an emergency ban on selling, distributing or advertising kratom, effective immediately. Violations carry a $500 penalty. It expires July 1, 2027, and doesn't cover cities.",
+   "src": "Lynnwood Times",
+   "u": "https://lynnwoodtimes.com/2026/12/16/kratom-2/",
+   "t": "2026-12-16",
+   "impact": 3,
+   "act": true
+  },
+  {
+   "h": "Bills would fund U.S. 2 trestle with sales tax or tolls",
+   "s": "Filed Tuesday, they let the county adopt a 0.3% sales tax; without approval by July 2028, trestle tolls would be authorized. The state's very early corridor estimate is $2 billion to $4 billion.",
+   "src": "Lynnwood Times",
+   "u": "https://lynnwoodtimes.com/2026/12/16/us-2-trestle-2/",
+   "t": "2026-12-16",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "PUD to buy downtown Everett site for new substation",
+   "s": "Commissioners unanimously approved paying $2.5 million for four parcels at 3128 Norton Ave. to serve expected growth. A plasma clinic there stays about two years; the substation is targeted for 2030.",
+   "src": "The Herald (Everett)",
+   "u": "https://www.heraldnet.com/2026/12/15/snoco-pud-approves-purchase-of-everett-site-for-new-substation/",
+   "t": "2026-12-15",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "PUD says electric rates won't rise in 2027",
+   "s": "In a guest column, a utility spokesperson says the board approved a 0% increase. The average home pays about $104 a month. A voluntary program to cut peak-hour use starts in January.",
+   "src": "The Herald (Everett)",
+   "u": "https://www.heraldnet.com/2026/12/16/snohomish-county-pud-thanks-for-working-together-to-keep-electric-rates-steady-in-2027/",
+   "t": "2026-12-16",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Everett council votes on starting annexation",
+   "s": "The resolution would begin the process of annexing the city's whole urban growth area, about 48,000 residents. Final steps would come in 2027.",
+   "date": "2026-12-16",
+   "src": "The Herald (Everett)",
+   "u": "https://www.heraldnet.com/2026/12/10/everett-proposes-moving-forward-with-annexation-process/"
+  }
+ ]
+}

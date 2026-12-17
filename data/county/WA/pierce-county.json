@@ -1,20 +1,29 @@
 {
  "stories": [
   {
-   "h": "Tacoma council makes housing development a city priority",
-   "s": "Tuesday's unanimous resolution aims to cut residential permit times by at least 10%. It also tells the city manager to propose faster permitting and seeks more incentives for affordable housing and homeownership.",
-   "src": "City of Tacoma",
-   "u": "https://tacoma.gov/news/tacoma-city-council-declares-housing-development-a-priority/",
+   "h": "Night lane closures on SR 167 and SR 161 in Puyallup",
+   "s": "Northbound SR 167 loses a lane from 11 p.m. and northbound SR 161 from 9 p.m., both until 5 a.m. Friday night's closures run later into Saturday morning. Weather could delay the work.",
+   "src": "KIRO 7",
+   "u": "https://www.kiro7.com/news/local/overnight-closures-i-405-through-factoria-lead-this-weeks-wsdot-projects/M75RE6BQVRDOTOSY7KYWPJV7RI/",
    "t": "2026-12-15",
-   "impact": 2,
+   "impact": 3,
+   "act": true
+  },
+  {
+   "h": "Tacoma to favor local workers on big city projects",
+   "s": "The council unanimously approved hiring priorities for public works jobs of $5 million or more, starting with residents of economically distressed ZIP codes. Talks on a labor agreement begin in 2027.",
+   "src": "KOMO News",
+   "u": "https://komonews.com/news/local/tacoma-oks-priority-hire-ordinance-rules-5million-plus-public-works-projects-first-south-sound-community-workforce-agreement-south-sound-building-construction-trades-council",
+   "t": "2026-12-16",
+   "impact": 3,
    "act": false
   },
   {
-   "h": "Graham man killed in three-vehicle SR 7 crash in Spanaway",
-   "s": "The 53-year-old died Monday morning near 208th Street after his vehicle hit another car and a dump truck, the State Patrol said. The cause is still under investigation.",
-   "src": "Yahoo News (The News Tribune)",
-   "u": "https://www.yahoo.com/news/articles/one-dead-three-vehicle-crash-164418865.html",
-   "t": "2026-12-14",
+   "h": "Jury convicts man in 2023 Tacoma bar shooting",
+   "s": "Alante Peterson was found guilty of murder and assault in the shooting at the Alleycat Patio & Lounge, which left two people dead and three hurt. Sentencing is set for Jan. 22.",
+   "src": "MyNorthwest (KIRO 7)",
+   "u": "https://mynorthwest.com/crime-blotter/tacoma-shooting-guilty-man/4312686",
+   "t": "2026-12-16",
    "impact": 2,
    "act": false
   }

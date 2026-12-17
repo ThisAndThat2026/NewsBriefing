@@ -1,0 +1,83 @@
+{
+ "stories": [
+  {
+   "h": "Winter storm watch: Stevens Pass area from Thursday afternoon",
+   "s": "One to 3 feet of mountain snow and 3 to 8 inches in valleys are possible through Sunday afternoon, including Leavenworth and Winthrop. Expect hazardous mountain driving; gusts near 40 mph could bring down branches.",
+   "src": "National Weather Service",
+   "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aa2944f1a4272bb01614c0d8496ac5fef9996a55.001.1",
+   "t": "2026-12-16",
+   "impact": 4,
+   "act": true
+  },
+  {
+   "h": "Winter storm watch now covers western Cascades too",
+   "s": "From Thursday afternoon through Sunday afternoon, 1 to 3 feet of snow and 45 mph gusts are possible in the Cascades from Whatcom County south through King, Pierce and Lewis. Heaviest snow: Friday night into Saturday, and Sunday.",
+   "src": "GovOneStop (National Weather Service)",
+   "u": "https://govonestop.com/nws/washington-severe-winter-storm-watch-effective-12162026-1229-0",
+   "t": "2026-12-16",
+   "impact": 4,
+   "act": true
+  },
+  {
+   "h": "NBA reportedly set to award Seattle a team for $8 billion",
+   "s": "Las Vegas would get the other expansion team for $13 billion, with an owners' vote expected next week. Seattle's deal isn't final, and talks will run into 2027. Both teams would start in 2029-30.",
+   "src": "Yahoo Sports",
+   "u": "https://sports.yahoo.com/nba/breaking-news/article/nba-reportedly-expected-to-award-las-vegas-franchise-for-13-billion-seattle-franchise-for-8-billion-204817740.html",
+   "t": "2026-12-16",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Flu hospitalizations at four-year high for mid-December",
+   "s": "The state Department of Health counts 253 people hospitalized with flu, about 10 times the number a year ago, and 115 with COVID. RSV is also climbing.",
+   "src": "Yahoo News (KIRO 7)",
+   "u": "https://www.yahoo.com/news/science/articles/wa-dept-health-seeing-rise-063052815.html",
+   "t": "2026-12-15",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Paid family leave fund could run dry in 2029",
+   "s": "The state projects a $1.3 billion deficit by the end of 2030 as applications surge. The payroll tax is already at its 1.2% legal cap, so lawmakers are expected to take it up in January.",
+   "src": "Axios Seattle",
+   "u": "https://www.axios.com/local/seattle/2026/12/15/washington-paid-family-medical-leave-payroll-tax-shortfall-2029",
+   "t": "2026-12-15",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "talking": [
+  {
+   "h": "Billy Frank Jr. statue unveiled in U.S. Capitol",
+   "s": "The bronze of the Nisqually fishing-rights leader, seated on driftwood, was dedicated Tuesday in Statuary Hall, replacing missionary Marcus Whitman. It carries the words \"tell your story\" in Lushootseed.",
+   "src": "ICT (Underscore Native News)",
+   "u": "https://ictnews.org/news/billy-frank-jr-statue-unveiled-in-u-s-capitols-statuary-hall/",
+   "t": "2026-12-15",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Heavy snow forecast for Cascade passes",
+   "s": "Forecasters expect 18 to 30 inches at the passes from late Friday through Sunday, heaviest above 4,000 feet, with the worst Friday night into Saturday. Plan for winter driving.",
+   "date": "2026-12-18",
+   "src": "National Weather Service",
+   "u": "https://api.weather.gov/products/1ca56f78-d50f-4f5b-b6fa-8507e17ee6a8"
+  },
+  {
+   "h": "Skokomish River flooding possible in Mason County",
+   "s": "A flood watch runs from late Thursday night through Sunday afternoon. Two to 4 inches of rain could bring the river to flood stage over the weekend.",
+   "date": "2026-12-18",
+   "src": "National Weather Service",
+   "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6df5f95a47f683fb1b4ec17efe383592cb692e19.001.1"
+  },
+  {
+   "h": "Ferguson budget proposals due",
+   "s": "Gov. Ferguson is set to release his supplemental budget proposals by Dec. 20, with deep cuts expected to close a roughly $4 billion shortfall.",
+   "date": "2026-12-20",
+   "src": "The Columbian",
+   "u": "https://www.columbian.com/news/2026/nov/17/wa-governor-looks-to-sharply-pare-spending-in-face-of-4b-budget-shortfall/"
+  }
+ ]
+}

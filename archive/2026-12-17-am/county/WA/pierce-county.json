@@ -1,0 +1,23 @@
+{
+ "stories": [
+  {
+   "h": "Tacoma council makes housing development a city priority",
+   "s": "Tuesday's unanimous resolution aims to cut residential permit times by at least 10%. It also tells the city manager to propose faster permitting and seeks more incentives for affordable housing and homeownership.",
+   "src": "City of Tacoma",
+   "u": "https://tacoma.gov/news/tacoma-city-council-declares-housing-development-a-priority/",
+   "t": "2026-12-15",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "Graham man killed in three-vehicle SR 7 crash in Spanaway",
+   "s": "The 53-year-old died Monday morning near 208th Street after his vehicle hit another car and a dump truck, the State Patrol said. The cause is still under investigation.",
+   "src": "Yahoo News (The News Tribune)",
+   "u": "https://www.yahoo.com/news/articles/one-dead-three-vehicle-crash-164418865.html",
+   "t": "2026-12-14",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": []
+}

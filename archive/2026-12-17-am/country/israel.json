@@ -1,0 +1,58 @@
+{
+ "stories": [
+  {
+   "h": "Stray Israeli shell kills four Nepali UN peacekeepers",
+   "s": "The toll rose after one soldier died during evacuation and another in an Israeli hospital. Israel's military says it hit the southern Syria post by accident, voiced regret and promised an investigation. Counts of the wounded vary.",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/errant-israeli-shell-hits-un-site-in-syria-idf-says-killing-4-nepalese-peacekeepers/",
+   "t": "2026-12-16",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Ten arrested as rioters target Arab drivers in north",
+   "s": "Anti-government protesters blocked roads in Nahariya and Kiryat Ata on Wednesday evening, a day after similar attacks in Jerusalem. Public Security Minister Yair Golan called it Jewish terror and promised zero tolerance.",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/liveblog_entry/10-arrested-as-rioters-block-roads-target-arab-drivers-in-north-golan-slams-jewish-terror/",
+   "t": "2026-12-16",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Gaza says four hospitals may close within two days",
+   "s": "The Health Ministry blames fuel shortages. Separately, conjoined twins about four days old died in Gaza; TRT World reports Israeli restrictions had blocked their transfer abroad for surgery.",
+   "src": "TRT World",
+   "u": "https://www.trtworld.com/article/cc131f85d2c0",
+   "t": "2026-12-16",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Top judge meets candidates to lead Oct. 7 inquiry",
+   "s": "Supreme Court President Isaac Amit met retired justices Esther Hayut and Uzi Vogelman, the court system said Wednesday. He will appoint all five members, with names announced once the panel is complete.",
+   "src": "The Jerusalem Post",
+   "u": "https://www.jpost.com/israel-news/article-918392",
+   "t": "2026-12-16",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Israel approves first settlement homes under Eisenkot",
+   "s": "A Defense Ministry panel gave final approval to 938 West Bank housing units and advanced 2,090 more at an earlier stage. Defense Minister Avigdor Liberman backed the move; Peace Now called it irresponsible.",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/liveblog_entry/israel-green-lights-new-settlement-construction-for-first-time-under-eisenkot-government/",
+   "t": "2026-12-16",
+   "impact": 4,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Likud rally in Tel Aviv",
+   "s": "Likud has called another rally against the new government for Saturday.",
+   "date": "2026-12-19",
+   "src": "Al-Monitor (Reuters)",
+   "u": "https://www.al-monitor.com/originals/2026/12/israeli-pm-eisenkot-vows-crackdown-racist-anti-government-protests-turn-violent"
+  }
+ ]
+}

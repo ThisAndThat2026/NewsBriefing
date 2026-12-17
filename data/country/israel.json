@@ -1,58 +1,65 @@
 {
  "stories": [
   {
-   "h": "Stray Israeli shell kills four Nepali UN peacekeepers",
-   "s": "The toll rose after one soldier died during evacuation and another in an Israeli hospital. Israel's military says it hit the southern Syria post by accident, voiced regret and promised an investigation. Counts of the wounded vary.",
-   "src": "The Times of Israel",
-   "u": "https://www.timesofisrael.com/errant-israeli-shell-hits-un-site-in-syria-idf-says-killing-4-nepalese-peacekeepers/",
-   "t": "2026-12-16",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Ten arrested as rioters target Arab drivers in north",
-   "s": "Anti-government protesters blocked roads in Nahariya and Kiryat Ata on Wednesday evening, a day after similar attacks in Jerusalem. Public Security Minister Yair Golan called it Jewish terror and promised zero tolerance.",
-   "src": "The Times of Israel",
-   "u": "https://www.timesofisrael.com/liveblog_entry/10-arrested-as-rioters-block-roads-target-arab-drivers-in-north-golan-slams-jewish-terror/",
-   "t": "2026-12-16",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Gaza says four hospitals may close within two days",
-   "s": "The Health Ministry blames fuel shortages. Separately, conjoined twins about four days old died in Gaza; TRT World reports Israeli restrictions had blocked their transfer abroad for surgery.",
-   "src": "TRT World",
-   "u": "https://www.trtworld.com/article/cc131f85d2c0",
-   "t": "2026-12-16",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Top judge meets candidates to lead Oct. 7 inquiry",
-   "s": "Supreme Court President Isaac Amit met retired justices Esther Hayut and Uzi Vogelman, the court system said Wednesday. He will appoint all five members, with names announced once the panel is complete.",
+   "h": "Army halts artillery fire in north after peacekeeper deaths",
+   "s": "Northern Command suspended artillery and mortar fire until an initial investigation is done. A stray shell killed four Nepali UN peacekeepers on Mount Hermon on Wednesday.",
    "src": "The Jerusalem Post",
-   "u": "https://www.jpost.com/israel-news/article-918392",
-   "t": "2026-12-16",
-   "impact": 3,
+   "u": "https://www.jpost.com/israel-news/defense-news/article-918487",
+   "t": "2026-12-17",
+   "impact": 4,
    "act": false
   },
   {
-   "h": "Israel approves first settlement homes under Eisenkot",
-   "s": "A Defense Ministry panel gave final approval to 938 West Bank housing units and advanced 2,090 more at an earlier stage. Defense Minister Avigdor Liberman backed the move; Peace Now called it irresponsible.",
+   "h": "Settlers suspected in overnight arson attacks in West Bank",
+   "s": "A truck was burned and a mosque and homes were targeted, according to security sources and Palestinian media. Police arrested 10 suspects, reportedly teenagers, over a house fire near Sussya. No injuries were reported.",
    "src": "The Times of Israel",
-   "u": "https://www.timesofisrael.com/liveblog_entry/israel-green-lights-new-settlement-construction-for-first-time-under-eisenkot-government/",
-   "t": "2026-12-16",
+   "u": "https://www.timesofisrael.com/settlers-suspected-of-setting-fire-to-homes-truck-mosque-in-night-of-arson-attacks/",
+   "t": "2026-12-17",
    "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Knesset repeals Netanyahu-era broadcasting law",
+   "s": "Lawmakers voted 58-42 overnight to scrap the media overhaul pushed by former minister Shlomo Karhi. The High Court had already suspended it, and existing broadcasting rules stay in place.",
+   "src": "The Jerusalem Post",
+   "u": "https://www.jpost.com/israel-news/article-918470",
+   "t": "2026-12-17",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "WHO warns fuel shortages are cutting power at Gaza health facilities",
+   "s": "Oxygen capacity has fallen by half at a number of facilities, and scheduled operations are affected. The agency says it is negotiating with all sides to bring in fuel.",
+   "src": "The Nation (Anadolu)",
+   "u": "https://nation.com.pk/17-Dec-2026/chief-warns-gaza-fuel-shortages-leaving-health-facilities-without-power",
+   "t": "2026-12-17",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Netanyahu condemns attacks on Arab citizens",
+   "s": "He also urged supporters to join Saturday's anti-government protest in Tel Aviv while obeying the law. Arab local leaders in the south advised residents to avoid unnecessary evening travel outside their communities.",
+   "src": "The Jerusalem Post",
+   "u": "https://www.jpost.com/israel-news/article-918516",
+   "t": "2026-12-17",
+   "impact": 3,
    "act": false
   }
  ],
  "coming": [
   {
-   "h": "Likud rally in Tel Aviv",
-   "s": "Likud has called another rally against the new government for Saturday.",
+   "h": "Anti-government protest in Tel Aviv",
+   "s": "Netanyahu has called on supporters to gather Saturday night at Begin Road and Kaplan Street.",
    "date": "2026-12-19",
-   "src": "Al-Monitor (Reuters)",
-   "u": "https://www.al-monitor.com/originals/2026/12/israeli-pm-eisenkot-vows-crackdown-racist-anti-government-protests-turn-violent"
+   "src": "The Jerusalem Post",
+   "u": "https://www.jpost.com/israel-news/article-918516"
+  },
+  {
+   "h": "Eisenkot meets Trump",
+   "s": "The prime minister's first meeting with Trump since taking office is set for 4 p.m. local time in the U.S. He will fly home right afterward.",
+   "date": "2026-12-22",
+   "src": "The Jerusalem Post",
+   "u": "https://www.jpost.com/israel-news/article-918504"
   }
  ]
 }

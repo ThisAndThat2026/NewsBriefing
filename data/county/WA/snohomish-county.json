@@ -1,49 +1,56 @@
 {
  "stories": [
   {
-   "h": "Kratom sales banned now in unincorporated Snohomish County",
-   "s": "The County Council voted 5-0 Wednesday for an emergency ban on selling, distributing or advertising kratom, effective immediately. Violations carry a $500 penalty. It expires July 1, 2027, and doesn't cover cities.",
+   "h": "County bans kratom sales in unincorporated areas",
+   "s": "The council's 5-0 emergency ordinance carries a $500 penalty and expires July 1, 2027. The Lynnwood Times says it's in force now; the Everett Post says it starts Dec. 31.",
    "src": "Lynnwood Times",
    "u": "https://lynnwoodtimes.com/2026/12/16/kratom-2/",
    "t": "2026-12-16",
    "impact": 3,
-   "act": true
+   "act": false
   },
   {
-   "h": "Bills would fund U.S. 2 trestle with sales tax or tolls",
-   "s": "Filed Tuesday, they let the county adopt a 0.3% sales tax; without approval by July 2028, trestle tolls would be authorized. The state's very early corridor estimate is $2 billion to $4 billion.",
-   "src": "Lynnwood Times",
-   "u": "https://lynnwoodtimes.com/2026/12/16/us-2-trestle-2/",
+   "h": "Everett weighs annexing area with 48,000 residents",
+   "s": "The council was due to vote Wednesday night on starting the process; we haven't confirmed the result. Residents wouldn't get a public vote. The county must also agree, and the city is aiming for July 2027.",
+   "src": "Snohomish County Tribune",
+   "u": "https://www.snoho.com/news/2026/dec/16/first-steps-of-everett-annexation-toward-south-moves-to-council-vote-this-week/",
    "t": "2026-12-16",
    "impact": 3,
    "act": false
   },
   {
-   "h": "PUD to buy downtown Everett site for new substation",
-   "s": "Commissioners unanimously approved paying $2.5 million for four parcels at 3128 Norton Ave. to serve expected growth. A plasma clinic there stays about two years; the substation is targeted for 2030.",
-   "src": "The Herald (Everett)",
-   "u": "https://www.heraldnet.com/2026/12/15/snoco-pud-approves-purchase-of-everett-site-for-new-substation/",
-   "t": "2026-12-15",
-   "impact": 2,
+   "h": "County extends pause on new data centers",
+   "s": "The council unanimously added six months to the moratorium first passed in June. It now runs until June 16, 2027.",
+   "src": "Everett Post",
+   "u": "https://www.everettpost.com/local-news/snohomish-co-council-authorizes-temporary-ban-of-kratom-extends-data-center-moratorium/",
+   "t": "2026-12-16",
+   "impact": 3,
    "act": false
   },
   {
-   "h": "PUD says electric rates won't rise in 2027",
-   "s": "In a guest column, a utility spokesperson says the board approved a 0% increase. The average home pays about $104 a month. A voluntary program to cut peak-hour use starts in January.",
-   "src": "The Herald (Everett)",
-   "u": "https://www.heraldnet.com/2026/12/16/snohomish-county-pud-thanks-for-working-together-to-keep-electric-rates-steady-in-2027/",
-   "t": "2026-12-16",
+   "h": "Dick's Drive-In opens in Tulalip today",
+   "s": "The ribbon-cutting is at 10:30 a.m. at 6410 33rd Ave. NE, near I-5 Exit 199. It's the chain's first restaurant on tribal land, with events through Saturday.",
+   "src": "My Everett News",
+   "u": "https://myeverettnews.com/2026/12/14/dicks-drive-in-tulalip-grand-opening-this-weekend/",
+   "t": "2026-12-14",
    "impact": 2,
    "act": false
   }
  ],
  "coming": [
   {
-   "h": "Everett council votes on starting annexation",
-   "s": "The resolution would begin the process of annexing the city's whole urban growth area, about 48,000 residents. Final steps would come in 2027.",
-   "date": "2026-12-16",
-   "src": "The Herald (Everett)",
-   "u": "https://www.heraldnet.com/2026/12/10/everett-proposes-moving-forward-with-annexation-process/"
+   "h": "Everett council votes on kratom ban",
+   "s": "The proposal would outlaw sales within city limits but not possession. The meeting starts at 6:30 p.m. at 3002 Wetmore Ave.",
+   "date": "2027-01-06",
+   "src": "Snohomish County Tribune",
+   "u": "https://www.snoho.com/news/2026/dec/16/everett-looks-to-ban-all-kratom-sales-within-city/"
+  },
+  {
+   "h": "Everett annexation open house",
+   "s": "The city plans a public open house on the annexation proposal. The location hasn't been announced.",
+   "date": "2027-01-09",
+   "src": "Snohomish County Tribune",
+   "u": "https://www.snoho.com/news/2026/dec/16/first-steps-of-everett-annexation-toward-south-moves-to-council-vote-this-week/"
   }
  ]
 }
