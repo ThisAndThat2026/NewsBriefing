@@ -1,13 +1,13 @@
 {
  "stories": [
   {
-   "h": "Seattle schools chief revises closure list, spares Decatur",
-   "s": "The updated plan would close nine schools, including Queen Anne, Stevens, Sacajawea and Sand Point. It goes to the School Board at 4:30 p.m. today. Hearings start in January, with votes expected in February.",
-   "src": "Focal News",
-   "u": "https://focalnews.org/seattle-wa/local/seattle-superintendent-revises-school-merger-plan-spares-decatur-elementary",
+   "h": "Seattle superintendent formally proposes closing nine schools",
+   "s": "About 1,300 students would move to other schools. The list includes Queen Anne, Stevens, Sacajawea, Sand Point, Sanislo and Orca K-8. Public hearings are planned for January, with School Board votes in February.",
+   "src": "MyNorthwest",
+   "u": "https://mynorthwest.com/local/seattle-schools-closing/4312990",
    "t": "2026-12-16",
    "impact": 4,
-   "act": true
+   "act": false
   },
   {
    "h": "I-5 express lanes in Seattle closing early through Thursday",
@@ -38,13 +38,6 @@
   }
  ],
  "coming": [
-  {
-   "h": "Seattle superintendent presents possible school closures",
-   "s": "Superintendent Ben Shuldiner brings the School Board a preliminary analysis of potential closures at its 4:30 p.m. Wednesday meeting.",
-   "date": "2026-12-16",
-   "src": "Westside Seattle",
-   "u": "https://www.westsideseattle.com/robinson-papers/2026/12/15/westside-daily-briefing"
-  },
   {
    "h": "Sound Transit board meets",
    "s": "The Sound Transit board of directors holds its monthly meeting.",
