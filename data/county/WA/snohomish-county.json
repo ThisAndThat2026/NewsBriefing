@@ -2,19 +2,19 @@
  "stories": [
   {
    "h": "County bans kratom sales in unincorporated areas",
-   "s": "The council's 5-0 emergency ordinance carries a $500 penalty and expires July 1, 2027. The Lynnwood Times says it's in force now; the Everett Post says it starts Dec. 31.",
-   "src": "Lynnwood Times",
-   "u": "https://lynnwoodtimes.com/2026/12/16/kratom-2/",
-   "t": "2026-12-16",
+   "s": "The emergency ordinance is already in force, with a $500 fine per violation. It ends July 1, 2027, unless the council renews it. The vote was unanimous.",
+   "src": "The Everett Herald",
+   "u": "https://www.heraldnet.com/2026/12/17/the-snohomish-county-council-approves-immediate-kratom-ban/",
+   "t": "2026-12-17",
    "impact": 3,
    "act": false
   },
   {
-   "h": "Everett weighs annexing area with 48,000 residents",
-   "s": "The council was due to vote Wednesday night on starting the process; we haven't confirmed the result. Residents wouldn't get a public vote. The county must also agree, and the city is aiming for July 2027.",
-   "src": "Snohomish County Tribune",
-   "u": "https://www.snoho.com/news/2026/dec/16/first-steps-of-everett-annexation-toward-south-moves-to-council-vote-this-week/",
-   "t": "2026-12-16",
+   "h": "Everett moves ahead on annexing area of 48,000",
+   "s": "The council voted unanimously Wednesday to begin a months-long study covering Mariner and Eastmont. A deal with the county could get a vote in February, with a final decision possible in April.",
+   "src": "The Everett Herald",
+   "u": "https://www.heraldnet.com/2026/12/17/everett-council-votes-futher-study-of-annexation/",
+   "t": "2026-12-17",
    "impact": 3,
    "act": false
   },
@@ -47,10 +47,10 @@
   },
   {
    "h": "Everett annexation open house",
-   "s": "The city plans a public open house on the annexation proposal. The location hasn't been announced.",
+   "s": "The city plans a public open house on the annexation proposal at Mariner High School.",
    "date": "2027-01-09",
-   "src": "Snohomish County Tribune",
-   "u": "https://www.snoho.com/news/2026/dec/16/first-steps-of-everett-annexation-toward-south-moves-to-council-vote-this-week/"
+   "src": "The Everett Herald",
+   "u": "https://www.heraldnet.com/2026/12/17/everett-council-votes-futher-study-of-annexation/"
   }
  ]
 }
