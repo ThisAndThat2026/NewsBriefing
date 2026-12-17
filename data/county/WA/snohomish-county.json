@@ -1,15 +1,6 @@
 {
  "stories": [
   {
-   "h": "Wind advisory extended to 6 p.m. in northwest Snohomish County",
-   "s": "South winds of 20 to 30 mph could gust to 45 mph in the northwestern lowlands. Secure loose objects; falling limbs and a few power outages are possible.",
-   "src": "National Weather Service",
-   "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.664b3a069b6c05ec5271f901c7a981f831d46d71.001.1",
-   "t": "2026-12-16",
-   "impact": 3,
-   "act": true
-  },
-  {
    "h": "Kratom sales banned now in unincorporated Snohomish County",
    "s": "The County Council voted 5-0 Wednesday for an emergency ban on selling, distributing or advertising kratom, effective immediately. Violations carry a $500 penalty. It expires July 1, 2027, and doesn't cover cities.",
    "src": "Lynnwood Times",

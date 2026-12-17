@@ -28,15 +28,6 @@
    "act": false
   },
   {
-   "h": "Wind advisory extended to 6 p.m. in northwest Washington",
-   "s": "South gusts up to 45 mph are expected in San Juan County and the western Whatcom, Skagit and northwest Snohomish lowlands. Limbs may fall, with a few power outages.",
-   "src": "National Weather Service",
-   "u": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.664b3a069b6c05ec5271f901c7a981f831d46d71.001.1",
-   "t": "2026-12-16",
-   "impact": 3,
-   "act": true
-  },
-  {
    "h": "Flu hospitalizations at four-year high for mid-December",
    "s": "The state Department of Health counts 253 people hospitalized with flu, about 10 times the number a year ago, and 115 with COVID. RSV is also climbing.",
    "src": "Yahoo News (KIRO 7)",
