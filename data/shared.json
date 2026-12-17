@@ -1,10 +1,10 @@
 {
  "us": [
   {
-   "h": "Trump vetoes second Epstein files bill; House votes on override today",
-   "s": "The bill would let victims and state attorneys general sue to force the Justice Department to release more files. The override vote was set for 10:15 a.m. in Washington, D.C.; both chambers need two-thirds.",
-   "src": "ABC News",
-   "u": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561",
+   "h": "House overrides Trump's veto of second Epstein files bill",
+   "s": "The 415-5 vote sends the fight to the Senate, which could act as soon as today. The bill would let survivors sue the Justice Department over files it hasn't released.",
+   "src": "Yahoo News",
+   "u": "https://www.yahoo.com/news/politics/article/trump-says-hell-veto-epstein-transparency-bill-again-and-again-as-it-returns-to-house-for-override-vote-140647847.html",
    "t": "2026-12-17",
    "impact": 4,
    "act": false
@@ -48,10 +48,10 @@
  ],
  "world": [
   {
-   "h": "Iran says two tankers hit mines near Strait of Hormuz",
-   "s": "The Revolutionary Guards say the ships caught fire while transferring oil on unauthorized routes. Reuters couldn't verify the claim. The U.S. military said Sunday that the main shipping routes were clear of mines.",
-   "src": "Yahoo News (Reuters)",
-   "u": "https://www.yahoo.com/news/articles/iran-says-two-tankers-hit-113359011.html",
+   "h": "Iran claims four tankers hit by blasts near Hormuz",
+   "s": "The Revolutionary Guards blame mines for two and declared a \"new phase\" of control over shipping. The claims aren't independently verified. Days earlier, the U.S. military rejected a similar mine claim, saying main routes were clear.",
+   "src": "The Defense Post",
+   "u": "https://thedefensepost.com/2026/12/17/iran-new-phase-control-hormuz",
    "t": "2026-12-17",
    "impact": 5,
    "act": false
