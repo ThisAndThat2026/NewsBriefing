@@ -95,6 +95,15 @@
  ],
  "tech": [
   {
+   "h": "EU fines TikTok €1.91 billion over addictive design",
+   "s": "Regulators say the app failed to address risks to minors and vulnerable adults. They ordered changes in the EU to features such as infinite scroll and autoplay. TikTok says it will challenge the decision in court.",
+   "src": "Euronews",
+   "u": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features",
+   "t": "2026-12-17",
+   "impact": 4,
+   "act": false
+  },
+  {
    "h": "Four states sue to halt training of new AI models",
    "s": "Rhode Island, New Mexico, Kentucky and New Hampshire want a federal court to stop OpenAI, Anthropic, Google, Meta and others until they prove safe development. The suit doesn't target chatbots already in use.",
    "src": "Yahoo News (Axios)",
