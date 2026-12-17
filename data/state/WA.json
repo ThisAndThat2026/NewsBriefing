@@ -10,6 +10,15 @@
    "act": true
   },
   {
+   "h": "State agencies propose deep mental health cuts",
+   "s": "Options for closing a $4 billion gap include shutting more than 100 hospital beds and Tukwila's Olympic Heritage facility. Nothing is final; Gov. Ferguson plans to release his budget later this week.",
+   "src": "The Chronicle (Seattle Times)",
+   "u": "https://www.chronline.com/stories/massive-mental-health-budget-cuts-on-the-table-in-washington-state,413615",
+   "t": "2026-12-17",
+   "impact": 4,
+   "act": false
+  },
+  {
    "h": "Gusts up to 50 mph, more rain in western Washington today",
    "s": "Coastal waves could reach 20 to 22 feet Friday. Colder air follows early next week, with a possible rain and snow mix around Seattle Sunday and Monday.",
    "src": "FOX 13 Seattle",
@@ -42,15 +51,6 @@
    "src": "Washington State Standard",
    "u": "https://washingtonstatestandard.com/2026/12/16/dave-upthegrove-calls-for-a-data-center-moratorium-on-state-lands/",
    "t": "2026-12-16",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "U.S. Supreme Court stays out of trans athlete case",
-   "s": "The justices rejected an emergency appeal from a high school wrestler challenging Washington rules that let transgender girls compete on girls' teams. Justices Alito and Thomas dissented.",
-   "src": "PBS NewsHour (AP)",
-   "u": "https://www.pbs.org/newshour/politics/supreme-court-wont-intervene-in-lawsuit-over-washington-states-trans-athlete-rules",
-   "t": "2026-12-15",
    "impact": 3,
    "act": false
   }
