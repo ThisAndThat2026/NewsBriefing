@@ -1,10 +1,10 @@
 {
  "stories": [
   {
-   "h": "Cascade storm starts today: up to 3 feet of snow",
-   "s": "A winter storm watch covers the Cascades and Olympics through Sunday. Snow levels drop below 3,000 feet late Friday into Saturday, so expect hard driving over the passes.",
-   "src": "FOX 13 Seattle",
-   "u": "https://www.fox13seattle.com/weather/more-rain-thursday-lowlands-winter-storm-watch-mountains",
+   "h": "Winter storm warning: up to 3 feet of Cascade snow",
+   "s": "The warning for Stevens Pass, Leavenworth and the Methow Valley runs from 4 p.m. today to 4 p.m. Sunday. Warnings for the Cascades farther south start at 4 a.m. Friday. Expect hazardous mountain driving.",
+   "src": "GovOneStop (National Weather Service)",
+   "u": "https://govonestop.com/nws/washington-severe-winter-storm-warning-effective-12172026-1016",
    "t": "2026-12-17",
    "impact": 4,
    "act": true
