@@ -1,0 +1,202 @@
+{
+ "us": [
+  {
+   "h": "Epstein files bill becomes law over Trump's veto",
+   "s": "The Senate voted 98-1 after the House's 415-5. Survivors, state attorneys general and lawmakers can now sue to force the release of records. The Justice Department says it will fight parts of the law in court.",
+   "src": "PBS NewsHour (AP)",
+   "u": "https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto",
+   "t": "2026-12-17",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "House rejects $1.15 trillion defense bill a third time",
+   "s": "Wednesday's 205-216 vote fell far short of the two-thirds required under a fast-track procedure. Most Democrats opposed it, and what happens next is unclear. Members were told they could be recalled before Jan. 3.",
+   "src": "Roll Call",
+   "u": "https://rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house",
+   "t": "2026-12-17",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "House passes three-month extension of surveillance powers",
+   "s": "The 333-88 vote would briefly renew Section 702 of the foreign intelligence law and force the release of a court report on alleged abuses. Sen. Mike Lee has threatened to block it in the Senate.",
+   "src": "Roll Call",
+   "u": "https://www.rollcall.com/2026/12/16/house-passes-three-month-fisa-extension",
+   "t": "2026-12-16",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Supreme Court wipes out ruling against Alabama voting map",
+   "s": "The justices told a lower court to dismiss the case as moot, erasing a finding that the 2023 congressional map was unconstitutional. Justice Ketanji Brown Jackson dissented.",
+   "src": "Alabama Reflector",
+   "u": "https://alabamareflector.com/2026/12/16/supreme-court-vacates-lower-court-ruling-against-2023-alabama-congressional-map/",
+   "t": "2026-12-16",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Bread recalled in 12 eastern states over aluminum bits",
+   "s": "Affected loaves include some Dave's Killer Bread, Nature's Own and Great Value products with best-by dates of Dec. 22 to 31. No illnesses were reported. The states run from Maine to Virginia.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/16/killer-bread-how-aluminium-flakes-triggered-sliced-loaves-recall-in-us",
+   "t": "2026-12-16",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "world": [
+  {
+   "h": "Iran claims four tankers hit by blasts near Hormuz",
+   "s": "The Revolutionary Guards blame mines for two and declared a \"new phase\" of control over shipping. The claims aren't independently verified. Days earlier, the U.S. military rejected a similar mine claim, saying main routes were clear.",
+   "src": "The Defense Post",
+   "u": "https://thedefensepost.com/2026/12/17/iran-new-phase-control-hormuz",
+   "t": "2026-12-17",
+   "impact": 5,
+   "act": false
+  },
+  {
+   "h": "Russian strikes kill at least eight in Ukraine",
+   "s": "More than 70 people were hurt in the Kharkiv and Zaporizhzhia regions within 24 hours, local officials say. The EU adopted its 22nd sanctions package Thursday, including a visa ban on Russian soldiers.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions",
+   "t": "2026-12-17",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Philippine vice president convicted, barred from office",
+   "s": "The Senate found Sara Duterte guilty over unexplained wealth. She loses her post and can't run for president in 2028, a race she had been leading in polls.",
+   "src": "ABC News (Australia)",
+   "u": "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604",
+   "t": "2026-12-17",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Saudis blame Houthis for strike on power plant",
+   "s": "Wednesday's hit in Jazan briefly cut power to some customers; nobody was hurt. The Saudi-led coalition promised a response and reports downing two missiles. The Houthis haven't claimed it and accuse Saudi Arabia of 97 strikes in Yemen.",
+   "src": "The Defense Post",
+   "u": "https://thedefensepost.com/2026/12/17/saudi-arabia-says-houthi-projectile-hit-jazan-power-plant-cutting-electricity/",
+   "t": "2026-12-17",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Israel halts artillery fire in north after peacekeeper deaths",
+   "s": "The army's Northern Command suspended artillery and mortar fire until an initial investigation is done. A stray shell killed four Nepali UN peacekeepers on Mount Hermon on Wednesday.",
+   "src": "The Jerusalem Post",
+   "u": "https://www.jpost.com/israel-news/defense-news/article-918487",
+   "t": "2026-12-17",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "UN still has no new leader two weeks before deadline",
+   "s": "An 11th Security Council straw poll failed to produce a successor to António Guterres, whose term ends Dec. 31. He says a caretaker would probably step in on Jan. 1 without a deal.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general",
+   "t": "2026-12-17",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "tech": [
+  {
+   "h": "EU fines TikTok €1.91 billion over addictive design",
+   "s": "Regulators say the app failed to address risks to minors and vulnerable adults. They ordered changes in the EU to features such as infinite scroll and autoplay. TikTok says it will challenge the decision in court.",
+   "src": "Euronews",
+   "u": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features",
+   "t": "2026-12-17",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Four states sue to halt training of new AI models",
+   "s": "Rhode Island, New Mexico, Kentucky and New Hampshire want a federal court to stop OpenAI, Anthropic, Google, Meta and others until they prove safe development. The suit doesn't target chatbots already in use.",
+   "src": "Yahoo News (Axios)",
+   "u": "https://www.yahoo.com/news/politics/articles/states-sue-openai-anthropic-other-120033540.html",
+   "t": "2026-12-16",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Google to pay $1 billion, let schools switch off AI search",
+   "s": "The FTC said Google turned on Gemini for students without proper parental notice or consent. Google admitted no wrongdoing. School administrators worldwide will get an AI-free search option in the coming months.",
+   "src": "ABC News",
+   "u": "https://abcnews.com/Business/google-pay-1-billion-schools-opt-ai-settlement/story?id=138983911",
+   "t": "2026-12-16",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Justice Department confirms breach in AI-powered hacking wave",
+   "s": "Attackers used a Microsoft server flaw to reach an older emergency messaging system. A security firm says personnel data was stolen, and researchers count more than 80 government servers hit nationwide.",
+   "src": "Engadget",
+   "u": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/",
+   "t": "2026-12-16",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "New York attorney general investigating Nvidia",
+   "s": "A source says the inquiry covers what the board knew about CEO Jensen Huang's affairs and his dealings with Megaspeed, a customer. Nvidia was reportedly subpoenaed in November and didn't immediately comment.",
+   "src": "CBS News",
+   "u": "https://www.cbsnews.com/news/nvidia-jensen-huang-megaspeed-new-york-investigation/",
+   "t": "2026-12-16",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Apple commits $8.5 billion to U.S.-made Micron memory",
+   "s": "Micron will make the chips in Manassas, Virginia, for Apple's cellular modems, with production expected from 2028. It will spend more than $1 billion expanding the plant.",
+   "src": "Apple Newsroom",
+   "u": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+   "t": "2026-12-16",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "talking": [
+  {
+   "h": "Cotton blocks permanent daylight saving time in Senate",
+   "s": "Sen. Tom Cotton objected Tuesday to Sen. Rick Scott's request for a vote, citing late winter sunrises. The House passed the bill in July, 308-117. Unless Congress acts, clocks next change March 14.",
+   "src": "Yahoo News (Newsweek)",
+   "u": "https://www.yahoo.com/news/politics/articles/republican-infighting-blocks-bill-pushing-010153369.html",
+   "t": "2026-12-16",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Lutnick faces Senate Banking Committee",
+   "s": "Commerce Secretary Howard Lutnick appears before the Senate Banking Committee on Thursday, during Congress's last scheduled week of the year.",
+   "date": "2026-12-17",
+   "src": "Punchbowl News",
+   "u": "https://punchbowl.news/article/washington/what-now-congress-last-week/"
+  },
+  {
+   "h": "Justice Department due in court over Comey grand jury",
+   "s": "A magistrate judge has ordered the department to explain Friday why it didn't report that jurors declined to indict James Comey.",
+   "date": "2026-12-18",
+   "src": "PBS NewsHour (AP)",
+   "u": "https://www.pbs.org/newshour/politics/grand-jury-refused-to-indict-comey-in-classified-leak-case-prosecutor-says"
+  },
+  {
+   "h": "Avengers: Doomsday and Dune: Part Three open",
+   "s": "Both films open Friday. Forecasts put Avengers at $370 million to $400 million, which would be a record domestic debut, and Dune at $85 million to $100 million.",
+   "date": "2026-12-18",
+   "src": "Boxoffice Pro",
+   "u": "https://www.boxofficepro.com/long-range-forecast-avengers-doomsday-locks-in-on-highest-all-time-domestic-debut/"
+  },
+  {
+   "h": "HealthCare.gov deadline for January coverage",
+   "s": "Last day to sign up for coverage starting Jan. 1 in states that use HealthCare.gov. Washington runs its own marketplace with separate deadlines.",
+   "date": "2026-12-22",
+   "src": "Yahoo News (The Hill)",
+   "u": "https://www.yahoo.com/news/politics/articles/trump-administration-extends-obamacare-open-194922346.html"
+  }
+ ]
+}

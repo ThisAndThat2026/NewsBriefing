@@ -1,39 +1,30 @@
 {
  "stories": [
   {
+   "h": "Seattle council committee advances cut to housing fees",
+   "s": "A committee approved temporarily waiving most affordable-housing fees for projects that start building within two years, to spur construction. The full council's final vote is set for Jan. 11.",
+   "src": "KUOW",
+   "u": "https://www.kuow.org/topics/politics/2026-12-17/seattles-plan-to-increase-housing-construction-clears-key-hurdle",
+   "t": "2026-12-17",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Seattle, King County and Boeing sue Port over Duwamish cleanup",
+   "s": "The federal suit says the Port of Seattle has paid nothing toward the Lower Duwamish Superfund cleanup, despite being assigned the third-largest share. The three plaintiffs expect hundreds of millions more in costs.",
+   "src": "The Seattle Focal",
+   "u": "https://focalnews.org/seattle-wa/local/seattle-king-county-and-boeing-sue-port-of-seattle-over-duwamish-river-cleanup-costs",
+   "t": "2026-12-17",
+   "impact": 3,
+   "act": false
+  },
+  {
    "h": "Seattle plan would close nine schools in fall 2027",
    "s": "About 1,300 students would move to 11 other campuses. Decatur is off the list, and Queen Anne would close instead of John Hay. Hearings are in January, with board action expected in February.",
    "src": "Seattle's Child",
    "u": "https://www.seattleschild.com/seattle-school-closures-2027-proposed-list/",
    "t": "2026-12-16",
    "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Part of Medina loses power today, 8 a.m. to 4 p.m.",
-   "s": "Puget Sound Energy is shutting off a residential area near Evergreen Point Road and NE 18th Street for grid work. Charge phones beforehand and have a plan for medical equipment.",
-   "src": "KIRO 7",
-   "u": "https://www.kiro7.com/news/local/medina-residential-area-faces-an-8-hour-outage-starting-thursday-morning/MGTIKMN7XNCVNABMCLC5AU3QPI/",
-   "t": "2026-12-16",
-   "impact": 3,
-   "act": true
-  },
-  {
-   "h": "Night lane closures on I-5, I-90 and SR 161",
-   "s": "Tonight: I-5 express lanes at the Ship Canal Bridge shut by 9 p.m., and eastbound I-90 loses lanes near Mercer Slough. SR 161 in Federal Way narrows nightly until Saturday morning. Weather could change plans.",
-   "src": "KIRO 7",
-   "u": "https://www.kiro7.com/news/local/overnight-closures-i-405-through-factoria-lead-this-weeks-wsdot-projects/M75RE6BQVRDOTOSY7KYWPJV7RI/",
-   "t": "2026-12-15",
-   "impact": 3,
-   "act": true
-  },
-  {
-   "h": "Port sues SeaTac over freeze on airport construction",
-   "s": "The city's emergency moratorium stalls 31 projects worth $1.9 billion and runs until May 24 unless lifted. An airline trade group also sued. The mayor says the city will defend its authority.",
-   "src": "KUOW",
-   "u": "https://www.kuow.org/transportation/2026-12-15/port-of-seattle-sues-seatac-over-citys-moratorium-on-airport-construction",
-   "t": "2026-12-15",
-   "impact": 3,
    "act": false
   },
   {
@@ -48,18 +39,18 @@
  ],
  "coming": [
   {
-   "h": "Sound Transit board meets",
-   "s": "The 1:30 p.m. agenda includes electing a board chair and contracts for the West Seattle and Everett light rail extensions.",
-   "date": "2026-12-17",
-   "src": "Sound Transit",
-   "u": "https://www.soundtransit.org/get-to-know-us/news-events/calendar/board-directors-meeting-2026-12-17"
-  },
-  {
    "h": "Lake Washington SD school closure feedback deadline",
    "s": "Last day for families to comment on Lake Washington School District's school closure proposals.",
    "date": "2026-12-18",
    "src": "KOMO News",
    "u": "https://komonews.com/news/local/lake-washington-school-district-presents-school-closure-proposals-lwsd-juanita-high-school-four-open-houses-proposals-budget-problems-closures"
+  },
+  {
+   "h": "Seattle council final vote on housing fee cut",
+   "s": "Full council decides on temporarily waiving most affordable-housing fees.",
+   "date": "2027-01-11",
+   "src": "KUOW",
+   "u": "https://www.kuow.org/topics/politics/2026-12-17/seattles-plan-to-increase-housing-construction-clears-key-hurdle"
   }
  ]
 }

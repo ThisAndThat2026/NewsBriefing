@@ -1,0 +1,56 @@
+{
+ "stories": [
+  {
+   "h": "County bans kratom sales in unincorporated areas",
+   "s": "The emergency ordinance is already in force, with a $500 fine per violation. It ends July 1, 2027, unless the council renews it. The vote was unanimous.",
+   "src": "The Everett Herald",
+   "u": "https://www.heraldnet.com/2026/12/17/the-snohomish-county-council-approves-immediate-kratom-ban/",
+   "t": "2026-12-17",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Everett moves ahead on annexing area of 48,000",
+   "s": "The council voted unanimously Wednesday to begin a months-long study covering Mariner and Eastmont. A deal with the county could get a vote in February, with a final decision possible in April.",
+   "src": "The Everett Herald",
+   "u": "https://www.heraldnet.com/2026/12/17/everett-council-votes-futher-study-of-annexation/",
+   "t": "2026-12-17",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "County extends pause on new data centers",
+   "s": "The council unanimously added six months to the moratorium first passed in June. It now runs until June 16, 2027.",
+   "src": "Everett Post",
+   "u": "https://www.everettpost.com/local-news/snohomish-co-council-authorizes-temporary-ban-of-kratom-extends-data-center-moratorium/",
+   "t": "2026-12-16",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Dick's Drive-In opens in Tulalip today",
+   "s": "The ribbon-cutting is at 10:30 a.m. at 6410 33rd Ave. NE, near I-5 Exit 199. It's the chain's first restaurant on tribal land, with events through Saturday.",
+   "src": "My Everett News",
+   "u": "https://myeverettnews.com/2026/12/14/dicks-drive-in-tulalip-grand-opening-this-weekend/",
+   "t": "2026-12-14",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Everett council votes on kratom ban",
+   "s": "The proposal would outlaw sales within city limits but not possession. The meeting starts at 6:30 p.m. at 3002 Wetmore Ave.",
+   "date": "2027-01-06",
+   "src": "Snohomish County Tribune",
+   "u": "https://www.snoho.com/news/2026/dec/16/everett-looks-to-ban-all-kratom-sales-within-city/"
+  },
+  {
+   "h": "Everett annexation open house",
+   "s": "The city plans a public open house on the annexation proposal at Mariner High School.",
+   "date": "2027-01-09",
+   "src": "The Everett Herald",
+   "u": "https://www.heraldnet.com/2026/12/17/everett-council-votes-futher-study-of-annexation/"
+  }
+ ]
+}

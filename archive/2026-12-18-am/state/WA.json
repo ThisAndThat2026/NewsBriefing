@@ -1,0 +1,92 @@
+{
+ "stories": [
+  {
+   "h": "Winter storm warning: up to 3 feet of Cascade snow",
+   "s": "The warning for Stevens Pass, Leavenworth and the Methow Valley runs from 4 p.m. today to 4 p.m. Sunday. Warnings for the Cascades farther south start at 4 a.m. Friday. Expect hazardous mountain driving.",
+   "src": "GovOneStop (National Weather Service)",
+   "u": "https://govonestop.com/nws/washington-severe-winter-storm-warning-effective-12172026-1016",
+   "t": "2026-12-17",
+   "impact": 4,
+   "act": true
+  },
+  {
+   "h": "State agencies propose deep mental health cuts",
+   "s": "Options for closing a $4 billion gap include shutting more than 100 hospital beds and Tukwila's Olympic Heritage facility. Nothing is final; Gov. Ferguson plans to release his budget later this week.",
+   "src": "The Chronicle (Seattle Times)",
+   "u": "https://www.chronline.com/stories/massive-mental-health-budget-cuts-on-the-table-in-washington-state,413615",
+   "t": "2026-12-17",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Gusts up to 50 mph, more rain in western Washington today",
+   "s": "Coastal waves could reach 20 to 22 feet Friday. Colder air follows early next week, with a possible rain and snow mix around Seattle Sunday and Monday.",
+   "src": "FOX 13 Seattle",
+   "u": "https://www.fox13seattle.com/weather/more-rain-thursday-lowlands-winter-storm-watch-mountains",
+   "t": "2026-12-17",
+   "impact": 3,
+   "act": true
+  },
+  {
+   "h": "Flood watch for Skokomish River starts this evening",
+   "s": "Two to 4 inches of rain could push the Mason County river above flood stage early Friday, and it may stay high through the weekend. The watch ends Sunday at 4 p.m.",
+   "src": "GovOneStop (National Weather Service)",
+   "u": "https://govonestop.com/nws/washington-severe-flood-watch-effective-12172026-0340",
+   "t": "2026-12-17",
+   "impact": 3,
+   "act": true
+  },
+  {
+   "h": "Lawmaker proposes fund to curb state lawsuit payouts",
+   "s": "Rep. Jamila Taylor wants a compensation fund for survivors of past child sexual abuse, plus required arbitration in some cases. Washington spent $196 million on payouts in the fiscal year's first four months.",
+   "src": "Washington State Standard",
+   "u": "https://washingtonstatestandard.com/2026/12/16/compensation-fund-and-arbitration-on-the-table-as-wa-lawmakers-try-to-manage-lawsuit-payouts/",
+   "t": "2026-12-16",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Lands commissioner seeks data center ban on state land",
+   "s": "Dave Upthegrove ordered staff to begin writing a moratorium, which needs a Board of Natural Resources vote. No data centers sit on state land now, and no developer has asked for a lease.",
+   "src": "Washington State Standard",
+   "u": "https://washingtonstatestandard.com/2026/12/16/dave-upthegrove-calls-for-a-data-center-moratorium-on-state-lands/",
+   "t": "2026-12-16",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "talking": [
+  {
+   "h": "Brown pelicans turn up in Puget Sound in December",
+   "s": "Seattle's Christmas bird count has logged just one since 1908. A volunteer saw 10 last Friday. El Niño's warm water may have pushed their fish too deep to reach.",
+   "src": "Axios Seattle",
+   "u": "https://www.axios.com/local/seattle/2026/12/16/puget-sound-pelicans-fish-shortage-winter-2026-seattle",
+   "t": "2026-12-16",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Ferguson budget proposals due",
+   "s": "Gov. Ferguson is set to release his supplemental budget proposals by Dec. 20, with deep cuts expected to close a roughly $4 billion shortfall.",
+   "date": "2026-12-20",
+   "src": "The Columbian",
+   "u": "https://www.columbian.com/news/2026/nov/17/wa-governor-looks-to-sharply-pare-spending-in-face-of-4b-budget-shortfall/"
+  },
+  {
+   "h": "Holiday travel rush begins",
+   "s": "State travel charts cover Dec. 23 to 29 on I-5, I-90 and U.S. 2. Most highway work pauses for the weekend. Skipping required chains can bring a $500 fine.",
+   "date": "2026-12-23",
+   "src": "My Edmonds News",
+   "u": "https://myedmondsnews.com/2026/12/unwrap-wsdots-travel-charts-for-a-merry-and-bright-holiday-weekend"
+  },
+  {
+   "h": "Legislative session begins",
+   "s": "Lawmakers return to Olympia, with lawsuit payouts among the issues on the table.",
+   "date": "2027-01-11",
+   "src": "Washington State Standard",
+   "u": "https://washingtonstatestandard.com/2026/12/16/compensation-fund-and-arbitration-on-the-table-as-wa-lawmakers-try-to-manage-lawsuit-payouts/"
+  }
+ ]
+}

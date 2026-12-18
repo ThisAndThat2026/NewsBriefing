@@ -1,0 +1,65 @@
+{
+ "stories": [
+  {
+   "h": "Army halts artillery fire in north after peacekeeper deaths",
+   "s": "Northern Command suspended artillery and mortar fire until an initial investigation is done. A stray shell killed four Nepali UN peacekeepers on Mount Hermon on Wednesday.",
+   "src": "The Jerusalem Post",
+   "u": "https://www.jpost.com/israel-news/defense-news/article-918487",
+   "t": "2026-12-17",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Settlers suspected in overnight arson attacks in West Bank",
+   "s": "A truck was burned and a mosque and homes were targeted, according to security sources and Palestinian media. Police arrested 10 suspects, reportedly teenagers, over a house fire near Sussya. No injuries were reported.",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/settlers-suspected-of-setting-fire-to-homes-truck-mosque-in-night-of-arson-attacks/",
+   "t": "2026-12-17",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Knesset repeals Netanyahu-era broadcasting law",
+   "s": "Lawmakers voted 58-42 overnight to scrap the media overhaul pushed by former minister Shlomo Karhi. The High Court had already suspended it, and existing broadcasting rules stay in place.",
+   "src": "The Jerusalem Post",
+   "u": "https://www.jpost.com/israel-news/article-918470",
+   "t": "2026-12-17",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "WHO warns fuel shortages are cutting power at Gaza health facilities",
+   "s": "Oxygen capacity has fallen by half at a number of facilities, and scheduled operations are affected. The agency says it is negotiating with all sides to bring in fuel.",
+   "src": "The Nation (Anadolu)",
+   "u": "https://nation.com.pk/17-Dec-2026/chief-warns-gaza-fuel-shortages-leaving-health-facilities-without-power",
+   "t": "2026-12-17",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Right-wing protesters block roads across Israel",
+   "s": "Police used water cannons and arrested at least 15 people. Intermittent closures hit at least 11 locations by 9 p.m., including Route 65. Tel Aviv's Ayalon Highway was blocked, then reopened.",
+   "src": "Daily Beirut",
+   "u": "https://dailybeirut.com/en/world/clashes-police-protests-eisenkot-government-road-closures-israel/",
+   "t": "2026-12-17",
+   "impact": 4,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Anti-government protest in Tel Aviv",
+   "s": "Netanyahu has called on supporters to gather Saturday night at Begin Road and Kaplan Street.",
+   "date": "2026-12-19",
+   "src": "The Jerusalem Post",
+   "u": "https://www.jpost.com/israel-news/article-918516"
+  },
+  {
+   "h": "Eisenkot meets Trump",
+   "s": "The prime minister's first meeting with Trump since taking office is set for 4 p.m. local time in the U.S. He will fly home right afterward.",
+   "date": "2026-12-22",
+   "src": "The Jerusalem Post",
+   "u": "https://www.jpost.com/israel-news/article-918504"
+  }
+ ]
+}

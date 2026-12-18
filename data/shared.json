@@ -1,108 +1,108 @@
 {
  "us": [
   {
-   "h": "Epstein files bill becomes law over Trump's veto",
-   "s": "The Senate voted 98-1 after the House's 415-5. Survivors, state attorneys general and lawmakers can now sue to force the release of records. The Justice Department says it will fight parts of the law in court.",
-   "src": "PBS NewsHour (AP)",
-   "u": "https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto",
+   "h": "Net migration to the U.S. turns negative for first time in 72 years",
+   "s": "Census Bureau estimates show about 28,000 more people left than arrived between mid-2025 and mid-2026. Population growth slowed to 0.15%, putting the country at 342.3 million.",
+   "src": "U.S. Census Bureau",
+   "u": "https://www.census.gov/library/stories/2026/12/historic-net-international-migration.html",
    "t": "2026-12-17",
    "impact": 4,
    "act": false
   },
   {
-   "h": "House rejects $1.15 trillion defense bill a third time",
-   "s": "Wednesday's 205-216 vote fell far short of the two-thirds required under a fast-track procedure. Most Democrats opposed it, and what happens next is unclear. Members were told they could be recalled before Jan. 3.",
-   "src": "Roll Call",
-   "u": "https://rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house",
+   "h": "Epstein files fight moves to the courts after veto override",
+   "s": "With the new law in force, three survivors sued the Justice Department over nearly 200 names left unredacted, and another accuser sued for withheld records. Attorney General Blanche says parts of the law will be challenged.",
+   "src": "Axios",
+   "u": "https://www.axios.com/2026/12/17/epstein-files-veto-trump-congress-lawsuit-courts-victims",
    "t": "2026-12-17",
    "impact": 4,
    "act": false
   },
   {
-   "h": "House passes three-month extension of surveillance powers",
-   "s": "The 333-88 vote would briefly renew Section 702 of the foreign intelligence law and force the release of a court report on alleged abuses. Sen. Mike Lee has threatened to block it in the Senate.",
-   "src": "Roll Call",
-   "u": "https://www.rollcall.com/2026/12/16/house-passes-three-month-fisa-extension",
-   "t": "2026-12-16",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Supreme Court wipes out ruling against Alabama voting map",
-   "s": "The justices told a lower court to dismiss the case as moot, erasing a finding that the 2023 congressional map was unconstitutional. Justice Ketanji Brown Jackson dissented.",
-   "src": "Alabama Reflector",
-   "u": "https://alabamareflector.com/2026/12/16/supreme-court-vacates-lower-court-ruling-against-2023-alabama-congressional-map/",
-   "t": "2026-12-16",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Bread recalled in 12 eastern states over aluminum bits",
-   "s": "Affected loaves include some Dave's Killer Bread, Nature's Own and Great Value products with best-by dates of Dec. 22 to 31. No illnesses were reported. The states run from Maine to Virginia.",
+   "h": "Lutnick grilled by senators over Nvidia chip smuggling",
+   "s": "In a roughly three-hour Senate Banking hearing, the commerce secretary defended his handling of AI chips reaching China and blamed other officials. He said a chip-tracking rule is coming within weeks.",
    "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/16/killer-bread-how-aluminium-flakes-triggered-sliced-loaves-recall-in-us",
-   "t": "2026-12-16",
+   "u": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal",
+   "t": "2026-12-17",
    "impact": 3,
    "act": false
+  },
+  {
+   "h": "Automatic draft registration for young men takes effect today",
+   "s": "Under last year's defense law, Selective Service now registers men 18 to 25 itself instead of relying on sign-ups. Officials hadn't said when names would be added or whether people will be notified.",
+   "src": "Defense News",
+   "u": "https://www.defensenews.com/congress/2026/12/14/automatic-draft-registration-is-set-to-begin-friday-the-rollout-remains-unclear/",
+   "t": "2026-12-14",
+   "impact": 3,
+   "act": true
   }
  ],
  "world": [
   {
-   "h": "Iran claims four tankers hit by blasts near Hormuz",
-   "s": "The Revolutionary Guards blame mines for two and declared a \"new phase\" of control over shipping. The claims aren't independently verified. Days earlier, the U.S. military rejected a similar mine claim, saying main routes were clear.",
-   "src": "The Defense Post",
-   "u": "https://thedefensepost.com/2026/12/17/iran-new-phase-control-hormuz",
+   "h": "Iran strikes at least eight tankers in one day",
+   "s": "It was the most tankers hit in a single day since the war began, including three by drone at Fujairah and one off Saudi Arabia with three sailors missing. A tanker sank off Djibouti a day earlier.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
    "t": "2026-12-17",
    "impact": 5,
    "act": false
   },
   {
-   "h": "Russian strikes kill at least eight in Ukraine",
-   "s": "More than 70 people were hurt in the Kharkiv and Zaporizhzhia regions within 24 hours, local officials say. The EU adopted its 22nd sanctions package Thursday, including a visa ban on Russian soldiers.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions",
+   "h": "Philippine Senate removes Vice President Sara Duterte",
+   "s": "Fifteen senators voted to convict her over unexplained wealth of more than 817 million pesos, removing her and barring her from office for life. That ends her planned 2028 presidential run; she denies wrongdoing.",
+   "src": "PBS NewsHour (AP)",
+   "u": "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth",
    "t": "2026-12-17",
    "impact": 4,
    "act": false
   },
   {
-   "h": "Philippine vice president convicted, barred from office",
-   "s": "The Senate found Sara Duterte guilty over unexplained wealth. She loses her post and can't run for president in 2028, a race she had been leading in polls.",
+   "h": "Israel advances 3,000-plus settlement homes, first under Eisenkot",
+   "s": "A Defense Ministry panel gave final approval to 938 West Bank homes and early approval to 2,090 more. Peace Now called it a policy shift that could complicate Saudi normalization.",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/israel-greenlights-new-settlement-construction-for-first-time-under-eisenkot-government/",
+   "t": "2026-12-16",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Australia's antisemitism inquiry issues 74 recommendations",
+   "s": "The royal commission set up after the 2025 Bondi Hanukkah shooting delivered its final report, including armed rapid-response units in every police force. Findings on the attack itself stay sealed during the criminal case.",
    "src": "ABC News (Australia)",
-   "u": "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604",
-   "t": "2026-12-17",
-   "impact": 4,
+   "u": "https://www.abc.net.au/news/2026-12-18/royal-commission-report-released-live/107514996",
+   "t": "2026-12-18",
+   "impact": 3,
    "act": false
   },
   {
-   "h": "Saudis blame Houthis for strike on power plant",
-   "s": "Wednesday's hit in Jazan briefly cut power to some customers; nobody was hurt. The Saudi-led coalition promised a response and reports downing two missiles. The Houthis haven't claimed it and accuse Saudi Arabia of 97 strikes in Yemen.",
+   "h": "Hezbollah rejects U.S.-led plan to back Lebanon's disarmament",
+   "s": "The group said any force deployed outside the UN's Resolution 1701 would be an occupation. A signing is expected in about two weeks, as the UN peacekeeping mandate ends this month.",
    "src": "The Defense Post",
-   "u": "https://thedefensepost.com/2026/12/17/saudi-arabia-says-houthi-projectile-hit-jazan-power-plant-cutting-electricity/",
-   "t": "2026-12-17",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Israel halts artillery fire in north after peacekeeper deaths",
-   "s": "The army's Northern Command suspended artillery and mortar fire until an initial investigation is done. A stray shell killed four Nepali UN peacekeepers on Mount Hermon on Wednesday.",
-   "src": "The Jerusalem Post",
-   "u": "https://www.jpost.com/israel-news/defense-news/article-918487",
-   "t": "2026-12-17",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "UN still has no new leader two weeks before deadline",
-   "s": "An 11th Security Council straw poll failed to produce a successor to António Guterres, whose term ends Dec. 31. He says a caretaker would probably step in on Jan. 1 without a deal.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general",
+   "u": "https://thedefensepost.com/2026/12/17/hezbollah-rejects-us-plan/",
    "t": "2026-12-17",
    "impact": 3,
    "act": false
   }
  ],
  "tech": [
+  {
+   "h": "Google unveils Gemini Titanium for cyber defense",
+   "s": "The restricted model finds and helps fix software flaws; Google says it uncovered 140 unknown Chromium bugs. Access is limited to vetted partners, governments and infrastructure operators.",
+   "src": "9to5Google",
+   "u": "https://9to5google.com/2026/12/16/gemini-titanium/",
+   "t": "2026-12-16",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "House Democrats release an AI Bill of Rights",
+   "s": "The 10-point framework, backed by Hakeem Jeffries, calls for mandatory review before frontier AI models are released. Jeffries plans a House vote on it early in the next Congress.",
+   "src": "Nextgov/FCW",
+   "u": "https://www.nextgov.com/artificial-intelligence/2026/12/house-democrats-release-ai-bill-rights-ahead-next-congress/417841/",
+   "t": "2026-12-16",
+   "impact": 3,
+   "act": false
+  },
   {
    "h": "EU fines TikTok €1.91 billion over addictive design",
    "s": "Regulators say the app failed to address risks to minors and vulnerable adults. They ordered changes in the EU to features such as infinite scroll and autoplay. TikTok says it will challenge the decision in court.",
@@ -120,63 +120,10 @@
    "t": "2026-12-16",
    "impact": 4,
    "act": false
-  },
-  {
-   "h": "Google to pay $1 billion, let schools switch off AI search",
-   "s": "The FTC said Google turned on Gemini for students without proper parental notice or consent. Google admitted no wrongdoing. School administrators worldwide will get an AI-free search option in the coming months.",
-   "src": "ABC News",
-   "u": "https://abcnews.com/Business/google-pay-1-billion-schools-opt-ai-settlement/story?id=138983911",
-   "t": "2026-12-16",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Justice Department confirms breach in AI-powered hacking wave",
-   "s": "Attackers used a Microsoft server flaw to reach an older emergency messaging system. A security firm says personnel data was stolen, and researchers count more than 80 government servers hit nationwide.",
-   "src": "Engadget",
-   "u": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/",
-   "t": "2026-12-16",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "New York attorney general investigating Nvidia",
-   "s": "A source says the inquiry covers what the board knew about CEO Jensen Huang's affairs and his dealings with Megaspeed, a customer. Nvidia was reportedly subpoenaed in November and didn't immediately comment.",
-   "src": "CBS News",
-   "u": "https://www.cbsnews.com/news/nvidia-jensen-huang-megaspeed-new-york-investigation/",
-   "t": "2026-12-16",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Apple commits $8.5 billion to U.S.-made Micron memory",
-   "s": "Micron will make the chips in Manassas, Virginia, for Apple's cellular modems, with production expected from 2028. It will spend more than $1 billion expanding the plant.",
-   "src": "Apple Newsroom",
-   "u": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-   "t": "2026-12-16",
-   "impact": 3,
-   "act": false
   }
  ],
- "talking": [
-  {
-   "h": "Cotton blocks permanent daylight saving time in Senate",
-   "s": "Sen. Tom Cotton objected Tuesday to Sen. Rick Scott's request for a vote, citing late winter sunrises. The House passed the bill in July, 308-117. Unless Congress acts, clocks next change March 14.",
-   "src": "Yahoo News (Newsweek)",
-   "u": "https://www.yahoo.com/news/politics/articles/republican-infighting-blocks-bill-pushing-010153369.html",
-   "t": "2026-12-16",
-   "impact": 2,
-   "act": false
-  }
- ],
+ "talking": [],
  "coming": [
-  {
-   "h": "Lutnick faces Senate Banking Committee",
-   "s": "Commerce Secretary Howard Lutnick appears before the Senate Banking Committee on Thursday, during Congress's last scheduled week of the year.",
-   "date": "2026-12-17",
-   "src": "Punchbowl News",
-   "u": "https://punchbowl.news/article/washington/what-now-congress-last-week/"
-  },
   {
    "h": "Justice Department due in court over Comey grand jury",
    "s": "A magistrate judge has ordered the department to explain Friday why it didn't report that jurors declined to indict James Comey.",

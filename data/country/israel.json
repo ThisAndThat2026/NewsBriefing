@@ -1,6 +1,33 @@
 {
  "stories": [
   {
+   "h": "Haredi rioters torch Jerusalem light rail stations",
+   "s": "Overnight protests against the rail extension on Bar Ilan Street left new stations and cars burned and two guards lightly hurt. Police used water cannon and stun grenades; no arrests were reported.",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/haredi-rioters-damage-light-rail-infrastructure-set-fire-to-stations-in-jerusalem",
+   "t": "2026-12-18",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Over 3,000 settlement homes advance in first move under Eisenkot",
+   "s": "A Defense Ministry panel approved 938 West Bank homes outright and pushed 2,090 more through early planning, including large projects in Talmon, Har Gilo and Efrat.",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/israel-greenlights-new-settlement-construction-for-first-time-under-eisenkot-government/",
+   "t": "2026-12-16",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Hezbollah rejects U.S. plan for Lebanon disarmament support",
+   "s": "The group warned any foreign force outside UN Resolution 1701 would be treated as occupiers. Washington hopes to sign the initiative with a dozen countries in about two weeks.",
+   "src": "The Defense Post",
+   "u": "https://thedefensepost.com/2026/12/17/hezbollah-rejects-us-plan/",
+   "t": "2026-12-17",
+   "impact": 3,
+   "act": false
+  },
+  {
    "h": "Army halts artillery fire in north after peacekeeper deaths",
    "s": "Northern Command suspended artillery and mortar fire until an initial investigation is done. A stray shell killed four Nepali UN peacekeepers on Mount Hermon on Wednesday.",
    "src": "The Jerusalem Post",
@@ -14,33 +41,6 @@
    "s": "A truck was burned and a mosque and homes were targeted, according to security sources and Palestinian media. Police arrested 10 suspects, reportedly teenagers, over a house fire near Sussya. No injuries were reported.",
    "src": "The Times of Israel",
    "u": "https://www.timesofisrael.com/settlers-suspected-of-setting-fire-to-homes-truck-mosque-in-night-of-arson-attacks/",
-   "t": "2026-12-17",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Knesset repeals Netanyahu-era broadcasting law",
-   "s": "Lawmakers voted 58-42 overnight to scrap the media overhaul pushed by former minister Shlomo Karhi. The High Court had already suspended it, and existing broadcasting rules stay in place.",
-   "src": "The Jerusalem Post",
-   "u": "https://www.jpost.com/israel-news/article-918470",
-   "t": "2026-12-17",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "WHO warns fuel shortages are cutting power at Gaza health facilities",
-   "s": "Oxygen capacity has fallen by half at a number of facilities, and scheduled operations are affected. The agency says it is negotiating with all sides to bring in fuel.",
-   "src": "The Nation (Anadolu)",
-   "u": "https://nation.com.pk/17-Dec-2026/chief-warns-gaza-fuel-shortages-leaving-health-facilities-without-power",
-   "t": "2026-12-17",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Right-wing protesters block roads across Israel",
-   "s": "Police used water cannons and arrested at least 15 people. Intermittent closures hit at least 11 locations by 9 p.m., including Route 65. Tel Aviv's Ayalon Highway was blocked, then reopened.",
-   "src": "Daily Beirut",
-   "u": "https://dailybeirut.com/en/world/clashes-police-protests-eisenkot-government-road-closures-israel/",
    "t": "2026-12-17",
    "impact": 4,
    "act": false
