@@ -1,149 +1,195 @@
 {
  "us": [
   {
-   "h": "Net migration to the U.S. turns negative for first time in 72 years",
-   "s": "Census Bureau estimates show about 28,000 more people left than arrived between mid-2025 and mid-2026. Population growth slowed to 0.15%, putting the country at 342.3 million.",
-   "src": "U.S. Census Bureau",
-   "u": "https://www.census.gov/library/stories/2026/12/historic-net-international-migration.html",
-   "t": "2026-12-17",
+   "h": "Congress sends first new farm bill since 2018 to Trump",
+   "s": "The Senate passed the five-year farm bill 88-9 Friday. It costs nearly $1.4 trillion over 10 years, mostly for nutrition aid, and delays some SNAP cuts for two years. Trump is expected to sign it.",
+   "src": "CBS News",
+   "u": "https://www.cbsnews.com/news/senate-farm-bill-vote-trump/",
+   "t": "2026-12-18",
    "impact": 4,
    "act": false
   },
   {
-   "h": "Epstein files fight moves to the courts after veto override",
-   "s": "With the new law in force, three survivors sued the Justice Department over nearly 200 names left unredacted, and another accuser sued for withheld records. Attorney General Blanche says parts of the law will be challenged.",
-   "src": "Axios",
-   "u": "https://www.axios.com/2026/12/17/epstein-files-veto-trump-congress-lawsuit-courts-victims",
-   "t": "2026-12-17",
+   "h": "Winter Storm Arabella pounds Pacific Northwest this weekend",
+   "s": "Several inches of rain could cause local flooding in western Washington and Oregon Saturday. The Cascades could get 1 to 3 feet of snow. A stronger storm Sunday into Monday may bring snow to Portland and Seattle.",
+   "src": "The Weather Channel",
+   "u": "https://weather.com/2026/12/18/storms/winter/heavy-rain-snow-pacific-northwest-washington-oregon-winter-storm-arabella",
+   "t": "2026-12-18",
    "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Lutnick grilled by senators over Nvidia chip smuggling",
-   "s": "In a roughly three-hour Senate Banking hearing, the commerce secretary defended his handling of AI chips reaching China and blamed other officials. He said a chip-tracking rule is coming within weeks.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal",
-   "t": "2026-12-17",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Automatic draft registration for young men takes effect today",
-   "s": "Under last year's defense law, Selective Service now registers men 18 to 25 itself instead of relying on sign-ups. Officials hadn't said when names would be added or whether people will be notified.",
-   "src": "Defense News",
-   "u": "https://www.defensenews.com/congress/2026/12/14/automatic-draft-registration-is-set-to-begin-friday-the-rollout-remains-unclear/",
-   "t": "2026-12-14",
-   "impact": 3,
    "act": true
-  }
- ],
- "world": [
-  {
-   "h": "Iran strikes at least eight tankers in one day",
-   "s": "It was the most tankers hit in a single day since the war began, including three by drone at Fujairah and one off Saudi Arabia with three sailors missing. A tanker sank off Djibouti a day earlier.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
-   "t": "2026-12-17",
-   "impact": 5,
-   "act": false
   },
   {
-   "h": "Philippine Senate removes Vice President Sara Duterte",
-   "s": "Fifteen senators voted to convict her over unexplained wealth of more than 817 million pesos, removing her and barring her from office for life. That ends her planned 2028 presidential run; she denies wrongdoing.",
-   "src": "PBS NewsHour (AP)",
-   "u": "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth",
-   "t": "2026-12-17",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Israel advances 3,000-plus settlement homes, first under Eisenkot",
-   "s": "A Defense Ministry panel gave final approval to 938 West Bank homes and early approval to 2,090 more. Peace Now called it a policy shift that could complicate Saudi normalization.",
-   "src": "The Times of Israel",
-   "u": "https://www.timesofisrael.com/israel-greenlights-new-settlement-construction-for-first-time-under-eisenkot-government/",
-   "t": "2026-12-16",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Australia's antisemitism inquiry issues 74 recommendations",
-   "s": "The royal commission set up after the 2025 Bondi Hanukkah shooting delivered its final report, including armed rapid-response units in every police force. Findings on the attack itself stay sealed during the criminal case.",
-   "src": "ABC News (Australia)",
-   "u": "https://www.abc.net.au/news/2026-12-18/royal-commission-report-released-live/107514996",
+   "h": "Judge bars holding deportees at Guantanamo Bay",
+   "s": "U.S. District Judge Sparkle Sooknanan ruled that federal law does not let Homeland Security detain immigrants with removal orders at the Guantanamo naval base. The government sent 227 noncitizens there in 2025 and early 2026.",
+   "src": "WDIV ClickOnDetroit (AP)",
+   "u": "https://www.clickondetroit.com/news/politics/2026/12/18/federal-judge-bars-us-from-holding-immigrants-awaiting-deportation-at-guantanamo/",
    "t": "2026-12-18",
    "impact": 3,
    "act": false
   },
   {
-   "h": "Hezbollah rejects U.S.-led plan to back Lebanon's disarmament",
-   "s": "The group said any force deployed outside the UN's Resolution 1701 would be an occupation. A signing is expected in about two weeks, as the UN peacekeeping mandate ends this month.",
-   "src": "The Defense Post",
-   "u": "https://thedefensepost.com/2026/12/17/hezbollah-rejects-us-plan/",
-   "t": "2026-12-17",
+   "h": "Luigi Mangione gets 35 years in federal stalking case",
+   "s": "A federal judge sentenced Mangione Friday for stalking UnitedHealthcare CEO Brian Thompson before killing him in 2024. Prosecutors had sought life. His New York state murder trial is scheduled for Feb. 9.",
+   "src": "ABC News",
+   "u": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090",
+   "t": "2026-12-18",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Senate braces for weekend session over Trump nominees",
+   "s": "GOP leaders have six district judges and a 103-nominee package to process, and Democrats are refusing to speed things up. A health care extenders package is also pending, and Thune said senators could return after Christmas.",
+   "src": "Yahoo News (The Hill)",
+   "u": "https://www.yahoo.com/news/politics/articles/senate-digs-long-working-weekend-221301557.html",
+   "t": "2026-12-18",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "world": [
+  {
+   "h": "Analysis finds Hormuz ships hit by strikes, not mines",
+   "s": "AFP reviewed reports on about 200 attacks and found none citing a mine strike, despite Iran's Guards blaming mines over 40 times; experts say damage points to drones and missiles.",
+   "src": "The New Arab (AFP)",
+   "u": "https://www.newarab.com/news/ships-hormuz-hit-strikes-not-mines-sources-afp-analysis",
+   "t": "2026-12-19",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Hungary drops veto; Ukraine, Moldova open final EU clusters",
+   "s": "After Prime Minister Péter Magyar lifted Hungary's veto, Ukraine and Moldova opened their last EU negotiating clusters Friday. Moldova aims to finish talks by 2028; Ukraine has no timeline.",
+   "src": "Euronews",
+   "u": "https://www.euronews.com/2026/12/18/hungary-lifts-its-veto-on-ukraines-eu-accession-but-the-real-winner-is-moldova",
+   "t": "2026-12-18",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Lampedusa shipwreck kills at least 15, including seven children",
+   "s": "A dinghy from Libya carrying 49 people hit rocks off Italy's Lampedusa; 32 were rescued and two remain missing. The deaths came on International Migrants Day.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants",
+   "t": "2026-12-18",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "UN Security Council sets terms for Lebanon peacekeepers' exit",
+   "s": "The resolution confirms UNIFIL's mandate ends Dec. 31 but allows limited tasks like demining and aid escorts through 2027. Russia abstained.",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/un-security-council-adopts-resolution-to-proceed-with-withdrawal-of-lebanon-observer-force/",
+   "t": "2026-12-18",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Cuba says economy will shrink 12%; U.S. adds sanctions",
+   "s": "Cuba's government projected a 12% GDP contraction this year as tourism and mining collapsed. The U.S. State Department sanctioned 11 entities and five individuals the same day.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know",
+   "t": "2026-12-18",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Iraq takes Jurf al-Sakhar from Kataib Hezbollah",
+   "s": "Prime Minister Ali al-Zaidi visited the town after a deadline for the militia to leave, declaring no place for armed groups. Federal forces and PMF units will deploy jointly.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar",
+   "t": "2026-12-18",
    "impact": 3,
    "act": false
   }
  ],
  "tech": [
   {
-   "h": "Google unveils Gemini Titanium for cyber defense",
-   "s": "The restricted model finds and helps fix software flaws; Google says it uncovered 140 unknown Chromium bugs. Access is limited to vetted partners, governments and infrastructure operators.",
-   "src": "9to5Google",
-   "u": "https://9to5google.com/2026/12/16/gemini-titanium/",
-   "t": "2026-12-16",
+   "h": "Google launches Gemini Helium, replacing Hydrogen",
+   "s": "Google says the new model can cut some coding costs 20% to 30% at the same price as Hydrogen. It is rolling out in the Gemini API, Gemini app and Workspace.",
+   "src": "Quartz",
+   "u": "https://qz.com/google-gemini-helium-coding-costs-ai-model-121826",
+   "t": "2026-12-18",
    "impact": 3,
    "act": false
   },
   {
-   "h": "House Democrats release an AI Bill of Rights",
-   "s": "The 10-point framework, backed by Hakeem Jeffries, calls for mandatory review before frontier AI models are released. Jeffries plans a House vote on it early in the next Congress.",
-   "src": "Nextgov/FCW",
-   "u": "https://www.nextgov.com/artificial-intelligence/2026/12/house-democrats-release-ai-bill-rights-ahead-next-congress/417841/",
-   "t": "2026-12-16",
+   "h": "ChatGPT voice mode can now see through your camera",
+   "s": "OpenAI's GPT-Live-1.2 lets users show ChatGPT their surroundings or share their phone screen. It is the default for paid plans; free users get a lighter Quip version.",
+   "src": "TechCrunch",
+   "u": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "t": "2026-12-18",
    "impact": 3,
    "act": false
   },
   {
-   "h": "EU fines TikTok €1.91 billion over addictive design",
-   "s": "Regulators say the app failed to address risks to minors and vulnerable adults. They ordered changes in the EU to features such as infinite scroll and autoplay. TikTok says it will challenge the decision in court.",
-   "src": "Euronews",
-   "u": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features",
-   "t": "2026-12-17",
-   "impact": 4,
+   "h": "Microsoft speeds post-quantum encryption shift to end of 2027",
+   "s": "Microsoft will move critical products to post-quantum cryptography by end of 2027, citing AI finding new attacks on current encryption. It also joined the Post-Quantum Cryptography Alliance.",
+   "src": "CyberScoop",
+   "u": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
+   "t": "2026-12-18",
+   "impact": 3,
    "act": false
   },
   {
-   "h": "Four states sue to halt training of new AI models",
-   "s": "Rhode Island, New Mexico, Kentucky and New Hampshire want a federal court to stop OpenAI, Anthropic, Google, Meta and others until they prove safe development. The suit doesn't target chatbots already in use.",
-   "src": "Yahoo News (Axios)",
-   "u": "https://www.yahoo.com/news/politics/articles/states-sue-openai-anthropic-other-120033540.html",
-   "t": "2026-12-16",
-   "impact": 4,
+   "h": "DOJ sought to question export chief in Nvidia smuggling probe",
+   "s": "Sources say Justice Department lawyers tried to question Commerce official Jeffrey Kessler about a suspected Nvidia chip smuggling case and he refused. Commerce says a meeting later happened through proper channels.",
+   "src": "The Jerusalem Post (Reuters)",
+   "u": "https://www.jpost.com/international/article-918652",
+   "t": "2026-12-18",
+   "impact": 3,
    "act": false
   }
  ],
- "talking": [],
+ "talking": [
+  {
+   "h": "BYU knocks defending champion Indiana out of playoff",
+   "s": "BYU won 31-21 Friday night in its first College Football Playoff game, helped by a record 100-yard interception return. The Cougars play No. 1 Georgia in the Peach Bowl on Jan. 1.",
+   "src": "NBC Sports (AP)",
+   "u": "https://www.nbcsports.com/college-football/news/bachmeier-leads-no-10-byu-to-31-21-cfp-win-over-defending-champion-indiana",
+   "t": "2026-12-18",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "Hegseth's AmericaFest speech skips the Iran war",
+   "s": "At Turning Point USA's Phoenix gathering, the defense secretary summed up his vision as 'Bibles, babies, borders and bullets.' He barely mentioned the Iran war, which some young conservatives there oppose.",
+   "src": "WSLS (AP)",
+   "u": "https://www.wsls.com/news/politics/2026/12/18/bibles-babies-borders-and-bullets-hegseths-campaign-style-speech-at-americafest/",
+   "t": "2026-12-18",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "Second Google AI researcher quits, warning AI moves too fast",
+   "s": "Neel Nanda, who led Google's interpretability team, said he is leaving over safety concerns. Earlier this month engineer Jeff Klingner quit, saying Google broke its promise not to build AI for autonomous weapons.",
+   "src": "WPTZ (AP)",
+   "u": "https://www.mynbc5.com/article/second-google-engineer-resigns-ai-concerns/74749000",
+   "t": "2026-12-19",
+   "impact": 2,
+   "act": false
+  }
+ ],
  "coming": [
   {
-   "h": "Justice Department due in court over Comey grand jury",
-   "s": "A magistrate judge has ordered the department to explain Friday why it didn't report that jurors declined to indict James Comey.",
-   "date": "2026-12-18",
-   "src": "PBS NewsHour (AP)",
-   "u": "https://www.pbs.org/newshour/politics/grand-jury-refused-to-indict-comey-in-classified-leak-case-prosecutor-says"
-  },
-  {
-   "h": "Avengers: Doomsday and Dune: Part Three open",
-   "s": "Both films open Friday. Forecasts put Avengers at $370 million to $400 million, which would be a record domestic debut, and Dune at $85 million to $100 million.",
-   "date": "2026-12-18",
-   "src": "Boxoffice Pro",
-   "u": "https://www.boxofficepro.com/long-range-forecast-avengers-doomsday-locks-in-on-highest-all-time-domestic-debut/"
-  },
-  {
-   "h": "HealthCare.gov deadline for January coverage",
-   "s": "Last day to sign up for coverage starting Jan. 1 in states that use HealthCare.gov. Washington runs its own marketplace with separate deadlines.",
+   "h": "HealthCare.gov deadline for Jan. 1 coverage",
+   "s": "Officials extended the sign-up deadline for plans starting Jan. 1 from Dec. 15 to Dec. 22. Enrollment for February coverage runs through Jan. 31.",
    "date": "2026-12-22",
-   "src": "Yahoo News (The Hill)",
-   "u": "https://www.yahoo.com/news/politics/articles/trump-administration-extends-obamacare-open-194922346.html"
+   "src": "KERA News",
+   "u": "https://www.kera.org/2026/12/16/healthcare-gov-affordable-care-act-aca-deadline-extended-cms-centers-for-medicare-medicaid-services-united-way-dallas-every-texan/"
+  },
+  {
+   "h": "Federal offices close for Christmas Eve",
+   "s": "A Trump executive order gives most federal workers Dec. 24 off, creating a four-day weekend. Agencies may keep some offices open for public need.",
+   "date": "2026-12-24",
+   "src": "Government Executive",
+   "u": "https://www.govexec.com/workforce/2026/12/feds-get-christmas-eve/417750/"
+  },
+  {
+   "h": "Christmas Day, with three NFL games",
+   "s": "Christmas is a federal holiday and falls on a Friday. Packers-Bears and Bills-Broncos stream on Netflix, and Rams-Seahawks airs on Fox at night.",
+   "date": "2026-12-25",
+   "src": "NBC Chicago",
+   "u": "https://www.nbcchicago.com/news/sports/nfl/nfl-christmas-schedule-watch-games-2026-rams-bears-eagles/4029614/"
   }
  ]
 }

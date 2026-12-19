@@ -1,62 +1,55 @@
 {
  "stories": [
   {
-   "h": "Measles case in infant; Seattle exposure sites named",
-   "s": "An unvaccinated King County baby caught measles while traveling in the U.S. Public health lists Hi-Spot Cafe and Squarehead West (Dec. 11) and SoDo Costco (Dec. 14); anyone there should watch for symptoms through Jan. 4.",
-   "src": "KOMO News",
-   "u": "https://komonews.com/news/local/too-young-to-vaccinate-baby-linked-to-seattle-measles-risk-after-us-travel",
+   "h": "Lowland snow possible Sunday night; icy Monday commute likely",
+   "s": "Snow levels may fall near 500 feet Sunday night, with a possible dusting on foothills and higher hills by Monday. Cascades could get 1.5–3 feet; expect icy bridges and overpasses Monday and Tuesday mornings.",
+   "src": "MyNorthwest",
+   "u": "https://mynorthwest.com/pacific-northwest-weather/wa-snow-hills/4313683",
    "t": "2026-12-18",
    "impact": 4,
    "act": true
   },
   {
-   "h": "Seattle council committee advances cut to housing fees",
-   "s": "A committee approved temporarily waiving most affordable-housing fees for projects that start building within two years, to spur construction. The full council's final vote is set for Jan. 11.",
+   "h": "Sea-Tac braces for 2.65 million holiday travelers",
+   "s": "The Port of Seattle projects about 160,000 passengers Saturday, part of a Dec. 18–Jan. 3 rush. Travelers should arrive two hours early for domestic flights, three for international.",
+   "src": "KOMO News",
+   "u": "https://komonews.com/news/local/sea-tac-airport-expects-265-million-travelers-winter-holidays-air-travel-increased-passenger-volumes-port-of-seattle-domestic-international-flights",
+   "t": "2026-12-18",
+   "impact": 3,
+   "act": true
+  },
+  {
+   "h": "Social housing developer plans 150 units on Beacon Hill",
+   "s": "Seattle Social Housing Developer is buying a $13 million Beacon Hill site from the French American School, with at least half the units family-sized. The sale should close in January.",
    "src": "KUOW",
-   "u": "https://www.kuow.org/topics/politics/2026-12-17/seattles-plan-to-increase-housing-construction-clears-key-hurdle",
-   "t": "2026-12-17",
+   "u": "https://www.kuow.org/topics/business/2026-12-18/seattles-social-housing-expands-into-beacon-hill-with-plans-for-a-150-unit-apartment-building",
+   "t": "2026-12-18",
    "impact": 3,
    "act": false
   },
   {
-   "h": "Seattle, King County and Boeing sue Port over Duwamish cleanup",
-   "s": "The federal suit says the Port of Seattle has paid nothing toward the Lower Duwamish Superfund cleanup, despite being assigned the third-largest share. The three plaintiffs expect hundreds of millions more in costs.",
-   "src": "The Seattle Focal",
-   "u": "https://focalnews.org/seattle-wa/local/seattle-king-county-and-boeing-sue-port-of-seattle-over-duwamish-river-cleanup-costs",
-   "t": "2026-12-17",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Seattle plan would close nine schools in fall 2027",
-   "s": "About 1,300 students would move to 11 other campuses. Decatur is off the list, and Queen Anne would close instead of John Hay. Hearings are in January, with board action expected in February.",
-   "src": "Seattle's Child",
-   "u": "https://www.seattleschild.com/seattle-school-closures-2027-proposed-list/",
+   "h": "Report faults mayor's office over Bite of Seattle response",
+   "s": "Seattle's public-safety inspector general found five hours passed without public updates after the July shooting, partly because the mayor's office delayed police briefings. It recommends police be able to release emergency information directly.",
+   "src": "KUOW",
+   "u": "https://kuow.org/governing/2026-12-16/new-report-says-perfect-storm-of-confusion-inexperience-hindered-bite-of-seattle-shooting-response",
    "t": "2026-12-16",
-   "impact": 4,
+   "impact": 3,
    "act": false
   },
   {
-   "h": "King County jail officer pleads not guilty to misconduct",
-   "s": "He faces one count of second-degree sexual misconduct. A second woman's allegations are still being investigated. A judge allowed temporary release with home monitoring, and trial is set for Feb. 8.",
-   "src": "Yahoo News (KING 5)",
-   "u": "https://www.yahoo.com/news/us/articles/king-county-corrections-officer-pleads-201310774.html",
+   "h": "SWAT arrests Renton homicide suspect found in tent",
+   "s": "Renton police arrested Joshua Greening, 37, Thursday near the Rolling Hills neighborhood in the Dec. 11 shooting death of a 54-year-old man on S Grady Way, after a Crime Stoppers tip.",
+   "src": "MyNorthwest",
+   "u": "https://mynorthwest.com/crime-blotter/renton-swat-homicide-arrest/4313326",
    "t": "2026-12-17",
-   "impact": 3,
+   "impact": 2,
    "act": false
   }
  ],
  "coming": [
   {
-   "h": "Lake Washington SD school closure feedback deadline",
-   "s": "Last day for families to comment on Lake Washington School District's school closure proposals.",
-   "date": "2026-12-18",
-   "src": "KOMO News",
-   "u": "https://komonews.com/news/local/lake-washington-school-district-presents-school-closure-proposals-lwsd-juanita-high-school-four-open-houses-proposals-budget-problems-closures"
-  },
-  {
    "h": "Seattle council final vote on housing fee cut",
-   "s": "Full council decides on temporarily waiving most affordable-housing fees.",
+   "s": "The full City Council is scheduled to vote on temporarily cutting mandatory housing affordability fees for developers.",
    "date": "2027-01-11",
    "src": "KUOW",
    "u": "https://www.kuow.org/topics/politics/2026-12-17/seattles-plan-to-increase-housing-construction-clears-key-hurdle"

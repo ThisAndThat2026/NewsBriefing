@@ -1,32 +1,23 @@
 {
-  "stories": [
-    {
-      "h": "Police chase shooting closes SR 512 near Parkland",
-      "s": "A Pierce County sheriff's pursuit tied to a domestic-violence robbery ended with gunfire Friday before noon, shutting SR 512 both ways and its Canyon Road ramps until further notice. Plan detours.",
-      "src": "KIRO 7",
-      "u": "https://www.kiro7.com/news/local/police-activity-blocks-sr-512-both-directions-off-ramps-near-canyon-road-pierce-county/5OY4Q2OGIRDOZMLWBJYQMFFGJI/",
-      "t": "2026-12-18",
-      "impact": 3,
-      "act": true
-    },
-    {
-      "h": "Tacoma to favor local workers on big city projects",
-      "s": "The council unanimously approved hiring priorities for public works jobs of $5 million or more, starting with residents of economically distressed ZIP codes. Talks on a labor agreement begin in 2027.",
-      "src": "KOMO News",
-      "u": "https://komonews.com/news/local/tacoma-oks-priority-hire-ordinance-rules-5million-plus-public-works-projects-first-south-sound-community-workforce-agreement-south-sound-building-construction-trades-council",
-      "t": "2026-12-16",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Jury convicts man in 2023 Tacoma bar shooting",
-      "s": "Alante Peterson was found guilty of murder and assault in the shooting at the Alleycat Patio & Lounge, which left two people dead and three hurt. Sentencing is set for Jan. 22.",
-      "src": "MyNorthwest (KIRO 7)",
-      "u": "https://mynorthwest.com/crime-blotter/tacoma-shooting-guilty-man/4312686",
-      "t": "2026-12-16",
-      "impact": 2,
-      "act": false
-    }
-  ],
-  "coming": []
+ "stories": [
+  {
+   "h": "Pierce Transit offers free rides to warming centers",
+   "s": "From Saturday, Dec. 19, through Tuesday, Dec. 22, riders going to or from a warming center or shelter ride buses and Runner free by telling the driver. Shelter info: 253-444-4563.",
+   "src": "KIRO 7",
+   "u": "https://www.kiro7.com/news/local/pierce-transit-offering-free-rides-warming-centers-shelters-extreme-cold-approaches/RQWAYGLULVE2HFKGTE4PRXABBE/",
+   "t": "2026-12-17",
+   "impact": 3,
+   "act": true
+  },
+  {
+   "h": "Pierce County Executive Mello to chair Sound Transit board",
+   "s": "The Sound Transit Board unanimously picked Ryan Mello as chair for the next two years, replacing Snohomish County Executive Dave Somers. Somers and King County Executive Girmay Zahilay become vice chairs.",
+   "src": "Sound Transit",
+   "u": "https://www.soundtransit.org/get-to-know-us/news-events/news-releases/pierce-county-executive-ryan-mello-appointed-chair-sound",
+   "t": "2026-12-17",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "coming": []
 }

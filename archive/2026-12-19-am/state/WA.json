@@ -1,0 +1,90 @@
+{
+  "stories": [
+    {
+      "h": "Atmospheric river brings rain, flood risk and heavy pass snow",
+      "s": "Rain continues through Sunday, with the Skokomish River in Mason County expected above flood stage early Friday. Cascade passes could see 18 to 30 inches of snow Friday into Saturday; plan crossings carefully.",
+      "src": "The Watchers",
+      "u": "https://watchers.news/2026/12/17/pacific-northwest-atmospheric-river-flood-risk/",
+      "t": "2026-12-17",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Snow returns to passes; AAA warns of risky weekend drives",
+      "s": "Heavy snow hit Stevens Pass Friday as a Cascades winter storm warning took effect. AAA is staging tow crews and urges drivers to check WSDOT pass reports, carry chains and an emergency kit, and skip GPS detours.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/snow-stevens-pass-officials-warn-weekend-travel",
+      "t": "2026-12-18",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Winter storm warning: up to 3 feet of snow in Chelan, Okanogan mountains",
+      "s": "Through 4 p.m. Sunday, mountains get 1 to 3 feet and valleys 4 to 12 inches, with gusts to 40 mph. Stevens Pass may briefly turn to rain before snow returns. Check WSDOT before driving.",
+      "src": "GovOneStop (National Weather Service)",
+      "u": "https://govonestop.com/nws/washington-severe-winter-storm-warning-effective-12172026-2329",
+      "t": "2026-12-17",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Longtime State Patrol chief John Batiste dies",
+      "s": "Batiste, the agency's first Black chief, led it from 2005 under three governors. He died of cancer Thursday; Gov. Ferguson ordered flags lowered. No successor has been named.",
+      "src": "The Columbian (Washington State Standard)",
+      "u": "https://www.columbian.com/news/2026/dec/17/longtime-washington-state-patrol-chief-dies/",
+      "t": "2026-12-17",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "State agencies propose deep mental health cuts",
+      "s": "Options for closing a $4 billion gap include shutting more than 100 hospital beds and Tukwila's Olympic Heritage facility. Nothing is final; Gov. Ferguson plans to release his budget later this week.",
+      "src": "The Chronicle (Seattle Times)",
+      "u": "https://www.chronline.com/stories/massive-mental-health-budget-cuts-on-the-table-in-washington-state,413615",
+      "t": "2026-12-17",
+      "impact": 4,
+      "act": false
+    }
+  ],
+  "talking": [
+    {
+      "h": "Brown pelicans turn up in Puget Sound in December",
+      "s": "Seattle's Christmas bird count has logged just one since 1908. A volunteer saw 10 last Friday. El Niño's warm water may have pushed their fish too deep to reach.",
+      "src": "Axios Seattle",
+      "u": "https://www.axios.com/local/seattle/2026/12/16/puget-sound-pelicans-fish-shortage-winter-2026-seattle",
+      "t": "2026-12-16",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Ferguson budget proposals due",
+      "s": "Gov. Ferguson is set to release his supplemental budget proposals by Dec. 20, with deep cuts expected to close a roughly $4 billion shortfall.",
+      "date": "2026-12-20",
+      "src": "The Columbian",
+      "u": "https://www.columbian.com/news/2026/nov/17/wa-governor-looks-to-sharply-pare-spending-in-face-of-4b-budget-shortfall/"
+    },
+    {
+      "h": "King tides raise coastal flood risk",
+      "s": "High tides around Dec. 22–26 could bring coastal flooding after this week's storms.",
+      "date": "2026-12-22",
+      "src": "The Watchers",
+      "u": "https://watchers.news/2026/12/17/pacific-northwest-atmospheric-river-flood-risk/"
+    },
+    {
+      "h": "Holiday travel rush begins",
+      "s": "State travel charts cover Dec. 23 to 29 on I-5, I-90 and U.S. 2. Most highway work pauses for the weekend. Skipping required chains can bring a $500 fine.",
+      "date": "2026-12-23",
+      "src": "My Edmonds News",
+      "u": "https://myedmondsnews.com/2026/12/unwrap-wsdots-travel-charts-for-a-merry-and-bright-holiday-weekend"
+    },
+    {
+      "h": "Legislative session begins",
+      "s": "Lawmakers return to Olympia, with lawsuit payouts among the issues on the table.",
+      "date": "2027-01-11",
+      "src": "Washington State Standard",
+      "u": "https://washingtonstatestandard.com/2026/12/16/compensation-fund-and-arbitration-on-the-table-as-wa-lawmakers-try-to-manage-lawsuit-payouts/"
+    }
+  ]
+}

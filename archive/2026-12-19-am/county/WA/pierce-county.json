@@ -1,0 +1,32 @@
+{
+  "stories": [
+    {
+      "h": "Police chase shooting closes SR 512 near Parkland",
+      "s": "A Pierce County sheriff's pursuit tied to a domestic-violence robbery ended with gunfire Friday before noon, shutting SR 512 both ways and its Canyon Road ramps until further notice. Plan detours.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/police-activity-blocks-sr-512-both-directions-off-ramps-near-canyon-road-pierce-county/5OY4Q2OGIRDOZMLWBJYQMFFGJI/",
+      "t": "2026-12-18",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Tacoma to favor local workers on big city projects",
+      "s": "The council unanimously approved hiring priorities for public works jobs of $5 million or more, starting with residents of economically distressed ZIP codes. Talks on a labor agreement begin in 2027.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/tacoma-oks-priority-hire-ordinance-rules-5million-plus-public-works-projects-first-south-sound-community-workforce-agreement-south-sound-building-construction-trades-council",
+      "t": "2026-12-16",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Jury convicts man in 2023 Tacoma bar shooting",
+      "s": "Alante Peterson was found guilty of murder and assault in the shooting at the Alleycat Patio & Lounge, which left two people dead and three hurt. Sentencing is set for Jan. 22.",
+      "src": "MyNorthwest (KIRO 7)",
+      "u": "https://mynorthwest.com/crime-blotter/tacoma-shooting-guilty-man/4312686",
+      "t": "2026-12-16",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": []
+}
