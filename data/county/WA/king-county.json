@@ -1,6 +1,15 @@
 {
  "stories": [
   {
+   "h": "Measles case in infant; Seattle exposure sites named",
+   "s": "An unvaccinated King County baby caught measles while traveling in the U.S. Public health lists Hi-Spot Cafe and Squarehead West (Dec. 11) and SoDo Costco (Dec. 14); anyone there should watch for symptoms through Jan. 4.",
+   "src": "KOMO News",
+   "u": "https://komonews.com/news/local/too-young-to-vaccinate-baby-linked-to-seattle-measles-risk-after-us-travel",
+   "t": "2026-12-18",
+   "impact": 4,
+   "act": true
+  },
+  {
    "h": "Seattle council committee advances cut to housing fees",
    "s": "A committee approved temporarily waiving most affordable-housing fees for projects that start building within two years, to spur construction. The full council's final vote is set for Jan. 11.",
    "src": "KUOW",
