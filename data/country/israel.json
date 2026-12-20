@@ -1,6 +1,15 @@
 {
  "stories": [
   {
+   "h": "Dozens hurt as Tel Aviv protest against Eisenkot turns violent",
+   "s": "Thousands rallied Saturday in Tel Aviv against Prime Minister Eisenkot's new government after Netanyahu urged nationwide protests. Police used water cannon; 43 officers were hurt and 45 people arrested as crowds blocked a highway.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
+   "t": "2026-12-20",
+   "impact": 4,
+   "act": false
+  },
+  {
    "h": "Treasury warns Haredi draft exemption plan will cost billions",
    "s": "A Finance Ministry Budget Department paper says the coalition's framework with United Torah Judaism would cost tens of billions of shekels yearly, would not raise Haredi enlistment and would not ease reservists' burden.",
    "src": "Times of Israel",
