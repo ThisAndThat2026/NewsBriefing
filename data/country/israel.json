@@ -1,20 +1,20 @@
 {
  "stories": [
   {
+   "h": "Pro-Netanyahu rally turns violent; 34 hospitalized",
+   "s": "After Netanyahu addressed the Tel Aviv rally against the Eisenkot government, protesters blocked the Ayalon Highway and clashed with police; medics took 34 people to hospital, including nine officers, and police reported over 20 arrests.",
+   "src": "Times of Israel",
+   "u": "https://www.timesofisrael.com/liveblog_entry/mda-updates-number-of-people-taken-to-hospital-from-tel-aviv-protest-to-34-including-9-police-officers/",
+   "t": "2026-12-19",
+   "impact": 4,
+   "act": false
+  },
+  {
    "h": "IDF floods West Bank with troops after attack alert",
    "s": "After a Shin Bet and Unit 8200 warning of an imminent 'complex' attack, troops deployed across the West Bank overnight; by Saturday afternoon the army believed it had likely disrupted the plot.",
    "src": "Times of Israel",
    "u": "https://www.timesofisrael.com/idf-says-it-likely-disrupted-terror-attack-plans-after-overnight-west-bank-troop-surge/",
    "t": "2026-12-19",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Netanyahu to headline right-wing rally against Eisenkot tonight",
-   "s": "Opposition leader Netanyahu will speak at a Tkuma-organized protest against the Eisenkot government at Tel Aviv's Begin intersection Saturday at 8:30 p.m.; nearby roads close from 6:30 p.m.",
-   "src": "Jerusalem Post",
-   "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918633",
-   "t": "2026-12-18",
    "impact": 3,
    "act": false
   },
