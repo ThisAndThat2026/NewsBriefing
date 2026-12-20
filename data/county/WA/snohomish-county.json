@@ -1,38 +1,47 @@
 {
  "stories": [
   {
-   "h": "Edmonds bans kratom sales effective immediately",
-   "s": "The Edmonds City Council unanimously passed \"Aedan's Law,\" named for a 17-year-old who died of a kratom overdose. Stores get seven days to clear shelves before fines of $250 to $1,000 apply.",
-   "src": "The Everett Herald",
-   "u": "https://www.heraldnet.com/2026/12/18/edmonds-city-council-bans-kratom-sales-after-local-teenagers-death/",
+   "h": "Lowland snow possible Sunday night; icy commutes Monday–Tuesday",
+   "s": "Snow levels drop near 500 feet Sunday night; foothills and hills may see accumulation by Monday morning. Season's coldest lows follow, bringing icy bridges and overpasses on morning commutes.",
+   "src": "Everett Post",
+   "u": "https://www.everettpost.com/local-news/heavy-weekend-snow-across-cascades-will-hamper-pass-travel-snow-flirts-with-lowlands-into-monday/",
    "t": "2026-12-18",
    "impact": 3,
-   "act": false
+   "act": true
   },
   {
-   "h": "County hospitals brace for Medicaid changes starting Jan. 1",
-   "s": "Apple Health enrollees will have to renew every six months starting Jan. 1. Providence Regional Medical Center Everett faces a nearly $30 million impact from the federal cuts.",
-   "src": "The Everett Herald",
-   "u": "https://www.heraldnet.com/2026/12/19/snohomish-county-hospitals-navigate-looming-medicaid-cuts/",
-   "t": "2026-12-19",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Bills propose sales tax or tolls for US 2 trestle",
-   "s": "Bills from Sen. Marko Liias and Rep. Sam Low would allow a 0.3% county transportation sales tax for the $2–4 billion replacement. If no tax is approved by July 2028, the corridor could be tolled.",
+   "h": "UPS orders 20 Everett-built Boeing 777 freighters",
+   "s": "UPS ordered eight 777 Freighters and twelve 777-8 Freighters, with options for eight more. Both models are assembled at Boeing's Everett plant.",
    "src": "Lynnwood Times",
-   "u": "https://lynnwoodtimes.com/2026/12/16/us-2-trestle-2/",
-   "t": "2026-12-16",
+   "u": "https://lynnwoodtimes.com/2026/12/18/ups-freighters/",
+   "t": "2026-12-18",
    "impact": 3,
    "act": false
   },
   {
-   "h": "Lynnwood hygiene center lacks temporary site for closure",
-   "s": "The center serves about 100 people a day. It closes for about four months starting in January for renovations funded by $600,000, but no temporary south county location has been found.",
+   "h": "Jury convicts Everett man of murder in pellet-rifle shooting",
+   "s": "Aaron Trevino was found guilty of second-degree murder for the February 2024 shooting of Zeke Smith, 38, on Sunrise Drive. Jurors rejected a deadly-weapon finding. Sentencing is set for Jan. 11.",
    "src": "The Everett Herald",
-   "u": "https://www.heraldnet.com/2026/12/18/lynnwood-hygiene-center-struggles-to-find-temporary-space-during-remodel/",
-   "t": "2026-12-18",
+   "u": "https://www.heraldnet.com/2026/12/19/everett-man-found-guilty-of-murder-in-deadly-pellet-rifle-shooting/",
+   "t": "2026-12-19",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "Everett funds $250K study for park at former Cemex mine",
+   "s": "Council approved up to $250,000 to study a park on about 75 acres along Sievers Ducey Boulevard. Report expected by early 2028; partial development possibly by 2030–31, possibly including soccer practice fields.",
+   "src": "The Everett Herald",
+   "u": "https://www.heraldnet.com/2026/12/19/everett-council-oks-250k-study-of-new-park-at-former-mine-site/",
+   "t": "2026-12-19",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "Car hits power poles, building on Everett's Evergreen Way",
+   "s": "A minivan struck two power poles and a commercial building in the 5200 block of Evergreen Way Friday evening. Both occupants were hospitalized; downed lines caused local outages. Police are investigating.",
+   "src": "My Everett News",
+   "u": "https://myeverettnews.com/2026/12/19/car-strikes-two-power-poles-and-building-in-everett/",
+   "t": "2026-12-19",
    "impact": 2,
    "act": false
   }
@@ -40,17 +49,17 @@
  "coming": [
   {
    "h": "Homeless memorial vigil in Everett",
-   "s": "The county's 16th annual vigil honors people who died while homeless. It starts at 5:15 p.m. at the Snohomish County Outdoor Amphitheater, 3000 Rockefeller Ave.",
+   "s": "Snohomish County Human Services' 16th annual vigil honoring people who died while homeless, 5:15 p.m. at the county outdoor amphitheater, 3000 Rockefeller Ave.",
    "date": "2026-12-21",
-   "src": "Snohomish County",
-   "u": "https://snohomishcountywa.gov/m/newsflash/home/detail/3296"
+   "src": "Lynnwood Times",
+   "u": "https://lynnwoodtimes.com/2026/12/18/homeless-memorial/"
   },
   {
-   "h": "Everett council votes on kratom ban",
-   "s": "Everett plans to vote on its own kratom ordinance.",
+   "h": "Everett council votes on citywide kratom ban",
+   "s": "Everett City Council is scheduled to vote on banning kratom sales at its 6:30 p.m. meeting in Council Chambers.",
    "date": "2027-01-06",
-   "src": "The Everett Herald",
-   "u": "https://www.heraldnet.com/2026/12/18/edmonds-city-council-bans-kratom-sales-after-local-teenagers-death/"
+   "src": "Snohomish County Tribune",
+   "u": "https://www.snoho.com/news/2026/dec/16/everett-looks-to-ban-all-kratom-sales-within-city/"
   }
  ]
 }

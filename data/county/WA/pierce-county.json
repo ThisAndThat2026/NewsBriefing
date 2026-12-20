@@ -1,23 +1,38 @@
 {
  "stories": [
   {
-   "h": "Pierce Transit offers free rides to warming centers",
-   "s": "From Saturday, Dec. 19, through Tuesday, Dec. 22, riders going to or from a warming center or shelter ride buses and Runner free by telling the driver. Shelter info: 253-444-4563.",
-   "src": "KIRO 7",
-   "u": "https://www.kiro7.com/news/local/pierce-transit-offering-free-rides-warming-centers-shelters-extreme-cold-approaches/RQWAYGLULVE2HFKGTE4PRXABBE/",
-   "t": "2026-12-17",
+   "h": "Snow chances rise Sunday; heaviest expected Sunday night",
+   "s": "Snow levels drop to 500–1,000 feet Sunday, heaviest Sunday night into Monday morning. Best accumulation is expected south and in Cascade foothills; 2–4 inches possible in lower elevations. Expect slippery roads.",
+   "src": "FOX 13 Seattle",
+   "u": "https://www.fox13seattle.com/weather/seattle-weather-lowland-snow-chances-increasing-sunday",
+   "t": "2026-12-19",
    "impact": 3,
    "act": true
   },
   {
-   "h": "Pierce County Executive Mello to chair Sound Transit board",
-   "s": "The Sound Transit Board unanimously picked Ryan Mello as chair for the next two years, replacing Snohomish County Executive Dave Somers. Somers and King County Executive Girmay Zahilay become vice chairs.",
-   "src": "Sound Transit",
-   "u": "https://www.soundtransit.org/get-to-know-us/news-events/news-releases/pierce-county-executive-ryan-mello-appointed-chair-sound",
-   "t": "2026-12-17",
-   "impact": 3,
+   "h": "Pursuit, shots fired near Puyallup end domestic violence call",
+   "s": "A man accused of assaulting a woman and taking her car fled deputies, crashed on Canyon Road and was taken into custody after shots were fired. No deputies were hurt; independent investigators notified.",
+   "src": "KOMO News",
+   "u": "https://komonews.com/news/local/police-activity-blocks-westbound-sr-512-near-canyon-road-east-pierce-county-sheriffs-office-crime-shooting-scene-near-tacoma-parkland",
+   "t": "2026-12-18",
+   "impact": 2,
    "act": false
   }
  ],
- "coming": []
+ "coming": [
+  {
+   "h": "Point Defiance–Tahlequah ferry vehicle restrictions",
+   "s": "Low tides steepen loading ramps; scheduled restrictions may affect trucks, low-clearance RVs and trailers on the Point Defiance/Tahlequah route Dec. 21–28. Check WSF alerts before travel.",
+   "date": "2026-12-21",
+   "src": "Lynnwood Times",
+   "u": "https://lynnwoodtimes.com/2026/12/19/tides/"
+  },
+  {
+   "h": "Tacoma holiday closures, garbage pickup shifts",
+   "s": "City offices and the recovery/transfer center close Dec. 25 and Jan. 1; curbside collection shifts a day later those weeks. Libraries close Dec. 24, 25 and Jan. 1.",
+   "date": "2026-12-25",
+   "src": "City of Tacoma",
+   "u": "https://tacoma.gov/news/city-of-tacoma-observes-christmas-day-december-25-and-new-years-day-january-1-2/"
+  }
+ ]
 }

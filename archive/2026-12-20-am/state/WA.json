@@ -1,0 +1,90 @@
+{
+ "stories": [
+  {
+   "h": "Winter storm warning: up to 3 feet of Cascade snow",
+   "s": "A winter storm warning runs through 4 p.m. Sunday for Cascades above 3,500 feet, with 1 to 3 feet of snow and 45 mph gusts. WSDOT advised traction tires on Snoqualmie Pass Friday evening.",
+   "src": "KOMO News",
+   "u": "https://komonews.com/news/local/winter-storm-warning-at-snoqualmie-pass-could-bring-bad-driving-conditions-feet-of-snow-wsdot-westbound-interstate-90-december-23-summit-west-alpental-27-inches",
+   "t": "2026-12-18",
+   "impact": 4,
+   "act": true
+  },
+  {
+   "h": "Ferguson proposes $83B budget with deep cuts",
+   "s": "To close a roughly $4 billion shortfall, the governor would halve Working Families Tax Credit benefits, freeze most state salaries, take $488 million from WA Cares, and repeal data center tax breaks. A $16.5B transportation plan cuts State Patrol funding.",
+   "src": "Washington State Standard",
+   "u": "https://washingtonstatestandard.com/2026/12/18/wa-governor-proposes-83b-budget-cuts-to-fill-shortfall/",
+   "t": "2026-12-18",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Washington opts out of federal school tax-credit program",
+   "s": "Ferguson said Washington won't join the new federal Education Freedom Tax Credit for 2027, citing unfinished federal rules. Thirty-four states have opted in. The state could still join for 2028.",
+   "src": "Washington State Standard",
+   "u": "https://washingtonstatestandard.com/2026/12/18/ferguson-says-no-to-federal-education-tax-credit/",
+   "t": "2026-12-18",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "WA diesel prices could drop below $6 by Christmas",
+   "s": "GasBuddy's Patrick De Haan expects Washington diesel, which averaged $7.41 a gallon in late September, to fall below $6 by Christmas. Gasoline is still about 35 cents higher than a year ago.",
+   "src": "MyNorthwest",
+   "u": "https://mynorthwest.com/seattles-morning-news/wa-diesel-price-christmas/4313664",
+   "t": "2026-12-18",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "talking": [
+  {
+   "h": "Seahawks visit struggling Eagles in playoff push",
+   "s": "Seattle (8-5), in a tight wild-card race, plays at Philadelphia (4-9) Saturday on FOX. Jaxon Smith-Njigba leads the NFL in receiving yards and touchdowns.",
+   "src": "Seattle Sports (MyNorthwest)",
+   "u": "https://sports.mynorthwest.com/nfl/seattle-seahawks/preview-seattle-seahawks-look-to-bolster-playoff-hopes-vs-spiraling-eagles",
+   "t": "2026-12-18",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Ski areas could get nearly 3 feet of new snow",
+   "s": "Forecasts through Sunday night call for 39 inches at Crystal Mountain, 35 at White Pass and 27 at The Summit, Alpental and Mount Baker. Lowland snow showers are possible Monday morning but uncertain.",
+   "src": "KOMO News",
+   "u": "https://komonews.com/news/local/weather-snow-winter-storm-warning-cascade-mountains-difficult-pass-travel-slick-roads-lowland-snow-possible-ski-resorts-snow-sports-skiers-snowboarders",
+   "t": "2026-12-18",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Extreme tides disrupt some ferry sailings",
+   "s": "From Dec. 20 to 26, at least one evening Port Townsend/Coupeville round trip is canceled daily. Vashon-area routes have vehicle restrictions Dec. 21–28. WSF expects 700,000+ riders over the holidays.",
+   "date": "2026-12-20",
+   "src": "MyNorthwest",
+   "u": "https://mynorthwest.com/chokepoints/wsf-tidal-sailings-routes/4313617"
+  },
+  {
+   "h": "Huskies face Arizona State in Independence Bowl",
+   "s": "No. 22 Washington (8-4) plays Arizona State at 5:30 p.m. PT in Shreveport, Louisiana, on ESPN.",
+   "date": "2026-12-22",
+   "src": "FOX 13 Seattle",
+   "u": "https://www.fox13seattle.com/sports/uw-arizona-state-independence-bowl"
+  },
+  {
+   "h": "Peak holiday ferry travel days",
+   "s": "WSF says Dec. 23 and 24 and the two days after Christmas will be busiest. The winter sailing schedule starts Dec. 27 with changed departure times on some routes.",
+   "date": "2026-12-23",
+   "src": "MyNorthwest",
+   "u": "https://mynorthwest.com/chokepoints/wsf-tidal-sailings-routes/4313617"
+  },
+  {
+   "h": "Legislative session opens to tackle budget gap",
+   "s": "The 105-day session begins Jan. 11. Lawmakers will hold hearings on the governor's budget proposals and use them as a template for their own.",
+   "date": "2027-01-11",
+   "src": "Washington State Standard",
+   "u": "https://washingtonstatestandard.com/2026/12/18/wa-governor-proposes-83b-budget-cuts-to-fill-shortfall/"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "stories": [
+  {
+   "h": "Lowland snow possible Sunday night; icy Monday commute likely",
+   "s": "Snow levels may fall near 500 feet Sunday night, with a possible dusting on foothills and higher hills by Monday. Cascades could get 1.5–3 feet; expect icy bridges and overpasses Monday and Tuesday mornings.",
+   "src": "MyNorthwest",
+   "u": "https://mynorthwest.com/pacific-northwest-weather/wa-snow-hills/4313683",
+   "t": "2026-12-18",
+   "impact": 4,
+   "act": true
+  },
+  {
+   "h": "Measles confirmed in King County infant; Seattle exposures possible",
+   "s": "A baby too young for vaccination likely caught measles while traveling in the U.S. and visited spots in Madrona and SoDo while contagious. Anyone exposed could get sick through Jan. 4; check MMR status and call ahead if feverish or rashy.",
+   "src": "Public Health – Seattle & King County",
+   "u": "https://publichealthinsider.com/2026/12/18/measles-case-in-king-county-infant-possible-exposures-in-madrona-and-sodo-neighborhoods-of-seattle/",
+   "t": "2026-12-18",
+   "impact": 3,
+   "act": true
+  },
+  {
+   "h": "Sea-Tac braces for 2.65 million holiday travelers",
+   "s": "The Port of Seattle projects about 160,000 passengers Saturday, part of a Dec. 18–Jan. 3 rush. Travelers should arrive two hours early for domestic flights, three for international.",
+   "src": "KOMO News",
+   "u": "https://komonews.com/news/local/sea-tac-airport-expects-265-million-travelers-winter-holidays-air-travel-increased-passenger-volumes-port-of-seattle-domestic-international-flights",
+   "t": "2026-12-18",
+   "impact": 3,
+   "act": true
+  },
+  {
+   "h": "Social housing developer plans 150 units on Beacon Hill",
+   "s": "Seattle Social Housing Developer is buying a $13 million Beacon Hill site from the French American School, with at least half the units family-sized. The sale should close in January.",
+   "src": "KUOW",
+   "u": "https://www.kuow.org/topics/business/2026-12-18/seattles-social-housing-expands-into-beacon-hill-with-plans-for-a-150-unit-apartment-building",
+   "t": "2026-12-18",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Report faults mayor's office over Bite of Seattle response",
+   "s": "Seattle's public-safety inspector general found five hours passed without public updates after the July shooting, partly because the mayor's office delayed police briefings. It recommends police be able to release emergency information directly.",
+   "src": "KUOW",
+   "u": "https://kuow.org/governing/2026-12-16/new-report-says-perfect-storm-of-confusion-inexperience-hindered-bite-of-seattle-shooting-response",
+   "t": "2026-12-16",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Seattle council final vote on housing fee cut",
+   "s": "The full City Council is scheduled to vote on temporarily cutting mandatory housing affordability fees for developers.",
+   "date": "2027-01-11",
+   "src": "KUOW",
+   "u": "https://www.kuow.org/topics/politics/2026-12-17/seattles-plan-to-increase-housing-construction-clears-key-hurdle"
+  }
+ ]
+}

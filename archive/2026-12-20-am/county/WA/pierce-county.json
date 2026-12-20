@@ -1,0 +1,23 @@
+{
+ "stories": [
+  {
+   "h": "Pierce Transit offers free rides to warming centers",
+   "s": "From Saturday, Dec. 19, through Tuesday, Dec. 22, riders going to or from a warming center or shelter ride buses and Runner free by telling the driver. Shelter info: 253-444-4563.",
+   "src": "KIRO 7",
+   "u": "https://www.kiro7.com/news/local/pierce-transit-offering-free-rides-warming-centers-shelters-extreme-cold-approaches/RQWAYGLULVE2HFKGTE4PRXABBE/",
+   "t": "2026-12-17",
+   "impact": 3,
+   "act": true
+  },
+  {
+   "h": "Pierce County Executive Mello to chair Sound Transit board",
+   "s": "The Sound Transit Board unanimously picked Ryan Mello as chair for the next two years, replacing Snohomish County Executive Dave Somers. Somers and King County Executive Girmay Zahilay become vice chairs.",
+   "src": "Sound Transit",
+   "u": "https://www.soundtransit.org/get-to-know-us/news-events/news-releases/pierce-county-executive-ryan-mello-appointed-chair-sound",
+   "t": "2026-12-17",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "coming": []
+}

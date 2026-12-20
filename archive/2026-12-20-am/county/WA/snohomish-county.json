@@ -1,0 +1,56 @@
+{
+ "stories": [
+  {
+   "h": "Edmonds bans kratom sales effective immediately",
+   "s": "The Edmonds City Council unanimously passed \"Aedan's Law,\" named for a 17-year-old who died of a kratom overdose. Stores get seven days to clear shelves before fines of $250 to $1,000 apply.",
+   "src": "The Everett Herald",
+   "u": "https://www.heraldnet.com/2026/12/18/edmonds-city-council-bans-kratom-sales-after-local-teenagers-death/",
+   "t": "2026-12-18",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "County hospitals brace for Medicaid changes starting Jan. 1",
+   "s": "Apple Health enrollees will have to renew every six months starting Jan. 1. Providence Regional Medical Center Everett faces a nearly $30 million impact from the federal cuts.",
+   "src": "The Everett Herald",
+   "u": "https://www.heraldnet.com/2026/12/19/snohomish-county-hospitals-navigate-looming-medicaid-cuts/",
+   "t": "2026-12-19",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Bills propose sales tax or tolls for US 2 trestle",
+   "s": "Bills from Sen. Marko Liias and Rep. Sam Low would allow a 0.3% county transportation sales tax for the $2–4 billion replacement. If no tax is approved by July 2028, the corridor could be tolled.",
+   "src": "Lynnwood Times",
+   "u": "https://lynnwoodtimes.com/2026/12/16/us-2-trestle-2/",
+   "t": "2026-12-16",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Lynnwood hygiene center lacks temporary site for closure",
+   "s": "The center serves about 100 people a day. It closes for about four months starting in January for renovations funded by $600,000, but no temporary south county location has been found.",
+   "src": "The Everett Herald",
+   "u": "https://www.heraldnet.com/2026/12/18/lynnwood-hygiene-center-struggles-to-find-temporary-space-during-remodel/",
+   "t": "2026-12-18",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Homeless memorial vigil in Everett",
+   "s": "The county's 16th annual vigil honors people who died while homeless. It starts at 5:15 p.m. at the Snohomish County Outdoor Amphitheater, 3000 Rockefeller Ave.",
+   "date": "2026-12-21",
+   "src": "Snohomish County",
+   "u": "https://snohomishcountywa.gov/m/newsflash/home/detail/3296"
+  },
+  {
+   "h": "Everett council votes on kratom ban",
+   "s": "Everett plans to vote on its own kratom ordinance.",
+   "date": "2027-01-06",
+   "src": "The Everett Herald",
+   "u": "https://www.heraldnet.com/2026/12/18/edmonds-city-council-bans-kratom-sales-after-local-teenagers-death/"
+  }
+ ]
+}

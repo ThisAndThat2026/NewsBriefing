@@ -1,0 +1,49 @@
+{
+ "stories": [
+  {
+   "h": "Pro-Netanyahu rally turns violent; 34 hospitalized",
+   "s": "After Netanyahu addressed the Tel Aviv rally against the Eisenkot government, protesters blocked the Ayalon Highway and clashed with police; medics took 34 people to hospital, including nine officers, and police reported over 20 arrests.",
+   "src": "Times of Israel",
+   "u": "https://www.timesofisrael.com/liveblog_entry/mda-updates-number-of-people-taken-to-hospital-from-tel-aviv-protest-to-34-including-9-police-officers/",
+   "t": "2026-12-19",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "IDF floods West Bank with troops after attack alert",
+   "s": "After a Shin Bet and Unit 8200 warning of an imminent 'complex' attack, troops deployed across the West Bank overnight; by Saturday afternoon the army believed it had likely disrupted the plot.",
+   "src": "Times of Israel",
+   "u": "https://www.timesofisrael.com/idf-says-it-likely-disrupted-terror-attack-plans-after-overnight-west-bank-troop-surge/",
+   "t": "2026-12-19",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Eisenkot vows Hamas won't rule Gaza, condemns protest violence",
+   "s": "In a pre-Shabbat message, Eisenkot said Hamas must no longer govern Gaza, backed the right to protest while pledging action against violence, including against Arab citizens, and cited preparations for meeting Trump.",
+   "src": "Jerusalem Post",
+   "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918662",
+   "t": "2026-12-18",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "Israeli strike in central Gaza kills family of three",
+   "s": "A strike on the Maghazi camp killed a man, his wife and their 14-year-old daughter, Gaza civil defense said; the IDF said it targeted a terror operative and is reviewing the results.",
+   "src": "Times of Israel",
+   "u": "https://www.timesofisrael.com/liveblog_entry/death-toll-from-central-gaza-strike-targeting-terror-operative-rises-to-3/",
+   "t": "2026-12-19",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Eisenkot meets Trump",
+   "s": "First meeting between the new prime minister and Trump; Iran and the Gaza plan are expected on the agenda.",
+   "date": "2026-12-22",
+   "src": "Jewish Insider",
+   "u": "https://jewishinsider.com/2026/12/gadi-eisenkot-donald-trump-meeting-mar-a-lago/"
+  }
+ ]
+}
