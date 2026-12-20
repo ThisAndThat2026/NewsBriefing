@@ -10,6 +10,15 @@
    "act": true
   },
   {
+   "h": "Measles confirmed in King County infant; Seattle exposures possible",
+   "s": "A baby too young for vaccination likely caught measles while traveling in the U.S. and visited spots in Madrona and SoDo while contagious. Anyone exposed could get sick through Jan. 4; check MMR status and call ahead if feverish or rashy.",
+   "src": "Public Health – Seattle & King County",
+   "u": "https://publichealthinsider.com/2026/12/18/measles-case-in-king-county-infant-possible-exposures-in-madrona-and-sodo-neighborhoods-of-seattle/",
+   "t": "2026-12-18",
+   "impact": 3,
+   "act": true
+  },
+  {
    "h": "Sea-Tac braces for 2.65 million holiday travelers",
    "s": "The Port of Seattle projects about 160,000 passengers Saturday, part of a Dec. 18–Jan. 3 rush. Travelers should arrive two hours early for domestic flights, three for international.",
    "src": "KOMO News",
@@ -34,15 +43,6 @@
    "u": "https://kuow.org/governing/2026-12-16/new-report-says-perfect-storm-of-confusion-inexperience-hindered-bite-of-seattle-shooting-response",
    "t": "2026-12-16",
    "impact": 3,
-   "act": false
-  },
-  {
-   "h": "SWAT arrests Renton homicide suspect found in tent",
-   "s": "Renton police arrested Joshua Greening, 37, Thursday near the Rolling Hills neighborhood in the Dec. 11 shooting death of a 54-year-old man on S Grady Way, after a Crime Stoppers tip.",
-   "src": "MyNorthwest",
-   "u": "https://mynorthwest.com/crime-blotter/renton-swat-homicide-arrest/4313326",
-   "t": "2026-12-17",
-   "impact": 2,
    "act": false
   }
  ],
