@@ -1,6 +1,15 @@
 {
   "stories": [
     {
+      "h": "Snowstorm knocks out power to 105,000+ around Puget Sound",
+      "s": "KOMO's latest count tops 105,000 customers. At 3:59 p.m., Puget Sound Energy had 48,333 out and Seattle City Light 20,365. Charge devices, keep flashlights and blankets handy, and check utility outage maps.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/60000-left-without-electricity-as-winter-storm-wracks-puget-sound-power-grids-pse-seattle-power-line-outage-fallen-tree-electric-outage-crews-restore",
+      "t": "2026-12-20",
+      "impact": 4,
+      "act": true
+    },
+    {
       "h": "Sea-Tac ground stop extended into Sunday evening",
       "s": "Snow and ice have held Sea-Tac arrivals since 1:38 p.m. The stop was still in effect at 5:30 p.m., and an airport spokesperson estimated it would end around 7 p.m. Check flight status before leaving.",
       "src": "MyNorthwest",
@@ -32,15 +41,6 @@
       "s": "Superintendent Shuldiner proposes closing nine schools with about 1,300 students, including Queen Anne, Sand Point and Sanislo, after this school year. Hearings come in January, with a board vote in February.",
       "src": "MyNorthwest",
       "u": "https://mynorthwest.com/local/seattle-schools-closing/4312990",
-      "t": "2026-12-17",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "West Seattle RV safe lot, tiny home village opens",
-      "s": "Glassyard Commons opened with 20 tiny homes and 72 RV spaces on WSDOT land. Seattle funds it at $3.3 million a year, and residents must surrender derelict vehicles.",
-      "src": "KOMO News",
-      "u": "https://komonews.com/news/local/tiny-home-village-rv-safe-lot-opens-west-seattle-mayor-katie-wilson-unsheltered-homelessness-low-income-housing-institute-glassyard-commons-wsdot-land-lease",
       "t": "2026-12-17",
       "impact": 3,
       "act": false
