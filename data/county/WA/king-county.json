@@ -19,6 +19,15 @@
       "act": true
     },
     {
+      "h": "Bellevue, Highline colleges closed Monday; two others go remote",
+      "s": "Bellevue College and Highline College are shut Monday. Lake Washington Tech and Renton Technical College will operate remotely. Several private and tribal programs are also closed; check the list for updates.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/weather/school-closings/",
+      "t": "2026-12-20",
+      "impact": 3,
+      "act": true
+    },
+    {
       "h": "Snow falling; Eastside advisory runs to 4 a.m. Monday",
       "s": "Flakes reached Seattle Sunday. A winter weather advisory covers the Eastside and parts of King and Snohomish counties; foothills could get 2–5 inches, higher Eastside spots up to 6, mostly overnight.",
       "src": "KIRO 7",
@@ -35,15 +44,6 @@
       "t": "2026-12-17",
       "impact": 3,
       "act": true
-    },
-    {
-      "h": "Seattle schools plan would close nine schools",
-      "s": "Superintendent Shuldiner proposes closing nine schools with about 1,300 students, including Queen Anne, Sand Point and Sanislo, after this school year. Hearings come in January, with a board vote in February.",
-      "src": "MyNorthwest",
-      "u": "https://mynorthwest.com/local/seattle-schools-closing/4312990",
-      "t": "2026-12-17",
-      "impact": 3,
-      "act": false
     }
   ],
   "coming": [
