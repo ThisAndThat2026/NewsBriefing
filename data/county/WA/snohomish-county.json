@@ -1,10 +1,28 @@
 {
   "stories": [
     {
-      "h": "Snow falling; Eastside advisory runs to 4 a.m. Monday",
-      "s": "Flakes reached Seattle Sunday. A winter weather advisory covers the Eastside and parts of King and Snohomish counties; foothills could get 2–5 inches, higher Eastside spots up to 6, mostly overnight.",
-      "src": "KIRO 7",
-      "u": "https://www.kiro7.com/news/local/snow-falls-seattle-winter-weather-moves-across-western-washington/U765O476ERBNPBT4W5JVR4AACQ/",
+      "h": "Over 74,000 lose power in Snohomish County snowstorm",
+      "s": "Everett, Lynnwood and Edmonds were hit, the PUD said at 11 p.m. Sunday. Everett Transit suspended Routes 3, 8 and 12. Stay 30 feet from downed lines; report outages at 425-783-1001.",
+      "src": "My Everett News",
+      "u": "https://myeverettnews.com/2026/12/20/over-74000-without-power-in-snohomish-county-from-snowstorm/",
+      "t": "2026-12-21",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Edmonds closes three road stretches, plows only main roads",
+      "s": "Parts of 242nd Street SW, 97th Avenue W and 176th Street SW were closed Sunday night. The city had three plows working on arterials only.",
+      "src": "My Edmonds News",
+      "u": "https://myedmondsnews.com/2026/12/thousands-without-power-after-snow-blankets-south-snohomish-county/",
+      "t": "2026-12-20",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Slush could refreeze Tuesday as lows hit the mid-20s",
+      "s": "After highs near 40 Monday, much of western Washington could drop to the mid-20s by Tuesday morning. Expect icy patches on untreated roads, hills and sidewalks.",
+      "src": "Nacionale",
+      "u": "https://www.nacionale.com/en/articles/seattle-weather-when-will-snow-stop-monday-morning-roads-eastside-tuesday-freeze",
       "t": "2026-12-20",
       "impact": 4,
       "act": true
@@ -19,28 +37,10 @@
       "act": false
     },
     {
-      "h": "Jury convicts Everett man of murder in pellet-rifle shooting",
-      "s": "Aaron Trevino was found guilty of second-degree murder for the February 2024 shooting of Zeke Smith, 38, on Sunrise Drive. Jurors rejected a deadly-weapon finding. Sentencing is set for Jan. 11.",
-      "src": "The Everett Herald",
-      "u": "https://www.heraldnet.com/2026/12/19/everett-man-found-guilty-of-murder-in-deadly-pellet-rifle-shooting/",
-      "t": "2026-12-19",
-      "impact": 2,
-      "act": false
-    },
-    {
       "h": "Everett funds $250K study for park at former Cemex mine",
       "s": "Council approved up to $250,000 to study a park on about 75 acres along Sievers Ducey Boulevard. Report expected by early 2028; partial development possibly by 2030–31, possibly including soccer practice fields.",
       "src": "The Everett Herald",
       "u": "https://www.heraldnet.com/2026/12/19/everett-council-oks-250k-study-of-new-park-at-former-mine-site/",
-      "t": "2026-12-19",
-      "impact": 2,
-      "act": false
-    },
-    {
-      "h": "Car hits power poles, building on Everett's Evergreen Way",
-      "s": "A minivan struck two power poles and a commercial building in the 5200 block of Evergreen Way Friday evening. Both occupants were hospitalized; downed lines caused local outages. Police are investigating.",
-      "src": "My Everett News",
-      "u": "https://myeverettnews.com/2026/12/19/car-strikes-two-power-poles-and-building-in-everett/",
       "t": "2026-12-19",
       "impact": 2,
       "act": false

@@ -1,58 +1,58 @@
 {
- "stories": [
-  {
-   "h": "Dozens hurt as Tel Aviv protest against Eisenkot turns violent",
-   "s": "Thousands rallied Saturday in Tel Aviv against Prime Minister Eisenkot's new government after Netanyahu urged nationwide protests. Police used water cannon; 43 officers were hurt and 45 people arrested as crowds blocked a highway.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
-   "t": "2026-12-20",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Treasury warns Haredi draft exemption plan will cost billions",
-   "s": "A Finance Ministry Budget Department paper says the coalition's framework with United Torah Judaism would cost tens of billions of shekels yearly, would not raise Haredi enlistment and would not ease reservists' burden.",
-   "src": "Times of Israel",
-   "u": "https://www.timesofisrael.com/treasury-ultra-orthodox-draft-exemption-plan-wont-ease-reservist-burden-disincentivizes-service/",
-   "t": "2026-12-20",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Police rescue Knesset speaker surrounded by right-wing protesters",
-   "s": "Right-wing protesters surrounded Speaker Matan Kahana at his wife's family home in Bnei Dekalim on Saturday, and police got him out after about four hours. Eisenkot called it a very serious event.",
-   "src": "Times of Israel",
-   "u": "https://www.timesofisrael.com/police-extract-knesset-speaker-from-wifes-family-home-after-protesters-surround-him/",
-   "t": "2026-12-19",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Eisenkot and UAE president discuss deeper cooperation",
-   "s": "PM Eisenkot spoke Saturday with UAE President Mohamed bin Zayed. Eisenkot pledged wider security, investment, energy, water and technology cooperation, and bin Zayed congratulated him on taking office.",
-   "src": "Times of Israel",
-   "u": "https://www.timesofisrael.com/eisenkot-speaks-with-uae-president-mbz-as-ties-between-nations-continue-to-warm/",
-   "t": "2026-12-20",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Shin Bet seeks Turkish speakers over Hamas plots",
-   "s": "The Shin Bet is recruiting Turkish speakers for intelligence work. Officials say Hamas's Turkey-based headquarters has stepped up efforts to direct West Bank attacks, and Turkey denies the claims.",
-   "src": "Jerusalem Post",
-   "u": "https://www.jpost.com/israel-news/article-918739",
-   "t": "2026-12-20",
-   "impact": 3,
-   "act": false
-  }
- ],
- "coming": [
-  {
-   "h": "Eisenkot meets Trump at Mar-a-Lago",
-   "s": "First face-to-face meeting, at 11 p.m. Israel time. Iran, Trump's Gaza plan, the Lebanon and Syria buffer zones, and West Bank settler violence are expected on the agenda.",
-   "date": "2026-12-22",
-   "src": "Times of Israel",
-   "u": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/"
-  }
- ]
+  "stories": [
+    {
+      "h": "Liberman gives Hamas three months to disarm",
+      "s": "The defense minister told Gaza Board of Peace envoys Sunday that Israel will use every means available if Hamas has not disarmed in 90 days.",
+      "src": "Times of Israel",
+      "u": "https://www.timesofisrael.com/liberman-to-board-of-peace-if-hamas-not-disarmed-in-3-months-israel-will-do-so-by-all-means/",
+      "t": "2026-12-21",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Liberman accuses Netanyahu of fueling violent protests",
+      "s": "Speaking at the Knesset on Monday, he called the right-wing unrest \"Netanyahu's intifada.\" Public Security Minister Yair Golan promised a crackdown on attacks against Arab citizens, police and journalists.",
+      "src": "Jerusalem Post",
+      "u": "https://www.jpost.com/israel-news/article-918879",
+      "t": "2026-12-21",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Israeli attacks kill four in Gaza as tanks advance",
+      "s": "The four died Sunday as tanks pushed into Deir el-Balah, a day after at least 11 people were killed across Gaza despite the October 2025 ceasefire.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies",
+      "t": "2026-12-20",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Settlers raid West Bank village of Burin, burn home",
+      "s": "The Red Crescent said at least five Palestinians were hurt. The IDF said the raid followed Palestinian arson at a nearby outpost; no immediate arrests were made.",
+      "src": "Times of Israel",
+      "u": "https://www.timesofisrael.com/settlers-raid-northern-west-bank-village-torch-home-5-palestinian-said-injured/",
+      "t": "2026-12-20",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "France signals it may lift Israel sanctions, plans Iran task force",
+      "s": "Foreign Minister Barrot said in Jerusalem that Paris would drop targeted measures if Israel meets its commitments. The two countries will set up a joint team on the Iranian threat.",
+      "src": "Jerusalem Post",
+      "u": "https://www.jpost.com/israel-news/article-918844",
+      "t": "2026-12-21",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Eisenkot meets Trump at Mar-a-Lago",
+      "s": "Their first face-to-face meeting since Eisenkot took office is set for 5 p.m. ET, midnight in Israel. Iran, Gaza, Lebanon and Syria are on the agenda.",
+      "date": "2026-12-22",
+      "src": "i24NEWS",
+      "u": "https://www.i24news.tv/en/news/israel/diplomacy/artc-trump-eisenkot-meeting-set-for-5pm-pn-tuesday-in-mar-a-lago"
+    }
+  ]
 }

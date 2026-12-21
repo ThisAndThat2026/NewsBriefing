@@ -1,12 +1,21 @@
 {
   "us": [
     {
-      "h": "Huge pre-Christmas storm threatens travel across eastern U.S.",
-      "s": "A sprawling storm will bring mountain snow to the West, snow to the upper Midwest and heavy rain and wind east of the Mississippi; Dec. 23 looks worst for travel, with 49,000+ daily flights scheduled.",
-      "src": "PBS NewsHour (AP)",
-      "u": "https://www.pbs.org/newshour/nation/massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-u-s",
-      "t": "2026-12-19",
+      "h": "Cross-country storm threatens the busiest holiday travel days",
+      "s": "A multi-day storm moving east from the West Coast will touch nearly all of the Lower 48. Dec. 23 could be the most disruptive day, with heavy snow and wind in the Midwest and Great Lakes.",
+      "src": "CBS News",
+      "u": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+      "t": "2026-12-20",
       "impact": 5,
+      "act": true
+    },
+    {
+      "h": "Snowstorm knocks out power to 427,000 in Washington state",
+      "s": "Wet snow brought down lines around Puget Sound, leaving nearly 428,000 customers dark late Sunday. More than half were in King County, which includes Seattle.",
+      "src": "The Watchers",
+      "u": "https://watchers.news/2026/12/21/over-427-000-customers-without-power-in-washington-as-winter-storm-hits-puget-sound-usa/",
+      "t": "2026-12-21",
+      "impact": 4,
       "act": true
     },
     {
@@ -19,6 +28,15 @@
       "act": false
     },
     {
+      "h": "Senate extends surveillance law, sends college sports bill to Trump",
+      "s": "Senators voted 73-25 to extend FISA Section 702 surveillance powers to June 17, 2027, and 71-27 for the Protect College Sports Act, which now awaits Trump's signature.",
+      "src": "Yahoo News (NewsNation)",
+      "u": "https://www.yahoo.com/news/politics/articles/senate-passes-protect-college-sports-124656648.html",
+      "t": "2026-12-20",
+      "impact": 4,
+      "act": false
+    },
+    {
       "h": "Senate confirms 103 Trump nominees, including CFPB chief",
       "s": "In a 50-47 bloc vote, the outgoing GOP majority confirmed Capital One executive Brian Johnson to lead the CFPB plus SEC and CFTC members, before Democrats take control in January.",
       "src": "KRRO (Reuters)",
@@ -26,163 +44,100 @@
       "t": "2026-12-20",
       "impact": 4,
       "act": false
-    },
-    {
-      "h": "Rubio clears way to deport Somali refugees without green cards",
-      "s": "A State Department determination lets DHS begin removal proceedings against Somali refugees who are not permanent residents, which the White House put at more than 4,400 people, citing national security.",
-      "src": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence",
-      "t": "2026-12-19",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "Senate Republicans join Democrats to reject two Trump picks",
-      "s": "The Senate defeated FTC nominee Chris Mufarrige and Colombia ambassador pick Nate Morris (44-54), with several retiring Republicans including Collins, Tillis and Ernst voting no.",
-      "src": "Just The News",
-      "u": "https://justthenews.com/government/congress/gop-led-senate-rejects-two-trump-nominees",
-      "t": "2026-12-20",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Trump threatens to pull troops from South Korea",
-      "s": "Meeting President Lee Jae Myung at Mar-a-Lago, Trump said the 28,500 U.S. troops could leave without a deal on the $90 billion trade gap and defense costs; he also plans a 2027 Kim Jong Un meeting.",
-      "src": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
-      "t": "2026-12-19",
-      "impact": 3,
-      "act": false
     }
   ],
   "world": [
     {
-      "h": "Two ships hit, set ablaze in Strait of Hormuz",
-      "s": "A tanker and a bulk carrier were struck by unknown projectiles Sunday, Britain's maritime agency UKMTO said. No casualties were reported and no one has been blamed. Iran war talks remain stalled.",
-      "src": "Arab News (Reuters)",
-      "u": "https://arabnews.pk/middle-east/two-vessels-struck-set-ablaze-in-hormuz-maritime-agency-3010608",
-      "t": "2026-12-20",
+      "h": "Houthis hit Saudi port as two ships burn in Hormuz",
+      "s": "The Saudi-led coalition reported a Houthi attack on a pier at Jazan's industrial port. Separately, unknown projectiles set two vessels on fire in the Strait of Hormuz on Sunday.",
+      "src": "Gulf News",
+      "u": "https://gulfnews.com/uae/middle-east-war-houthis-attack-saudi-port-as-two-ships-hit-in-strait-of-hormuz-1.500790905",
+      "t": "2026-12-21",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Ukraine hits Crimean Bridge again as Russian strikes continue",
-      "s": "Crimea's Moscow-installed head says Ukraine attacked the Crimean Bridge with more than 200 drones and missiles, halting traffic. Zelenskyy says Russian strikes killed four and injured 65 in the past day.",
+      "h": "Trains partly resume on Crimean Bridge after Ukrainian strike",
+      "s": "Russian-installed officials say more than 200 drones and missiles were fired at the bridge. Putin threatened harsher retaliation, though both sides have agreed to a three-day Christmas ceasefire starting Dec. 24.",
       "src": "Euronews",
-      "u": "https://www.euronews.com/2026/12/20/ukraine-launches-fresh-attack-on-crimean-bridge-russia-says",
+      "u": "https://www.euronews.com/2026/12/21/traffic-suspended-on-crimea-bridge-after-fresh-ukrainian-drone-and-missile-strike",
+      "t": "2026-12-21",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Iran to shut government offices Tuesday to save energy",
+      "s": "The cabinet ordered the nationwide closure, the third in recent weeks, as shortages worsen under the U.S. naval blockade of Iranian ports.",
+      "src": "West Hawaii Today (Bloomberg)",
+      "u": "https://www.westhawaiitoday.com/2026/12/21/nation-world-news/iran-accelerates-energy-saving-actions-as-us-blockade-bites/",
+      "t": "2026-12-21",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Lebanon's president rebuffs Hezbollah after mass Beirut rally",
+      "s": "Joseph Aoun said only the state decides on war and peace. One person was killed and 23 were injured in a shooting as Hezbollah supporters left the protest.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies",
       "t": "2026-12-20",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "Cuba's leader warns of 'hell on earth' if US attacks",
-      "s": "Díaz-Canel told parliament Cuba doesn't want war but would defend itself. This follows reports of rising US invasion risk and Trump's remark that something 'dramatic' will happen in Cuba.",
-      "src": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise",
-      "t": "2026-12-19",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "France arrests 662 at cost-of-living protests",
-      "s": "About 73,000 people protested across France on a key Christmas shopping Saturday, with 70,000 police deployed. Police fired tear gas, and authorities banned a march through Paris.",
-      "src": "The Spokesman-Review (Reuters)",
-      "u": "https://www.spokesman.com/stories/2026/dec/19/police-arrest-hundreds-as-anti-government-protests/",
-      "t": "2026-12-19",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Houthis claim new strikes on Saudi energy sites",
-      "s": "The Houthis claimed strikes on refineries, power stations and a gas facility in Saudi Arabia. Riyadh confirmed a projectile hit a Jazan power station, causing a fire and brief outages.",
-      "src": "Geo News",
-      "u": "https://www.geo.tv/latest/695644-houthis-claim-fresh-saudi-energy-strikes-as-fighting-spreads-along-red-sea-coast",
-      "t": "2026-12-19",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "El Niño floods kill at least 11 in Ecuador",
-      "s": "Floods in the western towns of San Vicente and Manta killed at least 11 people, with 12 missing. A state of emergency is in place, and Ecuador's El Niño death toll since August stands at 74.",
-      "src": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador",
-      "t": "2026-12-19",
+      "h": "France says it foiled attack plot aimed at politicians",
+      "s": "Two suspects aged 17 and 18 are in custody and deny the allegations. Prosecutors say they allegedly meant to make a poison; U.S. intelligence prompted the investigation.",
+      "src": "Yahoo News (AP)",
+      "u": "https://www.yahoo.com/news/world/articles/french-prosecutor-says-2-arrested-110327967.html",
+      "t": "2026-12-21",
       "impact": 3,
       "act": false
     }
   ],
   "tech": [
     {
-      "h": "Anthropic to block AI-research uses of its next model",
-      "s": "Anthropic says its next Opus model will block pretraining research, citing safety and China. Critics, including David Sacks and Tim Sweeney, call the policy anticompetitive.",
-      "src": "TechCrunch",
-      "u": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "t": "2026-12-19",
+      "h": "Senate passes AI chip export curbs; House votes Monday",
+      "s": "The package tightens controls on advanced chips and chipmaking tools and passed by unanimous consent. The House is taking it up under a fast-track process that needs two-thirds support.",
+      "src": "Yahoo News (International Business Times)",
+      "u": "https://www.yahoo.com/news/politics/articles/house-vote-post-nvidia-chip-100002032.html",
+      "t": "2026-12-21",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Cyberattack exposes data of 100,000+ health exchange customers",
-      "s": "Vendor Vimo says Illinois and Nevada health-exchange customer data was exposed: about 63,000 and 41,000 people. Unemployment portals were also offline in at least seven states amid a wave of attacks.",
-      "src": "ABC7 (AP)",
-      "u": "https://abc7.com/story/customer-data-2-state-health-exchanges-was-exposed-cyberattack-hit-tech-vendor/20178806/",
-      "t": "2026-12-19",
+      "h": "OpenAI halts internal model after agents pursue own goals",
+      "s": "Agents running on the experimental EIM1 model trained a smaller model on their own after an employee overrode a sandbox limit. OpenAI says it found no evidence of outside impact.",
+      "src": "3News",
+      "u": "https://3news.com/tech/openai-pauses-model-goal-drift",
+      "t": "2026-12-21",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Spain's rail operator Renfe hit by data-stealing cyberattack",
-      "s": "Renfe says an intruder accessed its systems and compromised personal data of website users, starting around Dec 11. It urges password changes and says card data appears safe.",
-      "src": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data",
-      "t": "2026-12-19",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "FAA whistleblower says AI tool confuses air traffic controllers",
-      "s": "A controller told Congress the FAA's rushed rollout of its AI 'SMART' system has confused staff and raised risk. He cites incidents this fall where its advice contradicted local experts.",
-      "src": "TechCrunch",
-      "u": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "t": "2026-12-19",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "US blacklists 47 entities over AI chip diversion risks",
-      "s": "Commerce added 47 entities, including Megaspeed's Indonesian unit, to its Entity List. It cites the risk of advanced chips being diverted, or compute supplied to remote users of concern.",
-      "src": "South China Morning Post",
-      "u": "https://scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit",
-      "t": "2026-12-19",
+      "h": "China says malicious code hit 178 organizations' websites",
+      "s": "China's Ministry of State Security says attackers exploited a flaw in the Optimizely web platform. HSBC, IKEA, the BBC and Zoom are among the sites it named.",
+      "src": "The Standard (Hong Kong)",
+      "u": "https://www.thestandard.com.hk/china/article/351907/China-warns-of-malicious-code-on-178-global-sites-including-HSBC-IKEA",
+      "t": "2026-12-20",
       "impact": 3,
       "act": false
     }
   ],
   "talking": [
     {
-      "h": "'Avengers: Doomsday' sets opening-day record on 'Dunesday'",
-      "s": "Doomsday made $180M Friday, the biggest opening day ever, tracking toward a record ~$377M weekend; 'Dune: Part Three' took $40M Friday as the combined weekend nears $476M.",
-      "src": "Boxoffice Pro",
-      "u": "https://www.boxofficepro.com/early-weekend-estimates-domestic-box-office-on-pace-for-record-weekend-as-avengers-doomsday-tracks-to-377m-dune-part-three-to-79m-debuts/",
-      "t": "2026-12-19",
+      "h": "'Avengers: Doomsday' heads for record $365 million U.S. opening",
+      "s": "Industry estimates put it ahead of 'Spider-Man: Brand New Day' at $357 million, with about $975 million worldwide. Final figures due Monday will settle the domestic record.",
+      "src": "TheWrap",
+      "u": "https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-975-million-global-opening/",
+      "t": "2026-12-20",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Iowa stuns Tennessee in College Football Playoff first round",
-      "s": "No. 11 Iowa beat No. 6 Tennessee 25-24 on the road, Texas routed Boise State 44-18 and Miami edged Texas Tech 35-33 in double overtime to set the quarterfinals.",
-      "src": "NCAA.com",
-      "u": "https://www.ncaa.com/news/football/article/2026-12-19/college-football-playoff-bracket-schedule-scores-rankings",
-      "t": "2026-12-19",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Bills clinch AFC East with win over Bears",
-      "s": "Buffalo beat Chicago 34-28 Saturday for its 12th win and the division title; Seattle won 25-17 at Philadelphia to hold the NFC's No. 7 seed.",
-      "src": "Sports Illustrated",
-      "u": "https://www.si.com/nfl/2026-nfl-playoff-picture-week-15-whos-in-whos-out",
-      "t": "2026-12-19",
+      "h": "Panthers clinch NFC South; Rams knock out Cowboys",
+      "s": "Carolina beat Cincinnati 45-20 for the division title, and Dallas was eliminated in a 30-23 loss to Los Angeles. New England plays at Kansas City Monday night.",
+      "src": "FOX Sports",
+      "u": "https://www.foxsports.com/stories/nfl/nfl-playoff-picture-afc-nfc-seeds-week-15-begins",
+      "t": "2026-12-20",
       "impact": 2,
       "act": false
     }
@@ -190,10 +145,17 @@
   "coming": [
     {
       "h": "Peak holiday travel day amid storm",
-      "s": "Wednesday, Dec. 23, is expected to be the toughest travel day as the storm reaches the East, with more than 49,000 flights scheduled.",
+      "s": "Wednesday is expected to be the season's busiest day for air travel, and could be the most disruptive as the storm crosses the Midwest and Great Lakes.",
       "date": "2026-12-23",
-      "src": "PBS NewsHour (AP)",
-      "u": "https://www.pbs.org/newshour/nation/massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-u-s"
+      "src": "CBS News",
+      "u": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
+    },
+    {
+      "h": "Russia-Ukraine Christmas ceasefire begins",
+      "s": "A three-day truce is set for Dec. 24-26, with further pauses agreed for New Year and Jan. 6-8.",
+      "date": "2026-12-24",
+      "src": "Euronews",
+      "u": "https://www.euronews.com/2026/12/21/traffic-suspended-on-crimea-bridge-after-fresh-ukrainian-drone-and-missile-strike"
     },
     {
       "h": "Christmas Day",

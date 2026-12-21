@@ -1,0 +1,58 @@
+{
+  "stories": [
+    {
+      "h": "Snowstorm knocks out power to 105,000+ around Puget Sound",
+      "s": "KOMO's latest count tops 105,000 customers. At 3:59 p.m., Puget Sound Energy had 48,333 out and Seattle City Light 20,365. Charge devices, keep flashlights and blankets handy, and check utility outage maps.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/60000-left-without-electricity-as-winter-storm-wracks-puget-sound-power-grids-pse-seattle-power-line-outage-fallen-tree-electric-outage-crews-restore",
+      "t": "2026-12-20",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Sea-Tac cancels 421 flights; Monday departures may be disrupted",
+      "s": "FlightAware showed 421 cancellations by about 7 p.m. Sunday. All three runways closed at one point, and the arrivals ground stop was extended to at least 8 p.m. Confirm Monday flights with your airline.",
+      "src": "Deep Arrival",
+      "u": "https://deeparrival.com/news/sea-airport-snow-ground-stop-december-20-2026",
+      "t": "2026-12-20",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Bellevue, Highline colleges closed Monday; two others go remote",
+      "s": "Bellevue College and Highline College are shut Monday. Lake Washington Tech and Renton Technical College will operate remotely. Several private and tribal programs are also closed; check the list for updates.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/weather/school-closings/",
+      "t": "2026-12-20",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Snow falling; Eastside advisory runs to 4 a.m. Monday",
+      "s": "Flakes reached Seattle Sunday. A winter weather advisory covers the Eastside and parts of King and Snohomish counties; foothills could get 2–5 inches, higher Eastside spots up to 6, mostly overnight.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/snow-falls-seattle-winter-weather-moves-across-western-washington/U765O476ERBNPBT4W5JVR4AACQ/",
+      "t": "2026-12-20",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Vashon ferry routes restrict vehicles starting Monday",
+      "s": "Extreme low tides steepen ramps, so Fauntleroy/Vashon/Southworth and Point Defiance/Tahlequah restrict vehicles Dec. 21-28, affecting trucks, low RVs and trailers. Bainbridge walk-ons may board via car deck.",
+      "src": "WSDOT",
+      "u": "https://wsdot.wa.gov/about/news/2026/year-end-travel-set-lift-washington-state-ferries-ridership-above-2025-levels-despite-king-tides",
+      "t": "2026-12-17",
+      "impact": 3,
+      "act": true
+    }
+  ],
+  "coming": [
+    {
+      "h": "Fauntleroy/Vashon winter ferry schedule starts",
+      "s": "Winter sailing season begins on Fauntleroy/Vashon/Southworth. The nightly 10:30 p.m. Seattle-Bremerton sailing permanently moves to 10:25 p.m.",
+      "date": "2026-12-27",
+      "src": "WSDOT",
+      "u": "https://wsdot.wa.gov/about/news/2026/year-end-travel-set-lift-washington-state-ferries-ridership-above-2025-levels-despite-king-tides"
+    }
+  ]
+}

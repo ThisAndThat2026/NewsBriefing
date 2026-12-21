@@ -1,0 +1,101 @@
+{
+  "stories": [
+    {
+      "h": "Snowstorm knocks out power to 105,000+ around Puget Sound",
+      "s": "KOMO's latest count tops 105,000 customers. At 3:59 p.m., Puget Sound Energy had 48,333 out and Seattle City Light 20,365. Charge devices, keep flashlights and blankets handy, and check utility outage maps.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/60000-left-without-electricity-as-winter-storm-wracks-puget-sound-power-grids-pse-seattle-power-line-outage-fallen-tree-electric-outage-crews-restore",
+      "t": "2026-12-20",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Cascade storm warning until 4 a.m. Monday; refreeze risk Tuesday",
+      "s": "Snoqualmie and Stevens passes could get another 12–18 inches. Foothill and Eastside roads may be slick Monday morning. Western Washington could drop to the mid-20s by Tuesday morning, refreezing slush.",
+      "src": "Nacionale",
+      "u": "https://www.nacionale.com/en/articles/seattle-weather-when-will-snow-stop-monday-morning-roads-eastside-tuesday-freeze",
+      "t": "2026-12-20",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Stevens Pass gets 19 inches in 12 hours; chains required",
+      "s": "Stevens Pass reported 19 inches of snow in 12 hours Saturday. Crews were plowing, some cars got stuck, and WSDOT required chains on mountain passes.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/skiers-snowboarders-unfazed-reported-19-inches-snow-falls-just-12-hours-stevens-pass/IGOSKHGECJAYJLQRZENDZFMDHM/",
+      "t": "2026-12-19",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Spokane under winter storm warning through Monday morning",
+      "s": "A warning runs 4 a.m. Sunday to 7 a.m. Monday, with 1-9 inches around Spokane. Heaviest snow falls from Sunday afternoon into Monday, then highs stay in the mid-20s.",
+      "src": "The Spokesman-Review",
+      "u": "https://www.spokesman.com/stories/2026/dec/19/snow-is-nigh-in-spokane-as-national-weather-servic/",
+      "t": "2026-12-19",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Extreme tides cancel ferry sailings, restrict vehicles over holidays",
+      "s": "Port Townsend/Coupeville loses at least one evening round trip daily Dec. 20-26. Vashon routes restrict vehicles Dec. 21-28. Over 700,000 riders are expected through Dec. 31.",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/19/tides/",
+      "t": "2026-12-19",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Ferguson declines federal school-choice tax credit for now",
+      "s": "Washington won't join the federal Education Freedom Tax Credit that 34 other states use, citing unfinished federal rules. Reykdal calls it a voucher scheme. Ferguson might opt in for 2028.",
+      "src": "Spokane Public Radio (Washington State Standard)",
+      "u": "https://www.spokanepublicradio.org/regional-news/2026-12-19/ferguson-says-no-to-federal-education-tax-credit",
+      "t": "2026-12-19",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "talking": [
+    {
+      "h": "Seahawks rally past Eagles 25-17, hold playoff spot",
+      "s": "Darnold threw late TDs to Smith-Njigba and Kupp to erase an eight-point deficit in Philadelphia. Seattle improves to 9-5 in the wild-card race, though Charbonnet was concussed.",
+      "src": "KOMO News (AP)",
+      "u": "https://komonews.com/sports/sports-newsletter/seahawks-bounce-back-from-allowing-big-plays-to-beat-the-eagles-25-17-and-aid-their-playof-nfl-christmas-games-football-win-superbowl-2026-darnol-playoffs",
+      "t": "2026-12-19",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Seattle U routs Washington State 78-48 at Climate Pledge",
+      "s": "WSU (5-9) led 8-0, then committed 27 turnovers, its most since 1999. The Cougars' 48 points were their fewest since 2017 in a lopsided loss in Seattle.",
+      "src": "The Spokesman-Review",
+      "u": "https://www.spokesman.com/stories/2026/dec/19/wsus-offense-sputters-to-halt-in-78-48-blowout-los/",
+      "t": "2026-12-19",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Huskies face Arizona State in Independence Bowl",
+      "s": "No. 22 Washington (8-4) plays Arizona State (6-6) in Shreveport, Louisiana, at 5:30 p.m. PT on ESPN.",
+      "date": "2026-12-22",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/sports/uw-arizona-state-independence-bowl"
+    },
+    {
+      "h": "Peak holiday ferry travel begins",
+      "s": "WSF expects its busiest days Dec. 23, 24, 26 and 27, and is warning riders about tide-related cancellations and vehicle restrictions on some routes.",
+      "date": "2026-12-23",
+      "src": "WSDOT",
+      "u": "https://wsdot.wa.gov/about/news/2026/year-end-travel-set-lift-washington-state-ferries-ridership-above-2025-levels-despite-king-tides"
+    },
+    {
+      "h": "Seahawks host Rams on Christmas night",
+      "s": "Seattle (9-5) hosts the Los Angeles Rams in a Christmas Day Friday night game as it chases an NFC wild-card spot.",
+      "date": "2026-12-25",
+      "src": "KOMO News (AP)",
+      "u": "https://komonews.com/sports/sports-newsletter/seahawks-bounce-back-from-allowing-big-plays-to-beat-the-eagles-25-17-and-aid-their-playof-nfl-christmas-games-football-win-superbowl-2026-darnol-playoffs"
+    }
+  ]
+}
