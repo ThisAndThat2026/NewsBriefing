@@ -1,10 +1,10 @@
 {
   "stories": [
     {
-      "h": "Snohomish PUD outages fall to about 31,000",
-      "s": "More than 31,000 customers were still out early Monday, down from over 74,000 at 11 p.m. Sunday. Report outages to the PUD at 425-783-1001 and stay well away from downed lines.",
-      "src": "FOX 13 Seattle",
-      "u": "https://www.fox13seattle.com/news/power-outages-washington",
+      "h": "Snohomish PUD outages fall to about 27,000",
+      "s": "The count was 26,672 around 7 a.m. Monday, down from a Sunday night peak near 74,800. Stay 30 feet from downed lines and report them at 425-783-1001.",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/21/power/",
       "t": "2026-12-21",
       "impact": 4,
       "act": true

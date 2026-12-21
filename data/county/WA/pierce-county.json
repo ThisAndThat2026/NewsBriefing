@@ -1,12 +1,12 @@
 {
   "stories": [
     {
-      "h": "More than 65,000 in Pierce County lose power",
-      "s": "About one in six tracked customers was out at 9:49 p.m. Sunday. The Edgewood area reported 4.5 inches of snow.",
-      "src": "The Watchers",
-      "u": "https://watchers.news/2026/12/21/over-427-000-customers-without-power-in-washington-as-winter-storm-hits-puget-sound-usa/",
+      "h": "PSE warns power repairs will take multiple days",
+      "s": "Puget Sound Energy reports extensive damage and can't yet give reliable restoration times. Blocked roads and downed trees are slowing crews, and some customers should prepare for extended outages.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/puget-sound-energy-extensive-damage-to-electrical-system-hundreds-of-thousands-outages-extended-restoration-repairs-thurston-kitsap-king-counties-whidbey-island",
       "t": "2026-12-21",
-      "impact": 4,
+      "impact": 5,
       "act": true
     },
     {

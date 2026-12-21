@@ -1,10 +1,10 @@
 {
   "stories": [
     {
-      "h": "Seattle outages fall to 34,000; PSE still has 270,000 out",
-      "s": "Figures are from early Monday. Seattle City Light is down from 58,270 overnight. Puget Sound Energy's total covers its whole service area, not just King County.",
-      "src": "FOX 13 Seattle",
-      "u": "https://www.fox13seattle.com/news/power-outages-washington",
+      "h": "PSE warns power repairs will take multiple days",
+      "s": "Puget Sound Energy reports extensive damage and can't yet give reliable restoration times. North and south King County are among the hardest-hit areas, and some customers should prepare for extended outages.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/puget-sound-energy-extensive-damage-to-electrical-system-hundreds-of-thousands-outages-extended-restoration-repairs-thurston-kitsap-king-counties-whidbey-island",
       "t": "2026-12-21",
       "impact": 5,
       "act": true
