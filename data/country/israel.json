@@ -1,6 +1,15 @@
 {
   "stories": [
     {
+      "h": "Netanyahu says new government called off Iran strike",
+      "s": "The opposition leader claimed Monday that Eisenkot and Liberman scrapped preparations he had ordered 12 days earlier for a major attack. The report included no government response.",
+      "src": "The Jerusalem Post",
+      "u": "https://www.jpost.com/israel-news/defense-news/article-918885",
+      "t": "2026-12-21",
+      "impact": 4,
+      "act": false
+    },
+    {
       "h": "Liberman gives Hamas three months to disarm",
       "s": "The defense minister told Gaza Board of Peace envoys Sunday that Israel will use every means available if Hamas has not disarmed in 90 days.",
       "src": "Times of Israel",
@@ -33,15 +42,6 @@
       "src": "Times of Israel",
       "u": "https://www.timesofisrael.com/settlers-raid-northern-west-bank-village-torch-home-5-palestinian-said-injured/",
       "t": "2026-12-20",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "France signals it may lift Israel sanctions, plans Iran task force",
-      "s": "Foreign Minister Barrot said in Jerusalem that Paris would drop targeted measures if Israel meets its commitments. The two countries will set up a joint team on the Iranian threat.",
-      "src": "Jerusalem Post",
-      "u": "https://www.jpost.com/israel-news/article-918844",
-      "t": "2026-12-21",
       "impact": 3,
       "act": false
     }
