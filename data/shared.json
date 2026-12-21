@@ -48,6 +48,15 @@
   ],
   "world": [
     {
+      "h": "Four killed in Iraq car blast; U.S. strike reported",
+      "s": "Iraq's security spokesman said four people died when a vehicle burned on the Basra-Baghdad highway Monday. A U.S. official told Axios that American forces struck Iranian elements in Iraq; U.S. Central Command declined to comment.",
+      "src": "The National",
+      "u": "https://www.thenationalnews.com/news/mena/2026/12/21/iraq-strike-kataib-hezbollah-us/",
+      "t": "2026-12-21",
+      "impact": 4,
+      "act": false
+    },
+    {
       "h": "Houthis hit Saudi port as two ships burn in Hormuz",
       "s": "The Saudi-led coalition reported a Houthi attack on a pier at Jazan's industrial port. Separately, unknown projectiles set two vessels on fire in the Strait of Hormuz on Sunday.",
       "src": "Gulf News",
