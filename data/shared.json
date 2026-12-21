@@ -57,6 +57,15 @@
   ],
   "world": [
     {
+      "h": "Two ships hit, set ablaze in Strait of Hormuz",
+      "s": "A tanker and a bulk carrier were struck by unknown projectiles Sunday, Britain's maritime agency UKMTO said. No casualties were reported and no one has been blamed. Iran war talks remain stalled.",
+      "src": "Arab News (Reuters)",
+      "u": "https://arabnews.pk/middle-east/two-vessels-struck-set-ablaze-in-hormuz-maritime-agency-3010608",
+      "t": "2026-12-20",
+      "impact": 4,
+      "act": false
+    },
+    {
       "h": "Ukraine hits Crimean Bridge again as Russian strikes continue",
       "s": "Crimea's Moscow-installed head says Ukraine attacked the Crimean Bridge with more than 200 drones and missiles, halting traffic. Zelenskyy says Russian strikes killed four and injured 65 in the past day.",
       "src": "Euronews",

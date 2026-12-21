@@ -1,10 +1,10 @@
 {
   "stories": [
     {
-      "h": "Snow and ice prompt FAA ground stop at Sea-Tac",
-      "s": "The FAA began holding some Sea-Tac-bound flights at 1:38 p.m. Sunday, with delays averaging 29 minutes. The stop was first due to end at 2:45 p.m., with a medium chance of extension. Check flight status before leaving.",
-      "src": "KIRO 7",
-      "u": "https://www.kiro7.com/news/local/faa-issues-ground-stop-sea-tac-airport-due-snow-ice/LQRM6WIYYVH47NL2MG7YSAPI4A/",
+      "h": "Sea-Tac ground stop extended into Sunday evening",
+      "s": "Snow and ice have held Sea-Tac arrivals since 1:38 p.m. The stop was still in effect at 5:30 p.m., and an airport spokesperson estimated it would end around 7 p.m. Check flight status before leaving.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/local/faa-issues-ground-stop-for-arrivals-at-sea-tac-airport-for-snow-and-ice/4314438",
       "t": "2026-12-20",
       "impact": 4,
       "act": true
