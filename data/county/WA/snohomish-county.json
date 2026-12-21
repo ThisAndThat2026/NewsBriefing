@@ -1,65 +1,65 @@
 {
- "stories": [
-  {
-   "h": "Lowland snow possible Sunday night; icy commutes Monday–Tuesday",
-   "s": "Snow levels drop near 500 feet Sunday night; foothills and hills may see accumulation by Monday morning. Season's coldest lows follow, bringing icy bridges and overpasses on morning commutes.",
-   "src": "Everett Post",
-   "u": "https://www.everettpost.com/local-news/heavy-weekend-snow-across-cascades-will-hamper-pass-travel-snow-flirts-with-lowlands-into-monday/",
-   "t": "2026-12-18",
-   "impact": 3,
-   "act": true
-  },
-  {
-   "h": "UPS orders 20 Everett-built Boeing 777 freighters",
-   "s": "UPS ordered eight 777 Freighters and twelve 777-8 Freighters, with options for eight more. Both models are assembled at Boeing's Everett plant.",
-   "src": "Lynnwood Times",
-   "u": "https://lynnwoodtimes.com/2026/12/18/ups-freighters/",
-   "t": "2026-12-18",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Jury convicts Everett man of murder in pellet-rifle shooting",
-   "s": "Aaron Trevino was found guilty of second-degree murder for the February 2024 shooting of Zeke Smith, 38, on Sunrise Drive. Jurors rejected a deadly-weapon finding. Sentencing is set for Jan. 11.",
-   "src": "The Everett Herald",
-   "u": "https://www.heraldnet.com/2026/12/19/everett-man-found-guilty-of-murder-in-deadly-pellet-rifle-shooting/",
-   "t": "2026-12-19",
-   "impact": 2,
-   "act": false
-  },
-  {
-   "h": "Everett funds $250K study for park at former Cemex mine",
-   "s": "Council approved up to $250,000 to study a park on about 75 acres along Sievers Ducey Boulevard. Report expected by early 2028; partial development possibly by 2030–31, possibly including soccer practice fields.",
-   "src": "The Everett Herald",
-   "u": "https://www.heraldnet.com/2026/12/19/everett-council-oks-250k-study-of-new-park-at-former-mine-site/",
-   "t": "2026-12-19",
-   "impact": 2,
-   "act": false
-  },
-  {
-   "h": "Car hits power poles, building on Everett's Evergreen Way",
-   "s": "A minivan struck two power poles and a commercial building in the 5200 block of Evergreen Way Friday evening. Both occupants were hospitalized; downed lines caused local outages. Police are investigating.",
-   "src": "My Everett News",
-   "u": "https://myeverettnews.com/2026/12/19/car-strikes-two-power-poles-and-building-in-everett/",
-   "t": "2026-12-19",
-   "impact": 2,
-   "act": false
-  }
- ],
- "coming": [
-  {
-   "h": "Homeless memorial vigil in Everett",
-   "s": "Snohomish County Human Services' 16th annual vigil honoring people who died while homeless, 5:15 p.m. at the county outdoor amphitheater, 3000 Rockefeller Ave.",
-   "date": "2026-12-21",
-   "src": "Lynnwood Times",
-   "u": "https://lynnwoodtimes.com/2026/12/18/homeless-memorial/"
-  },
-  {
-   "h": "Everett council votes on citywide kratom ban",
-   "s": "Everett City Council is scheduled to vote on banning kratom sales at its 6:30 p.m. meeting in Council Chambers.",
-   "date": "2027-01-06",
-   "src": "Snohomish County Tribune",
-   "u": "https://www.snoho.com/news/2026/dec/16/everett-looks-to-ban-all-kratom-sales-within-city/"
-  }
- ]
+  "stories": [
+    {
+      "h": "Snow falling; Eastside advisory runs to 4 a.m. Monday",
+      "s": "Flakes reached Seattle Sunday. A winter weather advisory covers the Eastside and parts of King and Snohomish counties; foothills could get 2–5 inches, higher Eastside spots up to 6, mostly overnight.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/snow-falls-seattle-winter-weather-moves-across-western-washington/U765O476ERBNPBT4W5JVR4AACQ/",
+      "t": "2026-12-20",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "UPS orders 20 Everett-built Boeing 777 freighters",
+      "s": "UPS ordered eight 777 Freighters and twelve 777-8 Freighters, with options for eight more. Both models are assembled at Boeing's Everett plant.",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/18/ups-freighters/",
+      "t": "2026-12-18",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Jury convicts Everett man of murder in pellet-rifle shooting",
+      "s": "Aaron Trevino was found guilty of second-degree murder for the February 2024 shooting of Zeke Smith, 38, on Sunrise Drive. Jurors rejected a deadly-weapon finding. Sentencing is set for Jan. 11.",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/19/everett-man-found-guilty-of-murder-in-deadly-pellet-rifle-shooting/",
+      "t": "2026-12-19",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Everett funds $250K study for park at former Cemex mine",
+      "s": "Council approved up to $250,000 to study a park on about 75 acres along Sievers Ducey Boulevard. Report expected by early 2028; partial development possibly by 2030–31, possibly including soccer practice fields.",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/19/everett-council-oks-250k-study-of-new-park-at-former-mine-site/",
+      "t": "2026-12-19",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Car hits power poles, building on Everett's Evergreen Way",
+      "s": "A minivan struck two power poles and a commercial building in the 5200 block of Evergreen Way Friday evening. Both occupants were hospitalized; downed lines caused local outages. Police are investigating.",
+      "src": "My Everett News",
+      "u": "https://myeverettnews.com/2026/12/19/car-strikes-two-power-poles-and-building-in-everett/",
+      "t": "2026-12-19",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Homeless memorial vigil in Everett",
+      "s": "Snohomish County Human Services' 16th annual vigil honoring people who died while homeless, 5:15 p.m. at the county outdoor amphitheater, 3000 Rockefeller Ave.",
+      "date": "2026-12-21",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/18/homeless-memorial/"
+    },
+    {
+      "h": "Everett council votes on citywide kratom ban",
+      "s": "Everett City Council is scheduled to vote on banning kratom sales at its 6:30 p.m. meeting in Council Chambers.",
+      "date": "2027-01-06",
+      "src": "Snohomish County Tribune",
+      "u": "https://www.snoho.com/news/2026/dec/16/everett-looks-to-ban-all-kratom-sales-within-city/"
+    }
+  ]
 }

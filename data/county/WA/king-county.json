@@ -1,49 +1,49 @@
 {
- "stories": [
-  {
-   "h": "Snow chances rise Sunday; heaviest expected Sunday night",
-   "s": "Snow levels drop to 500–1,000 feet Sunday, heaviest Sunday night into Monday morning. Cascade foothills and southern areas see the most; lowlands could get slushy, slippery roads.",
-   "src": "FOX 13 Seattle",
-   "u": "https://www.fox13seattle.com/weather/seattle-weather-lowland-snow-chances-increasing-sunday",
-   "t": "2026-12-19",
-   "impact": 3,
-   "act": true
-  },
-  {
-   "h": "Vashon ferry routes restrict vehicles starting Monday",
-   "s": "Extreme low tides steepen ramps, so Fauntleroy/Vashon/Southworth and Point Defiance/Tahlequah restrict vehicles Dec. 21-28, affecting trucks, low RVs and trailers. Bainbridge walk-ons may board via car deck.",
-   "src": "WSDOT",
-   "u": "https://wsdot.wa.gov/about/news/2026/year-end-travel-set-lift-washington-state-ferries-ridership-above-2025-levels-despite-king-tides",
-   "t": "2026-12-17",
-   "impact": 3,
-   "act": true
-  },
-  {
-   "h": "Seattle schools plan would close nine schools",
-   "s": "Superintendent Shuldiner proposes closing nine schools with about 1,300 students, including Queen Anne, Sand Point and Sanislo, after this school year. Hearings come in January, with a board vote in February.",
-   "src": "MyNorthwest",
-   "u": "https://mynorthwest.com/local/seattle-schools-closing/4312990",
-   "t": "2026-12-17",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "West Seattle RV safe lot, tiny home village opens",
-   "s": "Glassyard Commons opened with 20 tiny homes and 72 RV spaces on WSDOT land. Seattle funds it at $3.3 million a year, and residents must surrender derelict vehicles.",
-   "src": "KOMO News",
-   "u": "https://komonews.com/news/local/tiny-home-village-rv-safe-lot-opens-west-seattle-mayor-katie-wilson-unsheltered-homelessness-low-income-housing-institute-glassyard-commons-wsdot-land-lease",
-   "t": "2026-12-17",
-   "impact": 3,
-   "act": false
-  }
- ],
- "coming": [
-  {
-   "h": "Fauntleroy/Vashon winter ferry schedule starts",
-   "s": "Winter sailing season begins on Fauntleroy/Vashon/Southworth. The nightly 10:30 p.m. Seattle-Bremerton sailing permanently moves to 10:25 p.m.",
-   "date": "2026-12-27",
-   "src": "WSDOT",
-   "u": "https://wsdot.wa.gov/about/news/2026/year-end-travel-set-lift-washington-state-ferries-ridership-above-2025-levels-despite-king-tides"
-  }
- ]
+  "stories": [
+    {
+      "h": "Snow falling; Eastside advisory runs to 4 a.m. Monday",
+      "s": "Flakes reached Seattle Sunday. A winter weather advisory covers the Eastside and parts of King and Snohomish counties; foothills could get 2–5 inches, higher Eastside spots up to 6, mostly overnight.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/snow-falls-seattle-winter-weather-moves-across-western-washington/U765O476ERBNPBT4W5JVR4AACQ/",
+      "t": "2026-12-20",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Vashon ferry routes restrict vehicles starting Monday",
+      "s": "Extreme low tides steepen ramps, so Fauntleroy/Vashon/Southworth and Point Defiance/Tahlequah restrict vehicles Dec. 21-28, affecting trucks, low RVs and trailers. Bainbridge walk-ons may board via car deck.",
+      "src": "WSDOT",
+      "u": "https://wsdot.wa.gov/about/news/2026/year-end-travel-set-lift-washington-state-ferries-ridership-above-2025-levels-despite-king-tides",
+      "t": "2026-12-17",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Seattle schools plan would close nine schools",
+      "s": "Superintendent Shuldiner proposes closing nine schools with about 1,300 students, including Queen Anne, Sand Point and Sanislo, after this school year. Hearings come in January, with a board vote in February.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/local/seattle-schools-closing/4312990",
+      "t": "2026-12-17",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "West Seattle RV safe lot, tiny home village opens",
+      "s": "Glassyard Commons opened with 20 tiny homes and 72 RV spaces on WSDOT land. Seattle funds it at $3.3 million a year, and residents must surrender derelict vehicles.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/tiny-home-village-rv-safe-lot-opens-west-seattle-mayor-katie-wilson-unsheltered-homelessness-low-income-housing-institute-glassyard-commons-wsdot-land-lease",
+      "t": "2026-12-17",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Fauntleroy/Vashon winter ferry schedule starts",
+      "s": "Winter sailing season begins on Fauntleroy/Vashon/Southworth. The nightly 10:30 p.m. Seattle-Bremerton sailing permanently moves to 10:25 p.m.",
+      "date": "2026-12-27",
+      "src": "WSDOT",
+      "u": "https://wsdot.wa.gov/about/news/2026/year-end-travel-set-lift-washington-state-ferries-ridership-above-2025-levels-despite-king-tides"
+    }
+  ]
 }
