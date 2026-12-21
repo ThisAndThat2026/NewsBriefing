@@ -1,10 +1,10 @@
 {
   "stories": [
     {
-      "h": "Snowstorm leaves about 427,000 Washington customers without power",
-      "s": "King County had 228,730 out, Pierce 65,516 and Kitsap 50,734 at 9:49 p.m. Sunday. Puget Sound Energy said initial restoration estimates could take 24 hours after the storm passes.",
-      "src": "The Watchers",
-      "u": "https://watchers.news/2026/12/21/over-427-000-customers-without-power-in-washington-as-winter-storm-hits-puget-sound-usa/",
+      "h": "Nearly 400,000 in Washington still without power",
+      "s": "That was the count at 5:30 a.m. Monday. Puget Sound Energy had more than 270,000 customers out, Seattle City Light 34,000, Snohomish PUD 31,000 and Tacoma Public Utilities 9,000.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/power-outages-washington",
       "t": "2026-12-21",
       "impact": 5,
       "act": true

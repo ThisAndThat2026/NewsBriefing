@@ -1,10 +1,10 @@
 {
   "stories": [
     {
-      "h": "About 240,000 King County customers lose power",
-      "s": "Seattle City Light still had 58,270 customers out overnight, down from a peak near 60,000. Puget Sound Energy, which serves much of the region, had more than 290,000 out.",
-      "src": "AOL (Newsweek)",
-      "u": "https://www.aol.com/articles/energy-providers-share-updates-storm-082542000.html",
+      "h": "Seattle outages fall to 34,000; PSE still has 270,000 out",
+      "s": "Figures are from early Monday. Seattle City Light is down from 58,270 overnight. Puget Sound Energy's total covers its whole service area, not just King County.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/power-outages-washington",
       "t": "2026-12-21",
       "impact": 5,
       "act": true

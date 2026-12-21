@@ -1,10 +1,10 @@
 {
   "stories": [
     {
-      "h": "Over 74,000 lose power in Snohomish County snowstorm",
-      "s": "Everett, Lynnwood and Edmonds were hit, the PUD said at 11 p.m. Sunday. Everett Transit suspended Routes 3, 8 and 12. Stay 30 feet from downed lines; report outages at 425-783-1001.",
-      "src": "My Everett News",
-      "u": "https://myeverettnews.com/2026/12/20/over-74000-without-power-in-snohomish-county-from-snowstorm/",
+      "h": "Snohomish PUD outages fall to about 31,000",
+      "s": "More than 31,000 customers were still out early Monday, down from over 74,000 at 11 p.m. Sunday. Report outages to the PUD at 425-783-1001 and stay well away from downed lines.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/power-outages-washington",
       "t": "2026-12-21",
       "impact": 4,
       "act": true
@@ -37,13 +37,13 @@
       "act": false
     },
     {
-      "h": "Everett funds $250K study for park at former Cemex mine",
-      "s": "Council approved up to $250,000 to study a park on about 75 acres along Sievers Ducey Boulevard. Report expected by early 2028; partial development possibly by 2030–31, possibly including soccer practice fields.",
-      "src": "The Everett Herald",
-      "u": "https://www.heraldnet.com/2026/12/19/everett-council-oks-250k-study-of-new-park-at-former-mine-site/",
-      "t": "2026-12-19",
-      "impact": 2,
-      "act": false
+      "h": "Snow advisory Tuesday for Everett and Marysville",
+      "s": "The National Weather Service expects an inch or two from 7 a.m. to 4 p.m. Tuesday in the Everett-Marysville area and northwestern Snohomish County lowlands. Allow extra travel time.",
+      "src": "GovOneStop (NWS)",
+      "u": "https://govonestop.com/nws/washington-moderate-winter-weather-advisory-effective-12212026-0137",
+      "t": "2026-12-21",
+      "impact": 4,
+      "act": true
     }
   ],
   "coming": [
