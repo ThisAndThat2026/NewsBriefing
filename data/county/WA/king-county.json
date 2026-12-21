@@ -1,6 +1,15 @@
 {
   "stories": [
     {
+      "h": "Snow and ice prompt FAA ground stop at Sea-Tac",
+      "s": "The FAA began holding some Sea-Tac-bound flights at 1:38 p.m. Sunday, with delays averaging 29 minutes. The stop was first due to end at 2:45 p.m., with a medium chance of extension. Check flight status before leaving.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/faa-issues-ground-stop-sea-tac-airport-due-snow-ice/LQRM6WIYYVH47NL2MG7YSAPI4A/",
+      "t": "2026-12-20",
+      "impact": 4,
+      "act": true
+    },
+    {
       "h": "Snow falling; Eastside advisory runs to 4 a.m. Monday",
       "s": "Flakes reached Seattle Sunday. A winter weather advisory covers the Eastside and parts of King and Snohomish counties; foothills could get 2–5 inches, higher Eastside spots up to 6, mostly overnight.",
       "src": "KIRO 7",
