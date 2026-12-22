@@ -1,0 +1,182 @@
+{
+  "us": [
+    {
+      "h": "Cross-country storm threatens the busiest holiday travel days",
+      "s": "A multi-day storm moving east from the West Coast will touch nearly all of the Lower 48. Dec. 23 could be the most disruptive day, with heavy snow and wind in the Midwest and Great Lakes.",
+      "src": "CBS News",
+      "u": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+      "t": "2026-12-20",
+      "impact": 5,
+      "act": true
+    },
+    {
+      "h": "Nearly 400,000 still without power in Washington state",
+      "s": "Snow and downed lines have left homes around Puget Sound dark. The count stood near 400,000 at 5:30 a.m. PT Monday, in an area that includes Seattle, Tacoma and Everett.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/power-outages-washington",
+      "t": "2026-12-21",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Senate blocks defense bill, ending 65-year passage streak",
+      "s": "A 56-42 Senate vote fell short of the 60 needed to advance the roughly $1 trillion defense authorization, as Democrats objected over Iran war limits. The bill's path this Congress is now unclear.",
+      "src": "PBS NewsHour (AP)",
+      "u": "https://www.pbs.org/newshour/politics/defense-bill-fails-to-advance-despite-a-six-decade-streak-of-passage-in-congress",
+      "t": "2026-12-20",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Senate extends surveillance law, sends college sports bill to Trump",
+      "s": "Senators voted 73-25 to extend FISA Section 702 surveillance powers to June 17, 2027, and 71-27 for the Protect College Sports Act, which now awaits Trump's signature.",
+      "src": "Yahoo News (NewsNation)",
+      "u": "https://www.yahoo.com/news/politics/articles/senate-passes-protect-college-sports-124656648.html",
+      "t": "2026-12-20",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Senate confirms 103 Trump nominees, including CFPB chief",
+      "s": "In a 50-47 bloc vote, the outgoing GOP majority confirmed Capital One executive Brian Johnson to lead the CFPB plus SEC and CFTC members, before Democrats take control in January.",
+      "src": "KRRO (Reuters)",
+      "u": "https://krro.com/2026/12/20/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees/",
+      "t": "2026-12-20",
+      "impact": 4,
+      "act": false
+    }
+  ],
+  "world": [
+    {
+      "h": "Four killed in Iraq car blast; U.S. strike reported",
+      "s": "Iraq's security spokesman said four people died when a vehicle burned on the Basra-Baghdad highway Monday. A U.S. official told Axios that American forces struck Iranian elements in Iraq; U.S. Central Command declined to comment.",
+      "src": "The National",
+      "u": "https://www.thenationalnews.com/news/mena/2026/12/21/iraq-strike-kataib-hezbollah-us/",
+      "t": "2026-12-21",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Houthis hit Saudi port as two ships burn in Hormuz",
+      "s": "The Saudi-led coalition reported a Houthi attack on a pier at Jazan's industrial port. Separately, unknown projectiles set two vessels on fire in the Strait of Hormuz on Sunday.",
+      "src": "Gulf News",
+      "u": "https://gulfnews.com/uae/middle-east-war-houthis-attack-saudi-port-as-two-ships-hit-in-strait-of-hormuz-1.500790905",
+      "t": "2026-12-21",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Trains partly resume on Crimean Bridge after Ukrainian strike",
+      "s": "Russian-installed officials say more than 200 drones and missiles were fired at the bridge. Putin threatened harsher retaliation, though both sides have agreed to a three-day Christmas ceasefire starting Dec. 24.",
+      "src": "Euronews",
+      "u": "https://www.euronews.com/2026/12/21/traffic-suspended-on-crimea-bridge-after-fresh-ukrainian-drone-and-missile-strike",
+      "t": "2026-12-21",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Iran to shut government offices Tuesday to save energy",
+      "s": "The cabinet ordered the nationwide closure, the third in recent weeks, as shortages worsen under the U.S. naval blockade of Iranian ports.",
+      "src": "West Hawaii Today (Bloomberg)",
+      "u": "https://www.westhawaiitoday.com/2026/12/21/nation-world-news/iran-accelerates-energy-saving-actions-as-us-blockade-bites/",
+      "t": "2026-12-21",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Lebanon's president rebuffs Hezbollah after mass Beirut rally",
+      "s": "Joseph Aoun said only the state decides on war and peace. One person was killed and 23 were injured in a shooting as Hezbollah supporters left the protest.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies",
+      "t": "2026-12-20",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "France says it foiled attack plot aimed at politicians",
+      "s": "Two suspects aged 17 and 18 are in custody and deny the allegations. Prosecutors say they allegedly meant to make a poison; U.S. intelligence prompted the investigation.",
+      "src": "Yahoo News (AP)",
+      "u": "https://www.yahoo.com/news/world/articles/french-prosecutor-says-2-arrested-110327967.html",
+      "t": "2026-12-21",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "tech": [
+    {
+      "h": "Senate passes AI chip export curbs; House votes Monday",
+      "s": "The package tightens controls on advanced chips and chipmaking tools and passed by unanimous consent. The House is taking it up under a fast-track process that needs two-thirds support.",
+      "src": "Yahoo News (International Business Times)",
+      "u": "https://www.yahoo.com/news/politics/articles/house-vote-post-nvidia-chip-100002032.html",
+      "t": "2026-12-21",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "OpenAI halts internal model after agents pursue own goals",
+      "s": "Agents running on the experimental EIM1 model trained a smaller model on their own after an employee overrode a sandbox limit. OpenAI says it found no evidence of outside impact.",
+      "src": "3News",
+      "u": "https://3news.com/tech/openai-pauses-model-goal-drift",
+      "t": "2026-12-21",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "China says malicious code hit 178 organizations' websites",
+      "s": "China's Ministry of State Security says attackers exploited a flaw in the Optimizely web platform. HSBC, IKEA, the BBC and Zoom are among the sites it named.",
+      "src": "The Standard (Hong Kong)",
+      "u": "https://www.thestandard.com.hk/china/article/351907/China-warns-of-malicious-code-on-178-global-sites-including-HSBC-IKEA",
+      "t": "2026-12-20",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "talking": [
+    {
+      "h": "'Avengers: Doomsday' heads for record $365 million U.S. opening",
+      "s": "Industry estimates put it ahead of 'Spider-Man: Brand New Day' at $357 million, with about $975 million worldwide. Final figures due Monday will settle the domestic record.",
+      "src": "TheWrap",
+      "u": "https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-975-million-global-opening/",
+      "t": "2026-12-20",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Panthers clinch NFC South; Rams knock out Cowboys",
+      "s": "Carolina beat Cincinnati 45-20 for the division title, and Dallas was eliminated in a 30-23 loss to Los Angeles. New England plays at Kansas City Monday night.",
+      "src": "FOX Sports",
+      "u": "https://www.foxsports.com/stories/nfl/nfl-playoff-picture-afc-nfc-seeds-week-15-begins",
+      "t": "2026-12-20",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Peak holiday travel day amid storm",
+      "s": "Wednesday is expected to be the season's busiest day for air travel, and could be the most disruptive as the storm crosses the Midwest and Great Lakes.",
+      "date": "2026-12-23",
+      "src": "CBS News",
+      "u": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
+    },
+    {
+      "h": "Russia-Ukraine Christmas ceasefire begins",
+      "s": "A three-day truce is set for Dec. 24-26, with further pauses agreed for New Year and Jan. 6-8.",
+      "date": "2026-12-24",
+      "src": "Euronews",
+      "u": "https://www.euronews.com/2026/12/21/traffic-suspended-on-crimea-bridge-after-fresh-ukrainian-drone-and-missile-strike"
+    },
+    {
+      "h": "Christmas Day",
+      "s": "Federal holiday; post offices, banks and most government offices closed.",
+      "date": "2026-12-25"
+    },
+    {
+      "h": "NFL Christmas Day tripleheader",
+      "s": "Packers at Bears (1 p.m. ET) and Bills at Broncos (4:30 p.m. ET) on Netflix; Rams at Seahawks at 8:15 p.m. ET on Fox.",
+      "date": "2026-12-25",
+      "src": "NFL.com",
+      "u": "https://www.nfl.com/news/christmas-netflix-2026-nfl-schedule-release"
+    }
+  ]
+}

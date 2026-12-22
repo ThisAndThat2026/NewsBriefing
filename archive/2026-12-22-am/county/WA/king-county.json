@@ -1,0 +1,65 @@
+{
+  "stories": [
+    {
+      "h": "PSE warns power repairs will take multiple days",
+      "s": "Puget Sound Energy reports extensive damage and can't yet give reliable restoration times. North and south King County are among the hardest-hit areas, and some customers should prepare for extended outages.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/puget-sound-energy-extensive-damage-to-electrical-system-hundreds-of-thousands-outages-extended-restoration-repairs-thurston-kitsap-king-counties-whidbey-island",
+      "t": "2026-12-21",
+      "impact": 5,
+      "act": true
+    },
+    {
+      "h": "All three Sea-Tac runways open; delays may linger",
+      "s": "Crews cleared snow and ice overnight after Sunday's closures and 500-plus cancellations. The airport gave no timeline for normal schedules, so check with your airline before leaving.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/sea-tac-runways-reopen",
+      "t": "2026-12-21",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Slush could refreeze Tuesday as lows hit the mid-20s",
+      "s": "After highs near 40 Monday, much of western Washington could drop to the mid-20s by Tuesday morning. Expect icy patches on untreated roads, hills and sidewalks.",
+      "src": "Nacionale",
+      "u": "https://www.nacionale.com/en/articles/seattle-weather-when-will-snow-stop-monday-morning-roads-eastside-tuesday-freeze",
+      "t": "2026-12-20",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Warming centers and severe-weather shelters open through Thursday",
+      "s": "The regional homelessness authority moves to a higher response level Monday through Wednesday, adding warming and day centers, including libraries, and transport help to shelters.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/king-county-regional-homelessness-authority-activates-severe-weather-protocols-homeless-shelter-seattle-resources-food-warming-center-transit",
+      "t": "2026-12-20",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Infant with measles visited Seattle's Madrona and SODO",
+      "s": "The child, too young for vaccination, was probably exposed while traveling in the U.S. Officials see no ongoing risk there; anyone exposed would likely fall ill between Dec. 18 and Jan. 4.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/king-county-infant-tests-positive-measles-after-u-s-travel",
+      "t": "2026-12-20",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Vashon-area ferry vehicle limits",
+      "s": "Extreme low tides restrict some vehicles on Fauntleroy/Vashon/Southworth and Point Defiance/Tahlequah sailings through Dec. 28, mainly trucks, low RVs and trailers.",
+      "date": "2026-12-21",
+      "src": "WSDOT",
+      "u": "https://wsdot.wa.gov/about/news/2026/year-end-travel-set-lift-washington-state-ferries-ridership-above-2025-levels-despite-king-tides"
+    },
+    {
+      "h": "Fauntleroy/Vashon winter ferry schedule starts",
+      "s": "Winter sailing season begins on Fauntleroy/Vashon/Southworth. The nightly 10:30 p.m. Seattle-Bremerton sailing permanently moves to 10:25 p.m.",
+      "date": "2026-12-27",
+      "src": "WSDOT",
+      "u": "https://wsdot.wa.gov/about/news/2026/year-end-travel-set-lift-washington-state-ferries-ridership-above-2025-levels-despite-king-tides"
+    }
+  ]
+}

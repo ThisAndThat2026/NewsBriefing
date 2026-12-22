@@ -1,0 +1,108 @@
+{
+  "stories": [
+    {
+      "h": "Nearly 400,000 in Washington still without power",
+      "s": "That was the count at 5:30 a.m. Monday. Puget Sound Energy had more than 270,000 customers out, Seattle City Light 34,000, Snohomish PUD 31,000 and Tacoma Public Utilities 9,000.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/power-outages-washington",
+      "t": "2026-12-21",
+      "impact": 5,
+      "act": true
+    },
+    {
+      "h": "PSE warns power repairs will take multiple days",
+      "s": "Puget Sound Energy reports extensive damage and can't yet give reliable restoration times. King, Thurston and Kitsap counties and Whidbey Island were hit hardest; some customers should prepare for extended outages.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/puget-sound-energy-extensive-damage-to-electrical-system-hundreds-of-thousands-outages-extended-restoration-repairs-thurston-kitsap-king-counties-whidbey-island",
+      "t": "2026-12-21",
+      "impact": 5,
+      "act": true
+    },
+    {
+      "h": "All three Sea-Tac runways open; delays may linger",
+      "s": "Crews cleared snow and ice overnight after Sunday's closures and 500-plus cancellations. The airport gave no timeline for normal schedules, so check with your airline before leaving.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/sea-tac-runways-reopen",
+      "t": "2026-12-21",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Slush could refreeze Tuesday as lows hit the mid-20s",
+      "s": "After highs near 40 Monday, much of western Washington could drop to the mid-20s by Tuesday morning. Expect icy patches on untreated roads, hills and sidewalks.",
+      "src": "Nacionale",
+      "u": "https://www.nacionale.com/en/articles/seattle-weather-when-will-snow-stop-monday-morning-roads-eastside-tuesday-freeze",
+      "t": "2026-12-20",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Seattle-Portland Amtrak trains halted by downed trees",
+      "s": "Amtrak trains between the two cities were not running early Monday because several trees had fallen. Check your train's status before heading to the station.",
+      "src": "AOL (Newsweek)",
+      "u": "https://www.aol.com/articles/energy-providers-share-updates-storm-082542000.html",
+      "t": "2026-12-21",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Extreme tides cancel ferry sailings, restrict vehicles over holidays",
+      "s": "Port Townsend/Coupeville loses at least one evening round trip daily Dec. 20-26. Vashon routes restrict vehicles Dec. 21-28. Over 700,000 riders are expected through Dec. 31.",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/19/tides/",
+      "t": "2026-12-19",
+      "impact": 3,
+      "act": true
+    }
+  ],
+  "talking": [
+    {
+      "h": "Alaska apologizes after passengers wait hours on Sea-Tac tarmac",
+      "s": "Some planes sat for six hours or more Sunday with gates full and runways closed. Alaska blamed limited snow removal by the Port of Seattle.",
+      "src": "Nacionale",
+      "u": "https://www.nacionale.com/en/articles/why-were-sea-tac-passengers-stuck-on-tarmac-hours-snow-alaska-apology-3-hour-rule",
+      "t": "2026-12-21",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Seahawks rally past Eagles 25-17, hold playoff spot",
+      "s": "Darnold threw late TDs to Smith-Njigba and Kupp to erase an eight-point deficit in Philadelphia. Seattle improves to 9-5 in the wild-card race, though Charbonnet was concussed.",
+      "src": "KOMO News (AP)",
+      "u": "https://komonews.com/sports/sports-newsletter/seahawks-bounce-back-from-allowing-big-plays-to-beat-the-eagles-25-17-and-aid-their-playof-nfl-christmas-games-football-win-superbowl-2026-darnol-playoffs",
+      "t": "2026-12-19",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Huskies face Arizona State in Independence Bowl",
+      "s": "No. 22 Washington (8-4) plays Arizona State (6-6) in Shreveport, Louisiana, at 5:30 p.m. PT on ESPN.",
+      "date": "2026-12-22",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/sports/uw-arizona-state-independence-bowl"
+    },
+    {
+      "h": "Peak holiday ferry travel begins",
+      "s": "WSF expects its busiest days Dec. 23, 24, 26 and 27, and is warning riders about tide-related cancellations and vehicle restrictions on some routes.",
+      "date": "2026-12-23",
+      "src": "WSDOT",
+      "u": "https://wsdot.wa.gov/about/news/2026/year-end-travel-set-lift-washington-state-ferries-ridership-above-2025-levels-despite-king-tides"
+    },
+    {
+      "h": "Atmospheric river: rain, wind, mountain snow",
+      "s": "A system late Wednesday into Thursday could bring Seattle up to an inch of rain, plus gusty winds and more snow in the mountains.",
+      "date": "2026-12-23",
+      "src": "Axios Seattle",
+      "u": "https://www.axios.com/local/seattle/2026/12/21/western-washington-snow-storm-christmas-week-2026"
+    },
+    {
+      "h": "Seahawks host Rams on Christmas night",
+      "s": "Seattle (9-5) hosts the Los Angeles Rams in a Christmas Day Friday night game as it chases an NFC wild-card spot.",
+      "date": "2026-12-25",
+      "src": "KOMO News (AP)",
+      "u": "https://komonews.com/sports/sports-newsletter/seahawks-bounce-back-from-allowing-big-plays-to-beat-the-eagles-25-17-and-aid-their-playof-nfl-christmas-games-football-win-superbowl-2026-darnol-playoffs"
+    }
+  ]
+}

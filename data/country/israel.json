@@ -1,58 +1,58 @@
 {
-  "stories": [
-    {
-      "h": "Netanyahu says new government called off Iran strike",
-      "s": "The opposition leader claimed Monday that Eisenkot and Liberman scrapped preparations he had ordered 12 days earlier for a major attack. The report included no government response.",
-      "src": "The Jerusalem Post",
-      "u": "https://www.jpost.com/israel-news/defense-news/article-918885",
-      "t": "2026-12-21",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "Liberman gives Hamas three months to disarm",
-      "s": "The defense minister told Gaza Board of Peace envoys Sunday that Israel will use every means available if Hamas has not disarmed in 90 days.",
-      "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/liberman-to-board-of-peace-if-hamas-not-disarmed-in-3-months-israel-will-do-so-by-all-means/",
-      "t": "2026-12-21",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "Liberman accuses Netanyahu of fueling violent protests",
-      "s": "Speaking at the Knesset on Monday, he called the right-wing unrest \"Netanyahu's intifada.\" Public Security Minister Yair Golan promised a crackdown on attacks against Arab citizens, police and journalists.",
-      "src": "Jerusalem Post",
-      "u": "https://www.jpost.com/israel-news/article-918879",
-      "t": "2026-12-21",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "Israeli strikes kill at least seven in Gaza",
-      "s": "Hospitals reported three dead in Gaza City's Tuffah area, including a woman and child, three in Zeitoun and one in Nuseirat. Israel said it targeted Hamas militants in the latter two places.",
-      "src": "WSLS (AP)",
-      "u": "https://www.wsls.com/news/world/2026/12/21/frances-foreign-minister-visits-gaza-crossing-as-israeli-strikes-kill-7-and-other-mideast-news/",
-      "t": "2026-12-21",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "Settlers raid West Bank village of Burin, burn home",
-      "s": "The Red Crescent said at least five Palestinians were hurt. The IDF said the raid followed Palestinian arson at a nearby outpost; no immediate arrests were made.",
-      "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/settlers-raid-northern-west-bank-village-torch-home-5-palestinian-said-injured/",
-      "t": "2026-12-20",
-      "impact": 3,
-      "act": false
-    }
-  ],
-  "coming": [
-    {
-      "h": "Eisenkot meets Trump at Mar-a-Lago",
-      "s": "Their first face-to-face meeting since Eisenkot took office is set for 5 p.m. ET, midnight in Israel. Iran, Gaza, Lebanon and Syria are on the agenda.",
-      "date": "2026-12-22",
-      "src": "i24NEWS",
-      "u": "https://www.i24news.tv/en/news/israel/diplomacy/artc-trump-eisenkot-meeting-set-for-5pm-pn-tuesday-in-mar-a-lago"
-    }
-  ]
+ "stories": [
+  {
+   "h": "Eisenkot says Netanyahu hid Iran strike plan at handover",
+   "s": "Flying to meet Trump, Eisenkot said Netanyahu never told him of Iran attack preparations and asked a Knesset panel to summon him and security chiefs. A White House official knew of no concrete plan.",
+   "src": "Times of Israel",
+   "u": "https://www.timesofisrael.com/en-route-to-us-eisenkot-says-netanyahu-didnt-tell-him-during-handover-of-iran-attack-plan/",
+   "t": "2026-12-22",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Liberman reportedly told IDF to ignore Netanyahu strike order",
+   "s": "Netanyahu's office says he ordered an Iran strike for Dec. 9. Defense sources say Liberman told the army chief to disregard the written directive, which he calls manifestly illegal.",
+   "src": "Jerusalem Post",
+   "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919001",
+   "t": "2026-12-22",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Liberman says Netanyahu signed secret deal on Gaza police",
+   "s": "Defense Minister Liberman says Netanyahu secretly agreed with the Board of Peace to let Palestinian police recruits train in Egypt despite publicly objecting. About 5,000 recruits await Israeli approval to leave.",
+   "src": "Times of Israel",
+   "u": "https://www.timesofisrael.com/liberman-reveals-netanyahu-signed-secret-mou-on-training-of-new-gaza-police-force/",
+   "t": "2026-12-22",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Molotov cocktail thrown at police in Jerusalem riot",
+   "s": "Police arrested four after right-wing anti-government protesters blocked Jerusalem's entrance Monday night and threw a firebomb. Security for Public Security Minister Golan was raised over assassination threats.",
+   "src": "Times of Israel",
+   "u": "https://www.timesofisrael.com/4-arrested-for-throwing-molotov-cocktail-rocks-at-police-in-riot-blocking-jerusalem-entrance/",
+   "t": "2026-12-22",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Slain Iranian scientist reportedly led chemical weapons work",
+   "s": "Axios reported that Reza Shahrabi Farahani, killed by a car bomb near Tehran, led Iran's chemical weapons project; this is unverified. Israel declined comment, and an Iranian official threatened revenge.",
+   "src": "The National",
+   "u": "https://www.thenationalnews.com/news/gulf/2026/12/22/iran-scientist-linked-to-chemical-weapons-project-killed-in-car-bombing/",
+   "t": "2026-12-22",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Eisenkot meets Trump at Mar-a-Lago",
+   "s": "Their first face-to-face talks cover Iran, Trump's Gaza plan, disarming Hamas and Syria. Liberman is acting prime minister while Eisenkot is away.",
+   "date": "2026-12-22",
+   "src": "News4JAX (AP)",
+   "u": "https://www.news4jax.com/news/world/2026/12/22/trump-and-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/"
+  }
+ ]
 }

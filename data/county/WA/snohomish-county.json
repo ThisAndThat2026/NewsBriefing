@@ -1,65 +1,58 @@
 {
-  "stories": [
-    {
-      "h": "Snohomish PUD outages fall to about 27,000",
-      "s": "The count was 26,672 around 7 a.m. Monday, down from a Sunday night peak near 74,800. Stay 30 feet from downed lines and report them at 425-783-1001.",
-      "src": "Lynnwood Times",
-      "u": "https://lynnwoodtimes.com/2026/12/21/power/",
-      "t": "2026-12-21",
-      "impact": 4,
-      "act": true
-    },
-    {
-      "h": "Edmonds closes three road stretches, plows only main roads",
-      "s": "Parts of 242nd Street SW, 97th Avenue W and 176th Street SW were closed Sunday night. The city had three plows working on arterials only.",
-      "src": "My Edmonds News",
-      "u": "https://myedmondsnews.com/2026/12/thousands-without-power-after-snow-blankets-south-snohomish-county/",
-      "t": "2026-12-20",
-      "impact": 3,
-      "act": true
-    },
-    {
-      "h": "Slush could refreeze Tuesday as lows hit the mid-20s",
-      "s": "After highs near 40 Monday, much of western Washington could drop to the mid-20s by Tuesday morning. Expect icy patches on untreated roads, hills and sidewalks.",
-      "src": "Nacionale",
-      "u": "https://www.nacionale.com/en/articles/seattle-weather-when-will-snow-stop-monday-morning-roads-eastside-tuesday-freeze",
-      "t": "2026-12-20",
-      "impact": 4,
-      "act": true
-    },
-    {
-      "h": "UPS orders 20 Everett-built Boeing 777 freighters",
-      "s": "UPS ordered eight 777 Freighters and twelve 777-8 Freighters, with options for eight more. Both models are assembled at Boeing's Everett plant.",
-      "src": "Lynnwood Times",
-      "u": "https://lynnwoodtimes.com/2026/12/18/ups-freighters/",
-      "t": "2026-12-18",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Snow advisory Tuesday for Everett and Marysville",
-      "s": "The National Weather Service expects an inch or two from 7 a.m. to 4 p.m. Tuesday in the Everett-Marysville area and northwestern Snohomish County lowlands. Allow extra travel time.",
-      "src": "GovOneStop (NWS)",
-      "u": "https://govonestop.com/nws/washington-moderate-winter-weather-advisory-effective-12212026-0137",
-      "t": "2026-12-21",
-      "impact": 4,
-      "act": true
-    }
-  ],
-  "coming": [
-    {
-      "h": "Homeless memorial vigil in Everett",
-      "s": "Snohomish County Human Services' 16th annual vigil honoring people who died while homeless, 5:15 p.m. at the county outdoor amphitheater, 3000 Rockefeller Ave.",
-      "date": "2026-12-21",
-      "src": "Lynnwood Times",
-      "u": "https://lynnwoodtimes.com/2026/12/18/homeless-memorial/"
-    },
-    {
-      "h": "Everett council votes on citywide kratom ban",
-      "s": "Everett City Council is scheduled to vote on banning kratom sales at its 6:30 p.m. meeting in Council Chambers.",
-      "date": "2027-01-06",
-      "src": "Snohomish County Tribune",
-      "u": "https://www.snoho.com/news/2026/dec/16/everett-looks-to-ban-all-kratom-sales-within-city/"
-    }
-  ]
+ "stories": [
+  {
+   "h": "13,000-plus still without power in Snohomish County",
+   "s": "More than 13,000 Snohomish PUD customers were still out Monday evening, down from a 75,000 peak. Mutual-aid crews are arriving, and some outages could last several days.",
+   "src": "KOMO",
+   "u": "https://komonews.com/news/local/thousands-remain-without-power-in-snohomish-county-after-sunday-snowstorm",
+   "t": "2026-12-21",
+   "impact": 4,
+   "act": true
+  },
+  {
+   "h": "Swift Orange Line shut; refreeze threatens roads",
+   "s": "Deputies handled 58 storm crash calls, none serious. Everett Transit restored suspended routes, but the Swift Orange Line is shut until further notice. Lows in the 20s could refreeze roads.",
+   "src": "Everett Herald",
+   "u": "https://www.heraldnet.com/2026/12/21/sundays-snohomish-county-snowfall-exceeds-forecasts-causes-power-outages/",
+   "t": "2026-12-21",
+   "impact": 3,
+   "act": true
+  },
+  {
+   "h": "Downed transmission line sparks fire on SR 104",
+   "s": "Early Monday, a high-voltage line fell on SR 104 at Edmonds Way and started a fire, closing part of the road. No one was hurt.",
+   "src": "My Edmonds News",
+   "u": "https://myedmondsnews.com/2026/12/power-restoration-continues-in-south-snohomish-county-following-sunday-snow/",
+   "t": "2026-12-21",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "Lynnwood cold-weather shelter open Tuesday night",
+   "s": "Maple Park Church opens for check-in from 7 to 9 p.m. with a hot meal and bedding. Vans pick up at Lynnwood City Hall and along Highway 99.",
+   "src": "My Edmonds News",
+   "u": "https://myedmondsnews.com/2026/12/lynnwood-cold-weather-shelter-open/",
+   "t": "2026-12-21",
+   "impact": 2,
+   "act": true
+  },
+  {
+   "h": "Everett school counselor federally indicted in child-abuse case",
+   "s": "A 42-year-old Everett man who worked at a Redmond elementary school is accused of soliciting sexual images from a 14-year-old. He faces a 15-year mandatory minimum if convicted.",
+   "src": "Everett Herald",
+   "u": "https://www.heraldnet.com/2026/12/21/school-counselor-from-everett-faces-federal-indictment/",
+   "t": "2026-12-21",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Indicted Everett counselor arraigned",
+   "s": "The arraignment is set for Wednesday morning in U.S. District Court.",
+   "date": "2026-12-23",
+   "src": "Everett Herald",
+   "u": "https://www.heraldnet.com/2026/12/21/school-counselor-from-everett-faces-federal-indictment/"
+  }
+ ]
 }

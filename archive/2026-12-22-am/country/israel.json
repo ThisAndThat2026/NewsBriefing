@@ -1,0 +1,58 @@
+{
+  "stories": [
+    {
+      "h": "Netanyahu says new government called off Iran strike",
+      "s": "The opposition leader claimed Monday that Eisenkot and Liberman scrapped preparations he had ordered 12 days earlier for a major attack. The report included no government response.",
+      "src": "The Jerusalem Post",
+      "u": "https://www.jpost.com/israel-news/defense-news/article-918885",
+      "t": "2026-12-21",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Liberman gives Hamas three months to disarm",
+      "s": "The defense minister told Gaza Board of Peace envoys Sunday that Israel will use every means available if Hamas has not disarmed in 90 days.",
+      "src": "Times of Israel",
+      "u": "https://www.timesofisrael.com/liberman-to-board-of-peace-if-hamas-not-disarmed-in-3-months-israel-will-do-so-by-all-means/",
+      "t": "2026-12-21",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Liberman accuses Netanyahu of fueling violent protests",
+      "s": "Speaking at the Knesset on Monday, he called the right-wing unrest \"Netanyahu's intifada.\" Public Security Minister Yair Golan promised a crackdown on attacks against Arab citizens, police and journalists.",
+      "src": "Jerusalem Post",
+      "u": "https://www.jpost.com/israel-news/article-918879",
+      "t": "2026-12-21",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Israeli strikes kill at least seven in Gaza",
+      "s": "Hospitals reported three dead in Gaza City's Tuffah area, including a woman and child, three in Zeitoun and one in Nuseirat. Israel said it targeted Hamas militants in the latter two places.",
+      "src": "WSLS (AP)",
+      "u": "https://www.wsls.com/news/world/2026/12/21/frances-foreign-minister-visits-gaza-crossing-as-israeli-strikes-kill-7-and-other-mideast-news/",
+      "t": "2026-12-21",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Settlers raid West Bank village of Burin, burn home",
+      "s": "The Red Crescent said at least five Palestinians were hurt. The IDF said the raid followed Palestinian arson at a nearby outpost; no immediate arrests were made.",
+      "src": "Times of Israel",
+      "u": "https://www.timesofisrael.com/settlers-raid-northern-west-bank-village-torch-home-5-palestinian-said-injured/",
+      "t": "2026-12-20",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Eisenkot meets Trump at Mar-a-Lago",
+      "s": "Their first face-to-face meeting since Eisenkot took office is set for 5 p.m. ET, midnight in Israel. Iran, Gaza, Lebanon and Syria are on the agenda.",
+      "date": "2026-12-22",
+      "src": "i24NEWS",
+      "u": "https://www.i24news.tv/en/news/israel/diplomacy/artc-trump-eisenkot-meeting-set-for-5pm-pn-tuesday-in-mar-a-lago"
+    }
+  ]
+}

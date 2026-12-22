@@ -1,0 +1,65 @@
+{
+  "stories": [
+    {
+      "h": "Snohomish PUD outages fall to about 27,000",
+      "s": "The count was 26,672 around 7 a.m. Monday, down from a Sunday night peak near 74,800. Stay 30 feet from downed lines and report them at 425-783-1001.",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/21/power/",
+      "t": "2026-12-21",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Edmonds closes three road stretches, plows only main roads",
+      "s": "Parts of 242nd Street SW, 97th Avenue W and 176th Street SW were closed Sunday night. The city had three plows working on arterials only.",
+      "src": "My Edmonds News",
+      "u": "https://myedmondsnews.com/2026/12/thousands-without-power-after-snow-blankets-south-snohomish-county/",
+      "t": "2026-12-20",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Slush could refreeze Tuesday as lows hit the mid-20s",
+      "s": "After highs near 40 Monday, much of western Washington could drop to the mid-20s by Tuesday morning. Expect icy patches on untreated roads, hills and sidewalks.",
+      "src": "Nacionale",
+      "u": "https://www.nacionale.com/en/articles/seattle-weather-when-will-snow-stop-monday-morning-roads-eastside-tuesday-freeze",
+      "t": "2026-12-20",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "UPS orders 20 Everett-built Boeing 777 freighters",
+      "s": "UPS ordered eight 777 Freighters and twelve 777-8 Freighters, with options for eight more. Both models are assembled at Boeing's Everett plant.",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/18/ups-freighters/",
+      "t": "2026-12-18",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Snow advisory Tuesday for Everett and Marysville",
+      "s": "The National Weather Service expects an inch or two from 7 a.m. to 4 p.m. Tuesday in the Everett-Marysville area and northwestern Snohomish County lowlands. Allow extra travel time.",
+      "src": "GovOneStop (NWS)",
+      "u": "https://govonestop.com/nws/washington-moderate-winter-weather-advisory-effective-12212026-0137",
+      "t": "2026-12-21",
+      "impact": 4,
+      "act": true
+    }
+  ],
+  "coming": [
+    {
+      "h": "Homeless memorial vigil in Everett",
+      "s": "Snohomish County Human Services' 16th annual vigil honoring people who died while homeless, 5:15 p.m. at the county outdoor amphitheater, 3000 Rockefeller Ave.",
+      "date": "2026-12-21",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/18/homeless-memorial/"
+    },
+    {
+      "h": "Everett council votes on citywide kratom ban",
+      "s": "Everett City Council is scheduled to vote on banning kratom sales at its 6:30 p.m. meeting in Council Chambers.",
+      "date": "2027-01-06",
+      "src": "Snohomish County Tribune",
+      "u": "https://www.snoho.com/news/2026/dec/16/everett-looks-to-ban-all-kratom-sales-within-city/"
+    }
+  ]
+}

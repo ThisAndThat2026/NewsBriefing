@@ -1,0 +1,63 @@
+{
+  "stories": [
+    {
+      "h": "PSE warns power repairs will take multiple days",
+      "s": "Puget Sound Energy reports extensive damage and can't yet give reliable restoration times. Blocked roads and downed trees are slowing crews, and some customers should prepare for extended outages.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/puget-sound-energy-extensive-damage-to-electrical-system-hundreds-of-thousands-outages-extended-restoration-repairs-thurston-kitsap-king-counties-whidbey-island",
+      "t": "2026-12-21",
+      "impact": 5,
+      "act": true
+    },
+    {
+      "h": "Tacoma utility outages drop to about 9,000",
+      "s": "Tacoma Public Utilities had more than 9,000 customers out early Monday, down from 13,742 around midnight. Puget Sound Energy still had more than 270,000 out across its region.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/power-outages-washington",
+      "t": "2026-12-21",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "SR 161 closed near Clearlake by fallen trees, spinouts",
+      "s": "The State Patrol shut the highway Sunday afternoon until it could be cleared and gave no reopening time. Check WSDOT alerts for its current status.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/sr-161-closed-pierce-county-downed-tree-spin-outs/Z5KLFUBBMZHGTCJUTDO7ZGASAM/",
+      "t": "2026-12-20",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Slush could refreeze Tuesday as lows hit the mid-20s",
+      "s": "After highs near 40 Monday, much of western Washington could drop to the mid-20s by Tuesday morning. Expect icy patches on untreated roads, hills and sidewalks.",
+      "src": "Nacionale",
+      "u": "https://www.nacionale.com/en/articles/seattle-weather-when-will-snow-stop-monday-morning-roads-eastside-tuesday-freeze",
+      "t": "2026-12-20",
+      "impact": 4,
+      "act": true
+    }
+  ],
+  "coming": [
+    {
+      "h": "Free Pierce Transit rides to shelters end",
+      "s": "Through Tuesday, tell the driver you're going to or from a warming center or shelter to ride free. Find shelter locations at 253-444-4563.",
+      "date": "2026-12-22",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/pierce-transit-offering-free-rides-warming-centers-shelters-extreme-cold-approaches/RQWAYGLULVE2HFKGTE4PRXABBE/"
+    },
+    {
+      "h": "Point Defiance–Tahlequah ferry vehicle restrictions",
+      "s": "Low tides steepen loading ramps; scheduled restrictions may affect trucks, low-clearance RVs and trailers on the Point Defiance/Tahlequah route Dec. 21–28. Check WSF alerts before travel.",
+      "date": "2026-12-21",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/19/tides/"
+    },
+    {
+      "h": "Tacoma holiday closures, garbage pickup shifts",
+      "s": "City offices and the recovery/transfer center close Dec. 25 and Jan. 1; curbside collection shifts a day later those weeks. Libraries close Dec. 24, 25 and Jan. 1.",
+      "date": "2026-12-25",
+      "src": "City of Tacoma",
+      "u": "https://tacoma.gov/news/city-of-tacoma-observes-christmas-day-december-25-and-new-years-day-january-1-2/"
+    }
+  ]
+}
