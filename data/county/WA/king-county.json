@@ -1,65 +1,65 @@
 {
- "stories": [
-  {
-   "h": "City Light outages drop to about 15,000",
-   "s": "By Monday afternoon, Seattle City Light had about 15,000 customers out, down from a peak near 60,000. Some may not get power back until Tuesday or later.",
-   "src": "Westside Seattle",
-   "u": "https://www.westsideseattle.com/2026/12/21/update-snow-power-outages-down-15000-across-area",
-   "t": "2026-12-21",
-   "impact": 4,
-   "act": true
-  },
-  {
-   "h": "PSE: 200,000-plus still dark, multi-day restoration ahead",
-   "s": "More than 200,000 customers were still without power Monday evening. PSE doubled its crews to 90 and says some customers should plan on several days without power.",
-   "src": "KIRO 7",
-   "u": "https://www.kiro7.com/news/local/pse-customers-should-prepare-days-without-power-following-snowstorm/W72OJHHJTFFH5JI4BD2PHV23KA/",
-   "t": "2026-12-21",
-   "impact": 5,
-   "act": true
-  },
-  {
-   "h": "Sammamish largely dark; City Hall warming center reopens",
-   "s": "Most of Sammamish has no power, and outages could last several days. City Hall reopens as a warming and charging center at 9 a.m. Tuesday. Monday's trash routes were skipped.",
-   "src": "City of Sammamish",
-   "u": "https://www.sammamish.us/news/snow-updates-for-december-2026/",
-   "t": "2026-12-21",
-   "impact": 3,
-   "act": true
-  },
-  {
-   "h": "South King County cleans up after up to 8 inches",
-   "s": "Kent, Auburn, Renton and Federal Way got 5 to 8 inches of snow. Kent had about seven road closures from downed trees, and Auburn and Renton opened overnight shelters.",
-   "src": "Auburn Reporter",
-   "u": "https://www.auburn-reporter.com/2026/12/21/snow-wind-power-outages-strike-south-king-county/",
-   "t": "2026-12-21",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Renton opens shelter, warming center; garbage pushed to Dec. 28",
-   "s": "Renton runs an overnight cold-weather shelter through Tuesday night and opens its Community Center as a daytime warming and charging site Tuesday. Missed Monday garbage will be collected Dec. 28.",
-   "src": "City of Renton",
-   "u": "https://www.rentonwa.gov/City-Services/Emergency-Management/Emergency-Information-and-Alerts/Current-Emergency-Information",
-   "t": "2026-12-21",
-   "impact": 2,
-   "act": true
-  }
- ],
- "coming": [
-  {
-   "h": "Severe-weather shelter activation ends",
-   "s": "King County's severe-weather shelters run through Thursday morning. The navigation hotline is (206) 245-1026.",
-   "date": "2026-12-24",
-   "src": "Capitol Hill Seattle Blog",
-   "u": "https://www.capitolhillseattle.com/2026/12/monday-great-rain-snow-storm-of-2026-updates-on-capitol-hill-utility-repairs-no-new-downed-wires-messy-streets-messy-sidewalks-and-gross-puddles/"
-  },
-  {
-   "h": "Renton's missed garbage collected",
-   "s": "Republic Services will pick up the residential carts it missed on Dec. 21.",
-   "date": "2026-12-28",
-   "src": "City of Renton",
-   "u": "https://www.rentonwa.gov/City-Services/Emergency-Management/Emergency-Information-and-Alerts/Current-Emergency-Information"
-  }
- ]
+  "stories": [
+    {
+      "h": "City Light outages drop to about 15,000",
+      "s": "By Monday afternoon, Seattle City Light had about 15,000 customers out, down from a peak near 60,000. Some may not get power back until Tuesday or later.",
+      "src": "Westside Seattle",
+      "u": "https://www.westsideseattle.com/2026/12/21/update-snow-power-outages-down-15000-across-area",
+      "t": "2026-12-21",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "PSE outages fall to about 125,000; still multi-day effort",
+      "s": "About 149,000 Washington customers were still without power early Tuesday, mostly in King County, down from a 470,000-plus peak. PSE's count fell to roughly 125,000, but it can't give reliable restoration times and warns of extended outages.",
+      "src": "KIRO 7 via Yahoo News",
+      "u": "https://www.yahoo.com/news/weather-news/articles/nearly-150-000-remain-without-152847368.html",
+      "t": "2026-12-22",
+      "impact": 5,
+      "act": true
+    },
+    {
+      "h": "Sammamish largely dark; City Hall warming center reopens",
+      "s": "Most of Sammamish has no power, and outages could last several days. City Hall reopens as a warming and charging center at 9 a.m. Tuesday. Monday's trash routes were skipped.",
+      "src": "City of Sammamish",
+      "u": "https://www.sammamish.us/news/snow-updates-for-december-2026/",
+      "t": "2026-12-21",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "South King County cleans up after up to 8 inches",
+      "s": "Kent, Auburn, Renton and Federal Way got 5 to 8 inches of snow. Kent had about seven road closures from downed trees, and Auburn and Renton opened overnight shelters.",
+      "src": "Auburn Reporter",
+      "u": "https://www.auburn-reporter.com/2026/12/21/snow-wind-power-outages-strike-south-king-county/",
+      "t": "2026-12-21",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Renton opens shelter, warming center; garbage pushed to Dec. 28",
+      "s": "Renton runs an overnight cold-weather shelter through Tuesday night and opens its Community Center as a daytime warming and charging site Tuesday. Missed Monday garbage will be collected Dec. 28.",
+      "src": "City of Renton",
+      "u": "https://www.rentonwa.gov/City-Services/Emergency-Management/Emergency-Information-and-Alerts/Current-Emergency-Information",
+      "t": "2026-12-21",
+      "impact": 2,
+      "act": true
+    }
+  ],
+  "coming": [
+    {
+      "h": "Severe-weather shelter activation ends",
+      "s": "King County's severe-weather shelters run through Thursday morning. The navigation hotline is (206) 245-1026.",
+      "date": "2026-12-24",
+      "src": "Capitol Hill Seattle Blog",
+      "u": "https://www.capitolhillseattle.com/2026/12/monday-great-rain-snow-storm-of-2026-updates-on-capitol-hill-utility-repairs-no-new-downed-wires-messy-streets-messy-sidewalks-and-gross-puddles/"
+    },
+    {
+      "h": "Renton's missed garbage collected",
+      "s": "Republic Services will pick up the residential carts it missed on Dec. 21.",
+      "date": "2026-12-28",
+      "src": "City of Renton",
+      "u": "https://www.rentonwa.gov/City-Services/Emergency-Management/Emergency-Information-and-Alerts/Current-Emergency-Information"
+    }
+  ]
 }
