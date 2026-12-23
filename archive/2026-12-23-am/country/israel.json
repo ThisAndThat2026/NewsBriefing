@@ -1,0 +1,58 @@
+{
+ "stories": [
+  {
+   "h": "Eisenkot says Netanyahu hid Iran strike plan at handover",
+   "s": "Flying to meet Trump, Eisenkot said Netanyahu never told him of Iran attack preparations and asked a Knesset panel to summon him and security chiefs. A White House official knew of no concrete plan.",
+   "src": "Times of Israel",
+   "u": "https://www.timesofisrael.com/en-route-to-us-eisenkot-says-netanyahu-didnt-tell-him-during-handover-of-iran-attack-plan/",
+   "t": "2026-12-22",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Liberman reportedly told IDF to ignore Netanyahu strike order",
+   "s": "Netanyahu's office says he ordered an Iran strike for Dec. 9. Defense sources say Liberman told the army chief to disregard the written directive, which he calls manifestly illegal.",
+   "src": "Jerusalem Post",
+   "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919001",
+   "t": "2026-12-22",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Liberman says Netanyahu signed secret deal on Gaza police",
+   "s": "Defense Minister Liberman says Netanyahu secretly agreed with the Board of Peace to let Palestinian police recruits train in Egypt despite publicly objecting. About 5,000 recruits await Israeli approval to leave.",
+   "src": "Times of Israel",
+   "u": "https://www.timesofisrael.com/liberman-reveals-netanyahu-signed-secret-mou-on-training-of-new-gaza-police-force/",
+   "t": "2026-12-22",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Molotov cocktail thrown at police in Jerusalem riot",
+   "s": "Police arrested four after right-wing anti-government protesters blocked Jerusalem's entrance Monday night and threw a firebomb. Security for Public Security Minister Golan was raised over assassination threats.",
+   "src": "Times of Israel",
+   "u": "https://www.timesofisrael.com/4-arrested-for-throwing-molotov-cocktail-rocks-at-police-in-riot-blocking-jerusalem-entrance/",
+   "t": "2026-12-22",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Slain Iranian scientist reportedly led chemical weapons work",
+   "s": "Axios reported that Reza Shahrabi Farahani, killed by a car bomb near Tehran, led Iran's chemical weapons project; this is unverified. Israel declined comment, and an Iranian official threatened revenge.",
+   "src": "The National",
+   "u": "https://www.thenationalnews.com/news/gulf/2026/12/22/iran-scientist-linked-to-chemical-weapons-project-killed-in-car-bombing/",
+   "t": "2026-12-22",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Eisenkot meets Trump at Mar-a-Lago",
+   "s": "Their first face-to-face talks cover Iran, Trump's Gaza plan, disarming Hamas and Syria. Liberman is acting prime minister while Eisenkot is away.",
+   "date": "2026-12-22",
+   "src": "News4JAX (AP)",
+   "u": "https://www.news4jax.com/news/world/2026/12/22/trump-and-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/"
+  }
+ ]
+}

@@ -1,0 +1,214 @@
+{
+ "us": [
+  {
+   "h": "Cross-country storm takes aim at peak holiday travel days",
+   "s": "After cutting power to over half a million people in Oregon and Washington, the storm moves into the central U.S. Tuesday. Wednesday, the busiest flying day of the year, may be the worst.",
+   "src": "CBS News",
+   "u": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+   "t": "2026-12-21",
+   "impact": 5,
+   "act": true
+  },
+  {
+   "h": "Trump library foundation set to buy Red Cross headquarters",
+   "s": "The GSA agreed to sell the Red Cross's historic D.C. campus to Trump's library foundation for $25 million, according to The Washington Post. The Red Cross says the sale has no legal basis.",
+   "src": "ABC News",
+   "u": "https://abcnews.com/US/trump-administration-agrees-sell-red-cross-buildings-presidents/story?id=139114099",
+   "t": "2026-12-22",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "HHS proposes child care subsidy for stay-at-home parents",
+   "s": "Under the proposed rule, married families with one parent at home could get about $8,280 a year in federal child care aid. It would also limit the program to citizens. Comments run 60 days.",
+   "src": "ABC News",
+   "u": "https://abcnews.com/Politics/trump-administration-offering-pay-stay-home-parents-new/story?id=139098217",
+   "t": "2026-12-21",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Klobuchar names Rep. Kelly Morrison to her Senate seat",
+   "s": "Minnesota's governor-elect chose Morrison, a physician, to fill her Senate seat until an election in November 2027. Morrison would be the state's first doctor in the Senate.",
+   "src": "KSTP",
+   "u": "https://kstp.com/kstp-news/top-news/governor-elect-klobuchar-appoints-rep-morrison-to-replace-her-in-us-senate/",
+   "t": "2026-12-21",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "Lauren Boebert quits Congress two weeks early",
+   "s": "The Colorado Republican, who lost her November race to Democrat Eileen Laubacher, resigned right after the 119th Congress's final House votes, saying it saves taxpayers about $5,000.",
+   "src": "Colorado Public Radio",
+   "u": "https://www.cpr.org/2026/12/21/lauren-boebert-resigns-congress/",
+   "t": "2026-12-21",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "world": [
+  {
+   "h": "Iran fires missiles at US Patriot site in Kuwait",
+   "s": "The IRGC says it targeted a Patriot battery at Ali Al Salem Air Base, citing a failed US attack on Jask. Kuwait sounded sirens nationwide and reported no damage or casualties.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
+   "t": "2026-12-22",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Two ships hit by projectiles off UAE coast",
+   "s": "UKMTO says an LNG tanker and a cargo ship were struck near Khor Fakkan within two hours Tuesday. A fire on the tanker was put out, and all crew are accounted for.",
+   "src": "Anadolu Agency",
+   "u": "https://www.aa.com.tr/en/world/2-vessels-struck-by-unidentified-projectiles-off-uae-coast-within-2-hours-uk-maritime-agency/4166768",
+   "t": "2026-12-22",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Iran says tanker hit mine, caught fire in Hormuz",
+   "s": "Iran's navy claims an unidentified oil tanker caught fire and was stopped by a naval mine early Tuesday after entering a restricted zone. The claim is unconfirmed; no casualty details were given.",
+   "src": "Anadolu Agency",
+   "u": "https://www.aa.com.tr/en/middle-east/iran-says-oil-tanker-catches-fire-immobilized-after-hitting-mine-in-strait-of-hormuz/4166835",
+   "t": "2026-12-22",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Iraq orders probe after US strike kills Iranians",
+   "s": "PM Ali al-Zaidi called the Dhi Qar drone strike a sovereignty violation. Iran says three of its nationals died, and Kataib Hezbollah claimed four fighters. A US official says American forces carried it out.",
+   "src": "The Defense Post",
+   "u": "https://thedefensepost.com/2026/12/22/iraq-probe-drone-strike/",
+   "t": "2026-12-22",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Guyana's Catherine Pollard tapped as caretaker UN chief",
+   "s": "After failing to pick Guterres's successor, the Security Council unanimously recommended Pollard for Jan. 1 to Feb. 28. She would be the first woman to lead the UN, pending General Assembly approval.",
+   "src": "Jamaica Gleaner (AP)",
+   "u": "https://jamaica-gleaner.com/article/world-news/20261221/un-security-council-recommends-guyanas-catherine-pollard-caretaker",
+   "t": "2026-12-21",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Macron backs new multinational mission for Lebanon's army",
+   "s": "Visiting French troops, Macron backed a post-UNIFIL force to support the Lebanese army as peacekeepers begin phasing out Dec. 31. He called the wider US-Israel-Iran conflict a dead end.",
+   "src": "Times of Oman (ANI)",
+   "u": "https://timesofoman.com/article/180699-macron-backs-new-multinational-mission-to-support-lebanons-army-amid-unifil-transition",
+   "t": "2026-12-22",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "tech": [
+  {
+   "h": "House passes AI chip export controls 331-0",
+   "s": "Using a fast-track procedure, the House approved the Senate-passed package Monday and sent it to Trump. It tightens advanced-chip sales to China and adds tracking on exported chips.",
+   "src": "Quartz",
+   "u": "https://qz.com/house-passes-ai-chip-export-controls-trump-122126",
+   "t": "2026-12-21",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
+   "s": "Prices are unchanged, and Sonnet 5.6 becomes the free default. New safeguards that reroute pretraining-research requests drew criticism, and Anthropic delayed its next big pretraining run by at least six weeks.",
+   "src": "Quartz",
+   "u": "https://qz.com/anthropic-claude-opus-sonnet-5-6-launch-safeguards-122126",
+   "t": "2026-12-21",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "OpenAI unveils GPT-6.2 Cyber and invite-only GPT-Ada",
+   "s": "The cyber model is available by application and on Amazon Bedrock; GPT-Ada opens a limited Voyager program for select customers. OpenAI says it released 51 models in 2026.",
+   "src": "Fortune",
+   "u": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/",
+   "t": "2026-12-21",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Senators urge DOJ to scrutinize Nvidia's Hugging Face deal",
+   "s": "Warren, Schumer, Cantwell and Schiff warn Nvidia could steer Hugging Face users toward its own chips, and asked antitrust officials to block the roughly $13 billion deal if it breaks the law.",
+   "src": "Quartz",
+   "u": "https://qz.com/senate-democrats-doj-scrutinize-nvidia-hugging-face-deal-122126",
+   "t": "2026-12-21",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Cyberattack disrupts Orlando Health, Baptist Health systems",
+   "s": "A 'cyber event' knocked out electronic systems and phone lines at Orlando Health and its Alabama affiliate Baptist Health. How many sites are affected is unclear.",
+   "src": "WVTM 13",
+   "u": "https://www.wvtm13.com/article/orlando-health-baptist-health-cyber-attack-alabama/74759353",
+   "t": "2026-12-21",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "talking": [
+  {
+   "h": "Patriots stun Chiefs with last-second touchdown on MNF",
+   "s": "Tommy DeVito found Hunter Henry for the winning score with 8 seconds left as New England won 23-20 in Kansas City. The Patriots are 8-6; the Chiefs have lost three of four.",
+   "src": "ESPN",
+   "u": "https://www.espn.com/nfl/recap?gameId=401873139",
+   "t": "2026-12-22",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "Parenting YouTuber Ruby Franke denied parole",
+   "s": "Utah's parole board denied parole to Franke and co-defendant Jodi Hildebrandt, both convicted of abusing Franke's children. Their next hearings are set for April 2032.",
+   "src": "KUER",
+   "u": "https://www.kuer.org/race-religion-social-justice/2026-12-21/utah-board-denies-parole-for-parenting-advice-youtuber-ruby-franke",
+   "t": "2026-12-21",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Busiest flying day meets the storm's worst",
+   "s": "The FAA expects more than 49,000 flights. Heavy snow and wind threaten the Midwest and Great Lakes, putting Chicago and Atlanta airports at risk.",
+   "date": "2026-12-23",
+   "src": "CBS News",
+   "u": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
+  },
+  {
+   "h": "Christmas Eve rain and wind along I-95",
+   "s": "Heavy rain and gusty winds are possible from Washington, D.C., to Boston, which could slow Northeast travel.",
+   "date": "2026-12-24",
+   "src": "CBS News",
+   "u": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
+  },
+  {
+   "h": "Russia-Ukraine holiday ceasefire set to begin",
+   "s": "Russia announced strike pauses for Dec. 24-26, New Year's Day and Jan. 6-8. Zelenskyy said Ukraine is ready to observe them; Pope Leo welcomed the truce.",
+   "date": "2026-12-24",
+   "src": "America Magazine (OSV News)",
+   "u": "https://www.americamagazine.org/news/2026/12/21/pope-leo-christmas-ceasefire-ukraine-cuban-prisoner-release/"
+  },
+  {
+   "h": "Christmas Day",
+   "s": "Federal holiday; most offices, banks and many stores are closed.",
+   "date": "2026-12-25"
+  },
+  {
+   "h": "NFL Christmas tripleheader",
+   "s": "Packers at Bears and Bills at Broncos stream on Netflix; Rams at Seahawks airs on Fox at 8:15 p.m. ET.",
+   "date": "2026-12-25",
+   "src": "NFL.com",
+   "u": "https://amp.nfl.com/news/christmas-netflix-2026-nfl-schedule-release"
+  },
+  {
+   "h": "Five NBA games on Christmas Day",
+   "s": "ABC/ESPN air Spurs-Knicks, Heat-Celtics, 76ers-Lakers, Thunder-Timberwolves and Nuggets-Warriors, from noon to late night ET.",
+   "date": "2026-12-25",
+   "src": "NBA.com",
+   "u": "https://www.nba.com/news/nba-on-christmas-day-schedule-2026-27"
+  }
+ ]
+}

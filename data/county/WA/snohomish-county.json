@@ -1,58 +1,23 @@
 {
  "stories": [
   {
-   "h": "13,000-plus still without power in Snohomish County",
-   "s": "More than 13,000 Snohomish PUD customers were still out Monday evening, down from a 75,000 peak. Mutual-aid crews are arriving, and some outages could last several days.",
-   "src": "KOMO",
-   "u": "https://komonews.com/news/local/thousands-remain-without-power-in-snohomish-county-after-sunday-snowstorm",
-   "t": "2026-12-21",
+   "h": "Snohomish PUD outages drop to about 5,400",
+   "s": "Down from a peak near 71,000, remaining outages are scattered east of Lake Stevens and Snohomish, near Maltby, and south of Silver Lake and Lake Stickney. Some may last several more days.",
+   "src": "Everett Post",
+   "u": "https://www.everettpost.com/local-news/sno-co-power-outages-down-to-5400-after-peak-of-71k/",
+   "t": "2026-12-22",
    "impact": 4,
    "act": true
   },
   {
-   "h": "Swift Orange Line shut; refreeze threatens roads",
-   "s": "Deputies handled 58 storm crash calls, none serious. Everett Transit restored suspended routes, but the Swift Orange Line is shut until further notice. Lows in the 20s could refreeze roads.",
-   "src": "Everett Herald",
-   "u": "https://www.heraldnet.com/2026/12/21/sundays-snohomish-county-snowfall-exceeds-forecasts-causes-power-outages/",
-   "t": "2026-12-21",
-   "impact": 3,
-   "act": true
-  },
-  {
-   "h": "Downed transmission line sparks fire on SR 104",
-   "s": "Early Monday, a high-voltage line fell on SR 104 at Edmonds Way and started a fire, closing part of the road. No one was hurt.",
-   "src": "My Edmonds News",
-   "u": "https://myedmondsnews.com/2026/12/power-restoration-continues-in-south-snohomish-county-following-sunday-snow/",
-   "t": "2026-12-21",
-   "impact": 2,
-   "act": false
-  },
-  {
-   "h": "Lynnwood cold-weather shelter open Tuesday night",
-   "s": "Maple Park Church opens for check-in from 7 to 9 p.m. with a hot meal and bedding. Vans pick up at Lynnwood City Hall and along Highway 99.",
-   "src": "My Edmonds News",
-   "u": "https://myedmondsnews.com/2026/12/lynnwood-cold-weather-shelter-open/",
-   "t": "2026-12-21",
-   "impact": 2,
-   "act": true
-  },
-  {
-   "h": "Everett school counselor federally indicted in child-abuse case",
-   "s": "A 42-year-old Everett man who worked at a Redmond elementary school is accused of soliciting sexual images from a 14-year-old. He faces a 15-year mandatory minimum if convicted.",
-   "src": "Everett Herald",
-   "u": "https://www.heraldnet.com/2026/12/21/school-counselor-from-everett-faces-federal-indictment/",
-   "t": "2026-12-21",
+   "h": "Vigil honors 42 who died homeless this year",
+   "s": "The county's solstice vigil in Everett read the names of 42 people, six of them veterans. Six cold-weather shelters open on nights below 34 degrees.",
+   "src": "The Everett Herald",
+   "u": "https://www.heraldnet.com/2026/12/22/vigil-mourns-loss-of-snohomish-county-residents-who-died-while-homeless/",
+   "t": "2026-12-22",
    "impact": 2,
    "act": false
   }
  ],
- "coming": [
-  {
-   "h": "Indicted Everett counselor arraigned",
-   "s": "The arraignment is set for Wednesday morning in U.S. District Court.",
-   "date": "2026-12-23",
-   "src": "Everett Herald",
-   "u": "https://www.heraldnet.com/2026/12/21/school-counselor-from-everett-faces-federal-indictment/"
-  }
- ]
+ "coming": []
 }

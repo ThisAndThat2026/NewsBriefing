@@ -1,102 +1,75 @@
 {
  "us": [
   {
-   "h": "Cross-country storm takes aim at peak holiday travel days",
-   "s": "After cutting power to over half a million people in Oregon and Washington, the storm moves into the central U.S. Tuesday. Wednesday, the busiest flying day of the year, may be the worst.",
-   "src": "CBS News",
-   "u": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
-   "t": "2026-12-21",
+   "h": "Storms threaten busiest flying day of the holidays",
+   "s": "About 120 million Americans are traveling, and Wednesday may see nearly 50,000 flights. Severe storms hit Oklahoma, Texas and the Southeast, snow falls from Kansas to Minnesota, and heavy rain soaks the East through Christmas Eve.",
+   "src": "KSAT (AP)",
+   "u": "https://www.ksat.com/news/national/2026/12/22/severe-storms-threaten-to-snarl-holiday-travel-as-seattle-faces-lingering-power-outages/",
+   "t": "2026-12-22",
    "impact": 5,
    "act": true
   },
   {
-   "h": "Trump library foundation set to buy Red Cross headquarters",
-   "s": "The GSA agreed to sell the Red Cross's historic D.C. campus to Trump's library foundation for $25 million, according to The Washington Post. The Red Cross says the sale has no legal basis.",
-   "src": "ABC News",
-   "u": "https://abcnews.com/US/trump-administration-agrees-sell-red-cross-buildings-presidents/story?id=139114099",
+   "h": "Red Cross HQ sale to Trump library foundation draws fire",
+   "s": "The GSA agreed to sell the Red Cross's Washington campus to Trump's library foundation for $25 million, per The Washington Post. The Red Cross called it deeply disappointing; the deal could close within 90 days.",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/liveblog_entry/us-government-deal-would-sell-red-cross-hq-to-trump-foundation-report/",
    "t": "2026-12-22",
    "impact": 3,
    "act": false
   },
   {
-   "h": "HHS proposes child care subsidy for stay-at-home parents",
-   "s": "Under the proposed rule, married families with one parent at home could get about $8,280 a year in federal child care aid. It would also limit the program to citizens. Comments run 60 days.",
-   "src": "ABC News",
-   "u": "https://abcnews.com/Politics/trump-administration-offering-pay-stay-home-parents-new/story?id=139098217",
-   "t": "2026-12-21",
+   "h": "ICE arrested over 6,800 U.S. citizens, report finds",
+   "s": "Roll Call found ICE detained more than 6,800 citizens in the first 18 months of Trump's second term, far above what its public data showed. At least 60 people have died in ICE custody since January 2025.",
+   "src": "Democracy Now!",
+   "u": "https://www.democracynow.org/2026/12/22/headlines/roll_call_ice_arrested_6_800_us_citizens_in_first_18_months_of_trumps_second_term",
+   "t": "2026-12-22",
    "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Klobuchar names Rep. Kelly Morrison to her Senate seat",
-   "s": "Minnesota's governor-elect chose Morrison, a physician, to fill her Senate seat until an election in November 2027. Morrison would be the state's first doctor in the Senate.",
-   "src": "KSTP",
-   "u": "https://kstp.com/kstp-news/top-news/governor-elect-klobuchar-appoints-rep-morrison-to-replace-her-in-us-senate/",
-   "t": "2026-12-21",
-   "impact": 2,
-   "act": false
-  },
-  {
-   "h": "Lauren Boebert quits Congress two weeks early",
-   "s": "The Colorado Republican, who lost her November race to Democrat Eileen Laubacher, resigned right after the 119th Congress's final House votes, saying it saves taxpayers about $5,000.",
-   "src": "Colorado Public Radio",
-   "u": "https://www.cpr.org/2026/12/21/lauren-boebert-resigns-congress/",
-   "t": "2026-12-21",
-   "impact": 2,
    "act": false
   }
  ],
  "world": [
   {
-   "h": "Iran fires missiles at US Patriot site in Kuwait",
-   "s": "The IRGC says it targeted a Patriot battery at Ali Al Salem Air Base, citing a failed US attack on Jask. Kuwait sounded sirens nationwide and reported no damage or casualties.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
+   "h": "Trump hosts Israel's new PM Eisenkot at Mar-a-Lago",
+   "s": "In their first meeting, Trump said there is no immediate plan to strike Iran and that Israel no longer needs U.S. military aid. He backed Israel resuming the fight if Hamas refuses to disarm.",
+   "src": "Anadolu Agency",
+   "u": "https://www.aa.com.tr/en/world/trump-welcomes-new-israeli-prime-minister-for-first-face-to-face-meeting/4167925",
+   "t": "2026-12-23",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Iran blames U.S. for deadly drone strike in Iraq",
+   "s": "A strike on a vehicle in southern Iraq killed three Iranians and an Iraqi. The IRGC said it hit U.S. Patriot batteries in Kuwait, and three more ships came under fire near Iran.",
+   "src": "Democracy Now!",
+   "u": "https://www.democracynow.org/2026/12/22/headlines/tehran_blames_us_for_drone_strike_in_iraq_that_killed_iranian_nationals",
    "t": "2026-12-22",
    "impact": 4,
    "act": false
   },
   {
-   "h": "Two ships hit by projectiles off UAE coast",
-   "s": "UKMTO says an LNG tanker and a cargo ship were struck near Khor Fakkan within two hours Tuesday. A fire on the tanker was put out, and all crew are accounted for.",
+   "h": "Russian overnight strikes kill eight in Ukraine",
+   "s": "Ukraine's emergency service said Russian attacks on Kyiv and Zaporizhzhia killed at least eight people and wounded 27. Zelenskyy said new air-defense interceptors are expected after a call with Trump.",
    "src": "Anadolu Agency",
-   "u": "https://www.aa.com.tr/en/world/2-vessels-struck-by-unidentified-projectiles-off-uae-coast-within-2-hours-uk-maritime-agency/4166768",
-   "t": "2026-12-22",
+   "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999",
+   "t": "2026-12-23",
    "impact": 4,
    "act": false
   },
   {
-   "h": "Iran says tanker hit mine, caught fire in Hormuz",
-   "s": "Iran's navy claims an unidentified oil tanker caught fire and was stopped by a naval mine early Tuesday after entering a restricted zone. The claim is unconfirmed; no casualty details were given.",
-   "src": "Anadolu Agency",
-   "u": "https://www.aa.com.tr/en/middle-east/iran-says-oil-tanker-catches-fire-immobilized-after-hitting-mine-in-strait-of-hormuz/4166835",
-   "t": "2026-12-22",
+   "h": "Lebanon charges 50 officials over 2020 Beirut port blast",
+   "s": "An indictment by Judge Tarek Bitar accuses ex-PM Hassan Diab, a former army chief and others of murder. It calls the blast, which killed over 220, an accident officials failed to prevent; Hezbollah isn't blamed.",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/lebanon-charges-50-including-ex-pm-with-murder-over-2020-beirut-blast-hezbollah-not-blamed/",
+   "t": "2026-12-23",
    "impact": 3,
    "act": false
   },
   {
-   "h": "Iraq orders probe after US strike kills Iranians",
-   "s": "PM Ali al-Zaidi called the Dhi Qar drone strike a sovereignty violation. Iran says three of its nationals died, and Kataib Hezbollah claimed four fighters. A US official says American forces carried it out.",
-   "src": "The Defense Post",
-   "u": "https://thedefensepost.com/2026/12/22/iraq-probe-drone-strike/",
-   "t": "2026-12-22",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Guyana's Catherine Pollard tapped as caretaker UN chief",
-   "s": "After failing to pick Guterres's successor, the Security Council unanimously recommended Pollard for Jan. 1 to Feb. 28. She would be the first woman to lead the UN, pending General Assembly approval.",
-   "src": "Jamaica Gleaner (AP)",
-   "u": "https://jamaica-gleaner.com/article/world-news/20261221/un-security-council-recommends-guyanas-catherine-pollard-caretaker",
-   "t": "2026-12-21",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Macron backs new multinational mission for Lebanon's army",
-   "s": "Visiting French troops, Macron backed a post-UNIFIL force to support the Lebanese army as peacekeepers begin phasing out Dec. 31. He called the wider US-Israel-Iran conflict a dead end.",
-   "src": "Times of Oman (ANI)",
-   "u": "https://timesofoman.com/article/180699-macron-backs-new-multinational-mission-to-support-lebanons-army-amid-unifil-transition",
+   "h": "Gaza strikes kill 11 as infants die from cold",
+   "s": "Israeli strikes killed at least 11 Palestinians Monday, including two children at an UNRWA building. Gaza's Health Ministry says at least five infants have died of hypothermia this winter.",
+   "src": "Democracy Now!",
+   "u": "https://www.democracynow.org/2026/12/22/headlines/israeli_attacks_on_gaza_kill_11_palestinians_in_a_day_as_two_more_infants_die_from_winter_cold",
    "t": "2026-12-22",
    "impact": 3,
    "act": false
@@ -104,79 +77,63 @@
  ],
  "tech": [
   {
-   "h": "House passes AI chip export controls 331-0",
-   "s": "Using a fast-track procedure, the House approved the Senate-passed package Monday and sent it to Trump. It tightens advanced-chip sales to China and adds tracking on exported chips.",
-   "src": "Quartz",
-   "u": "https://qz.com/house-passes-ai-chip-export-controls-trump-122126",
-   "t": "2026-12-21",
+   "h": "S&P downgrades Nvidia, citing governance and export risks",
+   "s": "S&P cut Nvidia's long-term rating to AA- with a negative outlook, pointing to oversight gaps and possible export-control violations under investigation. Its short-term rating was unchanged.",
+   "src": "Anadolu Agency",
+   "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999",
+   "t": "2026-12-23",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Congress sends AI chip export curbs toward Trump",
+   "s": "The House voted 331-0 to tighten limits on advanced AI chip sales to China, a day after the Senate acted. The bill now needs Trump's signature.",
+   "src": "Democracy Now!",
+   "u": "https://www.democracynow.org/2026/12/22/headlines/congress_votes_unanimously_to_block_sale_of_ai_tech_to_china",
+   "t": "2026-12-22",
    "impact": 4,
    "act": false
   },
   {
-   "h": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
-   "s": "Prices are unchanged, and Sonnet 5.6 becomes the free default. New safeguards that reroute pretraining-research requests drew criticism, and Anthropic delayed its next big pretraining run by at least six weeks.",
-   "src": "Quartz",
-   "u": "https://qz.com/anthropic-claude-opus-sonnet-5-6-launch-safeguards-122126",
-   "t": "2026-12-21",
+   "h": "SpaceX catches both Starship stages for the first time",
+   "s": "On Starship's 16th test flight, the launch tower caught the ship and, about 22 hours after liftoff, the booster too. SpaceX called it the first full recovery of an orbital rocket.",
+   "src": "Anadolu Agency",
+   "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999",
+   "t": "2026-12-23",
    "impact": 3,
    "act": false
   },
   {
-   "h": "OpenAI unveils GPT-6.2 Cyber and invite-only GPT-Ada",
-   "s": "The cyber model is available by application and on Amazon Bedrock; GPT-Ada opens a limited Voyager program for select customers. OpenAI says it released 51 models in 2026.",
-   "src": "Fortune",
-   "u": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/",
-   "t": "2026-12-21",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Senators urge DOJ to scrutinize Nvidia's Hugging Face deal",
-   "s": "Warren, Schumer, Cantwell and Schiff warn Nvidia could steer Hugging Face users toward its own chips, and asked antitrust officials to block the roughly $13 billion deal if it breaks the law.",
-   "src": "Quartz",
-   "u": "https://qz.com/senate-democrats-doj-scrutinize-nvidia-hugging-face-deal-122126",
-   "t": "2026-12-21",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Cyberattack disrupts Orlando Health, Baptist Health systems",
-   "s": "A 'cyber event' knocked out electronic systems and phone lines at Orlando Health and its Alabama affiliate Baptist Health. How many sites are affected is unclear.",
-   "src": "WVTM 13",
-   "u": "https://www.wvtm13.com/article/orlando-health-baptist-health-cyber-attack-alabama/74759353",
-   "t": "2026-12-21",
-   "impact": 3,
+   "h": "Xbox sign-in outage blamed on server sync error",
+   "s": "A Tuesday outage kept some players from signing in and opening games and apps. Xbox said a syncing error on its servers caused it and most users can now sign in.",
+   "src": "Anadolu Agency",
+   "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999",
+   "t": "2026-12-23",
+   "impact": 2,
    "act": false
   }
  ],
  "talking": [
   {
-   "h": "Patriots stun Chiefs with last-second touchdown on MNF",
-   "s": "Tommy DeVito found Hunter Henry for the winning score with 8 seconds left as New England won 23-20 in Kansas City. The Patriots are 8-6; the Chiefs have lost three of four.",
-   "src": "ESPN",
-   "u": "https://www.espn.com/nfl/recap?gameId=401873139",
-   "t": "2026-12-22",
-   "impact": 2,
+   "h": "Clint Eastwood dies at 96",
+   "s": "The actor and two-time Best Director Oscar winner died of natural causes at his Carmel, California, ranch, his family said. He also served a term as Carmel's mayor.",
+   "src": "The Times of Israel (AP)",
+   "u": "https://www.timesofisrael.com/clint-eastwood-hollywood-icon-and-oscar-winning-director-dies-at-96/",
+   "t": "2026-12-23",
+   "impact": 3,
    "act": false
   },
   {
-   "h": "Parenting YouTuber Ruby Franke denied parole",
-   "s": "Utah's parole board denied parole to Franke and co-defendant Jodi Hildebrandt, both convicted of abusing Franke's children. Their next hearings are set for April 2032.",
-   "src": "KUER",
-   "u": "https://www.kuer.org/race-religion-social-justice/2026-12-21/utah-board-denies-parole-for-parenting-advice-youtuber-ruby-franke",
-   "t": "2026-12-21",
+   "h": "Maradona's doctors sentenced over his death",
+   "s": "An Argentine court gave neurosurgeon Leopoldo Luque 10 years for homicide with conditional intent in Diego Maradona's 2020 death. A psychiatrist got nine years and others lesser terms.",
+   "src": "Anadolu Agency",
+   "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999",
+   "t": "2026-12-23",
    "impact": 2,
    "act": false
   }
  ],
  "coming": [
-  {
-   "h": "Busiest flying day meets the storm's worst",
-   "s": "The FAA expects more than 49,000 flights. Heavy snow and wind threaten the Midwest and Great Lakes, putting Chicago and Atlanta airports at risk.",
-   "date": "2026-12-23",
-   "src": "CBS News",
-   "u": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
-  },
   {
    "h": "Christmas Eve rain and wind along I-95",
    "s": "Heavy rain and gusty winds are possible from Washington, D.C., to Boston, which could slow Northeast travel.",
