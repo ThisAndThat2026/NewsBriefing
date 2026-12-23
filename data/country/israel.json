@@ -1,41 +1,41 @@
 {
- "stories": [
-  {
-   "h": "Eisenkot: Trump talks centered on Iran's nuclear program",
-   "s": "The PM said airstrikes alone can't topple Iran's regime and warned chemical-weapons use would carry an unbearable price. He expects Hamas disarmament could take up to 18 months.",
-   "src": "The Times of Israel",
-   "u": "https://www.timesofisrael.com/eisenkot-says-trump-meet-focused-on-iran-nukes-warns-use-of-chemical-arms-will-exact-unbearable-price/",
-   "t": "2026-12-23",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "U.S. brushes off Netanyahu's Iran strike-order claims",
-   "s": "A U.S. official said Washington works with the current PM. Kan reports Defense Minister Liberman told the IDF chief to disregard Netanyahu's last-day order as illegal.",
-   "src": "The Times of Israel",
-   "u": "https://www.timesofisrael.com/white-house-not-paying-attention-to-netanyahu-claims-about-iran-attack-plan-us-official-to-toi/",
-   "t": "2026-12-23",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Herzog presses attorney general on Netanyahu plea deal",
-   "s": "President Herzog reportedly favors mediation over a pardon. Prosecutors meet Wednesday to set a position for the Jerusalem District Court next week.",
-   "src": "The Times of Israel",
-   "u": "https://www.timesofisrael.com/herzog-meets-attorney-general-in-push-for-plea-deal-in-netanyahu-trial-reports/",
-   "t": "2026-12-23",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "12 minors held after Ashdod protest; Arab driver attacked",
-   "s": "Youths were arrested for arson and vandalism after a right-wing protest. Police vowed a firm response to anti-Arab violence, and the UAE condemned racist remarks by Israeli politicians.",
-   "src": "The Times of Israel",
-   "u": "https://www.timesofisrael.com/12-minors-detained-for-vandalism-after-ashdod-right-wing-protest-arab-driver-attacked-in-haifa/",
-   "t": "2026-12-23",
-   "impact": 3,
-   "act": false
-  }
- ],
- "coming": []
+  "stories": [
+    {
+      "h": "Eisenkot: Trump talks centered on Iran's nuclear program",
+      "s": "The PM said airstrikes alone can't topple Iran's regime and warned chemical-weapons use would carry an unbearable price. He expects Hamas disarmament could take up to 18 months.",
+      "src": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/eisenkot-says-trump-meet-focused-on-iran-nukes-warns-use-of-chemical-arms-will-exact-unbearable-price/",
+      "t": "2026-12-23",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Liberman seeks Netanyahu probe over Iran strike order",
+      "s": "The defense minister will ask the attorney general and state comptroller to investigate Netanyahu's December 9 directive to prepare an Iran attack, issued without cabinet or U.S. consultation. Netanyahu's office says ministers backed it.",
+      "src": "The Jerusalem Post",
+      "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919147",
+      "t": "2026-12-23",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Herzog presses attorney general on Netanyahu plea deal",
+      "s": "President Herzog reportedly favors mediation over a pardon. Prosecutors meet Wednesday to set a position for the Jerusalem District Court next week.",
+      "src": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/herzog-meets-attorney-general-in-push-for-plea-deal-in-netanyahu-trial-reports/",
+      "t": "2026-12-23",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "12 minors held after Ashdod protest; Arab driver attacked",
+      "s": "Youths were arrested for arson and vandalism after a right-wing protest. Police vowed a firm response to anti-Arab violence, and the UAE condemned racist remarks by Israeli politicians.",
+      "src": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/12-minors-detained-for-vandalism-after-ashdod-right-wing-protest-arab-driver-attacked-in-haifa/",
+      "t": "2026-12-23",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "coming": []
 }
