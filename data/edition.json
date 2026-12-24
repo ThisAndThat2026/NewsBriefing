@@ -1,20 +1,20 @@
 {
- "label": "Updated 11:20 AM",
- "updated": "2026-12-24T11:20:00-08:00",
- "coverage": {
-  "states": [
-   "WA"
-  ],
-  "counties": {
-   "WA": [
-    "King County",
-    "Snohomish County",
-    "Pierce County"
-   ]
-  },
-  "countries": [
-   "Israel"
-  ],
-  "topics": []
- }
+  "label": "Updated 12:15 PM",
+  "updated": "2026-12-24T12:15:00-08:00",
+  "coverage": {
+    "states": [
+      "WA"
+    ],
+    "counties": {
+      "WA": [
+        "King County",
+        "Snohomish County",
+        "Pierce County"
+      ]
+    },
+    "countries": [
+      "Israel"
+    ],
+    "topics": []
+  }
 }

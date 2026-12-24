@@ -10,6 +10,15 @@
       "act": true
     },
     {
+      "h": "Wind halts flights at all three New York-area airports",
+      "s": "Gusts near 60 mph led the FAA to pause departures to LaGuardia, JFK and Newark on Christmas Eve morning. JFK and Newark now run long delay programs until midnight; about a quarter of LaGuardia flights were canceled.",
+      "src": "AIRLIVE",
+      "u": "https://airlive.net/news/2026/12/24/faa-halts-flights-at-all-three-new-york-airports-as-christmas-eve-storm-brings-60-mph-gusts/",
+      "t": "2026-12-24",
+      "impact": 4,
+      "act": true
+    },
+    {
       "h": "Flood watch and 50 mph gusts for Philadelphia region",
       "s": "Around 4 inches of rain and gusts near 50 mph are expected Christmas Eve. A flood watch runs until 7 a.m. Friday, with possible tidal flooding along the Delaware River near the afternoon high tide.",
       "src": "CBS News Philadelphia",
@@ -17,15 +26,6 @@
       "t": "2026-12-24",
       "impact": 4,
       "act": true
-    },
-    {
-      "h": "EF3 tornado strikes East Texas ahead of Christmas",
-      "s": "A tornado rated EF3 hit Jasper County, Texas, near Evadale and Buna on Tuesday evening, and an EF0 touched down in southwest Missouri. Over 6 inches of rain fell from the Florida Panhandle into south Georgia.",
-      "src": "The Weather Channel",
-      "u": "https://weather.com/2026/12/24/storms/severe/christmas-week-severe-storms-forecast",
-      "t": "2026-12-24",
-      "impact": 3,
-      "act": false
     },
     {
       "h": "U.S. military reportedly readies options for Cuba strikes",
