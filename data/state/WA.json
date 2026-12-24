@@ -1,69 +1,78 @@
 {
-  "stories": [
-    {
-      "h": "PSE outages fall to about 31,000 on day four",
-      "s": "Statewide PSE outages dropped from a peak near 300,000 to roughly 31,000 by Wednesday afternoon. Some customers were told power may not return until Christmas or later as winds picked up again.",
-      "src": "KOMO News",
-      "u": "https://komonews.com/news/local/pse-customers-in-kent-still-without-power-on-day-four-as-winds-return-wednesday-kent-west-hill-east-hill-kent-power-outage-storm-wind-lake-fenwick",
-      "t": "2026-12-23",
-      "impact": 4,
-      "act": true
-    },
-    {
-      "h": "Winter storm warning for Cascade passes through Christmas",
-      "s": "Forecasters warned that Snoqualmie, Stevens and White passes could get up to two feet of snow through Friday afternoon, making driving very hard or impossible. Travelers who must go should pack food, water, a flashlight and blankets.",
-      "src": "Source ONE",
-      "u": "https://www.yoursourceone.com/columbia_basin/winter-storm-warning-issued-for-snoqualmie-stevens-passes-as-christmas-travel-begins/article_0e95fc40-4549-4cc1-822c-c4466bb6177e.html",
-      "t": "2026-12-23",
-      "impact": 4,
-      "act": true
-    },
-    {
-      "h": "King tides cancel evening Port Townsend–Coupeville ferries",
-      "s": "Several late sailings on the Port Townsend/Coupeville run are off Christmas Eve and Christmas night; riders can use Edmonds/Kingston or Mukilteo/Clinton. Low-clearance vehicles should avoid three Vashon-area routes late those nights.",
-      "src": "FOX 13 Seattle",
-      "u": "https://www.fox13seattle.com/news/holiday-storm-washington-state-ferries",
-      "t": "2026-12-23",
-      "impact": 3,
-      "act": true
-    },
-    {
-      "h": "Many PSE restoration estimates point to Dec. 26",
-      "s": "Most remaining PSE outages show an estimated fix by 11:59 p.m. Saturday, though timing for individual homes is uncertain. City Light, Snohomish PUD and Tacoma Public Utilities each had only a few hundred to about 1,000 out.",
-      "src": "FOX 13 Seattle",
-      "u": "https://www.fox13seattle.com/news/wa-outages-dark-christmas",
-      "t": "2026-12-23",
-      "impact": 4,
-      "act": true
-    },
-    {
-      "h": "Woman detained with father at Sea-Tac freed by ICE",
-      "s": "Sofia Larrondo Hernandez Mejia, 25, whose airport arrest with her father went viral last month, has been released. Her father was freed on bond last week.",
-      "src": "Democracy Now!",
-      "u": "https://www.democracynow.org/2026/12/23/headlines/mexican_immigrant_arrested_with_her_father_in_viral_video_released_from_custody",
-      "t": "2026-12-23",
-      "impact": 2,
-      "act": false
-    }
-  ],
-  "talking": [
-    {
-      "h": "Calls grow for sturdier grid as families face dark Christmas",
-      "s": "KIRO Newsradio host Gee Scott urged infrastructure upgrades as PSE said 114 crews were working around the clock, with some map estimates running to Saturday.",
-      "src": "MyNorthwest",
-      "u": "https://mynorthwest.com/kiro-opinion/pse-power-outage-christmas/4315532",
-      "t": "2026-12-23",
-      "impact": 3,
-      "act": false
-    }
-  ],
-  "coming": [
-    {
-      "h": "Seahawks host Rams on Christmas night",
-      "s": "Kickoff at Lumen Field is 5:15 p.m. PT on FOX.",
-      "date": "2026-12-25",
-      "src": "Yahoo Sports (Seahawks Wire)",
-      "u": "https://sports.yahoo.com/nfl/articles/buy-seattle-seahawks-christmas-day-195434013.html"
-    }
-  ]
+ "stories": [
+  {
+   "h": "Ferguson declares statewide emergency over storm outages",
+   "s": "The governor's emergency order eases trucking rules so out-of-state utility crews can arrive faster. About 22,000 customers, mostly in King County, were still dark Christmas Eve morning, with more winter weather due this holiday weekend.",
+   "src": "FOX 13 Seattle",
+   "u": "https://www.fox13seattle.com/news/gov-ferguson-emergency-wa-power-outages",
+   "t": "2026-12-24",
+   "impact": 5,
+   "act": true
+  },
+  {
+   "h": "PSE outages fall to about 31,000 on day four",
+   "s": "Statewide PSE outages dropped from a peak near 300,000 to roughly 31,000 by Wednesday afternoon. Some customers were told power may not return until Christmas or later as winds picked up again.",
+   "src": "KOMO News",
+   "u": "https://komonews.com/news/local/pse-customers-in-kent-still-without-power-on-day-four-as-winds-return-wednesday-kent-west-hill-east-hill-kent-power-outage-storm-wind-lake-fenwick",
+   "t": "2026-12-23",
+   "impact": 4,
+   "act": true
+  },
+  {
+   "h": "Winter storm warning for Cascade passes through Christmas",
+   "s": "Forecasters warned that Snoqualmie, Stevens and White passes could get up to two feet of snow through Friday afternoon, making driving very hard or impossible. Travelers who must go should pack food, water, a flashlight and blankets.",
+   "src": "Source ONE",
+   "u": "https://www.yoursourceone.com/columbia_basin/winter-storm-warning-issued-for-snoqualmie-stevens-passes-as-christmas-travel-begins/article_0e95fc40-4549-4cc1-822c-c4466bb6177e.html",
+   "t": "2026-12-23",
+   "impact": 4,
+   "act": true
+  },
+  {
+   "h": "King tides cancel evening Port Townsend–Coupeville ferries",
+   "s": "Several late sailings on the Port Townsend/Coupeville run are off Christmas Eve and Christmas night; riders can use Edmonds/Kingston or Mukilteo/Clinton. Low-clearance vehicles should avoid three Vashon-area routes late those nights.",
+   "src": "FOX 13 Seattle",
+   "u": "https://www.fox13seattle.com/news/holiday-storm-washington-state-ferries",
+   "t": "2026-12-23",
+   "impact": 3,
+   "act": true
+  },
+  {
+   "h": "Many PSE restoration estimates point to Dec. 26",
+   "s": "Most remaining PSE outages show an estimated fix by 11:59 p.m. Saturday, though timing for individual homes is uncertain. City Light, Snohomish PUD and Tacoma Public Utilities each had only a few hundred to about 1,000 out.",
+   "src": "FOX 13 Seattle",
+   "u": "https://www.fox13seattle.com/news/wa-outages-dark-christmas",
+   "t": "2026-12-23",
+   "impact": 4,
+   "act": true
+  },
+  {
+   "h": "Woman detained with father at Sea-Tac freed by ICE",
+   "s": "Sofia Larrondo Hernandez Mejia, 25, whose airport arrest with her father went viral last month, has been released. Her father was freed on bond last week.",
+   "src": "Democracy Now!",
+   "u": "https://www.democracynow.org/2026/12/23/headlines/mexican_immigrant_arrested_with_her_father_in_viral_video_released_from_custody",
+   "t": "2026-12-23",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "talking": [
+  {
+   "h": "Calls grow for sturdier grid as families face dark Christmas",
+   "s": "KIRO Newsradio host Gee Scott urged infrastructure upgrades as PSE said 114 crews were working around the clock, with some map estimates running to Saturday.",
+   "src": "MyNorthwest",
+   "u": "https://mynorthwest.com/kiro-opinion/pse-power-outage-christmas/4315532",
+   "t": "2026-12-23",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Seahawks host Rams on Christmas night",
+   "s": "Kickoff at Lumen Field is 5:15 p.m. PT on FOX.",
+   "date": "2026-12-25",
+   "src": "Yahoo Sports (Seahawks Wire)",
+   "u": "https://sports.yahoo.com/nfl/articles/buy-seattle-seahawks-christmas-day-195434013.html"
+  }
+ ]
 }
