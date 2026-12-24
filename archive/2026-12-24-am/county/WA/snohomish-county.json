@@ -1,0 +1,23 @@
+{
+ "stories": [
+  {
+   "h": "Snohomish PUD outages drop to about 5,400",
+   "s": "Down from a peak near 71,000, remaining outages are scattered east of Lake Stevens and Snohomish, near Maltby, and south of Silver Lake and Lake Stickney. Some may last several more days.",
+   "src": "Everett Post",
+   "u": "https://www.everettpost.com/local-news/sno-co-power-outages-down-to-5400-after-peak-of-71k/",
+   "t": "2026-12-22",
+   "impact": 4,
+   "act": true
+  },
+  {
+   "h": "Vigil honors 42 who died homeless this year",
+   "s": "The county's solstice vigil in Everett read the names of 42 people, six of them veterans. Six cold-weather shelters open on nights below 34 degrees.",
+   "src": "The Everett Herald",
+   "u": "https://www.heraldnet.com/2026/12/22/vigil-mourns-loss-of-snohomish-county-residents-who-died-while-homeless/",
+   "t": "2026-12-22",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": []
+}

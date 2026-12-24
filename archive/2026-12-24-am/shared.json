@@ -1,0 +1,171 @@
+{
+ "us": [
+  {
+   "h": "Storms threaten busiest flying day of the holidays",
+   "s": "About 120 million Americans are traveling, and Wednesday may see nearly 50,000 flights. Severe storms hit Oklahoma, Texas and the Southeast, snow falls from Kansas to Minnesota, and heavy rain soaks the East through Christmas Eve.",
+   "src": "KSAT (AP)",
+   "u": "https://www.ksat.com/news/national/2026/12/22/severe-storms-threaten-to-snarl-holiday-travel-as-seattle-faces-lingering-power-outages/",
+   "t": "2026-12-22",
+   "impact": 5,
+   "act": true
+  },
+  {
+   "h": "Red Cross HQ sale to Trump library foundation draws fire",
+   "s": "The GSA agreed to sell the Red Cross's Washington campus to Trump's library foundation for $25 million, per The Washington Post. The Red Cross called it deeply disappointing; the deal could close within 90 days.",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/liveblog_entry/us-government-deal-would-sell-red-cross-hq-to-trump-foundation-report/",
+   "t": "2026-12-22",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "ICE arrested over 6,800 U.S. citizens, report finds",
+   "s": "Roll Call found ICE detained more than 6,800 citizens in the first 18 months of Trump's second term, far above what its public data showed. At least 60 people have died in ICE custody since January 2025.",
+   "src": "Democracy Now!",
+   "u": "https://www.democracynow.org/2026/12/22/headlines/roll_call_ice_arrested_6_800_us_citizens_in_first_18_months_of_trumps_second_term",
+   "t": "2026-12-22",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "world": [
+  {
+   "h": "Trump hosts Israel's new PM Eisenkot at Mar-a-Lago",
+   "s": "In their first meeting, Trump said there is no immediate plan to strike Iran and that Israel no longer needs U.S. military aid. He backed Israel resuming the fight if Hamas refuses to disarm.",
+   "src": "Anadolu Agency",
+   "u": "https://www.aa.com.tr/en/world/trump-welcomes-new-israeli-prime-minister-for-first-face-to-face-meeting/4167925",
+   "t": "2026-12-23",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Iran blames U.S. for deadly drone strike in Iraq",
+   "s": "A strike on a vehicle in southern Iraq killed three Iranians and an Iraqi. The IRGC said it hit U.S. Patriot batteries in Kuwait, and three more ships came under fire near Iran.",
+   "src": "Democracy Now!",
+   "u": "https://www.democracynow.org/2026/12/22/headlines/tehran_blames_us_for_drone_strike_in_iraq_that_killed_iranian_nationals",
+   "t": "2026-12-22",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Russian overnight strikes kill eight in Ukraine",
+   "s": "Ukraine's emergency service said Russian attacks on Kyiv and Zaporizhzhia killed at least eight people and wounded 27. Zelenskyy said new air-defense interceptors are expected after a call with Trump.",
+   "src": "Anadolu Agency",
+   "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999",
+   "t": "2026-12-23",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Lebanon charges 50 officials over 2020 Beirut port blast",
+   "s": "An indictment by Judge Tarek Bitar accuses ex-PM Hassan Diab, a former army chief and others of murder. It calls the blast, which killed over 220, an accident officials failed to prevent; Hezbollah isn't blamed.",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/lebanon-charges-50-including-ex-pm-with-murder-over-2020-beirut-blast-hezbollah-not-blamed/",
+   "t": "2026-12-23",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Gaza strikes kill 11 as infants die from cold",
+   "s": "Israeli strikes killed at least 11 Palestinians Monday, including two children at an UNRWA building. Gaza's Health Ministry says at least five infants have died of hypothermia this winter.",
+   "src": "Democracy Now!",
+   "u": "https://www.democracynow.org/2026/12/22/headlines/israeli_attacks_on_gaza_kill_11_palestinians_in_a_day_as_two_more_infants_die_from_winter_cold",
+   "t": "2026-12-22",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "tech": [
+  {
+   "h": "S&P downgrades Nvidia, citing governance and export risks",
+   "s": "S&P cut Nvidia's long-term rating to AA- with a negative outlook, pointing to oversight gaps and possible export-control violations under investigation. Its short-term rating was unchanged.",
+   "src": "Anadolu Agency",
+   "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999",
+   "t": "2026-12-23",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Congress sends AI chip export curbs toward Trump",
+   "s": "The House voted 331-0 to tighten limits on advanced AI chip sales to China, a day after the Senate acted. The bill now needs Trump's signature.",
+   "src": "Democracy Now!",
+   "u": "https://www.democracynow.org/2026/12/22/headlines/congress_votes_unanimously_to_block_sale_of_ai_tech_to_china",
+   "t": "2026-12-22",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "SpaceX catches both Starship stages for the first time",
+   "s": "On Starship's 16th test flight, the launch tower caught the ship and, about 22 hours after liftoff, the booster too. SpaceX called it the first full recovery of an orbital rocket.",
+   "src": "Anadolu Agency",
+   "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999",
+   "t": "2026-12-23",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Xbox sign-in outage blamed on server sync error",
+   "s": "A Tuesday outage kept some players from signing in and opening games and apps. Xbox said a syncing error on its servers caused it and most users can now sign in.",
+   "src": "Anadolu Agency",
+   "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999",
+   "t": "2026-12-23",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "talking": [
+  {
+   "h": "Clint Eastwood dies at 96",
+   "s": "The actor and two-time Best Director Oscar winner died of natural causes at his Carmel, California, ranch, his family said. He also served a term as Carmel's mayor.",
+   "src": "The Times of Israel (AP)",
+   "u": "https://www.timesofisrael.com/clint-eastwood-hollywood-icon-and-oscar-winning-director-dies-at-96/",
+   "t": "2026-12-23",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Maradona's doctors sentenced over his death",
+   "s": "An Argentine court gave neurosurgeon Leopoldo Luque 10 years for homicide with conditional intent in Diego Maradona's 2020 death. A psychiatrist got nine years and others lesser terms.",
+   "src": "Anadolu Agency",
+   "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999",
+   "t": "2026-12-23",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Christmas Eve rain and wind along I-95",
+   "s": "Heavy rain and gusty winds are possible from Washington, D.C., to Boston, which could slow Northeast travel.",
+   "date": "2026-12-24",
+   "src": "CBS News",
+   "u": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
+  },
+  {
+   "h": "Russia-Ukraine holiday ceasefire set to begin",
+   "s": "Russia announced strike pauses for Dec. 24-26, New Year's Day and Jan. 6-8. Zelenskyy said Ukraine is ready to observe them; Pope Leo welcomed the truce.",
+   "date": "2026-12-24",
+   "src": "America Magazine (OSV News)",
+   "u": "https://www.americamagazine.org/news/2026/12/21/pope-leo-christmas-ceasefire-ukraine-cuban-prisoner-release/"
+  },
+  {
+   "h": "Christmas Day",
+   "s": "Federal holiday; most offices, banks and many stores are closed.",
+   "date": "2026-12-25"
+  },
+  {
+   "h": "NFL Christmas tripleheader",
+   "s": "Packers at Bears and Bills at Broncos stream on Netflix; Rams at Seahawks airs on Fox at 8:15 p.m. ET.",
+   "date": "2026-12-25",
+   "src": "NFL.com",
+   "u": "https://amp.nfl.com/news/christmas-netflix-2026-nfl-schedule-release"
+  },
+  {
+   "h": "Five NBA games on Christmas Day",
+   "s": "ABC/ESPN air Spurs-Knicks, Heat-Celtics, 76ers-Lakers, Thunder-Timberwolves and Nuggets-Warriors, from noon to late night ET.",
+   "date": "2026-12-25",
+   "src": "NBA.com",
+   "u": "https://www.nba.com/news/nba-on-christmas-day-schedule-2026-27"
+  }
+ ]
+}

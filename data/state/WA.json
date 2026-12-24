@@ -1,60 +1,51 @@
 {
-  "stories": [
-    {
-      "h": "Statewide outages fall to about 51,000 on day 4",
-      "s": "Roughly 51,400 Washington customers had no power early Wednesday, nearly 30,000 of them in King County, with Kitsap and Thurston also hit. That is down from a peak above 470,000.",
-      "src": "KIRO 7",
-      "u": "https://www.kiro7.com/news/local/wa-power-outages-linger-into-day-4-more-than-50000-remain-dark/QQYRYTJ2AVDXVADSRTIWKVM5ZY/",
-      "t": "2026-12-23",
-      "impact": 4,
-      "act": true
-    },
-    {
-      "h": "PSE still has 45,000 out, no restoration estimate",
-      "s": "Puget Sound Energy reports about 45,100 customers dark and calls repairs a multi-day job, slowed by fallen trees and blocked roads. Seattle City Light is down to about 1,300.",
-      "src": "KIRO 7",
-      "u": "https://www.kiro7.com/news/local/wa-power-outages-linger-into-day-4-more-than-50000-remain-dark/QQYRYTJ2AVDXVADSRTIWKVM5ZY/",
-      "t": "2026-12-23",
-      "impact": 4,
-      "act": true
-    },
-    {
-      "h": "FAA reviews Sea-Tac's handling of the snowstorm",
-      "s": "Transportation Secretary Duffy said the FAA sent an inspector after about five inches of snow caused hundreds of cancellations and stranded thousands at Seattle-Tacoma.",
-      "src": "KSAT (AP)",
-      "u": "https://www.ksat.com/news/national/2026/12/22/severe-storms-threaten-to-snarl-holiday-travel-as-seattle-faces-lingering-power-outages/",
-      "t": "2026-12-22",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "DOJ uses new permitting law against Lummi lawsuit",
-      "s": "The Justice Department cited the newly signed BAAJA permitting law to seek dismissal of the Lummi Nation's challenge to broadband work at Point Roberts, which a judge halted in July.",
-      "src": "Democracy Now!",
-      "u": "https://www.democracynow.org/2026/12/22/headlines/justice_department_asks_court_to_dismiss_lummi_nations_lawsuit_citing_baaja",
-      "t": "2026-12-22",
-      "impact": 2,
-      "act": false
-    }
-  ],
-  "talking": [
-    {
-      "h": "Woodinville families ride out 48 hours without heat",
-      "s": "Some north King County residents went two days without power in near-20-degree weather. PSE says burying lines is costly and can slow future repairs.",
-      "src": "KIRO 7",
-      "u": "https://www.kiro7.com/news/local/thousands-still-without-power-days-after-washington-winter-storm/AM6JUGUMD5AAJOP2BDPUD5NXQQ/",
-      "t": "2026-12-22",
-      "impact": 2,
-      "act": false
-    }
-  ],
-  "coming": [
-    {
-      "h": "Seahawks host Rams on Christmas night",
-      "s": "Kickoff at Lumen Field is 5:15 p.m. PT on FOX.",
-      "date": "2026-12-25",
-      "src": "Yahoo Sports (Seahawks Wire)",
-      "u": "https://sports.yahoo.com/nfl/articles/buy-seattle-seahawks-christmas-day-195434013.html"
-    }
-  ]
+ "stories": [
+  {
+   "h": "PSE outages fall to about 31,000 on day four",
+   "s": "Statewide PSE outages dropped from a peak near 300,000 to roughly 31,000 by Wednesday afternoon. Some customers were told power may not return until Christmas or later as winds picked up again.",
+   "src": "KOMO News",
+   "u": "https://komonews.com/news/local/pse-customers-in-kent-still-without-power-on-day-four-as-winds-return-wednesday-kent-west-hill-east-hill-kent-power-outage-storm-wind-lake-fenwick",
+   "t": "2026-12-23",
+   "impact": 4,
+   "act": true
+  },
+  {
+   "h": "Many PSE restoration estimates point to Dec. 26",
+   "s": "Most remaining PSE outages show an estimated fix by 11:59 p.m. Saturday, though timing for individual homes is uncertain. City Light, Snohomish PUD and Tacoma Public Utilities each had only a few hundred to about 1,000 out.",
+   "src": "FOX 13 Seattle",
+   "u": "https://www.fox13seattle.com/news/wa-outages-dark-christmas",
+   "t": "2026-12-23",
+   "impact": 4,
+   "act": true
+  },
+  {
+   "h": "Woman detained with father at Sea-Tac freed by ICE",
+   "s": "Sofia Larrondo Hernandez Mejia, 25, whose airport arrest with her father went viral last month, has been released. Her father was freed on bond last week.",
+   "src": "Democracy Now!",
+   "u": "https://www.democracynow.org/2026/12/23/headlines/mexican_immigrant_arrested_with_her_father_in_viral_video_released_from_custody",
+   "t": "2026-12-23",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "talking": [
+  {
+   "h": "Calls grow for sturdier grid as families face dark Christmas",
+   "s": "KIRO Newsradio host Gee Scott urged infrastructure upgrades as PSE said 114 crews were working around the clock, with some map estimates running to Saturday.",
+   "src": "MyNorthwest",
+   "u": "https://mynorthwest.com/kiro-opinion/pse-power-outage-christmas/4315532",
+   "t": "2026-12-23",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Seahawks host Rams on Christmas night",
+   "s": "Kickoff at Lumen Field is 5:15 p.m. PT on FOX.",
+   "date": "2026-12-25",
+   "src": "Yahoo Sports (Seahawks Wire)",
+   "u": "https://sports.yahoo.com/nfl/articles/buy-seattle-seahawks-christmas-day-195434013.html"
+  }
+ ]
 }

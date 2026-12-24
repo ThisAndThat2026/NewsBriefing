@@ -1,152 +1,126 @@
 {
  "us": [
   {
-   "h": "Storms threaten busiest flying day of the holidays",
-   "s": "About 120 million Americans are traveling, and Wednesday may see nearly 50,000 flights. Severe storms hit Oklahoma, Texas and the Southeast, snow falls from Kansas to Minnesota, and heavy rain soaks the East through Christmas Eve.",
-   "src": "KSAT (AP)",
-   "u": "https://www.ksat.com/news/national/2026/12/22/severe-storms-threaten-to-snarl-holiday-travel-as-seattle-faces-lingering-power-outages/",
-   "t": "2026-12-22",
+   "h": "Cross-country storm snarls peak Christmas travel",
+   "s": "Winter Storm Arabella dumped over a foot of snow in Iowa as near-blizzard conditions hit northern Minnesota. The East faces flooding rain, with 5 to 8 inches possible in New England and lake-effect snow in New York.",
+   "src": "The Weather Channel",
+   "u": "https://weather.com/2026/12/24/travel/christmas-travel-forecast-storm",
+   "t": "2026-12-24",
    "impact": 5,
    "act": true
   },
   {
-   "h": "Red Cross HQ sale to Trump library foundation draws fire",
-   "s": "The GSA agreed to sell the Red Cross's Washington campus to Trump's library foundation for $25 million, per The Washington Post. The Red Cross called it deeply disappointing; the deal could close within 90 days.",
-   "src": "The Times of Israel",
-   "u": "https://www.timesofisrael.com/liveblog_entry/us-government-deal-would-sell-red-cross-hq-to-trump-foundation-report/",
-   "t": "2026-12-22",
+   "h": "Flood watch and 50 mph gusts for Philadelphia region",
+   "s": "Around 4 inches of rain and gusts near 50 mph are expected Christmas Eve. A flood watch runs until 7 a.m. Friday, with possible tidal flooding along the Delaware River near the afternoon high tide.",
+   "src": "CBS News Philadelphia",
+   "u": "https://www.cbsnews.com/philadelphia/news/christmas-eve-storm-philadelphia-weather-forecast-december-24-2026/",
+   "t": "2026-12-24",
+   "impact": 4,
+   "act": true
+  },
+  {
+   "h": "EF3 tornado strikes East Texas ahead of Christmas",
+   "s": "A tornado rated EF3 hit Jasper County, Texas, near Evadale and Buna on Tuesday evening, and an EF0 touched down in southwest Missouri. Over 6 inches of rain fell from the Florida Panhandle into south Georgia.",
+   "src": "The Weather Channel",
+   "u": "https://weather.com/2026/12/24/storms/severe/christmas-week-severe-storms-forecast",
+   "t": "2026-12-24",
    "impact": 3,
    "act": false
   },
   {
-   "h": "ICE arrested over 6,800 U.S. citizens, report finds",
-   "s": "Roll Call found ICE detained more than 6,800 citizens in the first 18 months of Trump's second term, far above what its public data showed. At least 60 people have died in ICE custody since January 2025.",
+   "h": "U.S. military reportedly readies options for Cuba strikes",
+   "s": "Citing The New York Times, officials are planning for possible faster strikes on Cuba, including Cuban drones, as U.S. forces train nearby. The UN says Cuba's blackouts and food shortages worsened under the U.S. fuel blockade.",
    "src": "Democracy Now!",
-   "u": "https://www.democracynow.org/2026/12/22/headlines/roll_call_ice_arrested_6_800_us_citizens_in_first_18_months_of_trumps_second_term",
-   "t": "2026-12-22",
+   "u": "https://www.democracynow.org/2026/12/23/headlines/nyt_us_military_preparing_for_possible_strikes_on_cuba",
+   "t": "2026-12-23",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Lawsuit challenges deportation of 4,400 Somali refugees",
+   "s": "IRAP and Democracy Forward filed an emergency suit after Secretary Rubio labeled the refugees a threat. DHS says they have two months to leave before forced removals begin in February.",
+   "src": "Democracy Now!",
+   "u": "https://www.democracynow.org/2026/12/23/headlines/irap_and_democracy_forward_file_emergency_lawsuit_challenging_deportation_of_4_400_somali_refugees",
+   "t": "2026-12-23",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "ProPublica traces $366 million through Trump-family crypto firm",
+   "s": "ProPublica reports the Trumps used World Liberty Financial to move $366 million, including $80 million from a UAE-based fund. About $42 million reached Trump-linked accounts.",
+   "src": "Democracy Now!",
+   "u": "https://www.democracynow.org/2026/12/23/headlines/propublica_trump_and_his_sons_used_world_liberty_financial_to_move_366_million",
+   "t": "2026-12-23",
    "impact": 3,
    "act": false
   }
  ],
  "world": [
   {
-   "h": "Trump hosts Israel's new PM Eisenkot at Mar-a-Lago",
-   "s": "In their first meeting, Trump said there is no immediate plan to strike Iran and that Israel no longer needs U.S. military aid. He backed Israel resuming the fight if Hamas refuses to disarm.",
-   "src": "Anadolu Agency",
-   "u": "https://www.aa.com.tr/en/world/trump-welcomes-new-israeli-prime-minister-for-first-face-to-face-meeting/4167925",
-   "t": "2026-12-23",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Iran blames U.S. for deadly drone strike in Iraq",
-   "s": "A strike on a vehicle in southern Iraq killed three Iranians and an Iraqi. The IRGC said it hit U.S. Patriot batteries in Kuwait, and three more ships came under fire near Iran.",
-   "src": "Democracy Now!",
-   "u": "https://www.democracynow.org/2026/12/22/headlines/tehran_blames_us_for_drone_strike_in_iraq_that_killed_iranian_nationals",
-   "t": "2026-12-22",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Russian overnight strikes kill eight in Ukraine",
-   "s": "Ukraine's emergency service said Russian attacks on Kyiv and Zaporizhzhia killed at least eight people and wounded 27. Zelenskyy said new air-defense interceptors are expected after a call with Trump.",
-   "src": "Anadolu Agency",
-   "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999",
-   "t": "2026-12-23",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Lebanon charges 50 officials over 2020 Beirut port blast",
-   "s": "An indictment by Judge Tarek Bitar accuses ex-PM Hassan Diab, a former army chief and others of murder. It calls the blast, which killed over 220, an accident officials failed to prevent; Hezbollah isn't blamed.",
+   "h": "Eisenkot, Trump reportedly agree on Iran 'red lines'",
+   "s": "After his Mar-a-Lago visit, Israel's new prime minister returned home. Channel 12 says the leaders set triggers for military action, such as enrichment to 90%; Trump said he sees no urgency for a strike.",
    "src": "The Times of Israel",
-   "u": "https://www.timesofisrael.com/lebanon-charges-50-including-ex-pm-with-murder-over-2020-beirut-blast-hezbollah-not-blamed/",
+   "u": "https://www.timesofisrael.com/eisenkot-lands-in-israel-following-us-trip-said-to-agree-on-iran-red-lines-with-trump/",
+   "t": "2026-12-23",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Russian barrage hits Ukraine on eve of Christmas truce",
+   "s": "Ballistic missiles killed two and injured 20 in Kyiv, and a three-hour attack on Zaporizhzhia killed seven, shortly before a U.S.-brokered Christmas ceasefire was due to begin.",
+   "src": "Morning Star",
+   "u": "https://morningstaronline.co.uk/article/russia-kills-two-civilians-injures-20-more-missile-barrage-ukraine-eve-christmas-ceasefire",
+   "t": "2026-12-23",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Peru landslide buries vehicles, killing at least 23",
+   "s": "A slide on the Interoceanic Highway in San Gaban killed at least 23, including five children, and over 100 were hospitalized. It follows another deadly slide last week as El Niño rains pound the country.",
+   "src": "Morning Star",
+   "u": "https://morningstaronline.co.uk/article/landslide-peru-kills-least-23-el-nino-brings-heavy-rains",
    "t": "2026-12-23",
    "impact": 3,
    "act": false
   },
   {
-   "h": "Gaza strikes kill 11 as infants die from cold",
-   "s": "Israeli strikes killed at least 11 Palestinians Monday, including two children at an UNRWA building. Gaza's Health Ministry says at least five infants have died of hypothermia this winter.",
+   "h": "Pakistani air strike in Afghanistan kills civilians, UN says",
+   "s": "UNAMA confirmed at least eight civilians dead and 19 hurt in Paktika province. Kabul says 12 died; Pakistan says it hit a militant training center. It is the second such strike this month.",
+   "src": "Morning Star",
+   "u": "https://morningstaronline.co.uk/article/multiple-casualties-pakistans-latest-air-strike-afghanistan",
+   "t": "2026-12-23",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Security Council picks Guyana's Pollard as interim UN chief",
+   "s": "The Council unanimously backed Catherine Pollard to serve as interim secretary-general through Feb. 28, pending General Assembly approval. Guterres's term ends Dec. 31.",
    "src": "Democracy Now!",
-   "u": "https://www.democracynow.org/2026/12/22/headlines/israeli_attacks_on_gaza_kill_11_palestinians_in_a_day_as_two_more_infants_die_from_winter_cold",
-   "t": "2026-12-22",
+   "u": "https://www.democracynow.org/2026/12/23/headlines/un_security_council_agrees_on_catherine_pollard_to_serve_as_new_interim_secretary_general",
+   "t": "2026-12-23",
    "impact": 3,
    "act": false
   }
  ],
  "tech": [
   {
-   "h": "S&P downgrades Nvidia, citing governance and export risks",
-   "s": "S&P cut Nvidia's long-term rating to AA- with a negative outlook, pointing to oversight gaps and possible export-control violations under investigation. Its short-term rating was unchanged.",
-   "src": "Anadolu Agency",
-   "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999",
+   "h": "Nvidia chips found in Iranian drones that targeted U.S. troops",
+   "s": "U.S. intelligence found Nvidia Jetson Thor modules in Iranian drones used against American forces, likely routed via Southeast Asia and China, per the NYT. Nvidia says it opposes any adversary military use.",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/nvidia-chips-found-in-iranian-drones-used-to-attack-us-troops-in-middle-east-nyt/",
    "t": "2026-12-23",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Congress sends AI chip export curbs toward Trump",
-   "s": "The House voted 331-0 to tighten limits on advanced AI chip sales to China, a day after the Senate acted. The bill now needs Trump's signature.",
-   "src": "Democracy Now!",
-   "u": "https://www.democracynow.org/2026/12/22/headlines/congress_votes_unanimously_to_block_sale_of_ai_tech_to_china",
-   "t": "2026-12-22",
    "impact": 4,
    "act": false
-  },
-  {
-   "h": "SpaceX catches both Starship stages for the first time",
-   "s": "On Starship's 16th test flight, the launch tower caught the ship and, about 22 hours after liftoff, the booster too. SpaceX called it the first full recovery of an orbital rocket.",
-   "src": "Anadolu Agency",
-   "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999",
-   "t": "2026-12-23",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Xbox sign-in outage blamed on server sync error",
-   "s": "A Tuesday outage kept some players from signing in and opening games and apps. Xbox said a syncing error on its servers caused it and most users can now sign in.",
-   "src": "Anadolu Agency",
-   "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999",
-   "t": "2026-12-23",
-   "impact": 2,
-   "act": false
   }
  ],
- "talking": [
-  {
-   "h": "Clint Eastwood dies at 96",
-   "s": "The actor and two-time Best Director Oscar winner died of natural causes at his Carmel, California, ranch, his family said. He also served a term as Carmel's mayor.",
-   "src": "The Times of Israel (AP)",
-   "u": "https://www.timesofisrael.com/clint-eastwood-hollywood-icon-and-oscar-winning-director-dies-at-96/",
-   "t": "2026-12-23",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Maradona's doctors sentenced over his death",
-   "s": "An Argentine court gave neurosurgeon Leopoldo Luque 10 years for homicide with conditional intent in Diego Maradona's 2020 death. A psychiatrist got nine years and others lesser terms.",
-   "src": "Anadolu Agency",
-   "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999",
-   "t": "2026-12-23",
-   "impact": 2,
-   "act": false
-  }
- ],
+ "talking": [],
  "coming": [
   {
-   "h": "Christmas Eve rain and wind along I-95",
-   "s": "Heavy rain and gusty winds are possible from Washington, D.C., to Boston, which could slow Northeast travel.",
-   "date": "2026-12-24",
-   "src": "CBS News",
-   "u": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
-  },
-  {
-   "h": "Russia-Ukraine holiday ceasefire set to begin",
-   "s": "Russia announced strike pauses for Dec. 24-26, New Year's Day and Jan. 6-8. Zelenskyy said Ukraine is ready to observe them; Pope Leo welcomed the truce.",
-   "date": "2026-12-24",
-   "src": "America Magazine (OSV News)",
-   "u": "https://www.americamagazine.org/news/2026/12/21/pope-leo-christmas-ceasefire-ukraine-cuban-prisoner-release/"
+   "h": "New coastal storm may hit East Sunday night",
+   "s": "Forecasters expect another storm to organize near the Carolinas or mid-Atlantic coast Sunday night, bringing rain and wind into Monday.",
+   "date": "2026-12-27",
+   "src": "The Weather Channel",
+   "u": "https://weather.com/2026/12/24/travel/christmas-travel-forecast-storm"
   },
   {
    "h": "Christmas Day",

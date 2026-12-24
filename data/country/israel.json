@@ -1,41 +1,49 @@
 {
-  "stories": [
-    {
-      "h": "Eisenkot: Trump talks centered on Iran's nuclear program",
-      "s": "The PM said airstrikes alone can't topple Iran's regime and warned chemical-weapons use would carry an unbearable price. He expects Hamas disarmament could take up to 18 months.",
-      "src": "The Times of Israel",
-      "u": "https://www.timesofisrael.com/eisenkot-says-trump-meet-focused-on-iran-nukes-warns-use-of-chemical-arms-will-exact-unbearable-price/",
-      "t": "2026-12-23",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "Liberman seeks Netanyahu probe over Iran strike order",
-      "s": "The defense minister will ask the attorney general and state comptroller to investigate Netanyahu's December 9 directive to prepare an Iran attack, issued without cabinet or U.S. consultation. Netanyahu's office says ministers backed it.",
-      "src": "The Jerusalem Post",
-      "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919147",
-      "t": "2026-12-23",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Herzog presses attorney general on Netanyahu plea deal",
-      "s": "President Herzog reportedly favors mediation over a pardon. Prosecutors meet Wednesday to set a position for the Jerusalem District Court next week.",
-      "src": "The Times of Israel",
-      "u": "https://www.timesofisrael.com/herzog-meets-attorney-general-in-push-for-plea-deal-in-netanyahu-trial-reports/",
-      "t": "2026-12-23",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "12 minors held after Ashdod protest; Arab driver attacked",
-      "s": "Youths were arrested for arson and vandalism after a right-wing protest. Police vowed a firm response to anti-Arab violence, and the UAE condemned racist remarks by Israeli politicians.",
-      "src": "The Times of Israel",
-      "u": "https://www.timesofisrael.com/12-minors-detained-for-vandalism-after-ashdod-right-wing-protest-arab-driver-attacked-in-haifa/",
-      "t": "2026-12-23",
-      "impact": 3,
-      "act": false
-    }
-  ],
-  "coming": []
+ "stories": [
+  {
+   "h": "Eisenkot returns from Trump talks with Iran 'red lines'",
+   "s": "Channel 12 reports the leaders agreed on triggers for strikes, including enrichment to 90%. Eisenkot said Hamas could be disarmed in 18 months at the earliest.",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/eisenkot-lands-in-israel-following-us-trip-said-to-agree-on-iran-red-lines-with-trump/",
+   "t": "2026-12-23",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Golan bans masked protesters after anti-Arab attacks",
+   "s": "Public Security Minister Yair Golan said face coverings won't be allowed at protests. Fourteen were arrested in Ofakim, and Arab bus drivers declared a labor dispute after attacks.",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/golan-hamas-style-masked-protesters-to-be-banned-anti-arab-violence-a-disgrace/",
+   "t": "2026-12-23",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Gaza strikes kill five as winter deaths of infants mount",
+   "s": "Gaza's health ministry said strikes killed five Wednesday; the IDF said it killed a PIJ naval commander. At least 49 have been killed since Dec. 10, and UNICEF counts five infant hypothermia deaths.",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/five-said-killed-in-strikes-across-gaza-on-wednesday/",
+   "t": "2026-12-24",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Forces clear illegal West Bank outpost amid settler riots",
+   "s": "A joint task force evacuated an outpost near Salfit in Area B and detained three. Settler attacks this year are the highest in at least five years.",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/israeli-forces-evacuate-illegal-outpost-in-west-banks-area-b-amid-settler-riots/",
+   "t": "2026-12-23",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Heavy police presence for Tel Aviv protest",
+   "s": "Police plan about 2,000 officers, including 250 undercover, at Saturday's anti-government protest.",
+   "date": "2026-12-26",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/golan-hamas-style-masked-protesters-to-be-banned-anti-arab-violence-a-disgrace/"
+  }
+ ]
 }

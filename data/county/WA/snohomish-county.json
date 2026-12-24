@@ -1,23 +1,54 @@
 {
  "stories": [
   {
-   "h": "Snohomish PUD outages drop to about 5,400",
-   "s": "Down from a peak near 71,000, remaining outages are scattered east of Lake Stevens and Snohomish, near Maltby, and south of Silver Lake and Lake Stickney. Some may last several more days.",
-   "src": "Everett Post",
-   "u": "https://www.everettpost.com/local-news/sno-co-power-outages-down-to-5400-after-peak-of-71k/",
-   "t": "2026-12-22",
-   "impact": 4,
+   "h": "Snohomish PUD outages down to about 100",
+   "s": "Snohomish County PUD reported roughly 100 customers still without power Wednesday, a small fraction of the storm's peak.",
+   "src": "FOX 13 Seattle",
+   "u": "https://www.fox13seattle.com/news/wa-outages-dark-christmas",
+   "t": "2026-12-23",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "Holiday closures at Everett museums and ice rink",
+   "s": "Imagine Children's Museum is closed Dec. 24-25, the Everett Community Ice Rink on Christmas Day, and the Flying Heritage & Combat Armor Museum through Dec. 26.",
+   "src": "Lynnwood Times",
+   "u": "https://lynnwoodtimes.com/2026/12/23/tulalip/",
+   "t": "2026-12-23",
+   "impact": 2,
    "act": true
   },
   {
-   "h": "Vigil honors 42 who died homeless this year",
-   "s": "The county's solstice vigil in Everett read the names of 42 people, six of them veterans. Six cold-weather shelters open on nights below 34 degrees.",
-   "src": "The Everett Herald",
-   "u": "https://www.heraldnet.com/2026/12/22/vigil-mourns-loss-of-snohomish-county-residents-who-died-while-homeless/",
-   "t": "2026-12-22",
+   "h": "Everett's Paula Rhyne launches County Council bid",
+   "s": "The Everett council vice president is running for Snohomish County Council District 2, covering Everett, Mukilteo and Tulalip, per a campaign announcement.",
+   "src": "Lynnwood Times",
+   "u": "https://lynnwoodtimes.com/2026/12/23/rhyne/",
+   "t": "2026-12-23",
    "impact": 2,
    "act": false
   }
  ],
- "coming": []
+ "coming": [
+  {
+   "h": "Tulalip Lights & Ice open Christmas Day",
+   "s": "Free light walk 4-10 p.m. at Tulalip Amphitheatre; skating tickets sold separately.",
+   "date": "2026-12-25",
+   "src": "Lynnwood Times",
+   "u": "https://lynnwoodtimes.com/2026/12/23/tulalip/"
+  },
+  {
+   "h": "Lights of Christmas at Warm Beach Camp",
+   "s": "Runs Dec. 26-28, 5-10 p.m., in Stanwood; advance tickets required.",
+   "date": "2026-12-26",
+   "src": "Lynnwood Times",
+   "u": "https://lynnwoodtimes.com/2026/12/23/tulalip/"
+  },
+  {
+   "h": "Youth robotics and cheer events open 2027",
+   "s": "VEX robotics at Lynnwood Event Center and the Bigfoot Brawl cheer event at the fairgrounds start Jan. 16.",
+   "date": "2027-01-16",
+   "src": "My Everett News",
+   "u": "https://myeverettnews.com/2026/12/23/snohomish-county-kicks-off-2027-with-human-robot-sports-competitions/"
+  }
+ ]
 }

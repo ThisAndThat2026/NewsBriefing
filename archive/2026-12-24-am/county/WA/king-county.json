@@ -1,0 +1,56 @@
+{
+ "stories": [
+  {
+   "h": "South King still has 33,000 PSE customers out",
+   "s": "PSE had 26 crews in south King County, where about 33,000 remained dark early Tuesday and one substation was offline. Renton Highlands is among the hardest-hit areas; Vashon is restored.",
+   "src": "Federal Way Mirror",
+   "u": "https://www.federalwaymirror.com/2026/12/22/latest-pse-power-restoration-updates-for-south-king-county/",
+   "t": "2026-12-22",
+   "impact": 4,
+   "act": true
+  },
+  {
+   "h": "Transmission damage keeps north King County dark",
+   "s": "About 50,600 north King customers were out Tuesday morning after a helicopter patrol found damage to lines serving the area. PSE has 28 crews there.",
+   "src": "Federal Way Mirror",
+   "u": "https://www.federalwaymirror.com/2026/12/22/latest-pse-power-restoration-updates-for-south-king-county/",
+   "t": "2026-12-22",
+   "impact": 4,
+   "act": true
+  },
+  {
+   "h": "Downed lines, dark signals between Woodinville and Duvall",
+   "s": "Snow and ice are slowing PSE repairs in north King County, where some residents have gone two days without power in freezing temperatures.",
+   "src": "KIRO 7",
+   "u": "https://www.kiro7.com/news/local/thousands-still-without-power-days-after-washington-winter-storm/AM6JUGUMD5AAJOP2BDPUD5NXQQ/",
+   "t": "2026-12-22",
+   "impact": 3,
+   "act": true
+  },
+  {
+   "h": "City Light outages fall to about 6,500",
+   "s": "Seattle City Light was down to roughly 6,500 customers without power Tuesday, from about 60,000 at Sunday night's peak.",
+   "src": "MyNorthwest",
+   "u": "https://mynorthwest.com/pacific-northwest-weather/power-washington/4314493",
+   "t": "2026-12-22",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Severe-weather shelter activation ends",
+   "s": "King County's severe-weather shelters run through Thursday morning. The navigation hotline is (206) 245-1026.",
+   "date": "2026-12-24",
+   "src": "Capitol Hill Seattle Blog",
+   "u": "https://www.capitolhillseattle.com/2026/12/monday-great-rain-snow-storm-of-2026-updates-on-capitol-hill-utility-repairs-no-new-downed-wires-messy-streets-messy-sidewalks-and-gross-puddles/"
+  },
+  {
+   "h": "Renton's missed garbage collected",
+   "s": "Republic Services will pick up the residential carts it missed on Dec. 21.",
+   "date": "2026-12-28",
+   "src": "City of Renton",
+   "u": "https://www.rentonwa.gov/City-Services/Emergency-Management/Emergency-Information-and-Alerts/Current-Emergency-Information"
+  }
+ ]
+}

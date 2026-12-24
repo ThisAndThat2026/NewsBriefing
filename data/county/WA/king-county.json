@@ -1,39 +1,39 @@
 {
  "stories": [
   {
-   "h": "South King still has 33,000 PSE customers out",
-   "s": "PSE had 26 crews in south King County, where about 33,000 remained dark early Tuesday and one substation was offline. Renton Highlands is among the hardest-hit areas; Vashon is restored.",
+   "h": "King County outages under 18,500; south county nearly restored",
+   "s": "PSE said South King County fell from about 80,000 customers out to 3,900 by Wednesday afternoon, with most restorations expected by Thursday. Some may stay dark past Christmas.",
    "src": "Federal Way Mirror",
-   "u": "https://www.federalwaymirror.com/2026/12/22/latest-pse-power-restoration-updates-for-south-king-county/",
-   "t": "2026-12-22",
+   "u": "https://www.federalwaymirror.com/2026/12/23/kent-apartment-residents-went-65-hours-without-power-storm-update/",
+   "t": "2026-12-23",
    "impact": 4,
    "act": true
   },
   {
-   "h": "Transmission damage keeps north King County dark",
-   "s": "About 50,600 north King customers were out Tuesday morning after a helicopter patrol found damage to lines serving the area. PSE has 28 crews there.",
-   "src": "Federal Way Mirror",
-   "u": "https://www.federalwaymirror.com/2026/12/22/latest-pse-power-restoration-updates-for-south-king-county/",
-   "t": "2026-12-22",
-   "impact": 4,
-   "act": true
-  },
-  {
-   "h": "Downed lines, dark signals between Woodinville and Duvall",
-   "s": "Snow and ice are slowing PSE repairs in north King County, where some residents have gone two days without power in freezing temperatures.",
-   "src": "KIRO 7",
-   "u": "https://www.kiro7.com/news/local/thousands-still-without-power-days-after-washington-winter-storm/AM6JUGUMD5AAJOP2BDPUD5NXQQ/",
-   "t": "2026-12-22",
+   "h": "Kent's West Hill neighborhood still dark on day four",
+   "s": "About 1,600 PSE customers south of Lake Fenwick between I-5 and Highway 167 were still without power Wednesday as winds returned. No firm restoration time was given.",
+   "src": "KOMO News",
+   "u": "https://komonews.com/news/local/pse-customers-in-kent-still-without-power-on-day-four-as-winds-return-wednesday-kent-west-hill-east-hill-kent-power-outage-storm-wind-lake-fenwick",
+   "t": "2026-12-23",
    "impact": 3,
    "act": true
   },
   {
-   "h": "City Light outages fall to about 6,500",
-   "s": "Seattle City Light was down to roughly 6,500 customers without power Tuesday, from about 60,000 at Sunday night's peak.",
-   "src": "MyNorthwest",
-   "u": "https://mynorthwest.com/pacific-northwest-weather/power-washington/4314493",
-   "t": "2026-12-22",
+   "h": "Seattle schools plan would merge Sanislo into Highland Park",
+   "s": "A preliminary Seattle Public Schools proposal folds Sanislo Elementary into Highland Park for 2027-28, part of a nine-school consolidation. Public hearings are coming.",
+   "src": "Westside Seattle",
+   "u": "https://www.westsideseattle.com/robinson-papers/2026/12/23/westside-daily-briefing",
+   "t": "2026-12-23",
    "impact": 3,
+   "act": false
+  },
+  {
+   "h": "New West Seattle shelter adds RV spaces and tiny homes",
+   "s": "Glassyard Commons on 2nd Ave. SW opened Dec. 17 with 72 RV safe-parking spots and 20 tiny homes, filled only through outreach referrals.",
+   "src": "Westside Seattle",
+   "u": "https://www.westsideseattle.com/robinson-papers/2026/12/23/westside-daily-briefing",
+   "t": "2026-12-23",
+   "impact": 2,
    "act": false
   }
  ],
@@ -51,6 +51,13 @@
    "date": "2026-12-28",
    "src": "City of Renton",
    "u": "https://www.rentonwa.gov/City-Services/Emergency-Management/Emergency-Information-and-Alerts/Current-Emergency-Information"
+  },
+  {
+   "h": "Alki Beach Polar Bear Plunge",
+   "s": "New Year's Day plunge at Alki Beach starts at 10 a.m.",
+   "date": "2027-01-01",
+   "src": "Westside Seattle",
+   "u": "https://www.westsideseattle.com/robinson-papers/2026/12/23/westside-daily-briefing"
   }
  ]
 }
