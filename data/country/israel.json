@@ -1,49 +1,58 @@
 {
- "stories": [
-  {
-   "h": "Eisenkot returns from Trump talks with Iran 'red lines'",
-   "s": "Channel 12 reports the leaders agreed on triggers for strikes, including enrichment to 90%. Eisenkot said Hamas could be disarmed in 18 months at the earliest.",
-   "src": "The Times of Israel",
-   "u": "https://www.timesofisrael.com/eisenkot-lands-in-israel-following-us-trip-said-to-agree-on-iran-red-lines-with-trump/",
-   "t": "2026-12-23",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Golan bans masked protesters after anti-Arab attacks",
-   "s": "Public Security Minister Yair Golan said face coverings won't be allowed at protests. Fourteen were arrested in Ofakim, and Arab bus drivers declared a labor dispute after attacks.",
-   "src": "The Times of Israel",
-   "u": "https://www.timesofisrael.com/golan-hamas-style-masked-protesters-to-be-banned-anti-arab-violence-a-disgrace/",
-   "t": "2026-12-23",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Gaza strikes kill five as winter deaths of infants mount",
-   "s": "Gaza's health ministry said strikes killed five Wednesday; the IDF said it killed a PIJ naval commander. At least 49 have been killed since Dec. 10, and UNICEF counts five infant hypothermia deaths.",
-   "src": "The Times of Israel",
-   "u": "https://www.timesofisrael.com/five-said-killed-in-strikes-across-gaza-on-wednesday/",
-   "t": "2026-12-24",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Forces clear illegal West Bank outpost amid settler riots",
-   "s": "A joint task force evacuated an outpost near Salfit in Area B and detained three. Settler attacks this year are the highest in at least five years.",
-   "src": "The Times of Israel",
-   "u": "https://www.timesofisrael.com/israeli-forces-evacuate-illegal-outpost-in-west-banks-area-b-amid-settler-riots/",
-   "t": "2026-12-23",
-   "impact": 3,
-   "act": false
-  }
- ],
- "coming": [
-  {
-   "h": "Heavy police presence for Tel Aviv protest",
-   "s": "Police plan about 2,000 officers, including 250 undercover, at Saturday's anti-government protest.",
-   "date": "2026-12-26",
-   "src": "The Times of Israel",
-   "u": "https://www.timesofisrael.com/golan-hamas-style-masked-protesters-to-be-banned-anti-arab-violence-a-disgrace/"
-  }
- ]
+  "stories": [
+    {
+      "h": "Eisenkot tells cabinet Israel readying campaign to back US Iran blockade",
+      "s": "Briefing his security cabinet on his Trump talks, PM Gadi Eisenkot reportedly said Israel is preparing a military campaign supporting the US blockade of Iran, prioritizing target selection, per Channel 12.",
+      "src": "Times of Israel",
+      "u": "https://www.timesofisrael.com/eisenkot-briefs-security-cabinet-on-trump-talks-said-to-advance-iran-strike-plans/",
+      "t": "2026-12-25",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Kaplan Street closed Saturday evening ahead of anti-government protest",
+      "s": "Police say Kaplan Street and nearby Tel Aviv roads close from 5:30 pm Saturday for a protest against Eisenkot's government; Ayalon Highway traffic may be restricted after earlier rallies turned violent.",
+      "src": "Times of Israel",
+      "u": "https://www.timesofisrael.com/liveblog_entry/police-update-public-on-preparations-for-sat-night-anti-government-protest-urges-attendees-to-act-responsibly",
+      "t": "2026-12-25",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Eisenkot seeks answers from Netanyahu on ending US military aid",
+      "s": "Eisenkot invited opposition leader Netanyahu to a briefing on his Trump meeting, saying he wants to learn what Netanyahu agreed on ending US aid; the IDF had budgeted $3.8 billion in US aid for 2027.",
+      "src": "Times of Israel",
+      "u": "https://www.timesofisrael.com/liveblog_entry/eisenkot-to-update-netanyahu-tomorrow-on-trump-meeting-told-reporters-he-wants-to-find-out-what-ex-pm-agreed-to-on-ending-military-aid/",
+      "t": "2026-12-24",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Barak, Olmert among 136 ex-lawmakers condemning anti-Arab violence",
+      "s": "Former MKs and ministers, including ex-PMs Ehud Barak and Ehud Olmert, signed a statement condemning attacks on Arab citizens amid a wave of far-right violence and warning racist incitement could lead to civil war.",
+      "src": "Times of Israel",
+      "u": "https://www.timesofisrael.com/liveblog_entry/136-former-mks-ministers-sign-letter-condemning-violence-and-pogroms-against-arabs/",
+      "t": "2026-12-25",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Israeli strikes hit Hamas weapons sites across Gaza",
+      "s": "Israel struck three Gaza locations Friday after residents were warned to evacuate; no casualties were reported. Gaza's Health Ministry says at least 70 Palestinians have been killed since Eisenkot took office Dec. 10.",
+      "src": "Arab News",
+      "u": "https://www.arabnews.pk/middle-east/israeli-strikes-hit-across-gaza-3011040",
+      "t": "2026-12-25",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Expert committee on strengthening democracy to convene",
+      "s": "Under the coalition's timeline, a committee on strengthening Israeli democracy is scheduled to convene, with six months to make recommendations.",
+      "date": "2026-12-31",
+      "src": "Ynet News",
+      "u": "https://www.ynetnews.com/article/bjai11wlbmg"
+    }
+  ]
 }

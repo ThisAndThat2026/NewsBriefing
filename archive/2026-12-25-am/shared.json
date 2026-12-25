@@ -1,0 +1,145 @@
+{
+  "us": [
+    {
+      "h": "Cross-country storm snarls peak Christmas travel",
+      "s": "Winter Storm Arabella dumped over a foot of snow in Iowa as near-blizzard conditions hit northern Minnesota. The East faces flooding rain, with 5 to 8 inches possible in New England and lake-effect snow in New York.",
+      "src": "The Weather Channel",
+      "u": "https://weather.com/2026/12/24/travel/christmas-travel-forecast-storm",
+      "t": "2026-12-24",
+      "impact": 5,
+      "act": true
+    },
+    {
+      "h": "Wind halts flights at all three New York-area airports",
+      "s": "Gusts near 60 mph led the FAA to pause departures to LaGuardia, JFK and Newark on Christmas Eve morning. JFK and Newark now run long delay programs until midnight; about a quarter of LaGuardia flights were canceled.",
+      "src": "AIRLIVE",
+      "u": "https://airlive.net/news/2026/12/24/faa-halts-flights-at-all-three-new-york-airports-as-christmas-eve-storm-brings-60-mph-gusts/",
+      "t": "2026-12-24",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Flood watch and 50 mph gusts for Philadelphia region",
+      "s": "Around 4 inches of rain and gusts near 50 mph are expected Christmas Eve. A flood watch runs until 7 a.m. Friday, with possible tidal flooding along the Delaware River near the afternoon high tide.",
+      "src": "CBS News Philadelphia",
+      "u": "https://www.cbsnews.com/philadelphia/news/christmas-eve-storm-philadelphia-weather-forecast-december-24-2026/",
+      "t": "2026-12-24",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "U.S. military reportedly readies options for Cuba strikes",
+      "s": "Citing The New York Times, officials are planning for possible faster strikes on Cuba, including Cuban drones, as U.S. forces train nearby. The UN says Cuba's blackouts and food shortages worsened under the U.S. fuel blockade.",
+      "src": "Democracy Now!",
+      "u": "https://www.democracynow.org/2026/12/23/headlines/nyt_us_military_preparing_for_possible_strikes_on_cuba",
+      "t": "2026-12-23",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Judge pauses deportation of 4,400 Somali refugees",
+      "s": "A federal judge in Boston temporarily barred the administration from moving ahead with removing the refugees, keeping the block in place through Jan. 8 while advocacy groups' lawsuit proceeds.",
+      "src": "Denver Gazette",
+      "u": "https://www.denvergazette.com/2026/12/24/judge-temporarily-blocks-trump-effort-to-deport-somali-refugees/",
+      "t": "2026-12-24",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "ProPublica traces $366 million through Trump-family crypto firm",
+      "s": "ProPublica reports the Trumps used World Liberty Financial to move $366 million, including $80 million from a UAE-based fund. About $42 million reached Trump-linked accounts.",
+      "src": "Democracy Now!",
+      "u": "https://www.democracynow.org/2026/12/23/headlines/propublica_trump_and_his_sons_used_world_liberty_financial_to_move_366_million",
+      "t": "2026-12-23",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "world": [
+    {
+      "h": "Eisenkot, Trump reportedly agree on Iran 'red lines'",
+      "s": "After his Mar-a-Lago visit, Israel's new prime minister returned home. Channel 12 says the leaders set triggers for military action, such as enrichment to 90%; Trump said he sees no urgency for a strike.",
+      "src": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/eisenkot-lands-in-israel-following-us-trip-said-to-agree-on-iran-red-lines-with-trump/",
+      "t": "2026-12-23",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Christmas truce begins in Ukraine after deadly strikes",
+      "s": "The first of three U.S.-brokered pauses started Wednesday evening and runs through Friday. Moscow alleged Ukrainian violations, and Zelenskyy asked to stretch the truces to Jan. 7 after strikes killed at least 16 people.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
+      "t": "2026-12-24",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Peru landslide buries vehicles, killing at least 23",
+      "s": "A slide on the Interoceanic Highway in San Gaban killed at least 23, including five children, and over 100 were hospitalized. It follows another deadly slide last week as El Niño rains pound the country.",
+      "src": "Morning Star",
+      "u": "https://morningstaronline.co.uk/article/landslide-peru-kills-least-23-el-nino-brings-heavy-rains",
+      "t": "2026-12-23",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Pakistani air strike in Afghanistan kills civilians, UN says",
+      "s": "UNAMA confirmed at least eight civilians dead and 19 hurt in Paktika province. Kabul says 12 died; Pakistan says it hit a militant training center. It is the second such strike this month.",
+      "src": "Morning Star",
+      "u": "https://morningstaronline.co.uk/article/multiple-casualties-pakistans-latest-air-strike-afghanistan",
+      "t": "2026-12-23",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Security Council picks Guyana's Pollard as interim UN chief",
+      "s": "The Council unanimously backed Catherine Pollard to serve as interim secretary-general through Feb. 28, pending General Assembly approval. Guterres's term ends Dec. 31.",
+      "src": "Democracy Now!",
+      "u": "https://www.democracynow.org/2026/12/23/headlines/un_security_council_agrees_on_catherine_pollard_to_serve_as_new_interim_secretary_general",
+      "t": "2026-12-23",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "tech": [
+    {
+      "h": "Nvidia chips found in Iranian drones that targeted U.S. troops",
+      "s": "U.S. intelligence found Nvidia Jetson Thor modules in Iranian drones used against American forces, likely routed via Southeast Asia and China, per the NYT. Nvidia says it opposes any adversary military use.",
+      "src": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/nvidia-chips-found-in-iranian-drones-used-to-attack-us-troops-in-middle-east-nyt/",
+      "t": "2026-12-23",
+      "impact": 4,
+      "act": false
+    }
+  ],
+  "talking": [],
+  "coming": [
+    {
+      "h": "New coastal storm may hit East Sunday night",
+      "s": "Forecasters expect another storm to organize near the Carolinas or mid-Atlantic coast Sunday night, bringing rain and wind into Monday.",
+      "date": "2026-12-27",
+      "src": "The Weather Channel",
+      "u": "https://weather.com/2026/12/24/travel/christmas-travel-forecast-storm"
+    },
+    {
+      "h": "Christmas Day",
+      "s": "Federal holiday; most offices, banks and many stores are closed.",
+      "date": "2026-12-25"
+    },
+    {
+      "h": "NFL Christmas tripleheader",
+      "s": "Packers at Bears and Bills at Broncos stream on Netflix; Rams at Seahawks airs on Fox at 8:15 p.m. ET.",
+      "date": "2026-12-25",
+      "src": "NFL.com",
+      "u": "https://amp.nfl.com/news/christmas-netflix-2026-nfl-schedule-release"
+    },
+    {
+      "h": "Five NBA games on Christmas Day",
+      "s": "ABC/ESPN air Spurs-Knicks, Heat-Celtics, 76ers-Lakers, Thunder-Timberwolves and Nuggets-Warriors, from noon to late night ET.",
+      "date": "2026-12-25",
+      "src": "NBA.com",
+      "u": "https://www.nba.com/news/nba-on-christmas-day-schedule-2026-27"
+    }
+  ]
+}

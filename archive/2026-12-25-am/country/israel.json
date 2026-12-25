@@ -1,0 +1,49 @@
+{
+ "stories": [
+  {
+   "h": "Eisenkot returns from Trump talks with Iran 'red lines'",
+   "s": "Channel 12 reports the leaders agreed on triggers for strikes, including enrichment to 90%. Eisenkot said Hamas could be disarmed in 18 months at the earliest.",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/eisenkot-lands-in-israel-following-us-trip-said-to-agree-on-iran-red-lines-with-trump/",
+   "t": "2026-12-23",
+   "impact": 4,
+   "act": false
+  },
+  {
+   "h": "Golan bans masked protesters after anti-Arab attacks",
+   "s": "Public Security Minister Yair Golan said face coverings won't be allowed at protests. Fourteen were arrested in Ofakim, and Arab bus drivers declared a labor dispute after attacks.",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/golan-hamas-style-masked-protesters-to-be-banned-anti-arab-violence-a-disgrace/",
+   "t": "2026-12-23",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Gaza strikes kill five as winter deaths of infants mount",
+   "s": "Gaza's health ministry said strikes killed five Wednesday; the IDF said it killed a PIJ naval commander. At least 49 have been killed since Dec. 10, and UNICEF counts five infant hypothermia deaths.",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/five-said-killed-in-strikes-across-gaza-on-wednesday/",
+   "t": "2026-12-24",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Forces clear illegal West Bank outpost amid settler riots",
+   "s": "A joint task force evacuated an outpost near Salfit in Area B and detained three. Settler attacks this year are the highest in at least five years.",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/israeli-forces-evacuate-illegal-outpost-in-west-banks-area-b-amid-settler-riots/",
+   "t": "2026-12-23",
+   "impact": 3,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Heavy police presence for Tel Aviv protest",
+   "s": "Police plan about 2,000 officers, including 250 undercover, at Saturday's anti-government protest.",
+   "date": "2026-12-26",
+   "src": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/golan-hamas-style-masked-protesters-to-be-banned-anti-arab-violence-a-disgrace/"
+  }
+ ]
+}

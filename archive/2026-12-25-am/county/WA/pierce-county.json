@@ -1,0 +1,23 @@
+{
+ "stories": [
+  {
+   "h": "Tacoma Public Utilities down to about 140 outages",
+   "s": "Tacoma Public Utilities reported roughly 140 customers without power Wednesday as storm repairs wound down.",
+   "src": "FOX 13 Seattle",
+   "u": "https://www.fox13seattle.com/news/wa-outages-dark-christmas",
+   "t": "2026-12-23",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "Fifth suspect booked in November Tacoma homicide",
+   "s": "A wounded suspect held under guard at a hospital was booked Wednesday in the Nov. 29 East Q Street shooting that killed one man. Four others were booked earlier on murder and assault allegations.",
+   "src": "KOMO News",
+   "u": "https://komonews.com/news/local/fifth-suspect-booked-in-tacoma-homicide-after-hospital-treatment-law-enforcement-tpd-gunshot-wounds-medically-cleared-gun-violence-critical-condition",
+   "t": "2026-12-23",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": []
+}

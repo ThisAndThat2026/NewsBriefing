@@ -1,23 +1,47 @@
 {
- "stories": [
-  {
-   "h": "Tacoma Public Utilities down to about 140 outages",
-   "s": "Tacoma Public Utilities reported roughly 140 customers without power Wednesday as storm repairs wound down.",
-   "src": "FOX 13 Seattle",
-   "u": "https://www.fox13seattle.com/news/wa-outages-dark-christmas",
-   "t": "2026-12-23",
-   "impact": 2,
-   "act": false
-  },
-  {
-   "h": "Fifth suspect booked in November Tacoma homicide",
-   "s": "A wounded suspect held under guard at a hospital was booked Wednesday in the Nov. 29 East Q Street shooting that killed one man. Four others were booked earlier on murder and assault allegations.",
-   "src": "KOMO News",
-   "u": "https://komonews.com/news/local/fifth-suspect-booked-in-tacoma-homicide-after-hospital-treatment-law-enforcement-tpd-gunshot-wounds-medically-cleared-gun-violence-critical-condition",
-   "t": "2026-12-23",
-   "impact": 2,
-   "act": false
-  }
- ],
- "coming": []
+  "stories": [
+    {
+      "h": "King tides peak around Tacoma through Dec. 29",
+      "s": "Tacoma's king tides peak Dec. 23-29, with coastal flooding possible Thursday and Friday and minor flooding Saturday. Parks Tacoma is sandbagging near the Point Defiance promenade.",
+      "src": "Yahoo News (The News Tribune)",
+      "u": "https://www.yahoo.com/news/weather-news/articles/king-tides-return-pierce-county-133000530.html",
+      "t": "2026-12-23",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Arrests made in ax-wielding North Tacoma jewelry heist",
+      "s": "Two Seattle men and a Sammamish man have been arrested in the Nov. 25 armed robbery of Connections Fine Jewelry, where masked suspects used axes to smash display cases.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/ax-wielding-masked-crew-robbed-north-tacoma-jewelry-store-at-gunpoint-3-arrested-so-far-tacoma-crime-pierce-county-connections-fine-jewlery",
+      "t": "2026-12-22",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Fifth suspect jailed in deadly East Tacoma shooting",
+      "s": "A fifth wounded suspect was booked Wednesday after hospital clearance in the Nov. 29 East Q Street shooting that killed one man; four others already face murder and assault allegations.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/fifth-suspect-booked-in-tacoma-homicide-after-hospital-treatment-law-enforcement-tpd-gunshot-wounds-medically-cleared-gun-violence-critical-condition",
+      "t": "2026-12-23",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Pierce Transit free all day on New Year's Eve",
+      "s": "Pierce Transit rides are free through close of service.",
+      "date": "2026-12-31",
+      "src": "King County Metro",
+      "u": "https://kingcountymetro.blog/2026/12/22/ring-in-the-new-year-with-free-transit-across-king-county-and-the-region/"
+    },
+    {
+      "h": "Pierce Transit Sunday schedule, no Runner on New Year's Day",
+      "s": "Pierce Transit runs a Sunday schedule and Runner service does not operate.",
+      "date": "2027-01-01",
+      "src": "King County Metro",
+      "u": "https://kingcountymetro.blog/2026/12/22/ring-in-the-new-year-with-free-transit-across-king-county-and-the-region/"
+    }
+  ]
 }

@@ -1,63 +1,65 @@
 {
- "stories": [
-  {
-   "h": "King County outages under 18,500; south county nearly restored",
-   "s": "PSE said South King County fell from about 80,000 customers out to 3,900 by Wednesday afternoon, with most restorations expected by Thursday. Some may stay dark past Christmas.",
-   "src": "Federal Way Mirror",
-   "u": "https://www.federalwaymirror.com/2026/12/23/kent-apartment-residents-went-65-hours-without-power-storm-update/",
-   "t": "2026-12-23",
-   "impact": 4,
-   "act": true
-  },
-  {
-   "h": "Kent's West Hill neighborhood still dark on day four",
-   "s": "About 1,600 PSE customers south of Lake Fenwick between I-5 and Highway 167 were still without power Wednesday as winds returned. No firm restoration time was given.",
-   "src": "KOMO News",
-   "u": "https://komonews.com/news/local/pse-customers-in-kent-still-without-power-on-day-four-as-winds-return-wednesday-kent-west-hill-east-hill-kent-power-outage-storm-wind-lake-fenwick",
-   "t": "2026-12-23",
-   "impact": 3,
-   "act": true
-  },
-  {
-   "h": "Seattle schools plan would merge Sanislo into Highland Park",
-   "s": "A preliminary Seattle Public Schools proposal folds Sanislo Elementary into Highland Park for 2027-28, part of a nine-school consolidation. Public hearings are coming.",
-   "src": "Westside Seattle",
-   "u": "https://www.westsideseattle.com/robinson-papers/2026/12/23/westside-daily-briefing",
-   "t": "2026-12-23",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "New West Seattle shelter adds RV spaces and tiny homes",
-   "s": "Glassyard Commons on 2nd Ave. SW opened Dec. 17 with 72 RV safe-parking spots and 20 tiny homes, filled only through outreach referrals.",
-   "src": "Westside Seattle",
-   "u": "https://www.westsideseattle.com/robinson-papers/2026/12/23/westside-daily-briefing",
-   "t": "2026-12-23",
-   "impact": 2,
-   "act": false
-  }
- ],
- "coming": [
-  {
-   "h": "Severe-weather shelter activation ends",
-   "s": "King County's severe-weather shelters run through Thursday morning. The navigation hotline is (206) 245-1026.",
-   "date": "2026-12-24",
-   "src": "Capitol Hill Seattle Blog",
-   "u": "https://www.capitolhillseattle.com/2026/12/monday-great-rain-snow-storm-of-2026-updates-on-capitol-hill-utility-repairs-no-new-downed-wires-messy-streets-messy-sidewalks-and-gross-puddles/"
-  },
-  {
-   "h": "Renton's missed garbage collected",
-   "s": "Republic Services will pick up the residential carts it missed on Dec. 21.",
-   "date": "2026-12-28",
-   "src": "City of Renton",
-   "u": "https://www.rentonwa.gov/City-Services/Emergency-Management/Emergency-Information-and-Alerts/Current-Emergency-Information"
-  },
-  {
-   "h": "Alki Beach Polar Bear Plunge",
-   "s": "New Year's Day plunge at Alki Beach starts at 10 a.m.",
-   "date": "2027-01-01",
-   "src": "Westside Seattle",
-   "u": "https://www.westsideseattle.com/robinson-papers/2026/12/23/westside-daily-briefing"
-  }
- ]
+  "stories": [
+    {
+      "h": "High Wind Watch for North Bend, Sammamish-area foothills",
+      "s": "NWS warns east winds could gust 50 to 60 mph from late Friday night through Saturday morning in central King County foothills and valleys, strongest near North Bend and I-90. Downed trees and outages possible.",
+      "src": "National Weather Service Seattle",
+      "u": "https://forecast.weather.gov/product.php?site=sew&issuedby=SEW&product=NPW",
+      "t": "2026-12-24",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Metro, Link on Sunday schedules for Christmas Day",
+      "s": "Metro buses, Link and the First Hill Streetcar run Sunday service Friday; the Water Taxi, Everett Transit and South Lake Union Streetcar do not run, and Sounder is off.",
+      "src": "King County Metro",
+      "u": "https://kingcountymetro.blog/2026/12/22/ring-in-the-new-year-with-free-transit-across-king-county-and-the-region/",
+      "t": "2026-12-22",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Two unvaccinated kids have measles; exposure sites listed",
+      "s": "Public Health lists exposure sites including SoDo Costco, Seattle Children's, Sea-Tac Airport and Westfield Southcenter. People there should watch for symptoms through Jan. 4.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/2-unvaccinated-children-diagnosed-with-measles-in-king-county-multiple-locations-exposed-disease-vaccine-symptoms-fever-rash-cough-sneeze-air-spread-contact-seattle-renton-immune-mmr-safety-pandemic-hospital-doctor",
+      "t": "2026-12-23",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Seattle schools weigh closing nine buildings in 2027",
+      "s": "A revised plan would merge nine Seattle Public Schools buildings into 11 others in fall 2027, affecting about 1,300 students. The district promises no layoffs; a public meeting is set for January.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/seattle-superintendent-outlines-merger-plan-enrollment-goals-sps-crisis-in-the-classroom-education-budget-ben-shuldiner-2027-1300-students-king-county-staff-members",
+      "t": "2026-12-23",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Seattle's Sana gets FDA OK for diabetes cell therapy trial",
+      "s": "The FDA cleared Sana Biotechnology to start a small trial of SC451, a stem cell-derived islet therapy designed as a one-time type 1 diabetes treatment without immune-suppressing drugs.",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/24/sc451/",
+      "t": "2026-12-24",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Sea-Tac Airport parking rates rise",
+      "s": "General garage parking climbs to $42 a day and $273 a week; reserved parking rises to $52 a day.",
+      "date": "2027-01-01",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/sea-tac-airport-to-raise-parking-fees-starting-jan-1-citing-inflation-competitors-operating-costs-seattle-tacoma-flight-ticket-booking-travel-garage-economy-prices-commute-traffic-link-tax"
+    },
+    {
+      "h": "Metro on Sunday schedule, no Water Taxi on New Year's Day",
+      "s": "Regular fares resume; Metro runs a Sunday schedule and the King County Water Taxi does not operate.",
+      "date": "2027-01-01",
+      "src": "King County Metro",
+      "u": "https://kingcountymetro.blog/2026/12/22/ring-in-the-new-year-with-free-transit-across-king-county-and-the-region/"
+    }
+  ]
 }
