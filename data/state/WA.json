@@ -10,6 +10,15 @@
       "act": true
     },
     {
+      "h": "Ferguson declares emergency to speed power restoration",
+      "s": "The governor's proclamation eases trucking and vehicle rules so out-of-state utility crews can reach Washington faster. Close to 10,000 customers, mostly in King County, were still dark on Christmas Eve.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/gov-ferguson-emergency-wa-power-outages",
+      "t": "2026-12-24",
+      "impact": 4,
+      "act": false
+    },
+    {
       "h": "Another windy system may hit western Washington Saturday",
       "s": "KIRO 7 meteorologists say a low forming offshore could bring gusts near 50 mph Saturday, strongest near the Cascade foothills and possibly Sea-Tac. Timing and strength remain uncertain.",
       "src": "KIRO 7",
@@ -35,15 +44,6 @@
       "t": "2026-12-24",
       "impact": 3,
       "act": true
-    },
-    {
-      "h": "Capitol hearing visitors will face metal detectors in 2027",
-      "s": "Starting Jan. 11, the session's opening day, visitors entering the Cherberg and O'Brien buildings on committee days must pass metal detectors and bag screening. Frequent visitors can apply for a $15 background-checked pass.",
-      "src": "Washington State Standard",
-      "u": "https://washingtonstatestandard.com/2026/12/24/theres-a-new-twist-for-was-2027-legislative-session-metal-detectors/",
-      "t": "2026-12-24",
-      "impact": 2,
-      "act": false
     }
   ],
   "talking": [

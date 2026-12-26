@@ -1,6 +1,15 @@
 {
   "stories": [
     {
+      "h": "PSE warns East King County of multi-day outages",
+      "s": "Strong east winds late Friday into Saturday could topple trees on soggy ground around North Bend, Issaquah, Sammamish, Maple Valley and Enumclaw. PSE says outages could last several days and is adding crews.",
+      "src": "KIRO 7",
+      "u": "https://kiro7.com/news/local/pse-warns-possible-multi-day-power-outages-another-powerful-storm-approaches-western-washington/4UXACU4NFZCDVICL5YNV4YRFSE/",
+      "t": "2026-12-25",
+      "impact": 4,
+      "act": true
+    },
+    {
       "h": "High Wind Watch for North Bend, Sammamish-area foothills",
       "s": "NWS warns east winds could gust 50 to 60 mph from late Friday night through Saturday morning in central King County foothills and valleys, strongest near North Bend and I-90. Downed trees and outages possible.",
       "src": "National Weather Service Seattle",
@@ -34,15 +43,6 @@
       "u": "https://komonews.com/news/local/seattle-superintendent-outlines-merger-plan-enrollment-goals-sps-crisis-in-the-classroom-education-budget-ben-shuldiner-2027-1300-students-king-county-staff-members",
       "t": "2026-12-23",
       "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Seattle's Sana gets FDA OK for diabetes cell therapy trial",
-      "s": "The FDA cleared Sana Biotechnology to start a small trial of SC451, a stem cell-derived islet therapy designed as a one-time type 1 diabetes treatment without immune-suppressing drugs.",
-      "src": "Lynnwood Times",
-      "u": "https://lynnwoodtimes.com/2026/12/24/sc451/",
-      "t": "2026-12-24",
-      "impact": 2,
       "act": false
     }
   ],
