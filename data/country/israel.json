@@ -1,13 +1,13 @@
 {
   "stories": [
     {
-      "h": "Police to double presence at Tel Aviv rally tonight",
-      "s": "About 2,000 officers, including riot and Border Police, are expected at Saturday's anti-government protest after last week's clashes injured at least 43 officers.",
-      "src": "The Times of Israel",
-      "u": "https://www.timesofisrael.com/police-said-set-to-double-presence-at-tel-aviv-anti-government-rally-expecting-another-night-of-violence/",
+      "h": "Tel Aviv protest turns violent; 13 officers hurt",
+      "s": "Thousands of anti-government protesters spilled onto Tel Aviv's closed main highway, lit fires and threw bottles and barricades at police. Police reported 13 officers injured and several arrests as Eisenkot called the incitement a direct threat to society.",
+      "src": "Associated Press (via KSAT)",
+      "u": "https://www.ksat.com/news/world/2026/12/26/israels-new-leader-warns-against-incitement-as-latest-anti-government-protest-begins/",
       "t": "2026-12-26",
-      "impact": 3,
-      "act": true
+      "impact": 4,
+      "act": false
     },
     {
       "h": "Eisenkot calls Sunday meeting on racist violence",
