@@ -1,52 +1,50 @@
 {
   "stories": [
     {
-      "h": "Eisenkot tells cabinet Israel readying campaign to back US Iran blockade",
-      "s": "Briefing his security cabinet on his Trump talks, PM Gadi Eisenkot reportedly said Israel is preparing a military campaign supporting the US blockade of Iran, prioritizing target selection, per Channel 12.",
-      "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/eisenkot-briefs-security-cabinet-on-trump-talks-said-to-advance-iran-strike-plans/",
-      "t": "2026-12-25",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "Kaplan Street closed Saturday evening ahead of anti-government protest",
-      "s": "Police say Kaplan Street and nearby Tel Aviv roads close from 5:30 pm Saturday for a protest against Eisenkot's government; Ayalon Highway traffic may be restricted after earlier rallies turned violent.",
-      "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/liveblog_entry/police-update-public-on-preparations-for-sat-night-anti-government-protest-urges-attendees-to-act-responsibly",
-      "t": "2026-12-25",
+      "h": "Police to double presence at Tel Aviv rally tonight",
+      "s": "About 2,000 officers, including riot and Border Police, are expected at Saturday's anti-government protest after last week's clashes injured at least 43 officers.",
+      "src": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/police-said-set-to-double-presence-at-tel-aviv-anti-government-rally-expecting-another-night-of-violence/",
+      "t": "2026-12-26",
       "impact": 3,
       "act": true
     },
     {
-      "h": "Eisenkot seeks answers from Netanyahu on ending US military aid",
-      "s": "Eisenkot invited opposition leader Netanyahu to a briefing on his Trump meeting, saying he wants to learn what Netanyahu agreed on ending US aid; the IDF had budgeted $3.8 billion in US aid for 2027.",
-      "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/liveblog_entry/eisenkot-to-update-netanyahu-tomorrow-on-trump-meeting-told-reporters-he-wants-to-find-out-what-ex-pm-agreed-to-on-ending-military-aid/",
-      "t": "2026-12-24",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Barak, Olmert among 136 ex-lawmakers condemning anti-Arab violence",
-      "s": "Former MKs and ministers, including ex-PMs Ehud Barak and Ehud Olmert, signed a statement condemning attacks on Arab citizens amid a wave of far-right violence and warning racist incitement could lead to civil war.",
-      "src": "Times of Israel",
-      "u": "https://www.timesofisrael.com/liveblog_entry/136-former-mks-ministers-sign-letter-condemning-violence-and-pogroms-against-arabs/",
+      "h": "Eisenkot calls Sunday meeting on racist violence",
+      "s": "The prime minister warned protests must not turn into racist riots and ordered a National Security Council session on violence and incitement, with education officials taking part.",
+      "src": "i24NEWS",
+      "u": "https://www.i24news.tv/en/news/israel/politics/artc-eisenkot-warns-against-racist-violence-calls-sunday-meeting-on-incitement",
       "t": "2026-12-25",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Israeli strikes hit Hamas weapons sites across Gaza",
-      "s": "Israel struck three Gaza locations Friday after residents were warned to evacuate; no casualties were reported. Gaza's Health Ministry says at least 70 Palestinians have been killed since Eisenkot took office Dec. 10.",
-      "src": "Arab News",
-      "u": "https://www.arabnews.pk/middle-east/israeli-strikes-hit-across-gaza-3011040",
-      "t": "2026-12-25",
+      "h": "Israeli fire kills at least four in Gaza",
+      "s": "Two young men were shot in Beit Lahiya and two others died in a strike on al-Shati camp. The IDF says it hit militants who crossed toward its troops.",
+      "src": "WSLS (AP)",
+      "u": "https://www.wsls.com/news/world/2026/12/26/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news/",
+      "t": "2026-12-26",
       "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Board of Peace denies Kushner met Hamas leader",
+      "s": "The Gaza Board of Peace called a report of a Kushner meeting with Hamas's Khalil al-Hayya in Istanbul completely untrue. Hamas still refuses to disarm under the US plan.",
+      "src": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/liveblog-december-26-2026/",
+      "t": "2026-12-25",
+      "impact": 2,
       "act": false
     }
   ],
   "coming": [
+    {
+      "h": "National Security Council meets on violence and incitement",
+      "s": "Eisenkot's special session on anti-Arab violence and incitement, with the education minister attending.",
+      "date": "2026-12-27",
+      "src": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/eisenkot-calls-special-meeting-to-tackle-racist-violence-amid-wave-of-anti-arab-attacks/"
+    },
     {
       "h": "Expert committee on strengthening democracy to convene",
       "s": "Under the coalition's timeline, a committee on strengthening Israeli democracy is scheduled to convene, with six months to make recommendations.",

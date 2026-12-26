@@ -1,29 +1,20 @@
 {
   "stories": [
     {
-      "h": "Mountlake Terrace woman freed from ICE detention by judge",
-      "s": "A federal judge granted the habeas petition of a 25-year-old Mountlake Terrace woman arrested by ICE on a Sea-Tac jet bridge in November, and she left the Tacoma detention center Monday.",
-      "src": "Lynnwood Times",
-      "u": "https://lynnwoodtimes.com/2026/12/22/hernandez-mejia/",
-      "t": "2026-12-22",
-      "impact": 3,
-      "act": false
+      "h": "High Wind Warning near US 2 for Gold Bar and Monroe",
+      "s": "Southeast gusts of 50 mph or more are expected in the Snohomish County foothills through Saturday morning, strongest near the US 2 Cascade gap.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/pacific-northwest-weather/high-wind-warning/4316001",
+      "t": "2026-12-25",
+      "impact": 4,
+      "act": true
     },
     {
-      "h": "Everett's Paula Rhyne launches County Council campaign",
-      "s": "Everett City Council Vice President Paula Rhyne is running for Snohomish County Council District 2, covering Everett, Mukilteo and Tulalip, citing housing affordability and labor protections.",
+      "h": "Snohomish PUD clears last outages from snowstorm",
+      "s": "The PUD reported no outages on Christmas Day, down from a peak of about 74,800 customers last Sunday evening.",
       "src": "Lynnwood Times",
-      "u": "https://lynnwoodtimes.com/2026/12/23/rhyne/",
-      "t": "2026-12-23",
-      "impact": 2,
-      "act": false
-    },
-    {
-      "h": "Lynnwood hygiene center keeps serving during remodel",
-      "s": "The Jean Kim Foundation's Hygiene Center will operate from its back parking lot during a four-month renovation starting in February, after Rick Steves worked out a deal with the contractor.",
-      "src": "My Edmonds News",
-      "u": "https://myedmondsnews.com/2026/12/a-christmas-miracle-hygiene-center-in-lynnwood-gets-a-temporary-place-to-stay/",
-      "t": "2026-12-23",
+      "u": "https://lynnwoodtimes.com/2026/12/25/pse-christmas/",
+      "t": "2026-12-25",
       "impact": 2,
       "act": false
     }

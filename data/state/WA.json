@@ -1,67 +1,40 @@
 {
   "stories": [
     {
-      "h": "Cascade passes stay snowy as storm warning runs through Christmas",
-      "s": "A Winter Storm Warning for the Cascades lasts through Friday afternoon, with 4 to 8 more inches of snow possible. Lowlands get morning showers, then sunbreaks and highs in the upper 40s.",
-      "src": "FOX 13 Seattle",
-      "u": "https://www.fox13seattle.com/weather/seattle-weather-morning-showers-sunbreaks-christmas-day",
-      "t": "2026-12-24",
-      "impact": 4,
+      "h": "Foothills windstorm leaves nearly 60,000 without power in King County",
+      "s": "Gusts topped 60 mph at Hobart and reached the 50s in Snoqualmie and North Bend overnight. Fallen trees blocked parts of SR-18 and SR-169, per WSDOT.",
+      "src": "Emerald City Weather",
+      "u": "https://emeraldcityweather.com/wind-storm-could-bring-gusts-to-65-mph-and-power-outages-to-cascade-foothills/",
+      "t": "2026-12-26",
+      "impact": 5,
       "act": true
     },
     {
-      "h": "Ferguson declares emergency to speed power restoration",
-      "s": "The governor's proclamation eases trucking and vehicle rules so out-of-state utility crews can reach Washington faster. Close to 10,000 customers, mostly in King County, were still dark on Christmas Eve.",
-      "src": "FOX 13 Seattle",
-      "u": "https://www.fox13seattle.com/news/gov-ferguson-emergency-wa-power-outages",
-      "t": "2026-12-24",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "High Wind Warning for Puget Sound foothills into Saturday",
-      "s": "A warning now covers Cascade gaps and foothills in King, Snohomish and Pierce counties through Saturday morning. Enumclaw, North Bend, Issaquah, Gold Bar and Monroe could see gusts above 50 mph; more outages likely.",
-      "src": "KIRO 7",
-      "u": "https://www.kiro7.com/weather/forecasts/drier-conditions-thursday/PX25E7IDLRAHJEMIPT6KLXWNME/",
+      "h": "High Wind Warning for Cascade foothills until 11 a.m.",
+      "s": "The warning covers foothills in Snohomish, King and Pierce counties, with 50+ mph gusts possible in Enumclaw, North Bend, Issaquah, Gold Bar and Monroe. Mountain snow follows; Sunday looks calmer.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/pacific-northwest-weather/high-wind-warning/4316001",
       "t": "2026-12-25",
       "impact": 4,
       "act": true
     },
     {
-      "h": "King tides keep coastal flood alerts up through Friday",
-      "s": "Coastal flood advisories and warnings plus a High Surf Warning cover western Washington shorelines, with the greatest danger around high tide on the Pacific coast. Residents are told to avoid areas where waves can overwash roads.",
-      "src": "KIRO 7",
-      "u": "https://www.kiro7.com/news/local/king-tides-coastal-flooding-heavy-mountain-snow-hit-western-washington-christmas-eve/4CTCSLANAVGFVCPAKPS5TFJV6M/",
-      "t": "2026-12-24",
-      "impact": 3,
-      "act": true
-    },
-    {
-      "h": "PSE outage customers may qualify for credit, food aid",
-      "s": "With some PSE customers possibly dark until Saturday, a five-day outage may earn a $50 bill credit. SNAP recipients can seek DSHS food replacement within 10 days by calling 877-501-2233.",
-      "src": "KIRO 7",
-      "u": "https://www.kiro7.com/news/local/thousands-remain-without-power-christmas-eve-pse-warns-some-outages-could-last-until-saturday/R4D6GZW2CZHQ5F3H4QS7J56O74/",
-      "t": "2026-12-24",
-      "impact": 3,
+      "h": "PSE warns new outages could last several days",
+      "s": "Puget Sound Energy had nearly finished restoring last Sunday's 300,000+ outages before this storm. About 500 line workers and 60 tree crews are ready, with more arriving Saturday.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/pse-warns-of-more-multi-day-power-outages-as-another-storm-approaches-western-washington-winter-snow-wind-christmas-holiday-king-pierce-county-national-weather-service-nws",
+      "t": "2026-12-25",
+      "impact": 4,
       "act": true
     }
   ],
   "talking": [
     {
-      "h": "Seahawks host Rams on Christmas night with playoff spot at stake",
-      "s": "Seattle (9-5) holds a one-game edge over the Rams and Packers for the final NFC playoff spot; kickoff at Lumen Field is 5:15 p.m. Friday.",
-      "src": "KOMO",
-      "u": "https://komonews.com/sports/sports-content/biggest-game-of-the-season-seattle-seahawks-prepare-for-rams-on-friday-national-football-league-nfl-2025-super-bowl-wild-card-seven-seed-nfc-west-division",
-      "t": "2026-12-22",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Families face Christmas in the dark after snowstorm",
-      "s": "Thousands of PSE households, including a 99-unit Issaquah apartment building, likely won't have power back for Christmas, fueling frustration over how long restoration is taking.",
-      "src": "KUOW",
-      "u": "https://www.kuow.org/governing/2026-12-24/maybe-a-christmas-miracle-will-come-thousands-of-people-in-washington-still-without-power",
-      "t": "2026-12-24",
+      "h": "Seahawks beat Rams 20-13 on Christmas night",
+      "s": "Jaxon Smith-Njigba's 29-yard touchdown put Seattle ahead to stay. At 10-5, the Seahawks lead the Rams and Packers by two games for the last NFC playoff spot.",
+      "src": "Seattle Sports (AP)",
+      "u": "https://sports.mynorthwest.com/nfl/seattle-seahawks/recap-seattle-seahawks-top-los-angeles-rams-20-13-on-christmas-night",
+      "t": "2026-12-25",
       "impact": 3,
       "act": false
     }

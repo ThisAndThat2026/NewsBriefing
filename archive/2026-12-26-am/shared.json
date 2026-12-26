@@ -1,0 +1,177 @@
+{
+  "us": [
+    {
+      "h": "Arabella exits East as lake-effect snow targets western New York",
+      "s": "The storm winds down on Christmas Day, but lakeshore counties near Buffalo face 1 to 2 feet of snow and 50 mph gusts, while a Pacific system brings rain and mountain snow to the West.",
+      "src": "The Weather Channel",
+      "u": "https://weather.com/2026/12/25/travel/christmas-travel-forecast-storm",
+      "t": "2026-12-25",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Christmas Eve storm cuts power to 80,000+ in New England",
+      "s": "Connecticut was hit hardest as heavy rain and wind knocked out power across the region. A flood watch runs through Friday morning, and river flooding could last into next week.",
+      "src": "NBC Boston",
+      "u": "https://www.nbcboston.com/news/local/christmas-eve-storm-2026-in-boston-massachusetts-power-outages-flight-delays/4068366/",
+      "t": "2026-12-24",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Pentagon approves up to 800 military flight hours for ICE",
+      "s": "A Dec. 21 memo seen by Military Times allows up to six domestic deportation flights a week, plus three a week between Harlingen, Texas, and Honduras, if funding is available.",
+      "src": "Military Times",
+      "u": "https://www.militarytimes.com/news/pentagon-congress/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/",
+      "t": "2026-12-24",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Judge orders ICE to restore detainees to online locator",
+      "s": "A federal judge in Massachusetts temporarily blocked an ICE policy that had quietly removed thousands of people with final removal orders from its public detainee search tool since September.",
+      "src": "Yahoo News (MassLive)",
+      "u": "https://www.yahoo.com/news/us/articles/federal-judge-mass-blocks-trump-212555421.html",
+      "t": "2026-12-24",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Trump calls Cuba a failed nation, warns Iran",
+      "s": "Speaking at Mar-a-Lago on Christmas Eve, Trump said Rubio is in frequent talks with Cuba. He warned Tehran it must behave, amid reports of more U.S. troops at Guantanamo.",
+      "src": "Fox News",
+      "u": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
+      "t": "2026-12-24",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "world": [
+    {
+      "h": "US-brokered 48-hour Christmas truce holds shakily in Ukraine",
+      "s": "A two-day Russia-Ukraine ceasefire requested by Trump runs until late Dec 25, with each side alleging violations. It is the first of three planned holiday pauses; European leaders urged a continuous truce through Jan 8.",
+      "src": "News4JAX (AP)",
+      "u": "https://www.news4jax.com/news/world/2026/12/24/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/",
+      "t": "2026-12-24",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Tankers struck near Hormuz as Iran enforces shipping routes",
+      "s": "Iran says several tankers hit mines in the Strait of Hormuz on routes it deems unauthorised, while UKMTO reported projectile attacks off Oman. India says two crew are missing from one stricken tanker.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
+      "t": "2026-12-24",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Finland shoots down object that crossed from Russia's direction",
+      "s": "Finnish fighter jets downed a suspected drone or missile over central Finland after it entered from the east. No one was hurt; officials are investigating a possible sovereignty violation, likely Finland's first such shootdown since WWII.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation",
+      "t": "2026-12-24",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "US and China extend trade truce six months",
+      "s": "Washington and Beijing extended their tariff truce to July 10, 2027, ahead of a January expiry, keeping reduced tariff levels in place. Disputes over technology and AI chip exports remain unresolved.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+      "t": "2026-12-24",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Ethiopia's Abiy warns Sudan's RSF away from border",
+      "s": "Ethiopia's prime minister said his country won't allow attacks on Sudan from its soil, after Sudan's army reported drone strikes launched from Ethiopia. Both sides trade accusations as border military activity grows.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border",
+      "t": "2026-12-24",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "tech": [
+    {
+      "h": "Trump says he will sign chip export controls bill",
+      "s": "After weighing a veto, Trump said he will sign the Export Controls Modernization Act, which tightens advanced AI chip and chipmaking-tool exports and cloud access abroad. China may retaliate with rare earth curbs.",
+      "src": "SiliconANGLE",
+      "u": "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/",
+      "t": "2026-12-24",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Dutch court orders Meta to stop selling smart glasses",
+      "s": "An Amsterdam court's interim ruling halts sales of Meta's camera glasses in the Netherlands over covert-filming risks and bars using Dutch residents' recordings for AI training. Meta plans to appeal.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+      "t": "2026-12-24",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "SpaceX confirms throttling Starlink in Ukraine over drones",
+      "s": "SpaceX formally acknowledged slowing Starlink for Ukraine in October, saying drone-warfare use violated its contract. Ukraine disputes this, and Democrats may investigate in January.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+      "t": "2026-12-24",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Hochul signs extended New York data center moratorium",
+      "s": "New York's governor signed a bill pausing large new data centers, with a compromise 36-megawatt threshold, lasting until six months after a state grid review. Lawmakers will revisit tax breaks in January.",
+      "src": "WAMC",
+      "u": "https://www.wamc.org/news/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill",
+      "t": "2026-12-24",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "talking": [
+    {
+      "h": "Holiday retail spending up 5.7%, strongest since 2022",
+      "s": "Mastercard SpendingPulse data for Nov. 1 to Dec. 20 shows electronics up 18.4% and online sales up 13.7%, far ahead of in-store growth. The figures are not adjusted for inflation.",
+      "src": "PhillyVoice",
+      "u": "https://www.phillyvoice.com/holiday-spending-increased-2026-mastercard-report/",
+      "t": "2026-12-24",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Trump's NORAD Santa calls veer to Iran, watches, 'Home Alone 2'",
+      "s": "Fielding Santa-tracker calls from children and troops at Mar-a-Lago, Trump talked up the Venezuela raid and his watch company, and named his cameo film as his favorite.",
+      "src": "WKMG ClickOrlando (AP)",
+      "u": "https://www.clickorlando.com/news/politics/2026/12/25/iran-his-watches-and-home-alone-2-what-trump-told-kids-and-service-members-on-christmas-eve/",
+      "t": "2026-12-24",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Nor'easter to bring rain, wind and inland snow to the Northeast",
+      "s": "The storm forms off the mid-Atlantic Sunday night. It brings soaking rain along I-95, 6 to 12 inches of snow in the Catskills, Adirondacks and Green Mountains, and 40-60 mph gusts through Tuesday.",
+      "date": "2026-12-27",
+      "src": "AccuWeather",
+      "u": "https://www.accuweather.com/en/winter-weather/nasty-noreaster-to-unleash-wind-driven-rain-interior-snow-early-next-week/1980356"
+    },
+    {
+      "h": "Medicaid work requirements officially begin",
+      "s": "Federal rules for expansion adults take effect Jan. 1. About a dozen Republican-led states are enforcing them right away, while most others delay enforcement until July.",
+      "date": "2027-01-01",
+      "src": "PBS NewsHour (AP)",
+      "u": "https://www.pbs.org/newshour/health/12-republican-led-states-press-ahead-with-medicaid-work-rules-despite-the-option-for-delay"
+    },
+    {
+      "h": "Sixteen states raise minimum wage on New Year's Day",
+      "s": "More than 6.6 million workers get raises, including Michigan's jump to $15, along with increases in about 50 cities and counties.",
+      "date": "2027-01-01",
+      "src": "Economic Policy Institute",
+      "u": "https://www.epi.org/blog/sixteen-states-will-raise-their-minimum-wages-on-january-1-lifting-pay-for-over-6-6-million-workers/"
+    }
+  ]
+}

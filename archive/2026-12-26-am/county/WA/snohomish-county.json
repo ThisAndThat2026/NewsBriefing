@@ -1,0 +1,61 @@
+{
+  "stories": [
+    {
+      "h": "Mountlake Terrace woman freed from ICE detention by judge",
+      "s": "A federal judge granted the habeas petition of a 25-year-old Mountlake Terrace woman arrested by ICE on a Sea-Tac jet bridge in November, and she left the Tacoma detention center Monday.",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/22/hernandez-mejia/",
+      "t": "2026-12-22",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Everett's Paula Rhyne launches County Council campaign",
+      "s": "Everett City Council Vice President Paula Rhyne is running for Snohomish County Council District 2, covering Everett, Mukilteo and Tulalip, citing housing affordability and labor protections.",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/23/rhyne/",
+      "t": "2026-12-23",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Lynnwood hygiene center keeps serving during remodel",
+      "s": "The Jean Kim Foundation's Hygiene Center will operate from its back parking lot during a four-month renovation starting in February, after Rick Steves worked out a deal with the contractor.",
+      "src": "My Edmonds News",
+      "u": "https://myedmondsnews.com/2026/12/a-christmas-miracle-hygiene-center-in-lynnwood-gets-a-temporary-place-to-stay/",
+      "t": "2026-12-23",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Silvertips host Edmonton Oil Kings",
+      "s": "Everett Silvertips play at Angel of the Winds Arena at 4:05 p.m.",
+      "date": "2026-12-27",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/23/tulalip/"
+    },
+    {
+      "h": "New Year's Eve parties across Everett",
+      "s": "Options include a Gatsby swing night at APEX Everett and Disco by the Bay at Hotel Indigo Everett Waterfront.",
+      "date": "2026-12-31",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/24/snohomish-new/"
+    },
+    {
+      "h": "Edmonds Polar Bear Plunge",
+      "s": "The 20th annual plunge marches down Main Street to Brackett's Landing, entering the Sound at 1 p.m.; everyone welcome.",
+      "date": "2027-01-01",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/24/snohomish-new/"
+    },
+    {
+      "h": "Silvertips vs. Seattle Thunderbirds",
+      "s": "New Year's Day game at Angel of the Winds Arena at 5:05 p.m.",
+      "date": "2027-01-01",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/24/snohomish-new/"
+    }
+  ]
+}

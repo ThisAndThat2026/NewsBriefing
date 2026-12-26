@@ -1,30 +1,30 @@
 {
   "stories": [
     {
-      "h": "PSE warns East King County of multi-day outages",
-      "s": "Strong east winds late Friday into Saturday could topple trees on soggy ground around North Bend, Issaquah, Sammamish, Maple Valley and Enumclaw. PSE says outages could last several days and is adding crews.",
-      "src": "KIRO 7",
-      "u": "https://kiro7.com/news/local/pse-warns-possible-multi-day-power-outages-another-powerful-storm-approaches-western-washington/4UXACU4NFZCDVICL5YNV4YRFSE/",
-      "t": "2026-12-25",
+      "h": "Nearly 60,000 lose power as east winds hit the foothills",
+      "s": "Overnight gusts reached 61 mph at Hobart and 58 mph in Snoqualmie, cutting power across East King County early Saturday.",
+      "src": "Emerald City Weather",
+      "u": "https://emeraldcityweather.com/wind-storm-could-bring-gusts-to-65-mph-and-power-outages-to-cascade-foothills/",
+      "t": "2026-12-26",
+      "impact": 5,
+      "act": true
+    },
+    {
+      "h": "Fallen trees block SR-18 and SR-169",
+      "s": "WSDOT reported trees across SR-18 east of Tiger Mountain Summit and all lanes of SR-169 near Summit Drive and SE 400th Street. Check conditions before driving.",
+      "src": "Emerald City Weather",
+      "u": "https://emeraldcityweather.com/wind-storm-could-bring-gusts-to-65-mph-and-power-outages-to-cascade-foothills/",
+      "t": "2026-12-26",
       "impact": 4,
       "act": true
     },
     {
-      "h": "High Wind Warning for foothills overnight into Saturday",
-      "s": "A warning now covers Cascade gaps and foothills in King, Snohomish and Pierce counties through Saturday morning. Enumclaw, North Bend, Issaquah, Gold Bar and Monroe could see gusts above 50 mph; more outages likely.",
+      "h": "PSE warns East King County outages may last days",
+      "s": "North Bend, Snoqualmie, Maple Valley, Issaquah, Sammamish, Hobart, Black Diamond and Enumclaw face the highest risk. PSE urges households to plan for several days without power.",
       "src": "KIRO 7",
-      "u": "https://www.kiro7.com/weather/forecasts/drier-conditions-thursday/PX25E7IDLRAHJEMIPT6KLXWNME/",
+      "u": "https://www.kiro7.com/news/local/pse-warns-possible-multi-day-power-outages-another-powerful-storm-approaches-western-washington/4UXACU4NFZCDVICL5YNV4YRFSE/",
       "t": "2026-12-25",
       "impact": 4,
-      "act": true
-    },
-    {
-      "h": "Metro, Link on Sunday schedules for Christmas Day",
-      "s": "Metro buses, Link and the First Hill Streetcar run Sunday service Friday; the Water Taxi, Everett Transit and South Lake Union Streetcar do not run, and Sounder is off.",
-      "src": "King County Metro",
-      "u": "https://kingcountymetro.blog/2026/12/22/ring-in-the-new-year-with-free-transit-across-king-county-and-the-region/",
-      "t": "2026-12-22",
-      "impact": 3,
       "act": true
     },
     {
@@ -32,15 +32,6 @@
       "s": "Public Health lists exposure sites including SoDo Costco, Seattle Children's, Sea-Tac Airport and Westfield Southcenter. People there should watch for symptoms through Jan. 4.",
       "src": "KOMO",
       "u": "https://komonews.com/news/local/2-unvaccinated-children-diagnosed-with-measles-in-king-county-multiple-locations-exposed-disease-vaccine-symptoms-fever-rash-cough-sneeze-air-spread-contact-seattle-renton-immune-mmr-safety-pandemic-hospital-doctor",
-      "t": "2026-12-23",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Seattle schools weigh closing nine buildings in 2027",
-      "s": "A revised plan would merge nine Seattle Public Schools buildings into 11 others in fall 2027, affecting about 1,300 students. The district promises no layoffs; a public meeting is set for January.",
-      "src": "KOMO",
-      "u": "https://komonews.com/news/local/seattle-superintendent-outlines-merger-plan-enrollment-goals-sps-crisis-in-the-classroom-education-budget-ben-shuldiner-2027-1300-students-king-county-staff-members",
       "t": "2026-12-23",
       "impact": 3,
       "act": false

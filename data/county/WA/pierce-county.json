@@ -1,6 +1,24 @@
 {
   "stories": [
     {
+      "h": "Pierce foothills under High Wind Warning until 11 a.m.",
+      "s": "Gusts over 50 mph are possible along the Pierce and south King foothills, with more outages likely Saturday and several inches of snow in the mountains.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/pacific-northwest-weather/high-wind-warning/4316001",
+      "t": "2026-12-25",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Wind advisory for Bonney Lake, Buckley and Ashford",
+      "s": "Southeast gusts up to about 31 mph are forecast in eastern Pierce County into Saturday. Saturated soil makes falling trees and outages more likely.",
+      "src": "NewsBreak (The News Tribune)",
+      "u": "https://www.newsbreak.com/tacoma-news-tribune-1592581/5091362166690-wind-advisory-issued-for-parts-of-pierce-county-for-christmas-evening-saturday",
+      "t": "2026-12-25",
+      "impact": 3,
+      "act": true
+    },
+    {
       "h": "King tides peak around Tacoma through Dec. 29",
       "s": "Tacoma's king tides peak Dec. 23-29, with coastal flooding possible Thursday and Friday and minor flooding Saturday. Parks Tacoma is sandbagging near the Point Defiance promenade.",
       "src": "Yahoo News (The News Tribune)",
@@ -8,24 +26,6 @@
       "t": "2026-12-23",
       "impact": 3,
       "act": true
-    },
-    {
-      "h": "Arrests made in ax-wielding North Tacoma jewelry heist",
-      "s": "Two Seattle men and a Sammamish man have been arrested in the Nov. 25 armed robbery of Connections Fine Jewelry, where masked suspects used axes to smash display cases.",
-      "src": "KOMO",
-      "u": "https://komonews.com/news/local/ax-wielding-masked-crew-robbed-north-tacoma-jewelry-store-at-gunpoint-3-arrested-so-far-tacoma-crime-pierce-county-connections-fine-jewlery",
-      "t": "2026-12-22",
-      "impact": 2,
-      "act": false
-    },
-    {
-      "h": "Fifth suspect jailed in deadly East Tacoma shooting",
-      "s": "A fifth wounded suspect was booked Wednesday after hospital clearance in the Nov. 29 East Q Street shooting that killed one man; four others already face murder and assault allegations.",
-      "src": "KOMO",
-      "u": "https://komonews.com/news/local/fifth-suspect-booked-in-tacoma-homicide-after-hospital-treatment-law-enforcement-tpd-gunshot-wounds-medically-cleared-gun-violence-critical-condition",
-      "t": "2026-12-23",
-      "impact": 2,
-      "act": false
     }
   ],
   "coming": [
