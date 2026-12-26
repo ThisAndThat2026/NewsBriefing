@@ -10,11 +10,11 @@
       "act": true
     },
     {
-      "h": "High Wind Watch for North Bend, Sammamish-area foothills",
-      "s": "NWS warns east winds could gust 50 to 60 mph from late Friday night through Saturday morning in central King County foothills and valleys, strongest near North Bend and I-90. Downed trees and outages possible.",
-      "src": "National Weather Service Seattle",
-      "u": "https://forecast.weather.gov/product.php?site=sew&issuedby=SEW&product=NPW",
-      "t": "2026-12-24",
+      "h": "High Wind Warning for foothills overnight into Saturday",
+      "s": "A warning now covers Cascade gaps and foothills in King, Snohomish and Pierce counties through Saturday morning. Enumclaw, North Bend, Issaquah, Gold Bar and Monroe could see gusts above 50 mph; more outages likely.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/weather/forecasts/drier-conditions-thursday/PX25E7IDLRAHJEMIPT6KLXWNME/",
+      "t": "2026-12-25",
       "impact": 4,
       "act": true
     },
