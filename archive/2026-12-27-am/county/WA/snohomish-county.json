@@ -1,0 +1,52 @@
+{
+  "stories": [
+    {
+      "h": "High Wind Warning near US 2 for Gold Bar and Monroe",
+      "s": "Southeast gusts of 50 mph or more are expected in the Snohomish County foothills through Saturday morning, strongest near the US 2 Cascade gap.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/pacific-northwest-weather/high-wind-warning/4316001",
+      "t": "2026-12-25",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Snohomish PUD clears last outages from snowstorm",
+      "s": "The PUD reported no outages on Christmas Day, down from a peak of about 74,800 customers last Sunday evening.",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/25/pse-christmas/",
+      "t": "2026-12-25",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Silvertips host Edmonton Oil Kings",
+      "s": "Everett Silvertips play at Angel of the Winds Arena at 4:05 p.m.",
+      "date": "2026-12-27",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/23/tulalip/"
+    },
+    {
+      "h": "New Year's Eve parties across Everett",
+      "s": "Options include a Gatsby swing night at APEX Everett and Disco by the Bay at Hotel Indigo Everett Waterfront.",
+      "date": "2026-12-31",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/24/snohomish-new/"
+    },
+    {
+      "h": "Edmonds Polar Bear Plunge",
+      "s": "The 20th annual plunge marches down Main Street to Brackett's Landing, entering the Sound at 1 p.m.; everyone welcome.",
+      "date": "2027-01-01",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/24/snohomish-new/"
+    },
+    {
+      "h": "Silvertips vs. Seattle Thunderbirds",
+      "s": "New Year's Day game at Angel of the Winds Arena at 5:05 p.m.",
+      "date": "2027-01-01",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/24/snohomish-new/"
+    }
+  ]
+}

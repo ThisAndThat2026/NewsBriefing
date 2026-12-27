@@ -1,0 +1,113 @@
+{
+  "us": [
+    {
+      "h": "US warship filmed off Cuba as strike fears grow",
+      "s": "Cruise passengers filmed the USS Hershel \"Woody\" Williams about 12 km off Cuba's coast on Dec. 24. The US has cut fuel supplies to Cuba and held Caribbean drills; Havana has updated defense plans.",
+      "src": "The Spokesman-Review (Reuters)",
+      "u": "https://www.spokesman.com/stories/2026/dec/25/us-warship-spotted-off-cuba-as-fears-of-military-s/",
+      "t": "2026-12-25",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Storms snarl Christmas Day flights and knock out power in Maine",
+      "s": "More than 360 US flights were canceled and about 1,860 delayed Christmas morning, per FlightAware. Wind cut power to over 130,000 customers in Maine, and Buffalo lost about half its flights.",
+      "src": "Fox News",
+      "u": "https://www.foxnews.com/us/storms-force-hundreds-us-flight-cancellations-nearly-1900-delays-christmas-day",
+      "t": "2026-12-25",
+      "impact": 3,
+      "act": true
+    }
+  ],
+  "world": [
+    {
+      "h": "Russia strikes Kyiv as first Christmas truce expires",
+      "s": "Missiles hit Kyiv's Desnianskyi district soon after the Dec. 24-25 pause ended, killing one and injuring 13 and cutting some power and water. Two more truces are planned for New Year and Orthodox Christmas.",
+      "src": "Meduza",
+      "u": "https://meduza.io/en/feature/2026/12/26/russia-attacks-kyiv-immediately-after-first-christmas-ceasefire-ends",
+      "t": "2026-12-26",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Iraqi militia claims drone attack on US base in Kuwait",
+      "s": "Kataib Hezbollah said it struck a US base in Kuwait on Thursday; Kuwait confirmed a drone attack and called it a dangerous escalation. It follows a Tuesday strike on Ali Al Salem airbase.",
+      "src": "The National",
+      "u": "https://www.thenationalnews.com/news/gulf/2026/12/26/iraqs-kataib-hezbollah-claims-responsibility-for-drone-attack-on-kuwait/",
+      "t": "2026-12-26",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Finland probes suspected Russian airspace breach near Porvoo",
+      "s": "Finnish Hornet jets scrambled Friday night over a suspected Russian military plane in the Gulf of Finland. It comes days after Finland downed what it now calls a likely Russian cruise missile.",
+      "src": "The Copenhagen Post",
+      "u": "https://cphpost.dk/2026-12-26/global/russian-warplane-suspected-of-finnish-airspace-breach/",
+      "t": "2026-12-26",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "tech": [
+    {
+      "h": "Coinbase hit by $80M+ exploit of deposit bug",
+      "s": "An attacker abused a deposit-processing flaw on Christmas Day to drain an estimated $80 million-plus of Coinbase's own funds. The company says the bug is patched and customer funds were untouched.",
+      "src": "CoinDesk",
+      "u": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+      "t": "2026-12-25",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Google finds year-old root backdoor in Debian's anacron",
+      "s": "Anacron builds in Debian testing and unstable, Ubuntu 26.10 and Kali let a crafted local payload run as root. Debian stable is unaffected; Debian has reverted the malicious change.",
+      "src": "Security Affairs",
+      "u": "https://securityaffairs.com/206448/security/cve-2026-159651-google-uncovers-hidden-root-backdoor-in-linux-anacron.html",
+      "t": "2026-12-26",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Suspected AI hack hits South Korea customs traveler site",
+      "s": "Korea Customs Service says data on about 860,000 travelers, including names, birth dates and partial passport numbers, may be exposed. It hasn't confirmed AI was used or named suspects.",
+      "src": "The Next Web",
+      "u": "https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers",
+      "t": "2026-12-25",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "China vows countermeasures as Trump plans to sign chip bill",
+      "s": "The export-controls bill passed Congress without opposition and keeps top Nvidia-class chips out of China for at least 18 months. Trump says he won't veto it; Beijing accuses Washington of weaponizing trade.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+      "t": "2026-12-25",
+      "impact": 4,
+      "act": false
+    }
+  ],
+  "talking": [],
+  "coming": [
+    {
+      "h": "Nor'easter brings rain, wind and interior snow to the East",
+      "s": "Rain reaches the Mid-Atlantic Sunday and spreads into the Northeast through Tuesday, with coastal gusts of 40-50 mph Monday and heavier snow in upstate New York and northern New England.",
+      "date": "2026-12-27",
+      "src": "FOX Weather",
+      "u": "https://www.foxweather.com/weather-news/going-out-bang-coastal-storm-could-bomb-out-ring-new-year-along-east-coast"
+    },
+    {
+      "h": "Medicaid work requirements officially begin",
+      "s": "Federal rules for expansion adults take effect Jan. 1. About a dozen Republican-led states are enforcing them right away, while most others delay enforcement until July.",
+      "date": "2027-01-01",
+      "src": "PBS NewsHour (AP)",
+      "u": "https://www.pbs.org/newshour/health/12-republican-led-states-press-ahead-with-medicaid-work-rules-despite-the-option-for-delay"
+    },
+    {
+      "h": "Sixteen states raise minimum wage on New Year's Day",
+      "s": "More than 6.6 million workers get raises, including Michigan's jump to $15, along with increases in about 50 cities and counties.",
+      "date": "2027-01-01",
+      "src": "Economic Policy Institute",
+      "u": "https://www.epi.org/blog/sixteen-states-will-raise-their-minimum-wages-on-january-1-lifting-pay-for-over-6-6-million-workers/"
+    }
+  ]
+}

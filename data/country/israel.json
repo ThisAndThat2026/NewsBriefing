@@ -1,48 +1,48 @@
 {
   "stories": [
     {
-      "h": "Israel targets Hezbollah military chief near Beirut",
-      "s": "An Israeli airstrike hit an apartment in Dohat al-Hoss south of Beirut, aiming at Hezbollah commander Bilal Abu Issa. His death was not yet confirmed; it is the first strike near the capital since June's ceasefire, and Israel is braced for retaliation.",
-      "src": "CBS News",
-      "u": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
-      "t": "2026-12-26",
-      "impact": 5,
-      "act": false
-    },
-    {
-      "h": "Tel Aviv protest turns violent; 13 officers hurt",
-      "s": "Thousands of anti-government protesters spilled onto Tel Aviv's closed main highway, lit fires and threw bottles and barricades at police. Police reported 13 officers injured and several arrests as Eisenkot called the incitement a direct threat to society.",
-      "src": "Associated Press (via KSAT)",
-      "u": "https://www.ksat.com/news/world/2026/12/26/israels-new-leader-warns-against-incitement-as-latest-anti-government-protest-begins/",
+      "h": "IDF strikes Hezbollah's military chief near Beirut",
+      "s": "Israel says it targeted Bilal Abu Issa, Hezbollah's chief of staff, in a Dohat al-Hoss apartment and believes he was likely killed. The army is on alert for a response.",
+      "src": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/",
       "t": "2026-12-26",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Eisenkot calls Sunday meeting on racist violence",
-      "s": "The prime minister warned protests must not turn into racist riots and ordered a National Security Council session on violence and incitement, with education officials taking part.",
-      "src": "i24NEWS",
-      "u": "https://www.i24news.tv/en/news/israel/politics/artc-eisenkot-warns-against-racist-violence-calls-sunday-meeting-on-incitement",
-      "t": "2026-12-25",
+      "h": "Tel Aviv right-wing protest turns violent; 31 police hurt",
+      "s": "Rioters blocked the Ayalon Highway, set fires and chanted anti-Arab slogans Saturday night. About 100 were arrested and Magen David Adom treated 123 people.",
+      "src": "The Jerusalem Post",
+      "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919389",
+      "t": "2026-12-27",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Eisenkot vows a firm hand, calls emergency meeting",
+      "s": "The prime minister said violence won't be tolerated after protesters shut Tel Aviv's main highway for about seven hours. An emergency session on violence and incitement meets Sunday.",
+      "src": "The Irish Times",
+      "u": "https://www.irishtimes.com/world/middle-east/2026/12/27/eisenkot-to-hold-emergency-meeting-after-night-of-violent-protests-in-israel/",
+      "t": "2026-12-27",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Israeli fire kills at least 10 in Gaza",
-      "s": "Health officials counted deaths in Beit Lahiya, al-Shati camp and Gaza City, including an evening strike the IDF says targeted a senior Hamas figure. The ministry says 87 have been killed since Eisenkot took office.",
-      "src": "2 News (AP)",
-      "u": "https://www.2news.com/news/world/israeli-fire-kills-at-least-10-people-in-gaza-and-other-mideast-news/article_a4e84b69-070a-5064-9c23-b0f3b98d1123.html",
+      "h": "Israel strikes eastern Lebanon after rare evacuation warnings",
+      "s": "Strikes hit the Bekaa area Sunday morning. Lebanon says Saturday's Beirut-area strike killed three; Hezbollah called off an airport protest for a funeral.",
+      "src": "ClickOnDetroit (AP)",
+      "u": "https://www.clickondetroit.com/news/world/2026/12/27/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-mideast-news/",
+      "t": "2026-12-27",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Netanyahu rallies thousands against new government",
+      "s": "The opposition leader addressed the Tel Aviv crowd by video and urged supporters not to chant 'Death to Arabs.' Security for minister Yair Golan is at its highest level after death threats.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv",
       "t": "2026-12-26",
       "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Board of Peace denies Kushner met Hamas leader",
-      "s": "The Gaza Board of Peace called a report of a Kushner meeting with Hamas's Khalil al-Hayya in Istanbul completely untrue. Hamas still refuses to disarm under the US plan.",
-      "src": "The Times of Israel",
-      "u": "https://www.timesofisrael.com/liveblog-december-26-2026/",
-      "t": "2026-12-25",
-      "impact": 2,
       "act": false
     }
   ],

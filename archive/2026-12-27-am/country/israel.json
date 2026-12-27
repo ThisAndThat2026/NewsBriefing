@@ -1,0 +1,65 @@
+{
+  "stories": [
+    {
+      "h": "Israel targets Hezbollah military chief near Beirut",
+      "s": "An Israeli airstrike hit an apartment in Dohat al-Hoss south of Beirut, aiming at Hezbollah commander Bilal Abu Issa. His death was not yet confirmed; it is the first strike near the capital since June's ceasefire, and Israel is braced for retaliation.",
+      "src": "CBS News",
+      "u": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
+      "t": "2026-12-26",
+      "impact": 5,
+      "act": false
+    },
+    {
+      "h": "Tel Aviv protest turns violent; 13 officers hurt",
+      "s": "Thousands of anti-government protesters spilled onto Tel Aviv's closed main highway, lit fires and threw bottles and barricades at police. Police reported 13 officers injured and several arrests as Eisenkot called the incitement a direct threat to society.",
+      "src": "Associated Press (via KSAT)",
+      "u": "https://www.ksat.com/news/world/2026/12/26/israels-new-leader-warns-against-incitement-as-latest-anti-government-protest-begins/",
+      "t": "2026-12-26",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Eisenkot calls Sunday meeting on racist violence",
+      "s": "The prime minister warned protests must not turn into racist riots and ordered a National Security Council session on violence and incitement, with education officials taking part.",
+      "src": "i24NEWS",
+      "u": "https://www.i24news.tv/en/news/israel/politics/artc-eisenkot-warns-against-racist-violence-calls-sunday-meeting-on-incitement",
+      "t": "2026-12-25",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Israeli fire kills at least 10 in Gaza",
+      "s": "Health officials counted deaths in Beit Lahiya, al-Shati camp and Gaza City, including an evening strike the IDF says targeted a senior Hamas figure. The ministry says 87 have been killed since Eisenkot took office.",
+      "src": "2 News (AP)",
+      "u": "https://www.2news.com/news/world/israeli-fire-kills-at-least-10-people-in-gaza-and-other-mideast-news/article_a4e84b69-070a-5064-9c23-b0f3b98d1123.html",
+      "t": "2026-12-26",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Board of Peace denies Kushner met Hamas leader",
+      "s": "The Gaza Board of Peace called a report of a Kushner meeting with Hamas's Khalil al-Hayya in Istanbul completely untrue. Hamas still refuses to disarm under the US plan.",
+      "src": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/liveblog-december-26-2026/",
+      "t": "2026-12-25",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "National Security Council meets on violence and incitement",
+      "s": "Eisenkot's special session on anti-Arab violence and incitement, with the education minister attending.",
+      "date": "2026-12-27",
+      "src": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/eisenkot-calls-special-meeting-to-tackle-racist-violence-amid-wave-of-anti-arab-attacks/"
+    },
+    {
+      "h": "Expert committee on strengthening democracy to convene",
+      "s": "Under the coalition's timeline, a committee on strengthening Israeli democracy is scheduled to convene, with six months to make recommendations.",
+      "date": "2026-12-31",
+      "src": "Ynet News",
+      "u": "https://www.ynetnews.com/article/bjai11wlbmg"
+    }
+  ]
+}

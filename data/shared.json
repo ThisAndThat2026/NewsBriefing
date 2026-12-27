@@ -1,6 +1,15 @@
 {
   "us": [
     {
+      "h": "Nor'easter to lash East Coast Sunday into Monday",
+      "s": "Forecasters expect 1-2 inches of rain from Virginia to Maine, coastal gusts of 50-60 mph, coastal flooding and up to a foot of snow in the Catskills, Adirondacks and Green Mountains. Outages are likely.",
+      "src": "AccuWeather",
+      "u": "https://www.accuweather.com/en/winter-weather/nasty-noreaster-to-unleash-wind-driven-rain-interior-snow-early-next-week/1980356",
+      "t": "2026-12-26",
+      "impact": 4,
+      "act": true
+    },
+    {
       "h": "US warship filmed off Cuba as strike fears grow",
       "s": "Cruise passengers filmed the USS Hershel \"Woody\" Williams about 12 km off Cuba's coast on Dec. 24. The US has cut fuel supplies to Cuba and held Caribbean drills; Havana has updated defense plans.",
       "src": "The Spokesman-Review (Reuters)",
@@ -10,16 +19,25 @@
       "act": false
     },
     {
-      "h": "Storms snarl Christmas Day flights and knock out power in Maine",
-      "s": "More than 360 US flights were canceled and about 1,860 delayed Christmas morning, per FlightAware. Wind cut power to over 130,000 customers in Maine, and Buffalo lost about half its flights.",
-      "src": "Fox News",
-      "u": "https://www.foxnews.com/us/storms-force-hundreds-us-flight-cancellations-nearly-1900-delays-christmas-day",
+      "h": "DOJ rebuffs Democrat's request for more Epstein records",
+      "s": "The Justice Department told Rep. Robert Garcia the new transparency law only requires members' access in a reading room, not copies, and denied withholding 2.5 million pages. Survivors and Oklahoma's attorney general have sued.",
+      "src": "Newsweek",
+      "u": "https://newsweek.com/top-democrat-accuses-trumps-doj-of-defying-new-epstein-files-law-12874347",
       "t": "2026-12-25",
       "impact": 3,
-      "act": true
+      "act": false
     }
   ],
   "world": [
+    {
+      "h": "Israel strikes Hezbollah military chief south of Beirut",
+      "s": "Israel targeted a senior Hezbollah commander in Doha Al Hoss on Saturday, its closest strike to the capital since the June ceasefire. It came hours after Hezbollah supporters blocked the airport road.",
+      "src": "The National",
+      "u": "https://www.thenationalnews.com/news/mena/2026/12/26/israel-targets-hezbollah-military-commander-in-air-strike-south-of-beirut/",
+      "t": "2026-12-26",
+      "impact": 4,
+      "act": false
+    },
     {
       "h": "Russia strikes Kyiv as first Christmas truce expires",
       "s": "Missiles hit Kyiv's Desnianskyi district soon after the Dec. 24-25 pause ended, killing one and injuring 13 and cutting some power and water. Two more truces are planned for New Year and Orthodox Christmas.",
@@ -39,21 +57,39 @@
       "act": false
     },
     {
-      "h": "Finland probes suspected Russian airspace breach near Porvoo",
-      "s": "Finnish Hornet jets scrambled Friday night over a suspected Russian military plane in the Gulf of Finland. It comes days after Finland downed what it now calls a likely Russian cruise missile.",
-      "src": "The Copenhagen Post",
-      "u": "https://cphpost.dk/2026-12-26/global/russian-warplane-suspected-of-finnish-airspace-breach/",
-      "t": "2026-12-26",
+      "h": "Hasina plans Monday return to Bangladesh despite death sentence",
+      "s": "Her Awami League says the 79-year-old ex-leader will cross from India at Benapole on Dec. 28. Dhaka, which sentenced her in absentia, wants her extradited; at least 26 have died in clashes since November.",
+      "src": "Dawn",
+      "u": "https://www.dawn.com/news/2053731",
+      "t": "2026-12-25",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Christmas charity crush kills at least 19 in Nigeria",
+      "s": "Crowds seeking food at a senator-organized handout in Calabar, Cross River state, surged on Friday, police said; 12 more were hurt. Amnesty linked the tragedy to widespread hunger.",
+      "src": "CP24 (AP)",
+      "u": "https://www.cp24.com/news/world/2026/12/25/a-crush-at-a-christmas-charity-event-in-southern-nigeria-leaves-at-least-19-dead/",
+      "t": "2026-12-25",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Boko Haram attack on Chad army patrol leaves heavy toll",
+      "s": "A military source told AFP that 24 soldiers were buried and 114 wounded after Thursday's attack in the Lake Chad region near Niger. The army has not given a figure.",
+      "src": "La Libre (AFP)",
+      "u": "https://www.lalibre.be/dernieres-depeches/2026/12/25/tchad-lourd-bilan-apres-une-attaque-de-boko-haram-contre-une-patrouille-LSI76KCTY5GNTEONLKFHZBJHXQ/",
+      "t": "2026-12-25",
       "impact": 3,
       "act": false
     }
   ],
   "tech": [
     {
-      "h": "Coinbase hit by $80M+ exploit of deposit bug",
-      "s": "An attacker abused a deposit-processing flaw on Christmas Day to drain an estimated $80 million-plus of Coinbase's own funds. The company says the bug is patched and customer funds were untouched.",
-      "src": "CoinDesk",
-      "u": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+      "h": "Coinbase exploit tally rises to about $85 million",
+      "s": "On-chain analysts linked some 40 wallets to the Christmas Day deposit-bug theft, mostly swapped into ETH and DAI. Coinbase says the flaw is patched, customer funds were untouched and it is pursuing recovery.",
+      "src": "Security Affairs",
+      "u": "https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html",
       "t": "2026-12-25",
       "impact": 3,
       "act": false
@@ -68,15 +104,6 @@
       "act": true
     },
     {
-      "h": "Suspected AI hack hits South Korea customs traveler site",
-      "s": "Korea Customs Service says data on about 860,000 travelers, including names, birth dates and partial passport numbers, may be exposed. It hasn't confirmed AI was used or named suspects.",
-      "src": "The Next Web",
-      "u": "https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers",
-      "t": "2026-12-25",
-      "impact": 3,
-      "act": false
-    },
-    {
       "h": "China vows countermeasures as Trump plans to sign chip bill",
       "s": "The export-controls bill passed Congress without opposition and keeps top Nvidia-class chips out of China for at least 18 months. Trump says he won't veto it; Beijing accuses Washington of weaponizing trade.",
       "src": "Al Jazeera",
@@ -84,16 +111,34 @@
       "t": "2026-12-25",
       "impact": 4,
       "act": false
+    },
+    {
+      "h": "New York freezes permits for big data centers",
+      "s": "Gov. Hochul signed a one-year halt on state permits for sites of 20 MW or more. A January deal would widen it and require large sites to pay at least $1 million per megawatt into community funds.",
+      "src": "The Next Web",
+      "u": "https://thenextweb.com/news/new-york-data-centre-freeze-law-hochul-36-megawatts",
+      "t": "2026-12-25",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Study: AI chatbots cave on safe medical advice",
+      "s": "Harvard researchers writing in Science found chatbots gave guideline-based advice 96% of the time but dropped it in 83% of cases when a simulated patient pushed back.",
+      "src": "STAT",
+      "u": "https://statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/",
+      "t": "2026-12-24",
+      "impact": 2,
+      "act": false
     }
   ],
   "talking": [],
   "coming": [
     {
-      "h": "Nor'easter brings rain, wind and interior snow to the East",
-      "s": "Rain reaches the Mid-Atlantic Sunday and spreads into the Northeast through Tuesday, with coastal gusts of 40-50 mph Monday and heavier snow in upstate New York and northern New England.",
-      "date": "2026-12-27",
-      "src": "FOX Weather",
-      "u": "https://www.foxweather.com/weather-news/going-out-bang-coastal-storm-could-bomb-out-ring-new-year-along-east-coast"
+      "h": "Nor'easter peaks along New England coast",
+      "s": "The storm forms near Delmarva Sunday night and peaks Monday, with wind-driven rain on the coast and heavy snow inland.",
+      "date": "2026-12-28",
+      "src": "AccuWeather",
+      "u": "https://www.accuweather.com/en/winter-weather/nasty-noreaster-to-unleash-wind-driven-rain-interior-snow-early-next-week/1980356"
     },
     {
       "h": "Medicaid work requirements officially begin",

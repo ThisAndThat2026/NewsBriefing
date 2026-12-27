@@ -1,0 +1,56 @@
+{
+  "stories": [
+    {
+      "h": "Nearly 75,000 lose power as east winds hit the foothills",
+      "s": "By 6:30 a.m. Saturday about 75,000 King County customers were dark after gusts hit 61 mph at Hobart and 58 mph in Snoqualmie. Winds should ease by midday.",
+      "src": "Emerald City Weather",
+      "u": "https://emeraldcityweather.com/wind-storm-could-bring-gusts-to-65-mph-and-power-outages-to-cascade-foothills/",
+      "t": "2026-12-26",
+      "impact": 5,
+      "act": true
+    },
+    {
+      "h": "Fallen trees block SR-18 and SR-169",
+      "s": "WSDOT reported trees across SR-18 east of Tiger Mountain Summit and all lanes of SR-169 near Summit Drive and SE 400th Street. Check conditions before driving.",
+      "src": "Emerald City Weather",
+      "u": "https://emeraldcityweather.com/wind-storm-could-bring-gusts-to-65-mph-and-power-outages-to-cascade-foothills/",
+      "t": "2026-12-26",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "PSE warns East King County outages may last days",
+      "s": "North Bend, Snoqualmie, Maple Valley, Issaquah, Sammamish, Hobart, Black Diamond and Enumclaw face the highest risk. PSE urges households to plan for several days without power.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/pse-warns-possible-multi-day-power-outages-another-powerful-storm-approaches-western-washington/4UXACU4NFZCDVICL5YNV4YRFSE/",
+      "t": "2026-12-25",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Two unvaccinated kids have measles; exposure sites listed",
+      "s": "Public Health lists exposure sites including SoDo Costco, Seattle Children's, Sea-Tac Airport and Westfield Southcenter. People there should watch for symptoms through Jan. 4.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/2-unvaccinated-children-diagnosed-with-measles-in-king-county-multiple-locations-exposed-disease-vaccine-symptoms-fever-rash-cough-sneeze-air-spread-contact-seattle-renton-immune-mmr-safety-pandemic-hospital-doctor",
+      "t": "2026-12-23",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Sea-Tac Airport parking rates rise",
+      "s": "General garage parking climbs to $42 a day and $273 a week; reserved parking rises to $52 a day.",
+      "date": "2027-01-01",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/sea-tac-airport-to-raise-parking-fees-starting-jan-1-citing-inflation-competitors-operating-costs-seattle-tacoma-flight-ticket-booking-travel-garage-economy-prices-commute-traffic-link-tax"
+    },
+    {
+      "h": "Metro on Sunday schedule, no Water Taxi on New Year's Day",
+      "s": "Regular fares resume; Metro runs a Sunday schedule and the King County Water Taxi does not operate.",
+      "date": "2027-01-01",
+      "src": "King County Metro",
+      "u": "https://kingcountymetro.blog/2026/12/22/ring-in-the-new-year-with-free-transit-across-king-county-and-the-region/"
+    }
+  ]
+}

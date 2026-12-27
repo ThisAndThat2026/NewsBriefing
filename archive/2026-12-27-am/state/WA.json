@@ -1,0 +1,72 @@
+{
+  "stories": [
+    {
+      "h": "Foothills windstorm leaves about 75,000 without power in King County",
+      "s": "Gusts topped 60 mph at Hobart overnight, and outages in King County climbed to nearly 75,000 by 6:30 a.m. Fallen trees blocked parts of SR-18 and SR-169, per WSDOT.",
+      "src": "Emerald City Weather",
+      "u": "https://emeraldcityweather.com/wind-storm-could-bring-gusts-to-65-mph-and-power-outages-to-cascade-foothills/",
+      "t": "2026-12-26",
+      "impact": 5,
+      "act": true
+    },
+    {
+      "h": "High Wind Warning for Cascade foothills until 11 a.m.",
+      "s": "The warning covers foothills in Snohomish, King and Pierce counties, with 50+ mph gusts possible in Enumclaw, North Bend, Issaquah, Gold Bar and Monroe. Mountain snow follows; Sunday looks calmer.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/pacific-northwest-weather/high-wind-warning/4316001",
+      "t": "2026-12-25",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "PSE warns new outages could last several days",
+      "s": "Puget Sound Energy had nearly finished restoring last Sunday's 300,000+ outages before this storm. About 500 line workers and 60 tree crews are ready, with more arriving Saturday.",
+      "src": "KOMO",
+      "u": "https://komonews.com/news/local/pse-warns-of-more-multi-day-power-outages-as-another-storm-approaches-western-washington-winter-snow-wind-christmas-holiday-king-pierce-county-national-weather-service-nws",
+      "t": "2026-12-25",
+      "impact": 4,
+      "act": true
+    }
+  ],
+  "talking": [
+    {
+      "h": "Seahawks beat Rams 20-13 on Christmas night",
+      "s": "Jaxon Smith-Njigba's 29-yard touchdown put Seattle ahead to stay. At 10-5, the Seahawks lead the Rams and Packers by two games for the last NFC playoff spot.",
+      "src": "Seattle Sports (AP)",
+      "u": "https://sports.mynorthwest.com/nfl/seattle-seahawks/recap-seattle-seahawks-top-los-angeles-rams-20-13-on-christmas-night",
+      "t": "2026-12-25",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "WA State Ferries winter schedule begins",
+      "s": "The winter sailing schedule takes effect and runs through March 20, 2027.",
+      "date": "2026-12-27",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/holiday-storm-washington-state-ferries"
+    },
+    {
+      "h": "Tides cancel some Vashon and Southworth ferry sailings",
+      "s": "Some Fauntleroy/Vashon, Fauntleroy/Southworth and Southworth/Vashon sailings are canceled because of extreme tides.",
+      "date": "2026-12-29",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/holiday-storm-washington-state-ferries"
+    },
+    {
+      "h": "Free transit across Puget Sound on New Year's Eve",
+      "s": "Metro, Sound Transit, Community Transit, Everett Transit, Pierce Transit and Seattle Streetcar are fare-free; Metro and Link run free until 3 a.m. Jan. 1.",
+      "date": "2026-12-31",
+      "src": "King County Metro",
+      "u": "https://kingcountymetro.blog/2026/12/22/ring-in-the-new-year-with-free-transit-across-king-county-and-the-region/"
+    },
+    {
+      "h": "New Year's Day: Link on Sunday schedule, no Sounder",
+      "s": "Link and ST Express run Sunday schedules and Sounder trains do not operate on the holiday.",
+      "date": "2027-01-01",
+      "src": "Sound Transit",
+      "u": "https://www.soundtransit.org/ride-with-us/know-before-you-go/holiday-service"
+    }
+  ]
+}

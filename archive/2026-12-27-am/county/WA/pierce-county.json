@@ -1,0 +1,47 @@
+{
+  "stories": [
+    {
+      "h": "Pierce foothills under High Wind Warning until 11 a.m.",
+      "s": "Gusts over 50 mph are possible along the Pierce and south King foothills, with more outages likely Saturday and several inches of snow in the mountains.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/pacific-northwest-weather/high-wind-warning/4316001",
+      "t": "2026-12-25",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Wind advisory for Bonney Lake, Buckley and Ashford",
+      "s": "Southeast gusts up to about 31 mph are forecast in eastern Pierce County into Saturday. Saturated soil makes falling trees and outages more likely.",
+      "src": "NewsBreak (The News Tribune)",
+      "u": "https://www.newsbreak.com/tacoma-news-tribune-1592581/5091362166690-wind-advisory-issued-for-parts-of-pierce-county-for-christmas-evening-saturday",
+      "t": "2026-12-25",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "King tides peak around Tacoma through Dec. 29",
+      "s": "Tacoma's king tides peak Dec. 23-29, with coastal flooding possible Thursday and Friday and minor flooding Saturday. Parks Tacoma is sandbagging near the Point Defiance promenade.",
+      "src": "Yahoo News (The News Tribune)",
+      "u": "https://www.yahoo.com/news/weather-news/articles/king-tides-return-pierce-county-133000530.html",
+      "t": "2026-12-23",
+      "impact": 3,
+      "act": true
+    }
+  ],
+  "coming": [
+    {
+      "h": "Pierce Transit free all day on New Year's Eve",
+      "s": "Pierce Transit rides are free through close of service.",
+      "date": "2026-12-31",
+      "src": "King County Metro",
+      "u": "https://kingcountymetro.blog/2026/12/22/ring-in-the-new-year-with-free-transit-across-king-county-and-the-region/"
+    },
+    {
+      "h": "Pierce Transit Sunday schedule, no Runner on New Year's Day",
+      "s": "Pierce Transit runs a Sunday schedule and Runner service does not operate.",
+      "date": "2027-01-01",
+      "src": "King County Metro",
+      "u": "https://kingcountymetro.blog/2026/12/22/ring-in-the-new-year-with-free-transit-across-king-county-and-the-region/"
+    }
+  ]
+}
