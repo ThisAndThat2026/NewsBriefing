@@ -1,6 +1,15 @@
 {
   "stories": [
     {
+      "h": "Israel targets Hezbollah military chief near Beirut",
+      "s": "An Israeli airstrike hit an apartment in Dohat al-Hoss south of Beirut, aiming at Hezbollah commander Bilal Abu Issa. His death was not yet confirmed; it is the first strike near the capital since June's ceasefire, and Israel is braced for retaliation.",
+      "src": "CBS News",
+      "u": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
+      "t": "2026-12-26",
+      "impact": 5,
+      "act": false
+    },
+    {
       "h": "Tel Aviv protest turns violent; 13 officers hurt",
       "s": "Thousands of anti-government protesters spilled onto Tel Aviv's closed main highway, lit fires and threw bottles and barricades at police. Police reported 13 officers injured and several arrests as Eisenkot called the incitement a direct threat to society.",
       "src": "Associated Press (via KSAT)",
