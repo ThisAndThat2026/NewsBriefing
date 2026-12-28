@@ -1,6 +1,15 @@
 {
   "stories": [
     {
+      "h": "Wind advisory for foothills tonight into Monday morning",
+      "s": "The weather service expects east winds of 20–30 mph with gusts near 45 mph in King, Pierce, Snohomish and San Juan foothills and valleys from 7 p.m. Sunday to 10 a.m. Monday. Loose items, falling limbs and scattered outages are possible.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/wind-advisory-covers-foothills-and-valleys-across-3-western-washington-counties-king-pierce-and-snohomish-county-western-washington-weather-wind-incoming-storm",
+      "t": "2026-12-27",
+      "impact": 3,
+      "act": true
+    },
+    {
       "h": "Second windstorm knocks out power again on the Eastside",
       "s": "About 60,000 PSE customers lost power early Saturday, many in Sammamish, Issaquah, Carnation and Fall City; about 28,000 were still out by afternoon. PSE has no overall restoration time.",
       "src": "FOX 13 Seattle",
