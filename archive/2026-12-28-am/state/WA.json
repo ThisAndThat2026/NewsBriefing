@@ -1,0 +1,72 @@
+{
+  "stories": [
+    {
+      "h": "Wind advisory for foothills tonight into Monday morning",
+      "s": "The weather service expects east winds of 20–30 mph with gusts near 45 mph in King, Pierce, Snohomish and San Juan foothills and valleys from 7 p.m. Sunday to 10 a.m. Monday. Loose items, falling limbs and scattered outages are possible.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/wind-advisory-covers-foothills-and-valleys-across-3-western-washington-counties-king-pierce-and-snohomish-county-western-washington-weather-wind-incoming-storm",
+      "t": "2026-12-27",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Second windstorm knocks out power again on the Eastside",
+      "s": "About 60,000 PSE customers lost power early Saturday, many in Sammamish, Issaquah, Carnation and Fall City; about 28,000 were still out by afternoon. PSE has no overall restoration time.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/second-storm-knocks-out-power-again-sammamish-wa-after-christmas",
+      "t": "2026-12-26",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "King tide floods low streets; another high tide Sunday",
+      "s": "Seattle Public Utilities activated its South Park flood plan for Saturday's 13-foot tide along the Duwamish, and another high tide is expected Sunday.",
+      "src": "Westside Seattle",
+      "u": "https://www.westsideseattle.com/robinson-papers/2026/12/26/westside-daily-briefing",
+      "t": "2026-12-26",
+      "impact": 2,
+      "act": true
+    }
+  ],
+  "talking": [
+    {
+      "h": "Seahawks beat Rams 20-13 on Christmas night",
+      "s": "Jaxon Smith-Njigba's 29-yard touchdown put Seattle ahead to stay. At 10-5, the Seahawks lead the Rams and Packers by two games for the last NFC playoff spot.",
+      "src": "Seattle Sports (AP)",
+      "u": "https://sports.mynorthwest.com/nfl/seattle-seahawks/recap-seattle-seahawks-top-los-angeles-rams-20-13-on-christmas-night",
+      "t": "2026-12-25",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "WA State Ferries winter schedule begins",
+      "s": "The winter sailing schedule takes effect and runs through March 20, 2027.",
+      "date": "2026-12-27",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/holiday-storm-washington-state-ferries"
+    },
+    {
+      "h": "Tides cancel some Vashon and Southworth ferry sailings",
+      "s": "Some Fauntleroy/Vashon, Fauntleroy/Southworth and Southworth/Vashon sailings are canceled because of extreme tides.",
+      "date": "2026-12-29",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/holiday-storm-washington-state-ferries"
+    },
+    {
+      "h": "Free transit across Puget Sound on New Year's Eve",
+      "s": "Metro, Sound Transit, Community Transit, Everett Transit, Pierce Transit and Seattle Streetcar are fare-free; Metro and Link run free until 3 a.m. Jan. 1.",
+      "date": "2026-12-31",
+      "src": "King County Metro",
+      "u": "https://kingcountymetro.blog/2026/12/22/ring-in-the-new-year-with-free-transit-across-king-county-and-the-region/"
+    },
+    {
+      "h": "New Year's Day: Link on Sunday schedule, no Sounder",
+      "s": "Link and ST Express run Sunday schedules and Sounder trains do not operate on the holiday.",
+      "date": "2027-01-01",
+      "src": "Sound Transit",
+      "u": "https://www.soundtransit.org/ride-with-us/know-before-you-go/holiday-service"
+    }
+  ]
+}

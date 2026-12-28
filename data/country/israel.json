@@ -1,65 +1,50 @@
 {
   "stories": [
     {
-      "h": "IDF strikes Hezbollah's military chief near Beirut",
-      "s": "Israel says it targeted Bilal Abu Issa, Hezbollah's chief of staff, in a Dohat al-Hoss apartment and believes he was likely killed. The army is on alert for a response.",
-      "src": "The Times of Israel",
-      "u": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/",
-      "t": "2026-12-26",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "Tel Aviv right-wing protest turns violent; 31 police hurt",
-      "s": "Rioters blocked the Ayalon Highway, set fires and chanted anti-Arab slogans Saturday night. About 100 were arrested and Magen David Adom treated 123 people.",
+      "h": "Eisenkot forms task force after riots; 70 minors arrested",
+      "s": "At a security meeting Eisenkot led, police said 70 minors were arrested and soccer fans were heavily involved, and officials cited Iranian online meddling. Deputy PM Yoram Cohen will head an interministerial task force.",
       "src": "The Jerusalem Post",
-      "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919389",
-      "t": "2026-12-27",
+      "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919533",
+      "t": "2026-12-28",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Eisenkot vows a firm hand, calls emergency meeting",
-      "s": "The prime minister said violence won't be tolerated after protesters shut Tel Aviv's main highway for about seven hours. An emergency session on violence and incitement meets Sunday.",
-      "src": "The Irish Times",
-      "u": "https://www.irishtimes.com/world/middle-east/2026/12/27/eisenkot-to-hold-emergency-meeting-after-night-of-violent-protests-in-israel/",
+      "h": "Shin Bet expected to take on protest violence",
+      "s": "Officials say the security service will handle right-wing protest violence once Cohen's team finishes. Ministers reportedly backed it unanimously, though the agency was more cautious.",
+      "src": "Israel Hayom",
+      "u": "https://www.israelhayom.com/2026/12/28/shin-bet-to-enter-right-wing-protests-government-source-says/",
+      "t": "2026-12-28",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "IDF denies Beirut strikes after overnight blasts",
+      "s": "Lebanese security sources told Reuters of three strikes on Beirut's southern suburbs; the IDF denied it. Israel hit the Bekaa Sunday, a day after killing Hezbollah military chief Bilal Abu Issa.",
+      "src": "The Jerusalem Post",
+      "u": "https://www.jpost.com/israel-news/defense-news/article-919538",
+      "t": "2026-12-28",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Trump says he approved Hezbollah strike, presses on Syria",
+      "s": "In a Fox News interview, Trump said he signed off on killing Bilal Abu Issa, urged Eisenkot to seek normalization with Syria, and warned Iran over its nuclear program.",
+      "src": "The Jerusalem Post",
+      "u": "https://www.jpost.com/american-politics/article-919532",
       "t": "2026-12-27",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Israel strikes eastern Lebanon after rare evacuation warnings",
-      "s": "Strikes hit the Bekaa area Sunday morning. Lebanon says Saturday's Beirut-area strike killed three; Hezbollah called off an airport protest for a funeral.",
-      "src": "ClickOnDetroit (AP)",
-      "u": "https://www.clickondetroit.com/news/world/2026/12/27/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-mideast-news/",
+      "h": "Israel wins seat on UNICEF Executive Board",
+      "s": "Israel joined UNICEF's 36-member board and plans a child mental-health initiative, as UNICEF says 387 Gaza children have been killed since the October 2025 ceasefire.",
+      "src": "The Jerusalem Post",
+      "u": "https://www.jpost.com/israel-news/article-919530",
       "t": "2026-12-27",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Netanyahu rallies thousands against new government",
-      "s": "The opposition leader addressed the Tel Aviv crowd by video and urged supporters not to chant 'Death to Arabs.' Security for minister Yair Golan is at its highest level after death threats.",
-      "src": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv",
-      "t": "2026-12-26",
-      "impact": 3,
+      "impact": 2,
       "act": false
     }
   ],
-  "coming": [
-    {
-      "h": "National Security Council meets on violence and incitement",
-      "s": "Eisenkot's special session on anti-Arab violence and incitement, with the education minister attending.",
-      "date": "2026-12-27",
-      "src": "The Times of Israel",
-      "u": "https://www.timesofisrael.com/eisenkot-calls-special-meeting-to-tackle-racist-violence-amid-wave-of-anti-arab-attacks/"
-    },
-    {
-      "h": "Expert committee on strengthening democracy to convene",
-      "s": "Under the coalition's timeline, a committee on strengthening Israeli democracy is scheduled to convene, with six months to make recommendations.",
-      "date": "2026-12-31",
-      "src": "Ynet News",
-      "u": "https://www.ynetnews.com/article/bjai11wlbmg"
-    }
-  ]
+  "coming": []
 }

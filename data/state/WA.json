@@ -1,72 +1,104 @@
 {
   "stories": [
     {
-      "h": "Wind advisory for foothills tonight into Monday morning",
-      "s": "The weather service expects east winds of 20–30 mph with gusts near 45 mph in King, Pierce, Snohomish and San Juan foothills and valleys from 7 p.m. Sunday to 10 a.m. Monday. Loose items, falling limbs and scattered outages are possible.",
+      "h": "Wind advisory for Cascade foothills until 10 a.m.",
+      "s": "East winds of 20-30 mph with gusts near 45 mph are expected in foothills and valleys of Snohomish, King and Pierce counties this morning. Expect downed branches and scattered outages.",
       "src": "KOMO News",
       "u": "https://komonews.com/news/local/wind-advisory-covers-foothills-and-valleys-across-3-western-washington-counties-king-pierce-and-snohomish-county-western-washington-weather-wind-incoming-storm",
       "t": "2026-12-27",
-      "impact": 3,
+      "impact": 4,
       "act": true
     },
     {
-      "h": "Second windstorm knocks out power again on the Eastside",
-      "s": "About 60,000 PSE customers lost power early Saturday, many in Sammamish, Issaquah, Carnation and Fall City; about 28,000 were still out by afternoon. PSE has no overall restoration time.",
-      "src": "FOX 13 Seattle",
-      "u": "https://www.fox13seattle.com/news/second-storm-knocks-out-power-again-sammamish-wa-after-christmas",
-      "t": "2026-12-26",
-      "impact": 3,
+      "h": "Coastal flood advisory with Monday morning high tide",
+      "s": "High tides from about 7 to 11 a.m. could flood Seattle, Everett and Lynnwood shorelines, with isolated road closures. A stronger storm brings steady rain Tuesday and landslide risk stays elevated.",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/27/puget-sound/",
+      "t": "2026-12-27",
+      "impact": 4,
       "act": true
     },
     {
-      "h": "King tide floods low streets; another high tide Sunday",
-      "s": "Seattle Public Utilities activated its South Park flood plan for Saturday's 13-foot tide along the Duwamish, and another high tide is expected Sunday.",
-      "src": "Westside Seattle",
-      "u": "https://www.westsideseattle.com/robinson-papers/2026/12/26/westside-daily-briefing",
-      "t": "2026-12-26",
-      "impact": 2,
-      "act": true
+      "h": "Power back at Summit at Snoqualmie after tree outage",
+      "s": "PSE blamed a tree in its lines. Summit West lifts stayed idle, Summit Central closed early and night skiing was canceled before power returned Sunday afternoon; affected ticket holders get credit.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/local/power-outage-snoqualmie-pass/4316452",
+      "t": "2026-12-28",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Ferguson orders audit of Medicaid contractor over ICE data",
+      "s": "The Health Care Authority will audit claims processor Acentra Health, at its expense, to confirm patient data isn't reaching immigration agents. The governor says there's no sign of misuse.",
+      "src": "My Edmonds News (Washington State Standard)",
+      "u": "https://myedmondsnews.com/2026/12/wa-health-contractor-faces-audit-to-confirm-data-is-kept-from-ice/",
+      "t": "2026-12-27",
+      "impact": 3,
+      "act": false
     }
   ],
   "talking": [
     {
-      "h": "Seahawks beat Rams 20-13 on Christmas night",
-      "s": "Jaxon Smith-Njigba's 29-yard touchdown put Seattle ahead to stay. At 10-5, the Seahawks lead the Rams and Packers by two games for the last NFC playoff spot.",
-      "src": "Seattle Sports (AP)",
-      "u": "https://sports.mynorthwest.com/nfl/seattle-seahawks/recap-seattle-seahawks-top-los-angeles-rams-20-13-on-christmas-night",
-      "t": "2026-12-25",
-      "impact": 3,
+      "h": "Seahawks one win from clinching a playoff berth",
+      "s": "At 10-5 and holding the NFC's No. 7 seed, Seattle clinches with a win at Carolina on Jan. 3, or even with a loss if Green Bay doesn't beat Houston.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/sports/nfl/seattle-seahawks/seahawks-closing-playoff-berth-heres-who-seattle-fans-should-be-rooting/RL4FAGENHNCMTK7SGSBHGCTNDE/",
+      "t": "2026-12-26",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Kraken return from break on a four-game skid",
+      "s": "At 15-14-7, Seattle sits four points behind San Jose for the last Pacific playoff spot with four games in hand.",
+      "src": "NHL.com",
+      "u": "https://www.nhl.com/kraken/news/kraken-playoff-race-after-holiday-break-matty-beniers-brandon-montour",
+      "t": "2026-12-27",
+      "impact": 1,
       "act": false
     }
   ],
   "coming": [
     {
-      "h": "WA State Ferries winter schedule begins",
-      "s": "The winter sailing schedule takes effect and runs through March 20, 2027.",
-      "date": "2026-12-27",
-      "src": "FOX 13 Seattle",
-      "u": "https://www.fox13seattle.com/news/holiday-storm-washington-state-ferries"
-    },
-    {
       "h": "Tides cancel some Vashon and Southworth ferry sailings",
-      "s": "Some Fauntleroy/Vashon, Fauntleroy/Southworth and Southworth/Vashon sailings are canceled because of extreme tides.",
+      "s": "Extreme tides force cancellation of some Vashon/Southworth sailings.",
       "date": "2026-12-29",
       "src": "FOX 13 Seattle",
       "u": "https://www.fox13seattle.com/news/holiday-storm-washington-state-ferries"
     },
     {
+      "h": "Snow returns to the mountain passes",
+      "s": "Snoqualmie Pass could see 2-4 inches Wednesday night; Stevens Pass a few inches Tuesday and Wednesday nights.",
+      "date": "2026-12-30",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/27/puget-sound/"
+    },
+    {
       "h": "Free transit across Puget Sound on New Year's Eve",
-      "s": "Metro, Sound Transit, Community Transit, Everett Transit, Pierce Transit and Seattle Streetcar are fare-free; Metro and Link run free until 3 a.m. Jan. 1.",
+      "s": "Regional transit agencies offer free rides all day.",
       "date": "2026-12-31",
       "src": "King County Metro",
       "u": "https://kingcountymetro.blog/2026/12/22/ring-in-the-new-year-with-free-transit-across-king-county-and-the-region/"
     },
     {
-      "h": "New Year's Day: Link on Sunday schedule, no Sounder",
-      "s": "Link and ST Express run Sunday schedules and Sounder trains do not operate on the holiday.",
+      "h": "New state laws and $17.73 minimum wage take effect",
+      "s": "Washington's minimum wage rises to $17.73, along with new rules for rideshare pay, renter smart-lock privacy and AI chatbot disclosure.",
+      "date": "2027-01-01",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/new-washington-laws-2027-higher-minimum-wages-changes-drivers-renters-workers/LSSUOUDJVZHZ3AD476SBR6SYNY/"
+    },
+    {
+      "h": "New Year's Day: Link on Sunday schedule",
+      "s": "Sound Transit runs Link on a Sunday schedule for the holiday.",
       "date": "2027-01-01",
       "src": "Sound Transit",
       "u": "https://www.soundtransit.org/ride-with-us/know-before-you-go/holiday-service"
+    },
+    {
+      "h": "Seahawks at Panthers with playoff berth at stake",
+      "s": "Kickoff is 10 a.m. Pacific in Charlotte.",
+      "date": "2027-01-03",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/sports/nfl/seattle-seahawks/seahawks-closing-playoff-berth-heres-who-seattle-fans-should-be-rooting/RL4FAGENHNCMTK7SGSBHGCTNDE/"
     }
   ]
 }

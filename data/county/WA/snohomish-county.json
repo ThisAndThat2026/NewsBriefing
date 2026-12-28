@@ -1,30 +1,51 @@
 {
-  "stories": [],
-  "coming": [
+  "stories": [
     {
-      "h": "Silvertips host Edmonton Oil Kings",
-      "s": "Everett Silvertips play at Angel of the Winds Arena at 4:05 p.m.",
-      "date": "2026-12-27",
-      "src": "Lynnwood Times",
-      "u": "https://lynnwoodtimes.com/2026/12/23/tulalip/"
+      "h": "Wind advisory for Cascade foothills until 10 a.m.",
+      "s": "East winds of 20-30 mph with gusts near 45 mph are expected in foothills and valleys of Snohomish, King and Pierce counties this morning. Expect downed branches and scattered outages.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/wind-advisory-covers-foothills-and-valleys-across-3-western-washington-counties-king-pierce-and-snohomish-county-western-washington-weather-wind-incoming-storm",
+      "t": "2026-12-27",
+      "impact": 3,
+      "act": true
     },
     {
+      "h": "Everett, Lynnwood shorelines face morning tidal flooding",
+      "s": "A coastal flood advisory covers high tides from about 7 to 11 a.m., with isolated road closures possible. Steady rain arrives Tuesday and landslide risk remains elevated.",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/27/puget-sound/",
+      "t": "2026-12-27",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Snohomish County unemployment jumps to 5.4%",
+      "s": "November's preliminary rate rose from a revised 4.8%, now third highest in the state; Everett hit 5.8%. Nearly 2,000 fewer residents were employed.",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/27/november-unemployment/",
+      "t": "2026-12-27",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
       "h": "New Year's Eve parties across Everett",
-      "s": "Options include a Gatsby swing night at APEX Everett and Disco by the Bay at Hotel Indigo Everett Waterfront.",
+      "s": "Several venues host New Year's Eve celebrations.",
       "date": "2026-12-31",
       "src": "Lynnwood Times",
       "u": "https://lynnwoodtimes.com/2026/12/24/snohomish-new/"
     },
     {
       "h": "Edmonds Polar Bear Plunge",
-      "s": "The 20th annual plunge marches down Main Street to Brackett's Landing, entering the Sound at 1 p.m.; everyone welcome.",
+      "s": "Annual New Year's Day plunge in Edmonds.",
       "date": "2027-01-01",
       "src": "Lynnwood Times",
       "u": "https://lynnwoodtimes.com/2026/12/24/snohomish-new/"
     },
     {
       "h": "Silvertips vs. Seattle Thunderbirds",
-      "s": "New Year's Day game at Angel of the Winds Arena at 5:05 p.m.",
+      "s": "Everett hosts Seattle on New Year's Day.",
       "date": "2027-01-01",
       "src": "Lynnwood Times",
       "u": "https://lynnwoodtimes.com/2026/12/24/snohomish-new/"

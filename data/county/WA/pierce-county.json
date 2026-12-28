@@ -1,16 +1,35 @@
 {
-  "stories": [],
+  "stories": [
+    {
+      "h": "Wind advisory for Cascade foothills until 10 a.m.",
+      "s": "East winds of 20-30 mph with gusts near 45 mph are expected in foothills and valleys of Snohomish, King and Pierce counties this morning. Expect downed branches and scattered outages.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/wind-advisory-covers-foothills-and-valleys-across-3-western-washington-counties-king-pierce-and-snohomish-county-western-washington-weather-wind-incoming-storm",
+      "t": "2026-12-27",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Pierce County unemployment climbs to 5.7%",
+      "s": "The preliminary November rate rose from 5.1% in October, above King (5.3%) and Snohomish (5.4%). The statewide seasonally adjusted rate is 4.6%.",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/27/november-unemployment/",
+      "t": "2026-12-27",
+      "impact": 2,
+      "act": false
+    }
+  ],
   "coming": [
     {
       "h": "Pierce Transit free all day on New Year's Eve",
-      "s": "Pierce Transit rides are free through close of service.",
+      "s": "Fare-free rides across the region.",
       "date": "2026-12-31",
       "src": "King County Metro",
       "u": "https://kingcountymetro.blog/2026/12/22/ring-in-the-new-year-with-free-transit-across-king-county-and-the-region/"
     },
     {
       "h": "Pierce Transit Sunday schedule, no Runner on New Year's Day",
-      "s": "Pierce Transit runs a Sunday schedule and Runner service does not operate.",
+      "s": "Holiday service levels apply.",
       "date": "2027-01-01",
       "src": "King County Metro",
       "u": "https://kingcountymetro.blog/2026/12/22/ring-in-the-new-year-with-free-transit-across-king-county-and-the-region/"
