@@ -1,6 +1,15 @@
 {
   "stories": [
     {
+      "h": "Coastal flood warning for Pierce lowlands Tuesday",
+      "s": "Forecasters warn that Tuesday's 6 a.m. to noon high tide could put up to about 3 feet of water on low Pierce County shorelines, closing many roads and reaching homes and businesses.",
+      "src": "GovOneStop (NWS Seattle)",
+      "u": "https://govonestop.com/nws/washington-severe-coastal-flood-warning-effective-12282026-1423",
+      "t": "2026-12-28",
+      "impact": 4,
+      "act": true
+    },
+    {
       "h": "Wind advisory for Cascade foothills until 10 a.m.",
       "s": "East winds of 20-30 mph with gusts near 45 mph are expected in foothills and valleys of Snohomish, King and Pierce counties this morning. Expect downed branches and scattered outages.",
       "src": "KOMO News",

@@ -10,11 +10,11 @@
       "act": true
     },
     {
-      "h": "Coastal flood advisory with Monday morning high tide",
-      "s": "High tides from about 7 to 11 a.m. could flood Seattle, Everett and Lynnwood shorelines, with isolated road closures. A stronger storm brings steady rain Tuesday and landslide risk stays elevated.",
-      "src": "Lynnwood Times",
-      "u": "https://lynnwoodtimes.com/2026/12/27/puget-sound/",
-      "t": "2026-12-27",
+      "h": "Coastal flood warning for Tuesday morning high tide",
+      "s": "Forecasters upgraded to a warning for Tuesday 6 a.m. to noon. Up to about 3 feet of water could cover low-lying Seattle and south King shorelines, closing many roads and reaching homes.",
+      "src": "GovOneStop (NWS Seattle)",
+      "u": "https://govonestop.com/nws/washington-severe-coastal-flood-warning-effective-12282026-1423",
+      "t": "2026-12-28",
       "impact": 4,
       "act": true
     },
