@@ -1,86 +1,68 @@
 {
-  "stories": [
-    {
-      "h": "South Park flood risk stays high through Wednesday",
-      "s": "King tides pushed the Duwamish into parts of South Park. Seattle Public Utilities reinforced a flood wall, is pumping water and offers sandbags at 8th Ave. S. and S. Monroe St.",
-      "src": "KIRO 7",
-      "u": "https://www.kiro7.com/news/local/seattles-south-park-hit-by-holiday-king-tide-flooding-duwamish-river-levels-climb/UZ2ZBDH3NZBYLFH5272SHBKMFU/",
-      "t": "2026-12-26",
-      "impact": 4,
-      "act": true
-    },
-    {
-      "h": "Coastal flood warning for Tuesday morning high tide",
-      "s": "Forecasters upgraded to a warning for Tuesday 6 a.m. to noon. Up to about 3 feet of water could cover low-lying Seattle and south King shorelines, closing many roads and reaching homes.",
-      "src": "GovOneStop (NWS Seattle)",
-      "u": "https://govonestop.com/nws/washington-severe-coastal-flood-warning-effective-12282026-1423",
-      "t": "2026-12-28",
-      "impact": 4,
-      "act": true
-    },
-    {
-      "h": "Wind advisory for Cascade foothills until 10 a.m.",
-      "s": "East winds of 20-30 mph with gusts near 45 mph are expected in foothills and valleys of Snohomish, King and Pierce counties this morning. Expect downed branches and scattered outages.",
-      "src": "KOMO News",
-      "u": "https://komonews.com/news/local/wind-advisory-covers-foothills-and-valleys-across-3-western-washington-counties-king-pierce-and-snohomish-county-western-washington-weather-wind-incoming-storm",
-      "t": "2026-12-27",
-      "impact": 3,
-      "act": true
-    },
-    {
-      "h": "Seattle pays nearly $750K to two fired SPD executives",
-      "s": "Former COO Brian Maxey and former top attorney Rebecca Boatright get $339,500 each after saying they were fired for flagging department problems. The city admits no wrongdoing.",
-      "src": "KIRO 7",
-      "u": "https://kiro7.com/news/local/seattle-taxpayers-hook-nearly-750k-after-former-police-execs-settle/3DXKYE3BFVF7JOL7Z4IOOJOMEE",
-      "t": "2026-12-28",
-      "impact": 2,
-      "act": false
-    },
-    {
-      "h": "Fire at Alki restaurant displaces upstairs residents",
-      "s": "A Sunday morning fire at Alki Pho & Bar spread through vents into a second-floor home, displacing at least four people and pets. One worker was taken to a hospital as a precaution.",
-      "src": "KOMO News",
-      "u": "https://komonews.com/news/local/fire-fighters-crews-responding-to-fire-at-alki-beach-restaurant-breaking-news-full-response-fire-smoke-elliot-bay-west-seattle",
-      "t": "2026-12-27",
-      "impact": 2,
-      "act": false
-    }
-  ],
-  "coming": [
-    {
-      "h": "Vashon ferry sailings canceled for extreme tides",
-      "s": "Some Vashon/Southworth sailings are canceled.",
-      "date": "2026-12-29",
-      "src": "FOX 13 Seattle",
-      "u": "https://www.fox13seattle.com/news/holiday-storm-washington-state-ferries"
-    },
-    {
-      "h": "Free transit on New Year's Eve",
-      "s": "King County Metro and regional partners are fare-free all day.",
-      "date": "2026-12-31",
-      "src": "King County Metro",
-      "u": "https://kingcountymetro.blog/2026/12/22/ring-in-the-new-year-with-free-transit-across-king-county-and-the-region/"
-    },
-    {
-      "h": "Sea-Tac Airport parking rates rise",
-      "s": "Higher parking fees begin at Sea-Tac.",
-      "date": "2027-01-01",
-      "src": "KOMO News",
-      "u": "https://komonews.com/news/local/sea-tac-airport-to-raise-parking-fees-starting-jan-1-citing-inflation-competitors-operating-costs-seattle-tacoma-flight-ticket-booking-travel-garage-economy-prices-commute-traffic-link-tax"
-    },
-    {
-      "h": "Metro on Sunday schedule, no Water Taxi on New Year's Day",
-      "s": "Buses run Sunday service for the holiday.",
-      "date": "2027-01-01",
-      "src": "King County Metro",
-      "u": "https://kingcountymetro.blog/2026/12/22/ring-in-the-new-year-with-free-transit-across-king-county-and-the-region/"
-    },
-    {
-      "h": "Alki Beach Polar Bear Plunge",
-      "s": "Starts at 10 a.m. at the Alki Beach Bathhouse.",
-      "date": "2027-01-01",
-      "src": "Westside Seattle",
-      "u": "https://www.westsideseattle.com/robinson-papers/2026/12/27/westside-daily-briefing"
-    }
-  ]
+ "stories": [
+  {
+   "h": "Coastal flood warning for Seattle, south King shorelines this morning",
+   "s": "NWS warns of 3 to 3.25 feet of shoreline inundation from 6 a.m. to noon Tuesday; Des Moines high tide near 9:25 a.m. Road closures and flooded low-lying buildings possible.",
+   "src": "Yahoo News (KING 5)",
+   "u": "https://www.yahoo.com/news/weather-news/articles/coastal-flood-warning-effect-tuesday-232833946.html",
+   "t": "2026-12-28",
+   "impact": 4,
+   "act": true
+  },
+  {
+   "h": "King County confirms fifth child measles case in two weeks",
+   "s": "The newest case is an unvaccinated child linked to an earlier case. People exposed at listed Seattle Children's, Federal Way, Renton and Tukwila sites should watch for symptoms into early January.",
+   "src": "Seattle Weekly",
+   "u": "https://www.seattleweekly.com/2026/12/28/king-county-reports-5th-measles-case-in-2-weeks/",
+   "t": "2026-12-28",
+   "impact": 3,
+   "act": true
+  },
+  {
+   "h": "Seattle adds police patrols after small-business break-ins",
+   "s": "Mayor Katie Wilson announced extra bike and foot patrols after Capitol Hill burglaries and urged owners to call 911. City repair and security funds reimburse eligible businesses.",
+   "src": "KUOW",
+   "u": "https://www.kuow.org/governing/2026-12-28/seattle-adds-patrols-as-break-ins-hit-small-businesses",
+   "t": "2026-12-28",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Free Metro, Link and Water Taxi rides on New Year's Eve",
+   "s": "Metro and Sound Transit are fare-free 3 a.m. Dec. 31 to 3 a.m. Jan. 1, with late Link trains. On Jan. 1, Metro and Link run Sunday schedules and the Water Taxi doesn't sail.",
+   "date": "2026-12-31",
+   "src": "King County",
+   "u": "https://content.govdelivery.com/accounts/WAKING/bulletins/4376756"
+  },
+  {
+   "h": "Seattle Center New Year's Eve fireworks and light shows",
+   "s": "An exclusion zone near the Space Needle starts at 4:30 p.m. Needle light shows run every half hour from 10 p.m., with fireworks just before midnight.",
+   "date": "2026-12-31",
+   "src": "Seattle Center",
+   "u": "https://seattlecenter.com/events/featured-events/new-years-eve"
+  },
+  {
+   "h": "Sea-Tac airport parking rates rise Jan. 1",
+   "s": "General garage parking goes to $9 an hour and $42 a day, up from $8 and $37; weekly rises to $273.",
+   "date": "2027-01-01",
+   "src": "MyNorthwest",
+   "u": "https://mynorthwest.com/local/sea-tac-airport-parking-rates/4307096"
+  },
+  {
+   "h": "Alki Beach Polar Bear Plunge on New Year's Day",
+   "s": "The plunge and cocoa warmup start at 10 a.m. near the Alki Bathhouse; a Runner Resolution 5K also leaves California Ave SW at 10 a.m.",
+   "date": "2027-01-01",
+   "src": "Westside Seattle",
+   "u": "https://www.westsideseattle.com/robinson-papers/2026/12/28/westside-daily-briefing"
+  },
+  {
+   "h": "Seattle Public Schools hearings on school consolidation",
+   "s": "Three evening public hearings, Jan. 4 to 6 at 6:30 p.m., include the proposed merger of Sanislo Elementary into Highland Park Elementary.",
+   "date": "2027-01-04",
+   "src": "Westside Seattle",
+   "u": "https://www.westsideseattle.com/robinson-papers/2026/12/28/westside-daily-briefing"
+  }
+ ]
 }

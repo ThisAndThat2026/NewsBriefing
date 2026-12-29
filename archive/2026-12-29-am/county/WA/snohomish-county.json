@@ -1,0 +1,54 @@
+{
+  "stories": [
+    {
+      "h": "Wind advisory for Cascade foothills until 10 a.m.",
+      "s": "East winds of 20-30 mph with gusts near 45 mph are expected in foothills and valleys of Snohomish, King and Pierce counties this morning. Expect downed branches and scattered outages.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/wind-advisory-covers-foothills-and-valleys-across-3-western-washington-counties-king-pierce-and-snohomish-county-western-washington-weather-wind-incoming-storm",
+      "t": "2026-12-27",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Everett, Lynnwood under coastal flood warning Tuesday",
+      "s": "Forecasters upgraded to a warning for Tuesday 6 a.m. to noon. Up to about 3 feet of water could cover low shorelines around Everett, Marysville and Lynnwood, closing many roads.",
+      "src": "GovOneStop (NWS Seattle)",
+      "u": "https://govonestop.com/nws/washington-severe-coastal-flood-warning-effective-12282026-1423",
+      "t": "2026-12-28",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Snohomish County unemployment jumps to 5.4%",
+      "s": "November's preliminary rate rose from a revised 4.8%, now third highest in the state; Everett hit 5.8%. Nearly 2,000 fewer residents were employed.",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/27/november-unemployment/",
+      "t": "2026-12-27",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "New Year's Eve parties across Everett",
+      "s": "Several venues host New Year's Eve celebrations.",
+      "date": "2026-12-31",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/24/snohomish-new/"
+    },
+    {
+      "h": "Edmonds Polar Bear Plunge",
+      "s": "Annual New Year's Day plunge in Edmonds.",
+      "date": "2027-01-01",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/24/snohomish-new/"
+    },
+    {
+      "h": "Silvertips vs. Seattle Thunderbirds",
+      "s": "Everett hosts Seattle on New Year's Day.",
+      "date": "2027-01-01",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/24/snohomish-new/"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "stories": [
+    {
+      "h": "Eisenkot forms task force after riots; 70 minors arrested",
+      "s": "At a security meeting Eisenkot led, police said 70 minors were arrested and soccer fans were heavily involved, and officials cited Iranian online meddling. Deputy PM Yoram Cohen will head an interministerial task force.",
+      "src": "The Jerusalem Post",
+      "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919533",
+      "t": "2026-12-28",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Shin Bet expected to take on protest violence",
+      "s": "Officials say the security service will handle right-wing protest violence once Cohen's team finishes. Ministers reportedly backed it unanimously, though the agency was more cautious.",
+      "src": "Israel Hayom",
+      "u": "https://www.israelhayom.com/2026/12/28/shin-bet-to-enter-right-wing-protests-government-source-says/",
+      "t": "2026-12-28",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "IDF denies Beirut strikes after overnight blasts",
+      "s": "Lebanese security sources told Reuters of three strikes on Beirut's southern suburbs; the IDF denied it. Israel hit the Bekaa Sunday, a day after killing Hezbollah military chief Bilal Abu Issa.",
+      "src": "The Jerusalem Post",
+      "u": "https://www.jpost.com/israel-news/defense-news/article-919538",
+      "t": "2026-12-28",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Trump says he approved Hezbollah strike, presses on Syria",
+      "s": "In a Fox News interview, Trump said he signed off on killing Bilal Abu Issa, urged Eisenkot to seek normalization with Syria, and warned Iran over its nuclear program.",
+      "src": "The Jerusalem Post",
+      "u": "https://www.jpost.com/american-politics/article-919532",
+      "t": "2026-12-27",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Israel wins seat on UNICEF Executive Board",
+      "s": "Israel joined UNICEF's 36-member board and plans a child mental-health initiative, as UNICEF says 387 Gaza children have been killed since the October 2025 ceasefire.",
+      "src": "The Jerusalem Post",
+      "u": "https://www.jpost.com/israel-news/article-919530",
+      "t": "2026-12-27",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": []
+}

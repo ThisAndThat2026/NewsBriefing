@@ -1,47 +1,54 @@
 {
-  "stories": [
-    {
-      "h": "Coastal flood warning for Pierce lowlands Tuesday",
-      "s": "Forecasters warn that Tuesday's 6 a.m. to noon high tide could put up to about 3 feet of water on low Pierce County shorelines, closing many roads and reaching homes and businesses.",
-      "src": "GovOneStop (NWS Seattle)",
-      "u": "https://govonestop.com/nws/washington-severe-coastal-flood-warning-effective-12282026-1423",
-      "t": "2026-12-28",
-      "impact": 4,
-      "act": true
-    },
-    {
-      "h": "Wind advisory for Cascade foothills until 10 a.m.",
-      "s": "East winds of 20-30 mph with gusts near 45 mph are expected in foothills and valleys of Snohomish, King and Pierce counties this morning. Expect downed branches and scattered outages.",
-      "src": "KOMO News",
-      "u": "https://komonews.com/news/local/wind-advisory-covers-foothills-and-valleys-across-3-western-washington-counties-king-pierce-and-snohomish-county-western-washington-weather-wind-incoming-storm",
-      "t": "2026-12-27",
-      "impact": 3,
-      "act": true
-    },
-    {
-      "h": "Pierce County unemployment climbs to 5.7%",
-      "s": "The preliminary November rate rose from 5.1% in October, above King (5.3%) and Snohomish (5.4%). The statewide seasonally adjusted rate is 4.6%.",
-      "src": "Lynnwood Times",
-      "u": "https://lynnwoodtimes.com/2026/12/27/november-unemployment/",
-      "t": "2026-12-27",
-      "impact": 2,
-      "act": false
-    }
-  ],
-  "coming": [
-    {
-      "h": "Pierce Transit free all day on New Year's Eve",
-      "s": "Fare-free rides across the region.",
-      "date": "2026-12-31",
-      "src": "King County Metro",
-      "u": "https://kingcountymetro.blog/2026/12/22/ring-in-the-new-year-with-free-transit-across-king-county-and-the-region/"
-    },
-    {
-      "h": "Pierce Transit Sunday schedule, no Runner on New Year's Day",
-      "s": "Holiday service levels apply.",
-      "date": "2027-01-01",
-      "src": "King County Metro",
-      "u": "https://kingcountymetro.blog/2026/12/22/ring-in-the-new-year-with-free-transit-across-king-county-and-the-region/"
-    }
-  ]
+ "stories": [
+  {
+   "h": "Coastal flood warning for Pierce County lowlands this morning",
+   "s": "NWS Seattle warns of 3 to 3.25 feet of shoreline inundation, peaking 6 a.m. to noon Tuesday. Numerous road closures and flooding of low-lying homes and businesses are possible.",
+   "src": "GovOneStop (NWS Seattle)",
+   "u": "https://govonestop.com/nws/washington-severe-coastal-flood-warning-effective-12282026-2357",
+   "t": "2026-12-28",
+   "impact": 4,
+   "act": true
+  },
+  {
+   "h": "Man shot at large Spanaway party with juveniles",
+   "s": "Deputies are investigating a shooting late Dec. 26 at a vacant home in a Mountain Highway E mobile home park. A 22-year-old man suffered non-life-threatening wounds.",
+   "src": "KIRO 7",
+   "u": "https://www.kiro7.com/news/local/pierce-county-deputies-investigating-shooting-large-party-with-juvenile-attendees/H3OIDB2FQ5H57GLQPOLBBWBVPI/",
+   "t": "2026-12-28",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "20-year-old dies at Pierce County Jail",
+   "s": "The Sheriff's Office confirmed a 20-year-old robbery suspect died Dec. 24 after staff found him hanging. Officials cited an active investigation in withholding details.",
+   "src": "Yahoo News (The News Tribune)",
+   "u": "https://www.yahoo.com/news/us/articles/20-old-man-dies-pierce-022235184.html",
+   "t": "2026-12-27",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Pierce Transit free all day on New Year's Eve",
+   "s": "Pierce Transit is fare-free Dec. 31 through close of service. On Jan. 1 it runs a Sunday schedule and the Runner doesn't operate.",
+   "date": "2026-12-31",
+   "src": "King County",
+   "u": "https://content.govdelivery.com/accounts/WAKING/bulletins/4376756"
+  },
+  {
+   "h": "State minimum wage rises to $17.73 an hour",
+   "s": "Washington's minimum wage rises 3.5% Jan. 1, alongside several other new state laws, including new rules for AI chatbots and rental flood-risk disclosures.",
+   "date": "2027-01-01",
+   "src": "The Everett Herald",
+   "u": "https://www.heraldnet.com/2026/12/28/these-new-washington-laws-take-effect-friday/"
+  },
+  {
+   "h": "Zoolights at Point Defiance ends its season",
+   "s": "The holiday light display's final night is Jan. 3, open 4:30 to 10 p.m.; online timed tickets are required.",
+   "date": "2027-01-03",
+   "src": "Metro Parks Tacoma",
+   "u": "https://www.parkstacoma.gov/event/zoolights-2/"
+  }
+ ]
 }

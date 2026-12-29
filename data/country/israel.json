@@ -1,50 +1,41 @@
 {
-  "stories": [
-    {
-      "h": "Eisenkot forms task force after riots; 70 minors arrested",
-      "s": "At a security meeting Eisenkot led, police said 70 minors were arrested and soccer fans were heavily involved, and officials cited Iranian online meddling. Deputy PM Yoram Cohen will head an interministerial task force.",
-      "src": "The Jerusalem Post",
-      "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919533",
-      "t": "2026-12-28",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "Shin Bet expected to take on protest violence",
-      "s": "Officials say the security service will handle right-wing protest violence once Cohen's team finishes. Ministers reportedly backed it unanimously, though the agency was more cautious.",
-      "src": "Israel Hayom",
-      "u": "https://www.israelhayom.com/2026/12/28/shin-bet-to-enter-right-wing-protests-government-source-says/",
-      "t": "2026-12-28",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "IDF denies Beirut strikes after overnight blasts",
-      "s": "Lebanese security sources told Reuters of three strikes on Beirut's southern suburbs; the IDF denied it. Israel hit the Bekaa Sunday, a day after killing Hezbollah military chief Bilal Abu Issa.",
-      "src": "The Jerusalem Post",
-      "u": "https://www.jpost.com/israel-news/defense-news/article-919538",
-      "t": "2026-12-28",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Trump says he approved Hezbollah strike, presses on Syria",
-      "s": "In a Fox News interview, Trump said he signed off on killing Bilal Abu Issa, urged Eisenkot to seek normalization with Syria, and warned Iran over its nuclear program.",
-      "src": "The Jerusalem Post",
-      "u": "https://www.jpost.com/american-politics/article-919532",
-      "t": "2026-12-27",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Israel wins seat on UNICEF Executive Board",
-      "s": "Israel joined UNICEF's 36-member board and plans a child mental-health initiative, as UNICEF says 387 Gaza children have been killed since the October 2025 ceasefire.",
-      "src": "The Jerusalem Post",
-      "u": "https://www.jpost.com/israel-news/article-919530",
-      "t": "2026-12-27",
-      "impact": 2,
-      "act": false
-    }
-  ],
-  "coming": []
+ "stories": [
+  {
+   "h": "Eisenkot plans two-year budget as Ra'am sets deadline",
+   "s": "The coalition will push a combined 2027-2028 budget, which could pass without Ra'am. Meanwhile Mansour Abbas reportedly gave Eisenkot one month to bring his party into the coalition.",
+   "src": "Jerusalem Post",
+   "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919681",
+   "t": "2026-12-29",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "IDF to shrink Gaza deployment and cut reserve duty in 2027",
+   "s": "Brigades in and around Gaza will fall from five to four as the 162nd Division pulls out. Reservists' maximum call-up drops to 58 days so standing forces can resume training.",
+   "src": "Times of Israel",
+   "u": "https://www.timesofisrael.com/idf-to-reduce-forces-in-gaza-in-2027-easing-burden-on-reservists-boosting-training/",
+   "t": "2026-12-28",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "US seeks senior Israel-Syria meeting as early as January",
+   "s": "Washington wants top Israeli and Syrian officials to meet on a security accord. Damascus reportedly proposed an international-force buffer zone but says joining the Abraham Accords is far off.",
+   "src": "i24NEWS",
+   "u": "https://www.i24news.tv/en/news/international/artc-us-aims-to-hold-senior-level-israel-syria-meeting-as-early-as-next-month-i24news-learns",
+   "t": "2026-12-28",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Netanyahu won't leave state residence until security work done",
+   "s": "Despite an agreed January 10 exit, the ex-premier now says he will stay in the Jerusalem residence until Shin Bet-required work on his private home is done. Eisenkot remains in temporary housing.",
+   "src": "The National",
+   "u": "https://www.thenationalnews.com/news/mena/2026/12/29/netanyahu-refuses-to-leave-state-residence-as-successor-waits-to-move-in/",
+   "t": "2026-12-29",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": []
 }

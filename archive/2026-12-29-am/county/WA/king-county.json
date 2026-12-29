@@ -1,0 +1,86 @@
+{
+  "stories": [
+    {
+      "h": "South Park flood risk stays high through Wednesday",
+      "s": "King tides pushed the Duwamish into parts of South Park. Seattle Public Utilities reinforced a flood wall, is pumping water and offers sandbags at 8th Ave. S. and S. Monroe St.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/seattles-south-park-hit-by-holiday-king-tide-flooding-duwamish-river-levels-climb/UZ2ZBDH3NZBYLFH5272SHBKMFU/",
+      "t": "2026-12-26",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Coastal flood warning for Tuesday morning high tide",
+      "s": "Forecasters upgraded to a warning for Tuesday 6 a.m. to noon. Up to about 3 feet of water could cover low-lying Seattle and south King shorelines, closing many roads and reaching homes.",
+      "src": "GovOneStop (NWS Seattle)",
+      "u": "https://govonestop.com/nws/washington-severe-coastal-flood-warning-effective-12282026-1423",
+      "t": "2026-12-28",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Wind advisory for Cascade foothills until 10 a.m.",
+      "s": "East winds of 20-30 mph with gusts near 45 mph are expected in foothills and valleys of Snohomish, King and Pierce counties this morning. Expect downed branches and scattered outages.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/wind-advisory-covers-foothills-and-valleys-across-3-western-washington-counties-king-pierce-and-snohomish-county-western-washington-weather-wind-incoming-storm",
+      "t": "2026-12-27",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Seattle pays nearly $750K to two fired SPD executives",
+      "s": "Former COO Brian Maxey and former top attorney Rebecca Boatright get $339,500 each after saying they were fired for flagging department problems. The city admits no wrongdoing.",
+      "src": "KIRO 7",
+      "u": "https://kiro7.com/news/local/seattle-taxpayers-hook-nearly-750k-after-former-police-execs-settle/3DXKYE3BFVF7JOL7Z4IOOJOMEE",
+      "t": "2026-12-28",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Fire at Alki restaurant displaces upstairs residents",
+      "s": "A Sunday morning fire at Alki Pho & Bar spread through vents into a second-floor home, displacing at least four people and pets. One worker was taken to a hospital as a precaution.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/fire-fighters-crews-responding-to-fire-at-alki-beach-restaurant-breaking-news-full-response-fire-smoke-elliot-bay-west-seattle",
+      "t": "2026-12-27",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Vashon ferry sailings canceled for extreme tides",
+      "s": "Some Vashon/Southworth sailings are canceled.",
+      "date": "2026-12-29",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/holiday-storm-washington-state-ferries"
+    },
+    {
+      "h": "Free transit on New Year's Eve",
+      "s": "King County Metro and regional partners are fare-free all day.",
+      "date": "2026-12-31",
+      "src": "King County Metro",
+      "u": "https://kingcountymetro.blog/2026/12/22/ring-in-the-new-year-with-free-transit-across-king-county-and-the-region/"
+    },
+    {
+      "h": "Sea-Tac Airport parking rates rise",
+      "s": "Higher parking fees begin at Sea-Tac.",
+      "date": "2027-01-01",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/sea-tac-airport-to-raise-parking-fees-starting-jan-1-citing-inflation-competitors-operating-costs-seattle-tacoma-flight-ticket-booking-travel-garage-economy-prices-commute-traffic-link-tax"
+    },
+    {
+      "h": "Metro on Sunday schedule, no Water Taxi on New Year's Day",
+      "s": "Buses run Sunday service for the holiday.",
+      "date": "2027-01-01",
+      "src": "King County Metro",
+      "u": "https://kingcountymetro.blog/2026/12/22/ring-in-the-new-year-with-free-transit-across-king-county-and-the-region/"
+    },
+    {
+      "h": "Alki Beach Polar Bear Plunge",
+      "s": "Starts at 10 a.m. at the Alki Beach Bathhouse.",
+      "date": "2027-01-01",
+      "src": "Westside Seattle",
+      "u": "https://www.westsideseattle.com/robinson-papers/2026/12/27/westside-daily-briefing"
+    }
+  ]
+}

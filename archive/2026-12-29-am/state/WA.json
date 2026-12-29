@@ -1,0 +1,104 @@
+{
+  "stories": [
+    {
+      "h": "Wind advisory for Cascade foothills until 10 a.m.",
+      "s": "East winds of 20-30 mph with gusts near 45 mph are expected in foothills and valleys of Snohomish, King and Pierce counties this morning. Expect downed branches and scattered outages.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/wind-advisory-covers-foothills-and-valleys-across-3-western-washington-counties-king-pierce-and-snohomish-county-western-washington-weather-wind-incoming-storm",
+      "t": "2026-12-27",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Coastal flood warning for Tuesday morning high tide",
+      "s": "Forecasters upgraded to a warning for Tuesday 6 a.m. to noon: up to about 3 feet of water could cover low Seattle, Everett, Lynnwood and Pierce shorelines, closing many roads.",
+      "src": "GovOneStop (NWS Seattle)",
+      "u": "https://govonestop.com/nws/washington-severe-coastal-flood-warning-effective-12282026-1423",
+      "t": "2026-12-28",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Power back at Summit at Snoqualmie after tree outage",
+      "s": "PSE blamed a tree in its lines. Summit West lifts stayed idle, Summit Central closed early and night skiing was canceled before power returned Sunday afternoon; affected ticket holders get credit.",
+      "src": "MyNorthwest",
+      "u": "https://mynorthwest.com/local/power-outage-snoqualmie-pass/4316452",
+      "t": "2026-12-28",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Ferguson orders audit of Medicaid contractor over ICE data",
+      "s": "The Health Care Authority will audit claims processor Acentra Health, at its expense, to confirm patient data isn't reaching immigration agents. The governor says there's no sign of misuse.",
+      "src": "My Edmonds News (Washington State Standard)",
+      "u": "https://myedmondsnews.com/2026/12/wa-health-contractor-faces-audit-to-confirm-data-is-kept-from-ice/",
+      "t": "2026-12-27",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "talking": [
+    {
+      "h": "Seahawks one win from clinching a playoff berth",
+      "s": "At 10-5 and holding the NFC's No. 7 seed, Seattle clinches with a win at Carolina on Jan. 3, or even with a loss if Green Bay doesn't beat Houston.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/sports/nfl/seattle-seahawks/seahawks-closing-playoff-berth-heres-who-seattle-fans-should-be-rooting/RL4FAGENHNCMTK7SGSBHGCTNDE/",
+      "t": "2026-12-26",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Kraken return from break on a four-game skid",
+      "s": "At 15-14-7, Seattle sits four points behind San Jose for the last Pacific playoff spot with four games in hand.",
+      "src": "NHL.com",
+      "u": "https://www.nhl.com/kraken/news/kraken-playoff-race-after-holiday-break-matty-beniers-brandon-montour",
+      "t": "2026-12-27",
+      "impact": 1,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Tides cancel some Vashon and Southworth ferry sailings",
+      "s": "Extreme tides force cancellation of some Vashon/Southworth sailings.",
+      "date": "2026-12-29",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/news/holiday-storm-washington-state-ferries"
+    },
+    {
+      "h": "Snow returns to the mountain passes",
+      "s": "Snoqualmie Pass could see 2-4 inches Wednesday night; Stevens Pass a few inches Tuesday and Wednesday nights.",
+      "date": "2026-12-30",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/27/puget-sound/"
+    },
+    {
+      "h": "Free transit across Puget Sound on New Year's Eve",
+      "s": "Regional transit agencies offer free rides all day.",
+      "date": "2026-12-31",
+      "src": "King County Metro",
+      "u": "https://kingcountymetro.blog/2026/12/22/ring-in-the-new-year-with-free-transit-across-king-county-and-the-region/"
+    },
+    {
+      "h": "New state laws and $17.73 minimum wage take effect",
+      "s": "Washington's minimum wage rises to $17.73, along with new rules for rideshare pay, renter smart-lock privacy and AI chatbot disclosure.",
+      "date": "2027-01-01",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/new-washington-laws-2027-higher-minimum-wages-changes-drivers-renters-workers/LSSUOUDJVZHZ3AD476SBR6SYNY/"
+    },
+    {
+      "h": "New Year's Day: Link on Sunday schedule",
+      "s": "Sound Transit runs Link on a Sunday schedule for the holiday.",
+      "date": "2027-01-01",
+      "src": "Sound Transit",
+      "u": "https://www.soundtransit.org/ride-with-us/know-before-you-go/holiday-service"
+    },
+    {
+      "h": "Seahawks at Panthers with playoff berth at stake",
+      "s": "Kickoff is 10 a.m. Pacific in Charlotte.",
+      "date": "2027-01-03",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/sports/nfl/seattle-seahawks/seahawks-closing-playoff-berth-heres-who-seattle-fans-should-be-rooting/RL4FAGENHNCMTK7SGSBHGCTNDE/"
+    }
+  ]
+}
