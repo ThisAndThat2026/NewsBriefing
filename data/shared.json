@@ -1,93 +1,75 @@
 {
   "us": [
     {
-      "h": "East Coast storm kills at least 3, snarls flights",
-      "s": "Falling trees killed two people in Rockbridge County, Va., and a driver near Clarkstown, N.Y. More than 1,750 U.S. flights were canceled Monday, and up to 20 inches of snow stranded drivers on I-81 and I-77.",
-      "src": "NewsChannel 5 Nashville (AP)",
-      "u": "https://www.newschannel5.com/weather/powerful-east-coast-storm-kills-at-least-3-disrupts-travel-and-knocks-out-power",
+      "h": "Intelligence chiefs to brief House on Cuba strikes",
+      "s": "CIA Director John Ratcliffe and DNI Jay Clayton will testify privately to the House Intelligence Committee next week as Senate Democrats demand a legal justification. Trump says Rubio has delivered U.S. terms to Havana.",
+      "src": "ABC News",
+      "u": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
       "t": "2026-12-29",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Atmospheric river to drench LA through New Year's Day",
-      "s": "A stronger storm arrives Wednesday. Foothills, including Pasadena, could get 5 to 8 inches of rain by Friday, with flooding and mudslides possible and the Rose Parade likely soaked.",
-      "src": "Patch",
-      "u": "https://patch.com/california/los-angeles/atmospheric-river-drench-la-county-through-new-years-day-threaten-rose-parade",
-      "t": "2026-12-28",
+      "h": "Bomb cyclone leaves 700,000 East Coast customers without power",
+      "s": "The nor'easter has killed at least three people, all from falling trees in Virginia and New York. More than 1,750 U.S. flights were canceled Monday, and New Jersey declared a state of emergency.",
+      "src": "Yahoo News",
+      "u": "https://www.yahoo.com/news/weather-news/article/bomb-cyclone-slams-east-coast-leaving-at-least-3-dead-and-700000-without-power-104220702.html",
+      "t": "2026-12-29",
       "impact": 4,
-      "act": true
-    },
-    {
-      "h": "Democrats vow war powers vote after Cuba strikes",
-      "s": "Jeffries and Kaine plan resolutions to curb hostilities with Cuba once Democrats take control of Congress next week. Most Republicans back the strikes, though Massie, Fitzpatrick and several GOP senators raised questions.",
-      "src": "CBS News",
-      "u": "https://www.cbsnews.com/news/cuba-strikes-trump-havana-congress-reactions-war-powers/",
-      "t": "2026-12-28",
-      "impact": 3,
       "act": false
     },
     {
-      "h": "Somali Minnesotans warn remittance ban could spark crisis",
-      "s": "Community leaders urged Congress to block Trump's planned ban on money transfers to Somalia. No order has been issued yet, and many Somali households rely on money sent from abroad.",
-      "src": "MPR News",
-      "u": "https://www.mprnews.org/story/2026/12/29/money-transfer-ban-on-somalia-could-trigger-humanitarian-crisis-somali-minnesotans-warn",
-      "t": "2026-12-29",
+      "h": "Mangione gets 35 years in federal case; state trial next",
+      "s": "A Manhattan federal judge sentenced Luigi Mangione to 425 months for killing UnitedHealthcare CEO Brian Thompson. Prosecutors had sought life. His New York state murder trial is set to begin Feb. 9.",
+      "src": "Yahoo News",
+      "u": "https://www.yahoo.com/news/us/article/luigi-mangione-sentenced-35-years-state-murder-trial-whats-next-185624932.html",
+      "t": "2026-12-28",
       "impact": 3,
       "act": false
     }
   ],
   "world": [
     {
-      "h": "UN Security Council meets as Cuba expels US diplomats",
-      "s": "Russia and China called an emergency UN Security Council session on the US strikes in Havana. Cuba cut its remaining ties with Washington and ordered American diplomats out, while Trump said \"We're not finished.\"",
-      "src": "ABC7 Los Angeles",
-      "u": "https://abc7.com/post/security-council-meet-us-strikes-cuba/20204161/",
-      "t": "2026-12-29",
-      "impact": 5,
-      "act": false
-    },
-    {
-      "h": "Putin admits Russian missile strayed into Finland",
-      "s": "Putin said a Kh-101 cruise missile that Finnish jets shot down last week entered Finland through a technical malfunction. Separately, Russian attacks killed at least eight people across Ukraine.",
-      "src": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland",
-      "t": "2026-12-28",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "Sudan labels Ethiopia 'aggressor state' as thousands flee",
-      "s": "Sudan's security council declared Ethiopia an aggressor, accusing it of backing the RSF. The IOM says 3,550 people fled fighting in Gadarif state near the border in two days.",
-      "src": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise",
+      "h": "UN Security Council ends Cuba emergency session without action",
+      "s": "U.S. envoy Mike Waltz said Cuba had stockpiled drone technology threatening Florida; Cuba denied having offensive weapons. Guterres urged all sides to step back, and UN rights chief Türk called the strikes illegal.",
+      "src": "The Philadelphia Inquirer (AP)",
+      "u": "https://www.inquirer.com/news/nation-world/us-cuba-attack-un-security-council-emergency-meeting-waltz-guzman-russia-20261229.html",
       "t": "2026-12-29",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Trump weighs resuming major Iran combat within weeks",
-      "s": "Axios reports, citing unnamed US sources, that Trump is still considering a return to large-scale military operations against Iran. VP Vance was set to meet Israel's national security adviser; no decision has been announced.",
-      "src": "investingLive",
-      "u": "https://investinglive.com/commodities/trump-weighs-return-to-major-iran-combat-but-oil-slips-below-90/",
+      "h": "Russia, Ukraine to swap 1,400 POWs before New Year truce",
+      "s": "The final 700-for-700 exchange takes place in Belarus Wednesday and Thursday, ahead of a planned 48-hour New Year's ceasefire. More than 3,400 prisoners have been swapped this month under a U.S.-brokered deal.",
+      "src": "ABC News",
+      "u": "https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391",
       "t": "2026-12-29",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Gunmen kill 21 in Nigeria's Zamfara before election",
-      "s": "Attackers killed at least 21 villagers in Tungar Sakke, burning three alive. The attack came ahead of Nigeria's January 16 elections, where insecurity could keep voters away.",
-      "src": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally",
+      "h": "U.S. destroys Iranian sea drone suspected of laying mines",
+      "s": "CENTCOM said its forces hit an IRGC-launched drone in the Strait of Hormuz on Monday. It did not say whether any mines had already been laid.",
+      "src": "Fox News",
+      "u": "https://www.foxnews.com/world/us-forces-take-out-iranian-sea-drone-suspected-attempting-plant-mines-critical-waterway",
       "t": "2026-12-28",
       "impact": 3,
       "act": false
     },
     {
-      "h": "German apartment block collapses after blast, several missing",
-      "s": "A four-storey residential building in Leverkusen collapsed after a fire and explosion, killing at least two. Several people are missing, and about 300 rescuers are at the site.",
-      "src": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse",
+      "h": "Ebola deaths in Congo pass 7,000",
+      "s": "Confirmed cases exceed 14,000 since May, with Ituri province the epicenter. Fighting in the east is slowing efforts to contain the outbreak.",
+      "src": "Democracy Now!",
+      "u": "https://www.democracynow.org/2026/12/29/headlines/ebola_deaths_top_7_000_in_drc_as_conflict_slows_efforts_to_contain_outbreak",
+      "t": "2026-12-29",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Saudi strikes on Yemen's Mokha kill at least 15",
+      "s": "Yemen's Ansar Allah-led government said Saudi jets carried out more than 150 strikes in a day. The UN says over 400,000 Yemenis have been displaced since August.",
+      "src": "Democracy Now!",
+      "u": "https://www.democracynow.org/2026/12/29/headlines/more_civilians_die_as_saudi_backed_forces_clash_with_ansar_allah_in_yemen",
       "t": "2026-12-29",
       "impact": 3,
       "act": false
@@ -95,66 +77,48 @@
   ],
   "tech": [
     {
-      "h": "Anthropic apologizes, kills hidden Claude device-scanning test",
-      "s": "Anthropic disabled the 'Umber Finch' fraud check that profiled devices on under 10% of personal Claude Desktop accounts from Dec 15–27. It says the collected data was deleted and the mobile apps' version was also switched off.",
-      "src": "Business Today",
-      "u": "https://www.businesstoday.in/technology/news/story/were-sorry-anthropic-apologises-after-claude-privacy-backlash-disables-device-tracking-test-for-all-users-576128-2026-12-29",
+      "h": "Hacker stole code from Google's Gemini 4 models",
+      "s": "An intruder got into a Gemini test environment on Dec. 24–25 and copied code from Gemini 4 Hydrogen and Carbon. Alphabet reported it to the SEC as material, and the FBI is investigating.",
+      "src": "Decrypt",
+      "u": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
       "t": "2026-12-29",
       "impact": 4,
       "act": false
     },
     {
-      "h": "OpenAI misses internal Q4 revenue targets ahead of IPO",
-      "s": "Citing the FT, the report says OpenAI's growth has slowed since a $50B annualized run rate. Investors want cost cuts before a planned 2027 listing, and Brockman has made revenue the top priority.",
-      "src": "PYMNTS",
-      "u": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-focuses-revenue-after-missing-internal-targets/",
+      "h": "AI chip limits on China become law, effective Jan. 1",
+      "s": "Trump let the export bill become law without his signature. It bars licenses for top chips such as Nvidia's Blackwell and curbs chipmaking-tool exports; Nvidia and AMD shares dipped.",
+      "src": "Yahoo Finance",
+      "u": "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html",
       "t": "2026-12-28",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Pentagon drops Chinese memory maker CXMT from blacklist",
-      "s": "The Defense Department removed CXMT from its 1260H list of Chinese military companies, citing an August court ruling in Hesai's case. CXMT is one of China's top memory-chip makers.",
-      "src": "Yahoo Finance (Bloomberg)",
-      "u": "https://finance.yahoo.com/technology/ai/articles/us-removes-chinese-memory-linchpin-002331258.html",
-      "t": "2026-12-28",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "Red Hat takes Ansible Galaxy offline after breach",
-      "s": "Attackers exploited a zero-day on Dec 7, uploading malicious collections and exposing tokens and credentials. Users who downloaded collections since then are urged to audit them and rotate tokens.",
-      "src": "BleepingComputer",
-      "u": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-      "t": "2026-12-29",
+      "h": "Springer Nature content back online after cyberattack",
+      "s": "The publisher shut its platforms Dec. 24 after finding a breach; articles were readable again Wednesday. It says there's no sign research records were affected.",
+      "src": "Times Higher Education",
+      "u": "https://www.timeshighereducation.com/news/springer-nature-back-online-after-christmas-period-cyberattack",
+      "t": "2026-12-30",
       "impact": 3,
       "act": false
     },
     {
-      "h": "UK regulator warns against giving AI agents bank logins",
-      "s": "The FCA told consumers not to share banking passwords with AI agents. Its research found one in eight adults would let an agent invest £100 without approving each trade.",
-      "src": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents",
-      "t": "2026-12-29",
-      "impact": 3,
+      "h": "Tech shares lead stocks lower; Fed minutes due today",
+      "s": "The Nasdaq fell 0.6% and the S&P 500 0.3% on Tuesday, with Alphabet down 1.6%. Minutes of the Fed's December meeting come out Wednesday at 2 p.m. ET.",
+      "src": "Yahoo Finance (Zacks)",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-30-082200138.html",
+      "t": "2026-12-30",
+      "impact": 2,
       "act": false
     }
   ],
   "talking": [
     {
-      "h": "Little Havana celebrates U.S. strike on Cuba",
-      "s": "Cuban exiles waved flags and honked horns outside Miami's Versailles restaurant. The city closed part of Calle Ocho and put a contingency plan in place.",
-      "src": "WHIO (Cox Media Group)",
-      "u": "https://www.whio.com/news/trending/us-strikes-cuba-exiles-miami-celebrate-attack/KUPZY2QNFRHYVB7OD3VQUC4XMY/",
-      "t": "2026-12-28",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Lions edge Giants 17-10 on Monday night",
-      "s": "Jahmyr Gibbs scored twice as Detroit improved to 12-3, setting up a showdown with the 12-3 Bears for first place in the NFC North. The Giants fell to 8-6-1.",
-      "src": "ESPN (AP)",
-      "u": "https://www.espn.com/nfl/recap?gameId=401873155",
+      "h": "Protests and celebrations follow U.S. strikes on Cuba",
+      "s": "Tens of thousands marched against the strikes in cities from Paris to Seoul, with rallies in New York, while hundreds celebrated in Miami's Little Havana.",
+      "src": "Democracy Now!",
+      "u": "https://www.democracynow.org/2026/12/29/headlines/protesters_take_to_the_streets_in_cities_worldwide_in_solidarity_with_cuba_after_us_attacks",
       "t": "2026-12-29",
       "impact": 2,
       "act": false
@@ -162,11 +126,18 @@
   ],
   "coming": [
     {
-      "h": "Miami faces unbeaten Utah in Fiesta Bowl quarterfinal",
-      "s": "The first College Football Playoff quarterfinal pits No. 7 Miami against No. 2 Utah in Glendale, Ariz.",
+      "h": "Miami faces Utah in Fiesta Bowl quarterfinal tonight",
+      "s": "No. 7 Miami plays No. 2 Utah at 7:30 p.m. ET in Glendale, Ariz., on TNT and HBO Max.",
       "date": "2026-12-30",
-      "src": "Fox Sports",
-      "u": "https://foxsports.com/stories/college-football/2026-27-cfp-quarterfinal-odds-lines-spreads-what-know-all-4-games"
+      "src": "CBS Sports",
+      "u": "https://www.cbssports.com/college-football/news/miami-utah-where-to-watch-time-date-channel-cfp-fiesta-bowl-2026/"
+    },
+    {
+      "h": "Russia-Ukraine New Year ceasefire set to begin",
+      "s": "A planned 48-hour truce follows the final prisoner exchange in Belarus.",
+      "date": "2026-12-31",
+      "src": "ABC News",
+      "u": "https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391"
     },
     {
       "h": "New Year's Day CFP triple-header",
@@ -181,6 +152,13 @@
       "date": "2027-01-01",
       "src": "KTVU",
       "u": "https://www.ktvu.com/news/16-states-boosting-minimum-wage"
+    },
+    {
+      "h": "AI chip export limits on China take effect",
+      "s": "Licenses for top AI chips such as Nvidia's Blackwell are barred under the new law.",
+      "date": "2027-01-01",
+      "src": "Yahoo Finance",
+      "u": "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html"
     },
     {
       "h": "More than 1,000 California laws take effect",

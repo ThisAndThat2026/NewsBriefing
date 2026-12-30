@@ -1,0 +1,50 @@
+{
+  "stories": [
+    {
+      "h": "Trump weighs resuming major Iran combat within weeks",
+      "s": "Axios reports, citing unnamed US sources, that Trump is still considering a return to large-scale military operations against Iran. VP Vance was set to meet Israel's national security adviser; no decision has been announced.",
+      "src": "investingLive",
+      "u": "https://investinglive.com/commodities/trump-weighs-return-to-major-iran-combat-but-oil-slips-below-90/",
+      "t": "2026-12-29",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Eisenkot plans two-year budget as Ra'am sets deadline",
+      "s": "The coalition will push a combined 2027-2028 budget, which could pass without Ra'am. Meanwhile Mansour Abbas reportedly gave Eisenkot one month to bring his party into the coalition.",
+      "src": "Jerusalem Post",
+      "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919681",
+      "t": "2026-12-29",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "IDF to shrink Gaza deployment and cut reserve duty in 2027",
+      "s": "Brigades in and around Gaza will fall from five to four as the 162nd Division pulls out. Reservists' maximum call-up drops to 58 days so standing forces can resume training.",
+      "src": "Times of Israel",
+      "u": "https://www.timesofisrael.com/idf-to-reduce-forces-in-gaza-in-2027-easing-burden-on-reservists-boosting-training/",
+      "t": "2026-12-28",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "US seeks senior Israel-Syria meeting as early as January",
+      "s": "Washington wants top Israeli and Syrian officials to meet on a security accord. Damascus reportedly proposed an international-force buffer zone but says joining the Abraham Accords is far off.",
+      "src": "i24NEWS",
+      "u": "https://www.i24news.tv/en/news/international/artc-us-aims-to-hold-senior-level-israel-syria-meeting-as-early-as-next-month-i24news-learns",
+      "t": "2026-12-28",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Netanyahu won't leave state residence until security work done",
+      "s": "Despite an agreed January 10 exit, the ex-premier now says he will stay in the Jerusalem residence until Shin Bet-required work on his private home is done. Eisenkot remains in temporary housing.",
+      "src": "The National",
+      "u": "https://www.thenationalnews.com/news/mena/2026/12/29/netanyahu-refuses-to-leave-state-residence-as-successor-waits-to-move-in/",
+      "t": "2026-12-29",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": []
+}

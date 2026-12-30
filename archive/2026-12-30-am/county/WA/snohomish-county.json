@@ -1,0 +1,61 @@
+{
+ "stories": [
+  {
+   "h": "Coastal flood warning for Everett, Marysville, Lynnwood shorelines",
+   "s": "NWS Seattle warns of 3 to 3.25 feet of inundation along low-lying shorelines, peaking 6 a.m. to noon Tuesday. Expect possible road closures; don't drive through water of unknown depth.",
+   "src": "GovOneStop (NWS Seattle)",
+   "u": "https://govonestop.com/nws/washington-severe-coastal-flood-warning-effective-12282026-2357",
+   "t": "2026-12-28",
+   "impact": 4,
+   "act": true
+  },
+  {
+   "h": "Marysville standoff ends after suspect fires at police drone",
+   "s": "A man who allegedly broke into his ex-girlfriend's home Sunday night fired at a police drone, prompting a shelter-in-place order. SWAT arrested him hours later; no one was hurt.",
+   "src": "The Everett Herald",
+   "u": "https://www.heraldnet.com/2026/12/28/suspected-burglary-sparks-swat-standoff-overnight-in-marysville/",
+   "t": "2026-12-28",
+   "impact": 3,
+   "act": false
+  },
+  {
+   "h": "Paula Rhyne launches run for County Council District 2",
+   "s": "The Everett City Council member seeks the seat covering Everett, Mukilteo and Tulalip, held by Megan Dunn, who is running for county executive.",
+   "src": "The Everett Herald",
+   "u": "https://www.heraldnet.com/2026/12/28/paula-rhyne-launches-campaign-for-snohomish-county-council/",
+   "t": "2026-12-28",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Community Transit and Everett Transit free on New Year's Eve",
+   "s": "Community Transit is free from 4 a.m. Dec. 31 through close of service; Everett Transit is free all day. Everett Transit runs a Sunday schedule Jan. 1.",
+   "date": "2026-12-31",
+   "src": "King County",
+   "u": "https://content.govdelivery.com/accounts/WAKING/bulletins/4376756"
+  },
+  {
+   "h": "New state laws, $17.73 minimum wage take effect",
+   "s": "Washington's minimum wage rises to $17.73 an hour Jan. 1, alongside new AI chatbot disclosure rules, renter flood-risk notices and limits on small hotel toiletries.",
+   "date": "2027-01-01",
+   "src": "The Everett Herald",
+   "u": "https://www.heraldnet.com/2026/12/28/these-new-washington-laws-take-effect-friday/"
+  },
+  {
+   "h": "Edmonds Polar Bear Plunge at Brackett's Landing",
+   "s": "The free 20th annual plunge: marchers gather at Daphne's at noon, head down Main Street and dip at Brackett's Landing at 1 p.m.",
+   "date": "2027-01-01",
+   "src": "ParentMap",
+   "u": "https://www.parentmap.com/calendar/edmonds-uplift-society-polar-bear-plunge/"
+  },
+  {
+   "h": "Silvertips host Thunderbirds on New Year's Day",
+   "s": "Everett plays the Seattle Thunderbirds at Angel of the Winds Arena Jan. 1, its only home game before mid-January.",
+   "date": "2027-01-01",
+   "src": "Angel of the Winds Arena",
+   "u": "https://www.angelofthewindsarena.com/events/everett-silvertips"
+  }
+ ]
+}

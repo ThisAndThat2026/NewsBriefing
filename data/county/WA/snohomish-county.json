@@ -1,61 +1,77 @@
 {
- "stories": [
-  {
-   "h": "Coastal flood warning for Everett, Marysville, Lynnwood shorelines",
-   "s": "NWS Seattle warns of 3 to 3.25 feet of inundation along low-lying shorelines, peaking 6 a.m. to noon Tuesday. Expect possible road closures; don't drive through water of unknown depth.",
-   "src": "GovOneStop (NWS Seattle)",
-   "u": "https://govonestop.com/nws/washington-severe-coastal-flood-warning-effective-12282026-2357",
-   "t": "2026-12-28",
-   "impact": 4,
-   "act": true
-  },
-  {
-   "h": "Marysville standoff ends after suspect fires at police drone",
-   "s": "A man who allegedly broke into his ex-girlfriend's home Sunday night fired at a police drone, prompting a shelter-in-place order. SWAT arrested him hours later; no one was hurt.",
-   "src": "The Everett Herald",
-   "u": "https://www.heraldnet.com/2026/12/28/suspected-burglary-sparks-swat-standoff-overnight-in-marysville/",
-   "t": "2026-12-28",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Paula Rhyne launches run for County Council District 2",
-   "s": "The Everett City Council member seeks the seat covering Everett, Mukilteo and Tulalip, held by Megan Dunn, who is running for county executive.",
-   "src": "The Everett Herald",
-   "u": "https://www.heraldnet.com/2026/12/28/paula-rhyne-launches-campaign-for-snohomish-county-council/",
-   "t": "2026-12-28",
-   "impact": 2,
-   "act": false
-  }
- ],
- "coming": [
-  {
-   "h": "Community Transit and Everett Transit free on New Year's Eve",
-   "s": "Community Transit is free from 4 a.m. Dec. 31 through close of service; Everett Transit is free all day. Everett Transit runs a Sunday schedule Jan. 1.",
-   "date": "2026-12-31",
-   "src": "King County",
-   "u": "https://content.govdelivery.com/accounts/WAKING/bulletins/4376756"
-  },
-  {
-   "h": "New state laws, $17.73 minimum wage take effect",
-   "s": "Washington's minimum wage rises to $17.73 an hour Jan. 1, alongside new AI chatbot disclosure rules, renter flood-risk notices and limits on small hotel toiletries.",
-   "date": "2027-01-01",
-   "src": "The Everett Herald",
-   "u": "https://www.heraldnet.com/2026/12/28/these-new-washington-laws-take-effect-friday/"
-  },
-  {
-   "h": "Edmonds Polar Bear Plunge at Brackett's Landing",
-   "s": "The free 20th annual plunge: marchers gather at Daphne's at noon, head down Main Street and dip at Brackett's Landing at 1 p.m.",
-   "date": "2027-01-01",
-   "src": "ParentMap",
-   "u": "https://www.parentmap.com/calendar/edmonds-uplift-society-polar-bear-plunge/"
-  },
-  {
-   "h": "Silvertips host Thunderbirds on New Year's Day",
-   "s": "Everett plays the Seattle Thunderbirds at Angel of the Winds Arena Jan. 1, its only home game before mid-January.",
-   "date": "2027-01-01",
-   "src": "Angel of the Winds Arena",
-   "u": "https://www.angelofthewindsarena.com/events/everett-silvertips"
-  }
- ]
+  "stories": [
+    {
+      "h": "Everett stadium work begins; McDougall Avenue closed",
+      "s": "Abatement started Dec. 21 at the downtown site between Pacific and Hewitt avenues. The $144 million stadium is due by May 2028, with building demolition as soon as February.",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/29/everett-starts-early-construction-work-at-stadium-site/",
+      "t": "2026-12-29",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Everett teen arrested after shooting arrows at officers",
+      "s": "Police say an 18-year-old fired at five officers near Emerson Elementary on Monday, hitting two patrol cars. No one was hurt; he is held on $150,000 bail.",
+      "src": "My Everett News",
+      "u": "https://myeverettnews.com/2026/12/29/teen-arrested-by-everett-police-for-shooting-arrows-at-officers/",
+      "t": "2026-12-29",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Detectives seek tips after man found dead in Lynnwood",
+      "s": "The sheriff's office says the man was found Saturday evening near 159th Street SW and Admiralty Way. Witnesses can call 425-388-3845.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/detectives-seek-information-after-man-found-dead-in-lynnwood-police-department-lpd-snohomish-county-sheriffs-office-medical-examiners-office-unusual-activity",
+      "t": "2026-12-29",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Appeals court upholds striking Everett's river-rights measure",
+      "s": "Division I affirmed the invalidation of the voter-approved initiative giving the Snohomish River legal rights. Backers have until Jan. 6 to seek state Supreme Court review.",
+      "src": "Everett Post",
+      "u": "https://www.everettpost.com/local-news/everett-initiative-granting-snohomish-river-legal-rights-loses-in-appellate-court/",
+      "t": "2026-12-29",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Community Transit and Everett Transit free on New Year's Eve",
+      "s": "Both are fare-free from 4 a.m. Thursday, including DART and Zip; Link is free 3 a.m. Thursday to 3 a.m. Friday. Sunday schedules run Jan. 1.",
+      "date": "2026-12-31",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/29/snohomish-county-transit-service-will-be-fare-free-on-nye/"
+    },
+    {
+      "h": "New state laws, $17.73 minimum wage take effect",
+      "s": "Washington's minimum wage rises to $17.73 an hour Jan. 1, alongside new AI chatbot disclosure rules, renter flood-risk notices and limits on small hotel toiletries.",
+      "date": "2027-01-01",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/28/these-new-washington-laws-take-effect-friday/"
+    },
+    {
+      "h": "Edmonds Polar Bear Plunge at Brackett's Landing",
+      "s": "The free 20th annual plunge: marchers gather at Daphne's at noon, head down Main Street and dip at Brackett's Landing at 1 p.m.",
+      "date": "2027-01-01",
+      "src": "ParentMap",
+      "u": "https://www.parentmap.com/calendar/edmonds-uplift-society-polar-bear-plunge/"
+    },
+    {
+      "h": "Silvertips host Thunderbirds on New Year's Day",
+      "s": "Everett plays the Seattle Thunderbirds at Angel of the Winds Arena Jan. 1, its only home game before mid-January.",
+      "date": "2027-01-01",
+      "src": "Angel of the Winds Arena",
+      "u": "https://www.angelofthewindsarena.com/events/everett-silvertips"
+    },
+    {
+      "h": "Deadline to appeal river-rights ruling to state Supreme Court",
+      "s": "Standing for Nature must petition by Jan. 6 to keep Everett's Snohomish River initiative alive.",
+      "date": "2027-01-06",
+      "src": "Everett Post",
+      "u": "https://www.everettpost.com/local-news/everett-initiative-granting-snohomish-river-legal-rights-loses-in-appellate-court/"
+    }
+  ]
 }

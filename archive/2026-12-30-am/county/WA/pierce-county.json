@@ -1,0 +1,54 @@
+{
+ "stories": [
+  {
+   "h": "Coastal flood warning for Pierce County lowlands this morning",
+   "s": "NWS Seattle warns of 3 to 3.25 feet of shoreline inundation, peaking 6 a.m. to noon Tuesday. Numerous road closures and flooding of low-lying homes and businesses are possible.",
+   "src": "GovOneStop (NWS Seattle)",
+   "u": "https://govonestop.com/nws/washington-severe-coastal-flood-warning-effective-12282026-2357",
+   "t": "2026-12-28",
+   "impact": 4,
+   "act": true
+  },
+  {
+   "h": "Man shot at large Spanaway party with juveniles",
+   "s": "Deputies are investigating a shooting late Dec. 26 at a vacant home in a Mountain Highway E mobile home park. A 22-year-old man suffered non-life-threatening wounds.",
+   "src": "KIRO 7",
+   "u": "https://www.kiro7.com/news/local/pierce-county-deputies-investigating-shooting-large-party-with-juvenile-attendees/H3OIDB2FQ5H57GLQPOLBBWBVPI/",
+   "t": "2026-12-28",
+   "impact": 2,
+   "act": false
+  },
+  {
+   "h": "20-year-old dies at Pierce County Jail",
+   "s": "The Sheriff's Office confirmed a 20-year-old robbery suspect died Dec. 24 after staff found him hanging. Officials cited an active investigation in withholding details.",
+   "src": "Yahoo News (The News Tribune)",
+   "u": "https://www.yahoo.com/news/us/articles/20-old-man-dies-pierce-022235184.html",
+   "t": "2026-12-27",
+   "impact": 2,
+   "act": false
+  }
+ ],
+ "coming": [
+  {
+   "h": "Pierce Transit free all day on New Year's Eve",
+   "s": "Pierce Transit is fare-free Dec. 31 through close of service. On Jan. 1 it runs a Sunday schedule and the Runner doesn't operate.",
+   "date": "2026-12-31",
+   "src": "King County",
+   "u": "https://content.govdelivery.com/accounts/WAKING/bulletins/4376756"
+  },
+  {
+   "h": "State minimum wage rises to $17.73 an hour",
+   "s": "Washington's minimum wage rises 3.5% Jan. 1, alongside several other new state laws, including new rules for AI chatbots and rental flood-risk disclosures.",
+   "date": "2027-01-01",
+   "src": "The Everett Herald",
+   "u": "https://www.heraldnet.com/2026/12/28/these-new-washington-laws-take-effect-friday/"
+  },
+  {
+   "h": "Zoolights at Point Defiance ends its season",
+   "s": "The holiday light display's final night is Jan. 3, open 4:30 to 10 p.m.; online timed tickets are required.",
+   "date": "2027-01-03",
+   "src": "Metro Parks Tacoma",
+   "u": "https://www.parkstacoma.gov/event/zoolights-2/"
+  }
+ ]
+}
