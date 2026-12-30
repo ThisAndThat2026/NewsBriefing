@@ -1,205 +1,214 @@
 {
- "us": [
-  {
-   "h": "East Coast storm kills at least 3, snarls flights",
-   "s": "Falling trees killed two people in Rockbridge County, Va., and a driver near Clarkstown, N.Y. More than 1,750 U.S. flights were canceled Monday, and up to 20 inches of snow stranded drivers on I-81 and I-77.",
-   "src": "NewsChannel 5 Nashville (AP)",
-   "u": "https://www.newschannel5.com/weather/powerful-east-coast-storm-kills-at-least-3-disrupts-travel-and-knocks-out-power",
-   "t": "2026-12-29",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Atmospheric river to drench LA through New Year's Day",
-   "s": "A stronger storm arrives Wednesday. Foothills, including Pasadena, could get 5 to 8 inches of rain by Friday, with flooding and mudslides possible and the Rose Parade likely soaked.",
-   "src": "Patch",
-   "u": "https://patch.com/california/los-angeles/atmospheric-river-drench-la-county-through-new-years-day-threaten-rose-parade",
-   "t": "2026-12-28",
-   "impact": 4,
-   "act": true
-  },
-  {
-   "h": "Democrats vow war powers vote after Cuba strikes",
-   "s": "Jeffries and Kaine plan resolutions to curb hostilities with Cuba once Democrats take control of Congress next week. Most Republicans back the strikes, though Massie, Fitzpatrick and several GOP senators raised questions.",
-   "src": "CBS News",
-   "u": "https://www.cbsnews.com/news/cuba-strikes-trump-havana-congress-reactions-war-powers/",
-   "t": "2026-12-28",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Somali Minnesotans warn remittance ban could spark crisis",
-   "s": "Community leaders urged Congress to block Trump's planned ban on money transfers to Somalia. No order has been issued yet, and many Somali households rely on money sent from abroad.",
-   "src": "MPR News",
-   "u": "https://www.mprnews.org/story/2026/12/29/money-transfer-ban-on-somalia-could-trigger-humanitarian-crisis-somali-minnesotans-warn",
-   "t": "2026-12-29",
-   "impact": 3,
-   "act": false
-  }
- ],
- "world": [
-  {
-   "h": "UN Security Council meets as Cuba expels US diplomats",
-   "s": "Russia and China called an emergency UN Security Council session on the US strikes in Havana. Cuba cut its remaining ties with Washington and ordered American diplomats out, while Trump said \"We're not finished.\"",
-   "src": "ABC7 Los Angeles",
-   "u": "https://abc7.com/post/security-council-meet-us-strikes-cuba/20204161/",
-   "t": "2026-12-29",
-   "impact": 5,
-   "act": false
-  },
-  {
-   "h": "Putin admits Russian missile strayed into Finland",
-   "s": "Putin said a Kh-101 cruise missile that Finnish jets shot down last week entered Finland through a technical malfunction. Separately, Russian attacks killed at least eight people across Ukraine.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland",
-   "t": "2026-12-28",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Sudan labels Ethiopia 'aggressor state' as thousands flee",
-   "s": "Sudan's security council declared Ethiopia an aggressor, accusing it of backing the RSF. The IOM says 3,550 people fled fighting in Gadarif state near the border in two days.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise",
-   "t": "2026-12-29",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Gunmen kill 21 in Nigeria's Zamfara before election",
-   "s": "Attackers killed at least 21 villagers in Tungar Sakke, burning three alive. The attack came ahead of Nigeria's January 16 elections, where insecurity could keep voters away.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally",
-   "t": "2026-12-28",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "German apartment block collapses after blast, several missing",
-   "s": "A four-storey residential building in Leverkusen collapsed after a fire and explosion, killing at least two. Several people are missing, and about 300 rescuers are at the site.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse",
-   "t": "2026-12-29",
-   "impact": 3,
-   "act": false
-  }
- ],
- "tech": [
-  {
-   "h": "Anthropic apologizes, kills hidden Claude device-scanning test",
-   "s": "Anthropic disabled the 'Umber Finch' fraud check that profiled devices on under 10% of personal Claude Desktop accounts from Dec 15–27. It says the collected data was deleted and the mobile apps' version was also switched off.",
-   "src": "Business Today",
-   "u": "https://www.businesstoday.in/technology/news/story/were-sorry-anthropic-apologises-after-claude-privacy-backlash-disables-device-tracking-test-for-all-users-576128-2026-12-29",
-   "t": "2026-12-29",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "OpenAI misses internal Q4 revenue targets ahead of IPO",
-   "s": "Citing the FT, the report says OpenAI's growth has slowed since a $50B annualized run rate. Investors want cost cuts before a planned 2027 listing, and Brockman has made revenue the top priority.",
-   "src": "PYMNTS",
-   "u": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-focuses-revenue-after-missing-internal-targets/",
-   "t": "2026-12-28",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Pentagon drops Chinese memory maker CXMT from blacklist",
-   "s": "The Defense Department removed CXMT from its 1260H list of Chinese military companies, citing an August court ruling in Hesai's case. CXMT is one of China's top memory-chip makers.",
-   "src": "Yahoo Finance (Bloomberg)",
-   "u": "https://finance.yahoo.com/technology/ai/articles/us-removes-chinese-memory-linchpin-002331258.html",
-   "t": "2026-12-28",
-   "impact": 4,
-   "act": false
-  },
-  {
-   "h": "Red Hat takes Ansible Galaxy offline after breach",
-   "s": "Attackers exploited a zero-day on Dec 7, uploading malicious collections and exposing tokens and credentials. Users who downloaded collections since then are urged to audit them and rotate tokens.",
-   "src": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-   "t": "2026-12-29",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "UK regulator warns against giving AI agents bank logins",
-   "s": "The FCA told consumers not to share banking passwords with AI agents. Its research found one in eight adults would let an agent invest £100 without approving each trade.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents",
-   "t": "2026-12-29",
-   "impact": 3,
-   "act": false
-  }
- ],
- "talking": [
-  {
-   "h": "Little Havana celebrates U.S. strike on Cuba",
-   "s": "Cuban exiles waved flags and honked horns outside Miami's Versailles restaurant. The city closed part of Calle Ocho and put a contingency plan in place.",
-   "src": "WHIO (Cox Media Group)",
-   "u": "https://www.whio.com/news/trending/us-strikes-cuba-exiles-miami-celebrate-attack/KUPZY2QNFRHYVB7OD3VQUC4XMY/",
-   "t": "2026-12-28",
-   "impact": 3,
-   "act": false
-  },
-  {
-   "h": "Lions edge Giants 17-10 on Monday night",
-   "s": "Jahmyr Gibbs scored twice as Detroit improved to 12-3, setting up a showdown with the 12-3 Bears for first place in the NFC North. The Giants fell to 8-6-1.",
-   "src": "ESPN (AP)",
-   "u": "https://www.espn.com/nfl/recap?gameId=401873155",
-   "t": "2026-12-29",
-   "impact": 2,
-   "act": false
-  }
- ],
- "coming": [
-  {
-   "h": "Miami faces unbeaten Utah in Fiesta Bowl quarterfinal",
-   "s": "The first College Football Playoff quarterfinal pits No. 7 Miami against No. 2 Utah in Glendale, Ariz.",
-   "date": "2026-12-30",
-   "src": "Fox Sports",
-   "u": "https://foxsports.com/stories/college-football/2026-27-cfp-quarterfinal-odds-lines-spreads-what-know-all-4-games"
-  },
-  {
-   "h": "New Year's Day CFP triple-header",
-   "s": "Iowa plays Notre Dame in the Cotton Bowl at noon ET, BYU faces Georgia in the Peach Bowl at 4 p.m., and Texas meets Wake Forest in the Rose Bowl at 8 p.m.",
-   "date": "2027-01-01",
-   "src": "Fox Sports",
-   "u": "https://foxsports.com/stories/college-football/2026-27-cfp-quarterfinal-odds-lines-spreads-what-know-all-4-games"
-  },
-  {
-   "h": "Minimum wage rises in 16 states",
-   "s": "About 6.6 million workers get raises on Jan. 1, according to an EPI analysis. The federal minimum stays at $7.25.",
-   "date": "2027-01-01",
-   "src": "KTVU",
-   "u": "https://www.ktvu.com/news/16-states-boosting-minimum-wage"
-  },
-  {
-   "h": "More than 1,000 California laws take effect",
-   "s": "New rules target addictive social media feeds for minors, AI chatbots, and workplace bathroom tracking. The state minimum wage rises to $17.40.",
-   "date": "2027-01-01",
-   "src": "ABC7 News",
-   "u": "https://abc7news.com/post/new-california-laws-take-aim-social-media-addiction-ai-use-ticket-sales-workers-bathroom/20133671/"
-  },
-  {
-   "h": "Permanent DEA telehealth prescribing rules begin",
-   "s": "A new special registration lets qualified clinicians prescribe some controlled medications by telemedicine without first seeing the patient in person.",
-   "date": "2027-01-01",
-   "src": "DEA",
-   "u": "https://www.dea.gov/press-releases/2026/12/02/dea-finalizes-special-registration-for-telemedicine-establishing"
-  },
-  {
-   "h": "New Congress convenes with Democratic majorities",
-   "s": "The 120th Congress is sworn in at noon ET, and the House is expected to elect Hakeem Jeffries as speaker.",
-   "date": "2027-01-03",
-   "src": "FOX19 (Gray DC)",
-   "u": "https://www.fox19.com/2026/12/27/week-ahead-washington-week-december-27/?outputType=amp"
-  },
-  {
-   "h": "Lions host Bears for NFC North lead",
-   "s": "Detroit and Chicago, both 12-3, meet Sunday with first place in the division at stake.",
-   "date": "2027-01-03",
-   "src": "ESPN (AP)",
-   "u": "https://www.espn.com/nfl/recap?gameId=401873155"
-  }
- ]
+  "us": [
+    {
+      "h": "East Coast storm kills at least 3, snarls flights",
+      "s": "Falling trees killed two people in Rockbridge County, Va., and a driver near Clarkstown, N.Y. More than 1,750 U.S. flights were canceled Monday, and up to 20 inches of snow stranded drivers on I-81 and I-77.",
+      "src": "NewsChannel 5 Nashville (AP)",
+      "u": "https://www.newschannel5.com/weather/powerful-east-coast-storm-kills-at-least-3-disrupts-travel-and-knocks-out-power",
+      "t": "2026-12-29",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Atmospheric river to drench LA through New Year's Day",
+      "s": "A stronger storm arrives Wednesday. Foothills, including Pasadena, could get 5 to 8 inches of rain by Friday, with flooding and mudslides possible and the Rose Parade likely soaked.",
+      "src": "Patch",
+      "u": "https://patch.com/california/los-angeles/atmospheric-river-drench-la-county-through-new-years-day-threaten-rose-parade",
+      "t": "2026-12-28",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Democrats vow war powers vote after Cuba strikes",
+      "s": "Jeffries and Kaine plan resolutions to curb hostilities with Cuba once Democrats take control of Congress next week. Most Republicans back the strikes, though Massie, Fitzpatrick and several GOP senators raised questions.",
+      "src": "CBS News",
+      "u": "https://www.cbsnews.com/news/cuba-strikes-trump-havana-congress-reactions-war-powers/",
+      "t": "2026-12-28",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Somali Minnesotans warn remittance ban could spark crisis",
+      "s": "Community leaders urged Congress to block Trump's planned ban on money transfers to Somalia. No order has been issued yet, and many Somali households rely on money sent from abroad.",
+      "src": "MPR News",
+      "u": "https://www.mprnews.org/story/2026/12/29/money-transfer-ban-on-somalia-could-trigger-humanitarian-crisis-somali-minnesotans-warn",
+      "t": "2026-12-29",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "world": [
+    {
+      "h": "UN Security Council meets as Cuba expels US diplomats",
+      "s": "Russia and China called an emergency UN Security Council session on the US strikes in Havana. Cuba cut its remaining ties with Washington and ordered American diplomats out, while Trump said \"We're not finished.\"",
+      "src": "ABC7 Los Angeles",
+      "u": "https://abc7.com/post/security-council-meet-us-strikes-cuba/20204161/",
+      "t": "2026-12-29",
+      "impact": 5,
+      "act": false
+    },
+    {
+      "h": "Putin admits Russian missile strayed into Finland",
+      "s": "Putin said a Kh-101 cruise missile that Finnish jets shot down last week entered Finland through a technical malfunction. Separately, Russian attacks killed at least eight people across Ukraine.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland",
+      "t": "2026-12-28",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Sudan labels Ethiopia 'aggressor state' as thousands flee",
+      "s": "Sudan's security council declared Ethiopia an aggressor, accusing it of backing the RSF. The IOM says 3,550 people fled fighting in Gadarif state near the border in two days.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise",
+      "t": "2026-12-29",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Trump weighs resuming major Iran combat within weeks",
+      "s": "Axios reports, citing unnamed US sources, that Trump is still considering a return to large-scale military operations against Iran. VP Vance was set to meet Israel's national security adviser; no decision has been announced.",
+      "src": "investingLive",
+      "u": "https://investinglive.com/commodities/trump-weighs-return-to-major-iran-combat-but-oil-slips-below-90/",
+      "t": "2026-12-29",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Gunmen kill 21 in Nigeria's Zamfara before election",
+      "s": "Attackers killed at least 21 villagers in Tungar Sakke, burning three alive. The attack came ahead of Nigeria's January 16 elections, where insecurity could keep voters away.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally",
+      "t": "2026-12-28",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "German apartment block collapses after blast, several missing",
+      "s": "A four-storey residential building in Leverkusen collapsed after a fire and explosion, killing at least two. Several people are missing, and about 300 rescuers are at the site.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse",
+      "t": "2026-12-29",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "tech": [
+    {
+      "h": "Anthropic apologizes, kills hidden Claude device-scanning test",
+      "s": "Anthropic disabled the 'Umber Finch' fraud check that profiled devices on under 10% of personal Claude Desktop accounts from Dec 15–27. It says the collected data was deleted and the mobile apps' version was also switched off.",
+      "src": "Business Today",
+      "u": "https://www.businesstoday.in/technology/news/story/were-sorry-anthropic-apologises-after-claude-privacy-backlash-disables-device-tracking-test-for-all-users-576128-2026-12-29",
+      "t": "2026-12-29",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "OpenAI misses internal Q4 revenue targets ahead of IPO",
+      "s": "Citing the FT, the report says OpenAI's growth has slowed since a $50B annualized run rate. Investors want cost cuts before a planned 2027 listing, and Brockman has made revenue the top priority.",
+      "src": "PYMNTS",
+      "u": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-focuses-revenue-after-missing-internal-targets/",
+      "t": "2026-12-28",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Pentagon drops Chinese memory maker CXMT from blacklist",
+      "s": "The Defense Department removed CXMT from its 1260H list of Chinese military companies, citing an August court ruling in Hesai's case. CXMT is one of China's top memory-chip makers.",
+      "src": "Yahoo Finance (Bloomberg)",
+      "u": "https://finance.yahoo.com/technology/ai/articles/us-removes-chinese-memory-linchpin-002331258.html",
+      "t": "2026-12-28",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Red Hat takes Ansible Galaxy offline after breach",
+      "s": "Attackers exploited a zero-day on Dec 7, uploading malicious collections and exposing tokens and credentials. Users who downloaded collections since then are urged to audit them and rotate tokens.",
+      "src": "BleepingComputer",
+      "u": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "t": "2026-12-29",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "UK regulator warns against giving AI agents bank logins",
+      "s": "The FCA told consumers not to share banking passwords with AI agents. Its research found one in eight adults would let an agent invest £100 without approving each trade.",
+      "src": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents",
+      "t": "2026-12-29",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "talking": [
+    {
+      "h": "Little Havana celebrates U.S. strike on Cuba",
+      "s": "Cuban exiles waved flags and honked horns outside Miami's Versailles restaurant. The city closed part of Calle Ocho and put a contingency plan in place.",
+      "src": "WHIO (Cox Media Group)",
+      "u": "https://www.whio.com/news/trending/us-strikes-cuba-exiles-miami-celebrate-attack/KUPZY2QNFRHYVB7OD3VQUC4XMY/",
+      "t": "2026-12-28",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Lions edge Giants 17-10 on Monday night",
+      "s": "Jahmyr Gibbs scored twice as Detroit improved to 12-3, setting up a showdown with the 12-3 Bears for first place in the NFC North. The Giants fell to 8-6-1.",
+      "src": "ESPN (AP)",
+      "u": "https://www.espn.com/nfl/recap?gameId=401873155",
+      "t": "2026-12-29",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Miami faces unbeaten Utah in Fiesta Bowl quarterfinal",
+      "s": "The first College Football Playoff quarterfinal pits No. 7 Miami against No. 2 Utah in Glendale, Ariz.",
+      "date": "2026-12-30",
+      "src": "Fox Sports",
+      "u": "https://foxsports.com/stories/college-football/2026-27-cfp-quarterfinal-odds-lines-spreads-what-know-all-4-games"
+    },
+    {
+      "h": "New Year's Day CFP triple-header",
+      "s": "Iowa plays Notre Dame in the Cotton Bowl at noon ET, BYU faces Georgia in the Peach Bowl at 4 p.m., and Texas meets Wake Forest in the Rose Bowl at 8 p.m.",
+      "date": "2027-01-01",
+      "src": "Fox Sports",
+      "u": "https://foxsports.com/stories/college-football/2026-27-cfp-quarterfinal-odds-lines-spreads-what-know-all-4-games"
+    },
+    {
+      "h": "Minimum wage rises in 16 states",
+      "s": "About 6.6 million workers get raises on Jan. 1, according to an EPI analysis. The federal minimum stays at $7.25.",
+      "date": "2027-01-01",
+      "src": "KTVU",
+      "u": "https://www.ktvu.com/news/16-states-boosting-minimum-wage"
+    },
+    {
+      "h": "More than 1,000 California laws take effect",
+      "s": "New rules target addictive social media feeds for minors, AI chatbots, and workplace bathroom tracking. The state minimum wage rises to $17.40.",
+      "date": "2027-01-01",
+      "src": "ABC7 News",
+      "u": "https://abc7news.com/post/new-california-laws-take-aim-social-media-addiction-ai-use-ticket-sales-workers-bathroom/20133671/"
+    },
+    {
+      "h": "Permanent DEA telehealth prescribing rules begin",
+      "s": "A new special registration lets qualified clinicians prescribe some controlled medications by telemedicine without first seeing the patient in person.",
+      "date": "2027-01-01",
+      "src": "DEA",
+      "u": "https://www.dea.gov/press-releases/2026/12/02/dea-finalizes-special-registration-for-telemedicine-establishing"
+    },
+    {
+      "h": "New Congress convenes with Democratic majorities",
+      "s": "The 120th Congress is sworn in at noon ET, and the House is expected to elect Hakeem Jeffries as speaker.",
+      "date": "2027-01-03",
+      "src": "FOX19 (Gray DC)",
+      "u": "https://www.fox19.com/2026/12/27/week-ahead-washington-week-december-27/?outputType=amp"
+    },
+    {
+      "h": "Lions host Bears for NFC North lead",
+      "s": "Detroit and Chicago, both 12-3, meet Sunday with first place in the division at stake.",
+      "date": "2027-01-03",
+      "src": "ESPN (AP)",
+      "u": "https://www.espn.com/nfl/recap?gameId=401873155"
+    }
+  ]
 }
