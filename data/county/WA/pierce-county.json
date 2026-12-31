@@ -1,6 +1,15 @@
 {
   "stories": [
     {
+      "h": "Coastal flood advisory until 1 p.m. today",
+      "s": "Forecasters expect high tide to push Puget Sound water 2–3 feet above normal ground near Pierce County lowland shorelines, possibly flooding low parking lots, parks and roads. Levels should run a bit lower than Wednesday.",
+      "src": "National Weather Service",
+      "u": "https://forecast.weather.gov/showsigwx.php?warnzone=WAZ313&warncounty=WAC061&firewxzone=WAZ656&local_place1=3+Miles+SE+Mill+Creek+WA&product1=Flood+Watch&lat=47.8197&lon=-122.175",
+      "t": "2026-12-31",
+      "impact": 3,
+      "act": true
+    },
+    {
       "h": "Shellfish harvest closed on several Pierce beaches",
       "s": "State health officials found diarrhetic shellfish poison toxins. Closures cover the Key Peninsula's south tip, Taylor Bay, Anderson and Ketron islands, and Steilacoom shoreline; crab and shrimp are exempt.",
       "src": "Tacoma-Pierce County Health Department",

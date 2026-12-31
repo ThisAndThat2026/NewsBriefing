@@ -1,6 +1,24 @@
 {
   "stories": [
     {
+      "h": "Coastal flood advisory until 1 p.m. today",
+      "s": "Forecasters expect high tide to push Puget Sound water 2–3 feet above normal ground near Seattle and south King County shorelines, possibly flooding low parking lots, parks and roads. Levels should run a bit lower than Wednesday.",
+      "src": "National Weather Service",
+      "u": "https://forecast.weather.gov/showsigwx.php?warnzone=WAZ313&warncounty=WAC061&firewxzone=WAZ656&local_place1=3+Miles+SE+Mill+Creek+WA&product1=Flood+Watch&lat=47.8197&lon=-122.175",
+      "t": "2026-12-31",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "I-5 Mercer ramps close late tonight for fireworks",
+      "s": "WSDOT will shut both I-5 exits to Mercer Street and one northbound lane from Pike Street to NE 45th from 11 p.m. to 1 a.m. for Seattle Center crowds. Shoulder parking is banned.",
+      "src": "My Edmonds News",
+      "u": "https://myedmondsnews.com/2026/12/i-5-ramp-and-lane-closures-planned-for-new-years-eve-in-seattle/",
+      "t": "2026-12-30",
+      "impact": 3,
+      "act": true
+    },
+    {
       "h": "State Patrol adds DUI patrols in King County for New Year's",
       "s": "Troopers will target high-risk areas using crash mapping. Last New Year's period saw 49 suspected impaired-driving arrests and 109 crashes in the county.",
       "src": "KIRO 7",
