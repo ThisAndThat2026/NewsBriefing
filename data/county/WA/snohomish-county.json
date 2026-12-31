@@ -1,38 +1,29 @@
 {
   "stories": [
     {
-      "h": "Everett stadium work begins; McDougall Avenue closed",
-      "s": "Abatement started Dec. 21 at the downtown site between Pacific and Hewitt avenues. The $144 million stadium is due by May 2028, with building demolition as soon as February.",
+      "h": "Fares return to Everett Transit Route 12 on Friday",
+      "s": "The Casino Road route has been free since the south Everett Fred Meyer closed in October 2025. All buses are free New Year's Eve, so fares resume Jan. 1.",
       "src": "The Everett Herald",
-      "u": "https://www.heraldnet.com/2026/12/29/everett-starts-early-construction-work-at-stadium-site/",
-      "t": "2026-12-29",
-      "impact": 3,
-      "act": false
+      "u": "https://www.heraldnet.com/2026/12/30/fares-will-return-to-everett-transits-route-12-on-friday/",
+      "t": "2026-12-30",
+      "impact": 2,
+      "act": true
     },
     {
-      "h": "Everett teen arrested after shooting arrows at officers",
-      "s": "Police say an 18-year-old fired at five officers near Emerson Elementary on Monday, hitting two patrol cars. No one was hurt; he is held on $150,000 bail.",
-      "src": "My Everett News",
-      "u": "https://myeverettnews.com/2026/12/29/teen-arrested-by-everett-police-for-shooting-arrows-at-officers/",
-      "t": "2026-12-29",
+      "h": "Man arrested in pistol-whipping of homeless man in Snohomish",
+      "s": "Police say a 47-year-old local man threatened, beat and struck the victim with a handgun near a downtown bus stop Tuesday night. He is held without bail on first-degree assault.",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/30/suspect-arrested-for-assaulting-a-homeless-man-in-snohomish/",
+      "t": "2026-12-30",
       "impact": 2,
       "act": false
     },
     {
-      "h": "Detectives seek tips after man found dead in Lynnwood",
-      "s": "The sheriff's office says the man was found Saturday evening near 159th Street SW and Admiralty Way. Witnesses can call 425-388-3845.",
-      "src": "KOMO News",
-      "u": "https://komonews.com/news/local/detectives-seek-information-after-man-found-dead-in-lynnwood-police-department-lpd-snohomish-county-sheriffs-office-medical-examiners-office-unusual-activity",
-      "t": "2026-12-29",
-      "impact": 2,
-      "act": false
-    },
-    {
-      "h": "Appeals court upholds striking Everett's river-rights measure",
-      "s": "Division I affirmed the invalidation of the voter-approved initiative giving the Snohomish River legal rights. Backers have until Jan. 6 to seek state Supreme Court review.",
-      "src": "Everett Post",
-      "u": "https://www.everettpost.com/local-news/everett-initiative-granting-snohomish-river-legal-rights-loses-in-appellate-court/",
-      "t": "2026-12-29",
+      "h": "Everett studies turning old CEMEX quarry into a park",
+      "s": "The council approved $250,000 to study a regional park at the former Glenwood Avenue pit mine. Partial opening could come around 2030.",
+      "src": "Snohomish County Tribune",
+      "u": "https://www.snoho.com/news/2026/dec/30/everett-eyes-turning-old-cemex-quarry-into-regional-park/",
+      "t": "2026-12-30",
       "impact": 2,
       "act": false
     }
@@ -44,6 +35,13 @@
       "date": "2026-12-31",
       "src": "The Everett Herald",
       "u": "https://www.heraldnet.com/2026/12/29/snohomish-county-transit-service-will-be-fare-free-on-nye/"
+    },
+    {
+      "h": "Wallace Falls First Day Hike",
+      "s": "A guided New Year's Day hike starts at 9:30 a.m.; libraries host noon countdowns Thursday.",
+      "date": "2027-01-01",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/30/new-years-events/"
     },
     {
       "h": "New state laws, $17.73 minimum wage take effect",

@@ -1,0 +1,36 @@
+{
+  "stories": [
+    {
+      "h": "Shellfish harvest closed on several Pierce beaches",
+      "s": "State health officials found diarrhetic shellfish poison toxins. Closures cover the Key Peninsula's south tip, Taylor Bay, Anderson and Ketron islands, and Steilacoom shoreline; crab and shrimp are exempt.",
+      "src": "Tacoma-Pierce County Health Department",
+      "u": "https://tpchd.org/news/doh-closes-several-pierce-county-beaches-to-shellfish-harvest-due-to-biotoxins/",
+      "t": "2026-12-29",
+      "impact": 3,
+      "act": true
+    }
+  ],
+  "coming": [
+    {
+      "h": "Pierce Transit free all day on New Year's Eve",
+      "s": "Pierce Transit is fare-free Dec. 31 through close of service. On Jan. 1 it runs a Sunday schedule and the Runner doesn't operate.",
+      "date": "2026-12-31",
+      "src": "King County",
+      "u": "https://content.govdelivery.com/accounts/WAKING/bulletins/4376756"
+    },
+    {
+      "h": "State minimum wage rises to $17.73 an hour",
+      "s": "Washington's minimum wage rises 3.5% Jan. 1, alongside several other new state laws, including new rules for AI chatbots and rental flood-risk disclosures.",
+      "date": "2027-01-01",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/28/these-new-washington-laws-take-effect-friday/"
+    },
+    {
+      "h": "Zoolights at Point Defiance ends its season",
+      "s": "The holiday light display's final night is Jan. 3, open 4:30 to 10 p.m.; online timed tickets are required.",
+      "date": "2027-01-03",
+      "src": "Metro Parks Tacoma",
+      "u": "https://www.parkstacoma.gov/event/zoolights-2/"
+    }
+  ]
+}

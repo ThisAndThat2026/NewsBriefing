@@ -1,0 +1,50 @@
+{
+  "stories": [
+    {
+      "h": "Beirut blast blamed on shoe factory was a drone plant, reports say",
+      "s": "Explosions shook Beirut's southern suburbs early Monday. Reports cite Israeli estimates that batteries and explosives ignited at a Hezbollah drone site; the IDF says it carried out no strikes.",
+      "src": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/beirut-explosion-that-hezbollah-blamed-on-shoe-factory-was-actually-drone-factory-blast-reports/",
+      "t": "2026-12-30",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Shin Bet officials fear protests could become a revolt",
+      "s": "Channel 12 says some officials believe unrest has reached the agency's 'violent disobedience' stage. Director Zini has resisted stepping in, and the attorney general opposes widening its role.",
+      "src": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/shin-bet-officials-said-concerned-that-protests-riots-could-turn-into-full-revolt/",
+      "t": "2026-12-29",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Gaps over withdrawal cloud Trump's push for Israel-Syria deal",
+      "s": "Eisenkot says Israel has no territorial claims but needs security zones, while Syria's foreign minister rejects Abraham Accords talk. A poll found 72% of Israelis want buffer zones kept.",
+      "src": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/as-trump-pushes-for-a-deal-with-syria-how-far-is-eisenkot-willing-to-bend/",
+      "t": "2026-12-29",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "NYT: U.S. rushed into Iran war and left allies uninformed",
+      "s": "The investigation says troops and medics were unprepared and Gulf states weren't properly notified before the February strikes. The Pentagon rejects its conclusions.",
+      "src": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/us-rushed-into-iran-war-and-kept-allies-out-of-loop-leading-to-tragic-missteps-nyt-reports/",
+      "t": "2026-12-30",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Gaza death toll passes 75,000, health ministry says",
+      "s": "A 10-year-old girl shot in Beit Lahia on Monday died of her wounds. UNICEF says nearly a child a day has been killed since the ceasefire.",
+      "src": "Democracy Now!",
+      "u": "https://www.democracynow.org/2026/12/29/headlines/israeli_forces_kill_10_year_old_palestinian_girl_as_gaza_death_toll_passes_75_000",
+      "t": "2026-12-29",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "coming": []
+}

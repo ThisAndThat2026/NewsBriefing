@@ -1,29 +1,29 @@
 {
   "stories": [
     {
-      "h": "King County confirms fifth measles case in two weeks",
-      "s": "The unvaccinated child lives with an earlier case and is recovering at home; no public exposure was found. It is Washington's 63rd case this year.",
-      "src": "FOX 13 Seattle",
-      "u": "https://www.fox13seattle.com/news/king-county-fifth-measles-case",
-      "t": "2026-12-29",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "King tide floods South Park streets; more high water today",
-      "s": "Tuesday's tide peaked near 13 feet and flooded streets including 2nd Ave S and S Portland St. Seattle Public Utilities pumps and sandbags stay in place through Wednesday.",
-      "src": "Westside Seattle",
-      "u": "https://www.westsideseattle.com/robinson-papers/2026/12/29/westside-daily-briefing",
-      "t": "2026-12-29",
+      "h": "State Patrol adds DUI patrols in King County for New Year's",
+      "s": "Troopers will target high-risk areas using crash mapping. Last New Year's period saw 49 suspected impaired-driving arrests and 109 crashes in the county.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/wa-state-patrol-increasing-patrols-king-county-new-years-eve/VHFXIIGVXNGQHGIE5E5R3CWI7M/",
+      "t": "2026-12-30",
       "impact": 3,
       "act": true
     },
     {
-      "h": "Alki Pho & Bar fire ruled accidental",
-      "s": "Seattle Fire says a kitchen grease fire spread into ductwork and upstairs units at 2808 Alki Ave. SW. One woman was hospitalized and at least four residents were displaced.",
+      "h": "Ex-officer charged with raping teen; detectives seek more victims",
+      "s": "Niamkey Ange Amichia, 36, formerly with Bellevue and Puyallup police, faces rape and commercial sex abuse charges over a 16-year-old. The sheriff's office expects more charges.",
+      "src": "KRCR (KOMO News)",
+      "u": "https://krcrtv.com/news/nation-world/former-police-officer-charged-with-raping-teen-in-seattle-detectives-seek-more-victims-niamkey-ange-amichia-36-october-2025-pierce-county-2023-king-county-sheriffs-office",
+      "t": "2026-12-30",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "King tide watch ends; Fauntleroy ferry runs late",
+      "s": "Seattle Public Utilities kept pumps and sandbags in South Park for the last king tide day. A broken-down boat left the Fauntleroy-Vashon-Southworth route 25 to 30 minutes behind.",
       "src": "Westside Seattle",
-      "u": "https://www.westsideseattle.com/robinson-papers/2026/12/29/westside-daily-briefing",
-      "t": "2026-12-29",
+      "u": "https://www.westsideseattle.com/robinson-papers/2026/12/30/westside-daily-briefing",
+      "t": "2026-12-30",
       "impact": 2,
       "act": false
     }
@@ -63,6 +63,13 @@
       "date": "2027-01-04",
       "src": "Westside Seattle",
       "u": "https://www.westsideseattle.com/robinson-papers/2026/12/29/westside-daily-briefing"
+    },
+    {
+      "h": "Sanislo-Highland Park merger hearing",
+      "s": "Seattle schools hold a hearing on merging Sanislo Elementary into Highland Park at 6:30 p.m. at Sanislo.",
+      "date": "2027-01-13",
+      "src": "Westside Seattle",
+      "u": "https://www.westsideseattle.com/robinson-papers/2026/12/30/westside-daily-briefing"
     }
   ]
 }

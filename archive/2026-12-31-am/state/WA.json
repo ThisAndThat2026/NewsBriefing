@@ -1,0 +1,104 @@
+{
+  "stories": [
+    {
+      "h": "Wind, coastal flooding and mountain snow hit today",
+      "s": "A wind advisory covers the coast 10 a.m. to 10 p.m. with gusts to 55 mph, high tides bring a coastal flood advisory this morning, and rain plus pass snow return this afternoon.",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/weather/seattle-weather-lowland-rain-mountain-snow-gusty-winds-wednesday",
+      "t": "2026-12-30",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Winter storm warning in Okanogan, Ferry counties until 11 p.m.",
+      "s": "NWS Spokane expects 5 to 12 inches above 3,000 feet and 2 to 6 in valleys, affecting Sherman, Loup Loup and Wauconda passes and towns such as Winthrop, Twisp and Republic.",
+      "src": "GovOneStop (NWS Spokane)",
+      "u": "https://govonestop.com/nws/washington-severe-winter-storm-warning-effective-12292026-1956",
+      "t": "2026-12-29",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Olympics snow advisory tonight, 6 to 9 inches expected",
+      "s": "NWS Seattle's winter weather advisory runs 7 p.m. Wednesday to 10 a.m. Thursday in Clallam, Jefferson, Grays Harbor and Mason counties, with gusts to 45 mph and valley snow possible near Lake Cushman.",
+      "src": "GovOneStop (NWS Seattle)",
+      "u": "https://govonestop.com/nws/washington-moderate-winter-weather-advisory-effective-12292026-2329",
+      "t": "2026-12-29",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "New laws Friday: $17.73 wage, AI chatbot rules, tax changes",
+      "s": "Chatbots must disclose they aren't human, most B&O tax rates rise to 0.5%, the rental car tax falls to 9.9%, and 18-year-old license applicants must take driver's ed.",
+      "src": "Kent Reporter (Washington State Standard)",
+      "u": "https://www.kentreporter.com/2026/12/29/these-new-washington-laws-take-effect-new-years-day/",
+      "t": "2026-12-29",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Marcus Whitman statue removed from Capitol for repairs",
+      "s": "The 9,144-pound bronze, headed for a second-floor hallway, went to a Seattle warehouse instead and won't return until after the 2027 session. Ferguson's budget seeks a new permanent site by 2029.",
+      "src": "Washington State Standard",
+      "u": "https://washingtonstatestandard.com/2026/12/29/marcus-whitman-statue-is-out-of-the-wa-capitol-for-now/",
+      "t": "2026-12-29",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "talking": [
+    {
+      "h": "Kraken beat Flyers 3-1 to end four-game skid",
+      "s": "Jordan Eberle and Jared McCann scored and Philipp Grubauer made 24 saves; Kaapo Kakko added an empty-netter. Seattle is now 16-14-7.",
+      "src": "NHL.com",
+      "u": "https://www.nhl.com/news/philadelphia-flyers-seattle-kraken-game-recap-december-29-2026",
+      "t": "2026-12-30",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Free transit across Puget Sound on New Year's Eve",
+      "s": "King County Metro, Sound Transit Link and ST Express, Community Transit, Pierce Transit and Everett Transit are free Dec. 31. Late Link trains leave until about 2 a.m.",
+      "date": "2026-12-31",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/free-buses-light-rail-more-offered-across-puget-sound-new-years-eve/ZHCBKW3Z7BBZTCF4TTTLLPC7IA/"
+    },
+    {
+      "h": "Calmer, mostly cloudy New Year's Eve",
+      "s": "Showers linger into Thursday morning before winds ease; Friday and Saturday look drier, with showers back Sunday.",
+      "date": "2026-12-31",
+      "src": "FOX 13 Seattle",
+      "u": "https://www.fox13seattle.com/weather/seattle-weather-lowland-rain-mountain-snow-gusty-winds-wednesday"
+    },
+    {
+      "h": "Minimum wage hits $17.73; new state laws begin",
+      "s": "The new minimum wage, the higher overtime-exemption threshold, landlord flood disclosures and the hotel toiletry limits all take effect.",
+      "date": "2027-01-01",
+      "src": "Washington State Standard",
+      "u": "https://washingtonstatestandard.com/2026/12/28/these-new-washington-laws-take-effect-friday/"
+    },
+    {
+      "h": "Transit on Sunday schedules for New Year's Day",
+      "s": "Metro, Sound Transit, Pierce Transit and Everett Transit run Sunday schedules and fares return. The Water Taxi has no service.",
+      "date": "2027-01-01",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/free-buses-light-rail-more-offered-across-puget-sound-new-years-eve/ZHCBKW3Z7BBZTCF4TTTLLPC7IA/"
+    },
+    {
+      "h": "Apple Health moves to six-month renewals",
+      "s": "Medicaid enrollees will have to reapply every six months rather than once a year. Nobody loses coverage under the new work requirement before June 30.",
+      "date": "2027-01-01",
+      "src": "The Spokesman-Review (Seattle Times)",
+      "u": "https://www.spokesman.com/stories/2026/dec/28/mental-health-providers-in-wa-prepare-for-sweeping/"
+    },
+    {
+      "h": "Seahawks visit Panthers in regular-season Week 17",
+      "s": "Seattle plays at Carolina's Bank of America Stadium at 10 a.m. PT, on Fox.",
+      "date": "2027-01-03",
+      "src": "Seahawks.com",
+      "u": "https://www.seahawks.com/news/seattle-seahawks-2026-schedule-release-features-six-primetime-games-including-christmas-at-lumen-field"
+    }
+  ]
+}

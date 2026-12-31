@@ -1,113 +1,131 @@
 {
   "us": [
     {
-      "h": "Intelligence chiefs to brief House on Cuba strikes",
-      "s": "CIA Director John Ratcliffe and DNI Jay Clayton will testify privately to the House Intelligence Committee next week as Senate Democrats demand a legal justification. Trump says Rubio has delivered U.S. terms to Havana.",
-      "src": "ABC News",
-      "u": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
-      "t": "2026-12-29",
+      "h": "Trump meets security team on whether to resume Iran strikes",
+      "s": "Two U.S. officials said Trump convened Vance, Rubio, Hegseth, Gen. Dan Caine and CIA chief Ratcliffe at Mar-a-Lago Wednesday evening to weigh restarting major combat operations against Iran within days.",
+      "src": "Axios",
+      "u": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
+      "t": "2026-12-30",
+      "impact": 5,
+      "act": false
+    },
+    {
+      "h": "U.S. intel hasn't confirmed Cuban missile program, sources say",
+      "s": "Three people familiar with the findings say intelligence agencies have not concluded Cuba is developing missiles, as Trump claimed. Released photos showed drones and a torpedo-like weapon; Havana calls the claims ridiculous.",
+      "src": "Al Arabiya English (Reuters)",
+      "u": "https://english.alarabiya.net/News/united-states/2026/12/31/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-sources-say",
+      "t": "2026-12-31",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Bomb cyclone leaves 700,000 East Coast customers without power",
-      "s": "The nor'easter has killed at least three people, all from falling trees in Virginia and New York. More than 1,750 U.S. flights were canceled Monday, and New Jersey declared a state of emergency.",
-      "src": "Yahoo News",
-      "u": "https://www.yahoo.com/news/weather-news/article/bomb-cyclone-slams-east-coast-leaving-at-least-3-dead-and-700000-without-power-104220702.html",
-      "t": "2026-12-29",
+      "h": "Fed minutes signal more rate hikes in 2027; stocks slide",
+      "s": "Nearly all Fed officials expect further gradual increases next year, the December minutes show. The S&P 500 fell 0.84% and the Dow nearly 1% for a third straight loss. Markets are closed Friday.",
+      "src": "Yahoo Finance",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+      "t": "2026-12-30",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Mangione gets 35 years in federal case; state trial next",
-      "s": "A Manhattan federal judge sentenced Luigi Mangione to 425 months for killing UnitedHealthcare CEO Brian Thompson. Prosecutors had sought life. His New York state murder trial is set to begin Feb. 9.",
-      "src": "Yahoo News",
-      "u": "https://www.yahoo.com/news/us/article/luigi-mangione-sentenced-35-years-state-murder-trial-whats-next-185624932.html",
-      "t": "2026-12-28",
+      "h": "Tens of thousands in New England still without power",
+      "s": "About 35,000 Massachusetts and 23,000 New Hampshire customers remained dark Wednesday after the nor'easter. National Grid expects most restored by Thursday; crews found over 125 broken poles on the North Shore.",
+      "src": "Boston.com",
+      "u": "https://www.boston.com/news/local-news/2026/12/30/heres-where-thousands-are-still-without-power-after-the-noreaster/",
+      "t": "2026-12-30",
       "impact": 3,
       "act": false
     }
   ],
   "world": [
     {
-      "h": "UN Security Council ends Cuba emergency session without action",
-      "s": "U.S. envoy Mike Waltz said Cuba had stockpiled drone technology threatening Florida; Cuba denied having offensive weapons. Guterres urged all sides to step back, and UN rights chief Türk called the strikes illegal.",
-      "src": "The Philadelphia Inquirer (AP)",
-      "u": "https://www.inquirer.com/news/nation-world/us-cuba-attack-un-security-council-emergency-meeting-waltz-guzman-russia-20261229.html",
-      "t": "2026-12-29",
+      "h": "Russia, Ukraine swap prisoners as 48-hour truce begins",
+      "s": "Each side freed 350 POWs in Belarus Wednesday in a U.S.- and UAE-brokered exchange. Beforehand, Russia hit energy sites with about 350 drones and 55 missiles, cutting power to more than 420,000 Ukrainian homes.",
+      "src": "PBS NewsHour (AP)",
+      "u": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins",
+      "t": "2026-12-30",
       "impact": 4,
       "act": false
     },
     {
-      "h": "Russia, Ukraine to swap 1,400 POWs before New Year truce",
-      "s": "The final 700-for-700 exchange takes place in Belarus Wednesday and Thursday, ahead of a planned 48-hour New Year's ceasefire. More than 3,400 prisoners have been swapped this month under a U.S.-brokered deal.",
-      "src": "ABC News",
-      "u": "https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391",
-      "t": "2026-12-29",
+      "h": "Trump vows a 'free Cuba' at meeting of regional allies",
+      "s": "Hosting the Shield of the Americas group at Mar-a-Lago, Trump pledged to push communism out of the hemisphere. Cuba has expelled U.S. diplomats, and Pope Leo XIV urged dialogue.",
+      "src": "OPB (NPR)",
+      "u": "https://www.opb.org/article/2026/12/30/trump-promises-a-free-cuba-at-meeting-of-latin-american-allies/",
+      "t": "2026-12-30",
       "impact": 4,
       "act": false
     },
     {
-      "h": "U.S. destroys Iranian sea drone suspected of laying mines",
-      "s": "CENTCOM said its forces hit an IRGC-launched drone in the Strait of Hormuz on Monday. It did not say whether any mines had already been laid.",
-      "src": "Fox News",
-      "u": "https://www.foxnews.com/world/us-forces-take-out-iranian-sea-drone-suspected-attempting-plant-mines-critical-waterway",
-      "t": "2026-12-28",
+      "h": "Guterres warns against force as Trump touts Cuba talks",
+      "s": "Trump said Rubio held very good talks with figures in Havana and suggested Iran may have supplied Cuban weapons. The UN chief said the rule of law must prevail; Cuba called the strike cowardly aggression.",
+      "src": "Euronews",
+      "u": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry",
+      "t": "2026-12-30",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Ebola deaths in Congo pass 7,000",
-      "s": "Confirmed cases exceed 14,000 since May, with Ituri province the epicenter. Fighting in the east is slowing efforts to contain the outbreak.",
+      "h": "UN warns Sudan-Ethiopia border fighting could widen",
+      "s": "UN officials fear cross-border clashes could become a regional war. Doctors report at least 69 deaths in a week at an RSF-held prison, and thousands have fled Qadarif state.",
       "src": "Democracy Now!",
-      "u": "https://www.democracynow.org/2026/12/29/headlines/ebola_deaths_top_7_000_in_drc_as_conflict_slows_efforts_to_contain_outbreak",
-      "t": "2026-12-29",
+      "u": "https://www.democracynow.org/2026/12/30/headlines",
+      "t": "2026-12-30",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Saudi strikes on Yemen's Mokha kill at least 15",
-      "s": "Yemen's Ansar Allah-led government said Saudi jets carried out more than 150 strikes in a day. The UN says over 400,000 Yemenis have been displaced since August.",
-      "src": "Democracy Now!",
-      "u": "https://www.democracynow.org/2026/12/29/headlines/more_civilians_die_as_saudi_backed_forces_clash_with_ansar_allah_in_yemen",
-      "t": "2026-12-29",
+      "h": "UN peacekeepers begin leaving Lebanon as mandate ends",
+      "s": "Guterres praised UNIFIL as its roughly 7,500-strong force starts withdrawing; its mandate expires Thursday, though some operations continue through 2027.",
+      "src": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/liveblog-december-31-2026/",
+      "t": "2026-12-31",
       "impact": 3,
       "act": false
     }
   ],
   "tech": [
     {
-      "h": "Hacker stole code from Google's Gemini 4 models",
-      "s": "An intruder got into a Gemini test environment on Dec. 24–25 and copied code from Gemini 4 Hydrogen and Carbon. Alphabet reported it to the SEC as material, and the FBI is investigating.",
-      "src": "Decrypt",
-      "u": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
-      "t": "2026-12-29",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "AI chip limits on China become law, effective Jan. 1",
-      "s": "Trump let the export bill become law without his signature. It bars licenses for top chips such as Nvidia's Blackwell and curbs chipmaking-tool exports; Nvidia and AMD shares dipped.",
-      "src": "Yahoo Finance",
-      "u": "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html",
-      "t": "2026-12-28",
-      "impact": 4,
-      "act": false
-    },
-    {
-      "h": "Springer Nature content back online after cyberattack",
-      "s": "The publisher shut its platforms Dec. 24 after finding a breach; articles were readable again Wednesday. It says there's no sign research records were affected.",
-      "src": "Times Higher Education",
-      "u": "https://www.timeshighereducation.com/news/springer-nature-back-online-after-christmas-period-cyberattack",
+      "h": "Oracle to borrow nearly $16 billion for OpenAI's custom chips",
+      "s": "Oracle arranged a Broadcom loan to buy OpenAI's Jalapeño processors and could lease them back to OpenAI, The Information reported. Oracle posted a $24.4 billion cash shortfall last quarter.",
+      "src": "Yahoo Finance (Verdict)",
+      "u": "https://finance.yahoo.com/news/oracle-secures-16bn-broadcom-loan-105844653.html",
       "t": "2026-12-30",
       "impact": 3,
       "act": false
     },
     {
-      "h": "Tech shares lead stocks lower; Fed minutes due today",
-      "s": "The Nasdaq fell 0.6% and the S&P 500 0.3% on Tuesday, with Alphabet down 1.6%. Minutes of the Fed's December meeting come out Wednesday at 2 p.m. ET.",
-      "src": "Yahoo Finance (Zacks)",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-30-082200138.html",
+      "h": "Google expects to match Nvidia's AI chip output in 2027",
+      "s": "Sources told Reuters Google's contract manufacturers will make about as many AI chips for it next year as for Nvidia. Analyst forecasts put both near 9 million units.",
+      "src": "The Next Web",
+      "u": "https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027",
+      "t": "2026-12-30",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "China's Moore Threads unveils AI chip before U.S. curbs",
+      "s": "The GPU maker showed its MTT S6000 training chip, claiming triple its predecessor's compute but giving no production date, days before new U.S. export controls take effect Jan. 1.",
+      "src": "Fortune",
+      "u": "https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect/",
+      "t": "2026-12-30",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Wyoming declares emergency after AI-assisted data theft",
+      "s": "Gov. Mark Gordon called up the National Guard after cyberattacks Dec. 8-25 stole personal data. Kansas, Maryland and Missouri have also declared emergencies.",
+      "src": "Democracy Now!",
+      "u": "https://www.democracynow.org/2026/12/30/headlines",
+      "t": "2026-12-30",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Nvidia distributors report order cancellations",
+      "s": "Some distributors are seeing more canceled orders amid leadership turmoil and China scrutiny. Nvidia shares are down about 25% this year.",
+      "src": "24/7 Wall St.",
+      "u": "https://247wallst.com/investing/2026/12/30/nvidia-stock-is-still-down-25-in-2026-and-now-its-distributors-are-seeing-cancellations/",
       "t": "2026-12-30",
       "impact": 2,
       "act": false
@@ -115,29 +133,38 @@
   ],
   "talking": [
     {
-      "h": "Protests and celebrations follow U.S. strikes on Cuba",
-      "s": "Tens of thousands marched against the strikes in cities from Paris to Seoul, with rallies in New York, while hundreds celebrated in Miami's Little Havana.",
+      "h": "Polymarket bettors accused of insider trading on Cuba strike",
+      "s": "More than 60 new accounts won over $140,000 betting the U.S. would attack Cuba. Trump signed a law Monday banning prediction-market bets on wars and assassinations.",
       "src": "Democracy Now!",
-      "u": "https://www.democracynow.org/2026/12/29/headlines/protesters_take_to_the_streets_in_cities_worldwide_in_solidarity_with_cuba_after_us_attacks",
-      "t": "2026-12-29",
+      "u": "https://www.democracynow.org/2026/12/30/headlines",
+      "t": "2026-12-30",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Khanna urges impeachment over Cuba strikes",
+      "s": "Rep. Ro Khanna called the strikes illegal and said Democrats should move to impeach once the new Congress is sworn in Jan. 3.",
+      "src": "Democracy Now!",
+      "u": "https://www.democracynow.org/2026/12/30/headlines",
+      "t": "2026-12-30",
       "impact": 2,
       "act": false
     }
   ],
   "coming": [
     {
-      "h": "Miami faces Utah in Fiesta Bowl quarterfinal tonight",
-      "s": "No. 7 Miami plays No. 2 Utah at 7:30 p.m. ET in Glendale, Ariz., on TNT and HBO Max.",
-      "date": "2026-12-30",
-      "src": "CBS Sports",
-      "u": "https://www.cbssports.com/college-football/news/miami-utah-where-to-watch-time-date-channel-cfp-fiesta-bowl-2026/"
+      "h": "Russia-Ukraine 48-hour truce in effect",
+      "s": "The U.S.-brokered ceasefire began at midnight Moscow time and covers New Year's.",
+      "date": "2026-12-31",
+      "src": "PBS NewsHour (AP)",
+      "u": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins"
     },
     {
-      "h": "Russia-Ukraine New Year ceasefire set to begin",
-      "s": "A planned 48-hour truce follows the final prisoner exchange in Belarus.",
-      "date": "2026-12-31",
-      "src": "ABC News",
-      "u": "https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391"
+      "h": "U.S. stock markets closed New Year's Day",
+      "s": "Markets trade normally Thursday and are closed Friday, Jan. 1.",
+      "date": "2027-01-01",
+      "src": "Yahoo Finance",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
     },
     {
       "h": "New Year's Day CFP triple-header",
@@ -187,6 +214,13 @@
       "date": "2027-01-03",
       "src": "ESPN (AP)",
       "u": "https://www.espn.com/nfl/recap?gameId=401873155"
+    },
+    {
+      "h": "Tech CEOs testify to Congress on AI risks",
+      "s": "Altman, Zuckerberg, Pichai, Musk and Amodei are set to appear Feb. 9.",
+      "date": "2027-02-09",
+      "src": "Democracy Now!",
+      "u": "https://www.democracynow.org/2026/12/30/headlines"
     }
   ]
 }
