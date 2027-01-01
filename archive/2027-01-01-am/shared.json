@@ -1,0 +1,226 @@
+{
+  "us": [
+    {
+      "h": "Trump meets security team on whether to resume Iran strikes",
+      "s": "Two U.S. officials said Trump convened Vance, Rubio, Hegseth, Gen. Dan Caine and CIA chief Ratcliffe at Mar-a-Lago Wednesday evening to weigh restarting major combat operations against Iran within days.",
+      "src": "Axios",
+      "u": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
+      "t": "2026-12-30",
+      "impact": 5,
+      "act": false
+    },
+    {
+      "h": "U.S. intel hasn't confirmed Cuban missile program, sources say",
+      "s": "Three people familiar with the findings say intelligence agencies have not concluded Cuba is developing missiles, as Trump claimed. Released photos showed drones and a torpedo-like weapon; Havana calls the claims ridiculous.",
+      "src": "Al Arabiya English (Reuters)",
+      "u": "https://english.alarabiya.net/News/united-states/2026/12/31/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-sources-say",
+      "t": "2026-12-31",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Fed minutes signal more rate hikes in 2027; stocks slide",
+      "s": "Nearly all Fed officials expect further gradual increases next year, the December minutes show. The S&P 500 fell 0.84% and the Dow nearly 1% for a third straight loss. Markets are closed Friday.",
+      "src": "Yahoo Finance",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+      "t": "2026-12-30",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Tens of thousands in New England still without power",
+      "s": "About 35,000 Massachusetts and 23,000 New Hampshire customers remained dark Wednesday after the nor'easter. National Grid expects most restored by Thursday; crews found over 125 broken poles on the North Shore.",
+      "src": "Boston.com",
+      "u": "https://www.boston.com/news/local-news/2026/12/30/heres-where-thousands-are-still-without-power-after-the-noreaster/",
+      "t": "2026-12-30",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "world": [
+    {
+      "h": "Russia, Ukraine swap prisoners as 48-hour truce begins",
+      "s": "Each side freed 350 POWs in Belarus Wednesday in a U.S.- and UAE-brokered exchange. Beforehand, Russia hit energy sites with about 350 drones and 55 missiles, cutting power to more than 420,000 Ukrainian homes.",
+      "src": "PBS NewsHour (AP)",
+      "u": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins",
+      "t": "2026-12-30",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Trump vows a 'free Cuba' at meeting of regional allies",
+      "s": "Hosting the Shield of the Americas group at Mar-a-Lago, Trump pledged to push communism out of the hemisphere. Cuba has expelled U.S. diplomats, and Pope Leo XIV urged dialogue.",
+      "src": "OPB (NPR)",
+      "u": "https://www.opb.org/article/2026/12/30/trump-promises-a-free-cuba-at-meeting-of-latin-american-allies/",
+      "t": "2026-12-30",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Guterres warns against force as Trump touts Cuba talks",
+      "s": "Trump said Rubio held very good talks with figures in Havana and suggested Iran may have supplied Cuban weapons. The UN chief said the rule of law must prevail; Cuba called the strike cowardly aggression.",
+      "src": "Euronews",
+      "u": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry",
+      "t": "2026-12-30",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "UN warns Sudan-Ethiopia border fighting could widen",
+      "s": "UN officials fear cross-border clashes could become a regional war. Doctors report at least 69 deaths in a week at an RSF-held prison, and thousands have fled Qadarif state.",
+      "src": "Democracy Now!",
+      "u": "https://www.democracynow.org/2026/12/30/headlines",
+      "t": "2026-12-30",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "UN peacekeepers begin leaving Lebanon as mandate ends",
+      "s": "Guterres praised UNIFIL as its roughly 7,500-strong force starts withdrawing; its mandate expires Thursday, though some operations continue through 2027.",
+      "src": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/liveblog-december-31-2026/",
+      "t": "2026-12-31",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "tech": [
+    {
+      "h": "Oracle to borrow nearly $16 billion for OpenAI's custom chips",
+      "s": "Oracle arranged a Broadcom loan to buy OpenAI's Jalapeño processors and could lease them back to OpenAI, The Information reported. Oracle posted a $24.4 billion cash shortfall last quarter.",
+      "src": "Yahoo Finance (Verdict)",
+      "u": "https://finance.yahoo.com/news/oracle-secures-16bn-broadcom-loan-105844653.html",
+      "t": "2026-12-30",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Google expects to match Nvidia's AI chip output in 2027",
+      "s": "Sources told Reuters Google's contract manufacturers will make about as many AI chips for it next year as for Nvidia. Analyst forecasts put both near 9 million units.",
+      "src": "The Next Web",
+      "u": "https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027",
+      "t": "2026-12-30",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "China's Moore Threads unveils AI chip before U.S. curbs",
+      "s": "The GPU maker showed its MTT S6000 training chip, claiming triple its predecessor's compute but giving no production date, days before new U.S. export controls take effect Jan. 1.",
+      "src": "Fortune",
+      "u": "https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect/",
+      "t": "2026-12-30",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Wyoming declares emergency after AI-assisted data theft",
+      "s": "Gov. Mark Gordon called up the National Guard after cyberattacks Dec. 8-25 stole personal data. Kansas, Maryland and Missouri have also declared emergencies.",
+      "src": "Democracy Now!",
+      "u": "https://www.democracynow.org/2026/12/30/headlines",
+      "t": "2026-12-30",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Nvidia distributors report order cancellations",
+      "s": "Some distributors are seeing more canceled orders amid leadership turmoil and China scrutiny. Nvidia shares are down about 25% this year.",
+      "src": "24/7 Wall St.",
+      "u": "https://247wallst.com/investing/2026/12/30/nvidia-stock-is-still-down-25-in-2026-and-now-its-distributors-are-seeing-cancellations/",
+      "t": "2026-12-30",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "talking": [
+    {
+      "h": "Polymarket bettors accused of insider trading on Cuba strike",
+      "s": "More than 60 new accounts won over $140,000 betting the U.S. would attack Cuba. Trump signed a law Monday banning prediction-market bets on wars and assassinations.",
+      "src": "Democracy Now!",
+      "u": "https://www.democracynow.org/2026/12/30/headlines",
+      "t": "2026-12-30",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Khanna urges impeachment over Cuba strikes",
+      "s": "Rep. Ro Khanna called the strikes illegal and said Democrats should move to impeach once the new Congress is sworn in Jan. 3.",
+      "src": "Democracy Now!",
+      "u": "https://www.democracynow.org/2026/12/30/headlines",
+      "t": "2026-12-30",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Russia-Ukraine 48-hour truce in effect",
+      "s": "The U.S.-brokered ceasefire began at midnight Moscow time and covers New Year's.",
+      "date": "2026-12-31",
+      "src": "PBS NewsHour (AP)",
+      "u": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins"
+    },
+    {
+      "h": "U.S. stock markets closed New Year's Day",
+      "s": "Markets trade normally Thursday and are closed Friday, Jan. 1.",
+      "date": "2027-01-01",
+      "src": "Yahoo Finance",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
+      "h": "New Year's Day CFP triple-header",
+      "s": "Iowa plays Notre Dame in the Cotton Bowl at noon ET, BYU faces Georgia in the Peach Bowl at 4 p.m., and Texas meets Wake Forest in the Rose Bowl at 8 p.m.",
+      "date": "2027-01-01",
+      "src": "Fox Sports",
+      "u": "https://foxsports.com/stories/college-football/2026-27-cfp-quarterfinal-odds-lines-spreads-what-know-all-4-games"
+    },
+    {
+      "h": "Minimum wage rises in 16 states",
+      "s": "About 6.6 million workers get raises on Jan. 1, according to an EPI analysis. The federal minimum stays at $7.25.",
+      "date": "2027-01-01",
+      "src": "KTVU",
+      "u": "https://www.ktvu.com/news/16-states-boosting-minimum-wage"
+    },
+    {
+      "h": "AI chip export limits on China take effect",
+      "s": "Licenses for top AI chips such as Nvidia's Blackwell are barred under the new law.",
+      "date": "2027-01-01",
+      "src": "Yahoo Finance",
+      "u": "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html"
+    },
+    {
+      "h": "More than 1,000 California laws take effect",
+      "s": "New rules target addictive social media feeds for minors, AI chatbots, and workplace bathroom tracking. The state minimum wage rises to $17.40.",
+      "date": "2027-01-01",
+      "src": "ABC7 News",
+      "u": "https://abc7news.com/post/new-california-laws-take-aim-social-media-addiction-ai-use-ticket-sales-workers-bathroom/20133671/"
+    },
+    {
+      "h": "Permanent DEA telehealth prescribing rules begin",
+      "s": "A new special registration lets qualified clinicians prescribe some controlled medications by telemedicine without first seeing the patient in person.",
+      "date": "2027-01-01",
+      "src": "DEA",
+      "u": "https://www.dea.gov/press-releases/2026/12/02/dea-finalizes-special-registration-for-telemedicine-establishing"
+    },
+    {
+      "h": "New Congress convenes with Democratic majorities",
+      "s": "The 120th Congress is sworn in at noon ET, and the House is expected to elect Hakeem Jeffries as speaker.",
+      "date": "2027-01-03",
+      "src": "FOX19 (Gray DC)",
+      "u": "https://www.fox19.com/2026/12/27/week-ahead-washington-week-december-27/?outputType=amp"
+    },
+    {
+      "h": "Lions host Bears for NFC North lead",
+      "s": "Detroit and Chicago, both 12-3, meet Sunday with first place in the division at stake.",
+      "date": "2027-01-03",
+      "src": "ESPN (AP)",
+      "u": "https://www.espn.com/nfl/recap?gameId=401873155"
+    },
+    {
+      "h": "Tech CEOs testify to Congress on AI risks",
+      "s": "Altman, Zuckerberg, Pichai, Musk and Amodei are set to appear Feb. 9.",
+      "date": "2027-02-09",
+      "src": "Democracy Now!",
+      "u": "https://www.democracynow.org/2026/12/30/headlines"
+    }
+  ]
+}

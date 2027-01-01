@@ -1,0 +1,93 @@
+{
+  "stories": [
+    {
+      "h": "New laws Friday: $17.73 wage, AI chatbot rules, hotel toiletries",
+      "s": "The minimum wage rises 3.5% Jan. 1. Chatbots must disclose they aren't human, large hotels must stop handing out mini plastic toiletries, and most B&O tax rates rise to 0.5%.",
+      "src": "The Columbian (Washington State Standard)",
+      "u": "https://www.columbian.com/news/2026/dec/30/new-state-laws-to-take-effect-friday/",
+      "t": "2026-12-30",
+      "impact": 4,
+      "act": true
+    },
+    {
+      "h": "Drizzly New Year's Eve after windy, snowy Wednesday",
+      "s": "Wednesday brought wind and coastal flood advisories and up to 2 feet of snow on Olympic peaks. Expect light showers around Puget Sound at midnight, then mostly drier Friday and Saturday.",
+      "src": "MyNorthwest (KIRO 7)",
+      "u": "https://mynorthwest.com/pacific-northwest-weather/snow-wa-new-years-eve/4317179",
+      "t": "2026-12-30",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Olympics snow advisory runs until 10 a.m. today",
+      "s": "Forecasters expected 6 to 9 inches and gusts to 45 mph in Clallam, Jefferson, Grays Harbor and Mason county mountains, with possible snow in the Lake Cushman area.",
+      "src": "GovOneStop (NWS Seattle)",
+      "u": "https://govonestop.com/nws/washington-moderate-winter-weather-advisory-effective-12302026-1427-0",
+      "t": "2026-12-30",
+      "impact": 2,
+      "act": true
+    }
+  ],
+  "talking": [
+    {
+      "h": "Court keeps trans sports initiative I-638 on hold",
+      "s": "A state Supreme Court commissioner refused to reinstate the voter-approved ban on transgender girls in girls' school sports. The full court decides Feb. 17 whether to take the case.",
+      "src": "Clark County Today (Washington State Standard)",
+      "u": "https://clarkcountytoday.com/story/washington-supreme-court-upholds-pause-i-638",
+      "t": "2026-12-29",
+      "impact": 3,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Free transit across Puget Sound on New Year's Eve",
+      "s": "King County Metro, Sound Transit Link and ST Express, Community Transit, Pierce Transit and Everett Transit are free Dec. 31. Late Link trains leave until about 2 a.m.",
+      "date": "2026-12-31",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/free-buses-light-rail-more-offered-across-puget-sound-new-years-eve/ZHCBKW3Z7BBZTCF4TTTLLPC7IA/"
+    },
+    {
+      "h": "Light showers possible at midnight",
+      "s": "Drizzly showers around Puget Sound for the countdown; drier Friday and Saturday.",
+      "date": "2026-12-31",
+      "src": "MyNorthwest (KIRO 7)",
+      "u": "https://mynorthwest.com/pacific-northwest-weather/snow-wa-new-years-eve/4317179"
+    },
+    {
+      "h": "Minimum wage hits $17.73; new state laws begin",
+      "s": "The new minimum wage, the higher overtime-exemption threshold, landlord flood disclosures and the hotel toiletry limits all take effect.",
+      "date": "2027-01-01",
+      "src": "Washington State Standard",
+      "u": "https://washingtonstatestandard.com/2026/12/28/these-new-washington-laws-take-effect-friday/"
+    },
+    {
+      "h": "Transit on Sunday schedules for New Year's Day",
+      "s": "Metro, Sound Transit, Pierce Transit and Everett Transit run Sunday schedules and fares return. The Water Taxi has no service.",
+      "date": "2027-01-01",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/free-buses-light-rail-more-offered-across-puget-sound-new-years-eve/ZHCBKW3Z7BBZTCF4TTTLLPC7IA/"
+    },
+    {
+      "h": "Apple Health moves to six-month renewals",
+      "s": "Medicaid enrollees will have to reapply every six months rather than once a year. Nobody loses coverage under the new work requirement before June 30.",
+      "date": "2027-01-01",
+      "src": "The Spokesman-Review (Seattle Times)",
+      "u": "https://www.spokesman.com/stories/2026/dec/28/mental-health-providers-in-wa-prepare-for-sweeping/"
+    },
+    {
+      "h": "Seahawks visit Panthers in regular-season Week 17",
+      "s": "Seattle plays at Carolina's Bank of America Stadium at 10 a.m. PT, on Fox.",
+      "date": "2027-01-03",
+      "src": "Seahawks.com",
+      "u": "https://www.seahawks.com/news/seattle-seahawks-2026-schedule-release-features-six-primetime-games-including-christmas-at-lumen-field"
+    },
+    {
+      "h": "Supreme Court decides whether to review I-638",
+      "s": "Challenges to the commissioner's order are due Jan. 28; the court considers review Feb. 17.",
+      "date": "2027-02-17",
+      "src": "Clark County Today (Washington State Standard)",
+      "u": "https://clarkcountytoday.com/story/washington-supreme-court-upholds-pause-i-638"
+    }
+  ]
+}

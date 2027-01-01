@@ -1,0 +1,49 @@
+{
+  "stories": [
+    {
+      "h": "Israel on high alert as Trump weighs renewed Iran strikes",
+      "s": "The IDF raised its readiness as Trump met top aides on a major strike, limited strike or continued pressure. Israel was told a U.S. attack could come within days; its security cabinet meets Thursday.",
+      "src": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/israel-on-high-alert-as-trump-huddles-with-aides-on-whether-to-renew-iran-strikes/",
+      "t": "2026-12-31",
+      "impact": 4,
+      "act": false
+    },
+    {
+      "h": "Top judge says violent settlers should be treated as terrorists",
+      "s": "Supreme Court President Isaac Amit wrote that West Bank rioting may fall under counterterrorism law and urged administrative detention. The Shin Bet chief is reportedly resisting such orders.",
+      "src": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/supreme-court-chief-violent-settlers-are-jewish-terrorists-state-must-treat-them-as-such/",
+      "t": "2026-12-30",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "Three senior officers questioned over human shields in Gaza",
+      "s": "Military police questioned three former battalion commanders under caution, with the military advocate general's approval. Defense Minister Liberman called the accusations false.",
+      "src": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/3-senior-officers-questioned-on-suspicion-of-using-human-shields-in-gaza/",
+      "t": "2026-12-31",
+      "impact": 3,
+      "act": false
+    },
+    {
+      "h": "U.S. lawmakers press Israel to free detained Palestinian-American",
+      "s": "Sen. Van Hollen and Rep. Khanna demand Hatem Mohtaseb's release; he was detained Sunday leaving after a family visit. The State Department says it is tracking the case.",
+      "src": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/liveblog-december-30-2026/",
+      "t": "2026-12-30",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Security cabinet meets on Iran",
+      "s": "Israel's security cabinet convenes Thursday as Washington weighs new strikes.",
+      "date": "2026-12-31",
+      "src": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/liveblog-december-31-2026/"
+    }
+  ]
+}

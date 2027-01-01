@@ -1,32 +1,34 @@
 {
   "stories": [
     {
-      "h": "Coastal flood advisory until 1 p.m. today",
-      "s": "Forecasters expect high tide to push Puget Sound water 2–3 feet above normal ground near Pierce County lowland shorelines, possibly flooding low parking lots, parks and roads. Levels should run a bit lower than Wednesday.",
-      "src": "National Weather Service",
-      "u": "https://forecast.weather.gov/showsigwx.php?warnzone=WAZ313&warncounty=WAC061&firewxzone=WAZ656&local_place1=3+Miles+SE+Mill+Creek+WA&product1=Flood+Watch&lat=47.8197&lon=-122.175",
+      "h": "One dead in South Tacoma house fire; dog rescued",
+      "s": "Crews found a person dead after heavy smoke poured from a home on South 96th Street Thursday evening. A dog was revived and taken to a vet; the cause is under investigation.",
+      "src": "Yahoo News (KING 5)",
+      "u": "https://www.yahoo.com/news/articles/one-person-dead-dog-rescued-055443283.html",
       "t": "2026-12-31",
-      "impact": 3,
-      "act": true
+      "impact": 2,
+      "act": false
     },
     {
-      "h": "Shellfish harvest closed on several Pierce beaches",
-      "s": "State health officials found diarrhetic shellfish poison toxins. Closures cover the Key Peninsula's south tip, Taylor Bay, Anderson and Ketron islands, and Steilacoom shoreline; crab and shrimp are exempt.",
-      "src": "Tacoma-Pierce County Health Department",
-      "u": "https://tpchd.org/news/doh-closes-several-pierce-county-beaches-to-shellfish-harvest-due-to-biotoxins/",
+      "h": "Young bicyclist dies after being hit on Pacific Avenue",
+      "s": "A rider under 18 died of injuries from Monday night's crash between South 50th and 52nd streets. The driver stayed and cooperated; no arrests have been made.",
+      "src": "KIRO 7",
+      "u": "https://www.kiro7.com/news/local/young-bicyclist-dies-after-being-struck-by-vehicle-tacoma-street/GKAP77Z3PRDBTLKV6OPCS2Y5JY/",
+      "t": "2026-12-30",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Suspect in shootout with deputies held on $1.5 million bail",
+      "s": "A 20-year-old faces attempted murder and other charges after a Dec. 18 chase and exchange of gunfire with deputies near Parkland.",
+      "src": "KOMO News",
+      "u": "https://komonews.com/news/local/suspect-accused-of-shooting-at-pierce-county-deputies-held-on-15-million-bail",
       "t": "2026-12-29",
-      "impact": 3,
-      "act": true
+      "impact": 2,
+      "act": false
     }
   ],
   "coming": [
-    {
-      "h": "Pierce Transit free all day on New Year's Eve",
-      "s": "Pierce Transit is fare-free Dec. 31 through close of service. On Jan. 1 it runs a Sunday schedule and the Runner doesn't operate.",
-      "date": "2026-12-31",
-      "src": "King County",
-      "u": "https://content.govdelivery.com/accounts/WAKING/bulletins/4376756"
-    },
     {
       "h": "State minimum wage rises to $17.73 an hour",
       "s": "Washington's minimum wage rises 3.5% Jan. 1, alongside several other new state laws, including new rules for AI chatbots and rental flood-risk disclosures.",

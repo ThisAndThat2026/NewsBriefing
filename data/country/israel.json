@@ -1,49 +1,56 @@
 {
   "stories": [
     {
-      "h": "Israel on high alert as Trump weighs renewed Iran strikes",
-      "s": "The IDF raised its readiness as Trump met top aides on a major strike, limited strike or continued pressure. Israel was told a U.S. attack could come within days; its security cabinet meets Thursday.",
+      "h": "Trump says nothing imminent on Iran as security cabinet meets",
+      "s": "After a national security meeting ended without a decision, Trump said no strike is imminent but Iran is \"misbehaving.\" Israel's security cabinet met Thursday evening on the Iran front.",
       "src": "The Times of Israel",
-      "u": "https://www.timesofisrael.com/israel-on-high-alert-as-trump-huddles-with-aides-on-whether-to-renew-iran-strikes/",
-      "t": "2026-12-31",
-      "impact": 4,
+      "u": "https://www.timesofisrael.com/trump-says-iran-misbehaving-but-nothing-imminent-planned-against-it/",
+      "t": "2027-01-01",
+      "impact": 5,
       "act": false
     },
     {
-      "h": "Top judge says violent settlers should be treated as terrorists",
-      "s": "Supreme Court President Isaac Amit wrote that West Bank rioting may fall under counterterrorism law and urged administrative detention. The Shin Bet chief is reportedly resisting such orders.",
+      "h": "Netanyahu calls another Saturday protest in Tel Aviv",
+      "s": "The opposition leader urged supporters back to Begin-Kaplan junction Saturday night. Last week's rally left 31 police injured and 100 arrested.",
       "src": "The Times of Israel",
-      "u": "https://www.timesofisrael.com/supreme-court-chief-violent-settlers-are-jewish-terrorists-state-must-treat-them-as-such/",
-      "t": "2026-12-30",
-      "impact": 3,
-      "act": false
-    },
-    {
-      "h": "Three senior officers questioned over human shields in Gaza",
-      "s": "Military police questioned three former battalion commanders under caution, with the military advocate general's approval. Defense Minister Liberman called the accusations false.",
-      "src": "The Times of Israel",
-      "u": "https://www.timesofisrael.com/3-senior-officers-questioned-on-suspicion-of-using-human-shields-in-gaza/",
+      "u": "https://www.timesofisrael.com/liveblog_entry/keep-fighting-netanyahu-calls-for-another-saturday-night-anti-government-protest/",
       "t": "2026-12-31",
       "impact": 3,
       "act": false
     },
     {
-      "h": "U.S. lawmakers press Israel to free detained Palestinian-American",
-      "s": "Sen. Van Hollen and Rep. Khanna demand Hatem Mohtaseb's release; he was detained Sunday leaving after a family visit. The State Department says it is tracking the case.",
+      "h": "Likud demands PM Eisenkot scrap Netanyahu security panel",
+      "s": "Likud says the new advisory committee on protecting officials is stacked with critics and endangers Netanyahu, citing Iranian threats against him and his son.",
+      "src": "The Jerusalem Post",
+      "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919995",
+      "t": "2026-12-31",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Report: Shin Bet briefly used far-right activist as informant",
+      "s": "A Channel 12 investigation says the agency recruited Mordechai David in 2023, then dropped him partly over his ties to Itamar Ben Gvir. David disputes the report.",
       "src": "The Times of Israel",
-      "u": "https://www.timesofisrael.com/liveblog-december-30-2026/",
-      "t": "2026-12-30",
+      "u": "https://www.timesofisrael.com/liveblog_entry/report-shin-bet-recruited-far-right-provocateur-mordechai-david-as-informant-in-2023/",
+      "t": "2026-12-31",
       "impact": 2,
       "act": false
     }
   ],
   "coming": [
     {
-      "h": "Security cabinet meets on Iran",
-      "s": "Israel's security cabinet convenes Thursday as Washington weighs new strikes.",
-      "date": "2026-12-31",
+      "h": "Netanyahu-backed protest in Tel Aviv",
+      "s": "Rally at Begin-Kaplan junction, 8:30 p.m. Saturday.",
+      "date": "2027-01-02",
       "src": "The Times of Israel",
-      "u": "https://www.timesofisrael.com/liveblog-december-31-2026/"
+      "u": "https://www.timesofisrael.com/liveblog_entry/keep-fighting-netanyahu-calls-for-another-saturday-night-anti-government-protest/"
+    },
+    {
+      "h": "Regional foreign ministers expected in Tehran",
+      "s": "Five regional ministers reportedly plan Iran talks; Israel is watching for a U.S. decision on strikes after the new year.",
+      "date": "2027-01-03",
+      "src": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/trump-says-iran-misbehaving-but-nothing-imminent-planned-against-it/"
     }
   ]
 }

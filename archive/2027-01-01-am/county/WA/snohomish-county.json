@@ -1,0 +1,84 @@
+{
+  "stories": [
+    {
+      "h": "Coastal flood advisory until 1 p.m. today",
+      "s": "Forecasters expect high tide to push Puget Sound water 2–3 feet above normal ground near Everett, Marysville, Lynnwood and Shoreline shorelines, possibly flooding low parking lots, parks and roads. Levels should run a bit lower than Wednesday.",
+      "src": "National Weather Service",
+      "u": "https://forecast.weather.gov/showsigwx.php?warnzone=WAZ313&warncounty=WAC061&firewxzone=WAZ656&local_place1=3+Miles+SE+Mill+Creek+WA&product1=Flood+Watch&lat=47.8197&lon=-122.175",
+      "t": "2026-12-31",
+      "impact": 3,
+      "act": true
+    },
+    {
+      "h": "Fares return to Everett Transit Route 12 on Friday",
+      "s": "The Casino Road route has been free since the south Everett Fred Meyer closed in October 2025. All buses are free New Year's Eve, so fares resume Jan. 1.",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/30/fares-will-return-to-everett-transits-route-12-on-friday/",
+      "t": "2026-12-30",
+      "impact": 2,
+      "act": true
+    },
+    {
+      "h": "Man arrested in pistol-whipping of homeless man in Snohomish",
+      "s": "Police say a 47-year-old local man threatened, beat and struck the victim with a handgun near a downtown bus stop Tuesday night. He is held without bail on first-degree assault.",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/30/suspect-arrested-for-assaulting-a-homeless-man-in-snohomish/",
+      "t": "2026-12-30",
+      "impact": 2,
+      "act": false
+    },
+    {
+      "h": "Everett studies turning old CEMEX quarry into a park",
+      "s": "The council approved $250,000 to study a regional park at the former Glenwood Avenue pit mine. Partial opening could come around 2030.",
+      "src": "Snohomish County Tribune",
+      "u": "https://www.snoho.com/news/2026/dec/30/everett-eyes-turning-old-cemex-quarry-into-regional-park/",
+      "t": "2026-12-30",
+      "impact": 2,
+      "act": false
+    }
+  ],
+  "coming": [
+    {
+      "h": "Community Transit and Everett Transit free on New Year's Eve",
+      "s": "Both are fare-free from 4 a.m. Thursday, including DART and Zip; Link is free 3 a.m. Thursday to 3 a.m. Friday. Sunday schedules run Jan. 1.",
+      "date": "2026-12-31",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/29/snohomish-county-transit-service-will-be-fare-free-on-nye/"
+    },
+    {
+      "h": "Wallace Falls First Day Hike",
+      "s": "A guided New Year's Day hike starts at 9:30 a.m.; libraries host noon countdowns Thursday.",
+      "date": "2027-01-01",
+      "src": "Lynnwood Times",
+      "u": "https://lynnwoodtimes.com/2026/12/30/new-years-events/"
+    },
+    {
+      "h": "New state laws, $17.73 minimum wage take effect",
+      "s": "Washington's minimum wage rises to $17.73 an hour Jan. 1, alongside new AI chatbot disclosure rules, renter flood-risk notices and limits on small hotel toiletries.",
+      "date": "2027-01-01",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/28/these-new-washington-laws-take-effect-friday/"
+    },
+    {
+      "h": "Edmonds Polar Bear Plunge at Brackett's Landing",
+      "s": "The free 20th annual plunge: marchers gather at Daphne's at noon, head down Main Street and dip at Brackett's Landing at 1 p.m.",
+      "date": "2027-01-01",
+      "src": "ParentMap",
+      "u": "https://www.parentmap.com/calendar/edmonds-uplift-society-polar-bear-plunge/"
+    },
+    {
+      "h": "Silvertips host Thunderbirds on New Year's Day",
+      "s": "Everett plays the Seattle Thunderbirds at Angel of the Winds Arena Jan. 1, its only home game before mid-January.",
+      "date": "2027-01-01",
+      "src": "Angel of the Winds Arena",
+      "u": "https://www.angelofthewindsarena.com/events/everett-silvertips"
+    },
+    {
+      "h": "Deadline to appeal river-rights ruling to state Supreme Court",
+      "s": "Standing for Nature must petition by Jan. 6 to keep Everett's Snohomish River initiative alive.",
+      "date": "2027-01-06",
+      "src": "Everett Post",
+      "u": "https://www.everettpost.com/local-news/everett-initiative-granting-snohomish-river-legal-rights-loses-in-appellate-court/"
+    }
+  ]
+}

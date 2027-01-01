@@ -1,26 +1,26 @@
 {
   "stories": [
     {
-      "h": "Coastal flood advisory until 1 p.m. today",
-      "s": "Forecasters expect high tide to push Puget Sound water 2–3 feet above normal ground near Everett, Marysville, Lynnwood and Shoreline shorelines, possibly flooding low parking lots, parks and roads. Levels should run a bit lower than Wednesday.",
-      "src": "National Weather Service",
-      "u": "https://forecast.weather.gov/showsigwx.php?warnzone=WAZ313&warncounty=WAC061&firewxzone=WAZ656&local_place1=3+Miles+SE+Mill+Creek+WA&product1=Flood+Watch&lat=47.8197&lon=-122.175",
+      "h": "Governor's budget would pause U.S. 2 trestle replacement",
+      "s": "Ferguson's proposed 2027-29 transportation budget delays unstarted projects to save about $360 million. Trestle work would stop after a planning study due this spring until money returns.",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/31/state-budget-proposal-would-pause-funding-for-u-s-2-trestle-replacement/",
       "t": "2026-12-31",
       "impact": 3,
-      "act": true
+      "act": false
     },
     {
-      "h": "Fares return to Everett Transit Route 12 on Friday",
-      "s": "The Casino Road route has been free since the south Everett Fred Meyer closed in October 2025. All buses are free New Year's Eve, so fares resume Jan. 1.",
-      "src": "The Everett Herald",
-      "u": "https://www.heraldnet.com/2026/12/30/fares-will-return-to-everett-transits-route-12-on-friday/",
+      "h": "Sound Transit picks preferred Everett light rail route",
+      "s": "Staff proposed a six-station route plus an operations base. The board could approve it Jan. 28; construction wouldn't start before 2030.",
+      "src": "Snohomish County Tribune",
+      "u": "https://www.snoho.com/news/2026/dec/30/sound-transit-narrows-everett-link-train-line-route-station-sites-in-latest-plans/",
       "t": "2026-12-30",
-      "impact": 2,
-      "act": true
+      "impact": 3,
+      "act": false
     },
     {
-      "h": "Man arrested in pistol-whipping of homeless man in Snohomish",
-      "s": "Police say a 47-year-old local man threatened, beat and struck the victim with a handgun near a downtown bus stop Tuesday night. He is held without bail on first-degree assault.",
+      "h": "Man held after pistol-whipping homeless man in Snohomish",
+      "s": "Police say a 47-year-old local man beat a man at a downtown bus stop Tuesday evening. He was booked on suspicion of first-degree assault and is held without bail.",
       "src": "The Everett Herald",
       "u": "https://www.heraldnet.com/2026/12/30/suspect-arrested-for-assaulting-a-homeless-man-in-snohomish/",
       "t": "2026-12-30",
@@ -28,23 +28,16 @@
       "act": false
     },
     {
-      "h": "Everett studies turning old CEMEX quarry into a park",
-      "s": "The council approved $250,000 to study a regional park at the former Glenwood Avenue pit mine. Partial opening could come around 2030.",
-      "src": "Snohomish County Tribune",
-      "u": "https://www.snoho.com/news/2026/dec/30/everett-eyes-turning-old-cemex-quarry-into-regional-park/",
+      "h": "Deputies investigate body found in north Lynnwood",
+      "s": "A man's body was found Saturday evening near 159th Street SW and Admiralty Way. The sheriff's office asks witnesses to call 425-388-3845.",
+      "src": "The Everett Herald",
+      "u": "https://www.heraldnet.com/2026/12/30/deputies-investigate-body-found-near-lynnwood/",
       "t": "2026-12-30",
       "impact": 2,
       "act": false
     }
   ],
   "coming": [
-    {
-      "h": "Community Transit and Everett Transit free on New Year's Eve",
-      "s": "Both are fare-free from 4 a.m. Thursday, including DART and Zip; Link is free 3 a.m. Thursday to 3 a.m. Friday. Sunday schedules run Jan. 1.",
-      "date": "2026-12-31",
-      "src": "The Everett Herald",
-      "u": "https://www.heraldnet.com/2026/12/29/snohomish-county-transit-service-will-be-fare-free-on-nye/"
-    },
     {
       "h": "Wallace Falls First Day Hike",
       "s": "A guided New Year's Day hike starts at 9:30 a.m.; libraries host noon countdowns Thursday.",
@@ -74,11 +67,25 @@
       "u": "https://www.angelofthewindsarena.com/events/everett-silvertips"
     },
     {
+      "h": "Rain and snow likely Saturday night in Everett area",
+      "s": "Weather service expects rain and snow Saturday night into Sunday, then rain through midweek.",
+      "date": "2027-01-02",
+      "src": "National Weather Service",
+      "u": "https://tgftp.ncep.noaa.gov/data/forecasts/zone/wa/waz312.txt"
+    },
+    {
       "h": "Deadline to appeal river-rights ruling to state Supreme Court",
       "s": "Standing for Nature must petition by Jan. 6 to keep Everett's Snohomish River initiative alive.",
       "date": "2027-01-06",
       "src": "Everett Post",
       "u": "https://www.everettpost.com/local-news/everett-initiative-granting-snohomish-river-legal-rights-loses-in-appellate-court/"
+    },
+    {
+      "h": "Sound Transit board vote on Everett Link route",
+      "s": "The board could adopt the preferred route and station sites.",
+      "date": "2027-01-28",
+      "src": "Snohomish County Tribune",
+      "u": "https://www.snoho.com/news/2026/dec/30/sound-transit-narrows-everett-link-train-line-route-station-sites-in-latest-plans/"
     }
   ]
 }
