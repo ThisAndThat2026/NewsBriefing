@@ -1,13 +1,13 @@
 {
   "stories": [
     {
-      "h": "Trump says nothing imminent on Iran as security cabinet meets",
-      "s": "After a national security meeting ended without a decision, Trump said no strike is imminent but Iran is \"misbehaving.\" Israel's security cabinet met Thursday evening on the Iran front.",
-      "src": "The Times of Israel",
-      "u": "https://www.timesofisrael.com/trump-says-iran-misbehaving-but-nothing-imminent-planned-against-it/",
+      "h": "Iran fires missiles at Israel after U.S.-Israeli strikes",
+      "s": "Israel's military says it hit commanders, launch sites and air defenses in central and western Iran. Iran answered with missiles; sirens sounded and blasts were heard over Tel Aviv and Jerusalem.",
+      "src": "Al-Monitor",
+      "u": "https://www.al-monitor.com/originals/2027/01/us-israel-launch-heavy-bombardment-iran",
       "t": "2027-01-01",
       "impact": 5,
-      "act": false
+      "act": true
     },
     {
       "h": "Gaza health officials: Israeli strikes kill at least 18",

@@ -30,10 +30,10 @@
   ],
   "world": [
     {
-      "h": "Trump says no Iran strike imminent; Tehran says it's ready for war",
-      "s": "Trump said nothing is imminent after meeting his security team. Iran's foreign minister warned against renewed attacks, while five regional foreign ministers reportedly plan Tehran talks Sunday.",
-      "src": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+      "h": "U.S. and Israel launch heavy new strikes on Iran",
+      "s": "Explosions hit Tehran, Mashhad and Isfahan after Trump announced a major air, missile and drone attack. Iran fired back; Israel says it intercepted missiles as sirens sounded nationwide.",
+      "src": "Al-Monitor",
+      "u": "https://www.al-monitor.com/originals/2027/01/us-israel-launch-heavy-bombardment-iran",
       "t": "2027-01-01",
       "impact": 5,
       "act": false
